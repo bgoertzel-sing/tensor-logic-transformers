@@ -1,0 +1,34 @@
+# Hand check of F32, one worker, one reading, from the arm string and the question text only (no article read).
+# arm ids are those of panel_sheet.py. real: all matched drugs of the arm are one regimen, unless regimens are named
+# (drugs joined by " & ", several regimens split by " / "). no: not a real combined treatment. unclear: not counted as real.
+# arm_ids	verdict	regimens	reason
+1.1 1.2 1.3 1.4 2.1 2.2 2.3 4.1 5.1 6.1 9.1 11.1 11.2 12.1 13.1 13.2 14.1 15.1 16.1 19.1 22.1 22.2 23.1 24.1 25.1 27.1 28.1 28.2	real		given together
+30.1 30.2 30.3 31.1 31.2 33.1 33.2 34.1 34.2 34.3 37.1 39.1 40.1 41.1 42.1 43.1 47.1 48.1 48.2 49.1 50.1 50.3 52.1 52.4 53.1 55.1 56.2	real		given together
+57.1 57.2 57.3 58.1 58.2 59.1 61.1 62.1 63.2 65.1 66.1 70.1 71.1 71.2 71.3 72.1 73.1 75.1 75.2 78.1 78.2 79.1 79.2 79.3 80.1	real		given together
+81.1 81.2 85.1 86.1 87.1 88.1 91.1 91.2 92.1 93.1 94.2 94.3 94.4 95.1 96.1 96.2 96.3 96.4 98.1 100.1	real		given together
+99.1 99.2	real		planned sequence
+15.2	real	sulfadoxine & pyrimethamine	fixed combination; chloroquine may be a separate group
+17.1	real	bupivacaine & fentanyl	one of the listed groups gets both
+37.2	real	ezetimibe & simvastatin	rosuvastatin is the alternative
+40.2	real	bupivacaine & hyaluronidase & lidocaine & fentanyl / bupivacaine & hyaluronidase & lidocaine & clonidine	two groups, each a combination
+47.2	real	acetaminophen & caffeine	naproxen is a separate group
+50.2	real	bupivacaine & midazolam / bupivacaine & clonidine & midazolam	two groups, each a combination
+50.4	real	bupivacaine & clonidine & midazolam	two groups with the same drugs
+52.2 52.3	real	artemether & lumefantrine / artesunate & dapsone	two groups, each a combination
+58.3	real	fentanyl & propofol	one of the listed groups gets both
+76.1	real	gemcitabine & cisplatin	the third match is wrong (the word "same")
+85.2	real	thiopental & lidocaine	one of the listed groups gets both
+85.3	real	thiopental & lidocaine / propofol & lidocaine	two groups, each a combination
+88.4	real	ondansetron & midazolam	one of the listed groups gets both
+7.1 21.1 44.1 83.1	no		one drug matched under two names
+7.2 20.1 26.1 29.1 32.1 32.2 45.1 51.1 56.1 74.1 88.2 88.3	no		separate groups or alternatives
+8.1 10.1 23.2 46.1 54.1 63.1 84.1 94.1 100.2	no		placebo is the second drug
+36.1 67.1 67.2 69.1 89.1	no		wrong match or not a drug treatment
+64.1	no		messages to health workers, not a treatment
+90.1 90.2 90.3	no		laboratory solutions, no patients
+3.1	unclear		one mixture, but possibly an animal study
+18.1 18.2 60.1 68.1 97.1	unclear		list without "plus": together or separate groups
+35.1	unclear		the matched drugs may belong to different groups
+38.1	unclear		slash may mean together or either
+77.1	unclear		may be two periods of a crossover
+82.1	unclear		other questions of this study test single drugs
