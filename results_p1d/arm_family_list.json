@@ -1,0 +1,3424 @@
+{
+ "counts": {
+  "dropped_by_cap": 60,
+  "eligible": 180,
+  "excluded_D": 1,
+  "final": 120,
+  "final_in_second_sample": 26,
+  "first_exclude": {
+   "C1": 19,
+   "C2": 4,
+   "C3": 11,
+   "C4": 4
+  },
+  "first_keep": 181,
+  "screened": 219
+ },
+ "families": [
+  {
+   "arms": [
+    {
+     "article_offset": 949,
+     "interventions": [
+      "Device: Litebook treatment devices"
+     ],
+     "label": "LED phototherapy device",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 1295,
+     "interventions": [
+      "Device: Inactivated negative ion generator"
+     ],
+     "label": "Inactivated Negative Ion Generator",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "PLACEBO_COMPARATOR"
+    }
+   ],
+   "article_sha256": "063b1639dc8f3e16482f22f7b6b5a071b159e206c612cfaa2a648ca4b9841289",
+   "family": "17683643",
+   "last_update": "2013-03-06",
+   "nct": "NCT00139997",
+   "pmcid": "1971065",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 657,
+     "interventions": [
+      "Biological: human papillomavirus 16/18 L1 virus-like particle/AS04 vaccine"
+     ],
+     "label": "Cervarix Group",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 657,
+     "interventions": [
+      "Biological: hepatitis A inactivated virus vaccine"
+     ],
+     "label": "Havrix Group",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "ACTIVE_COMPARATOR"
+    }
+   ],
+   "article_sha256": "c45251b62fb13f5ee45ffb61327f7d01a3d5f0c4356b2bec8055991306b5ec59",
+   "family": "17699008",
+   "last_update": "2019-03-08",
+   "nct": "NCT00128661",
+   "pmcid": "3714284",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 437,
+     "interventions": [
+      "Drug: anti TNFa monoclonal antibody - Infliximab"
+     ],
+     "label": "1",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 437,
+     "interventions": [
+      "Drug: placebo"
+     ],
+     "label": "2",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "PLACEBO_COMPARATOR"
+    }
+   ],
+   "article_sha256": "645185aa523f967449ca6184a79677edfe395feb9add027cfcc9a525cdce804b",
+   "family": "18556683",
+   "last_update": "2008-01-30",
+   "nct": "NCT00604864",
+   "pmcid": "2517154",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 799,
+     "interventions": [
+      "Drug: Pentobarbital"
+     ],
+     "label": "1",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 799,
+     "interventions": [
+      "Drug: thiopental"
+     ],
+     "label": "2",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "ACTIVE_COMPARATOR"
+    }
+   ],
+   "article_sha256": "2d16a37169aa64cfee77a67b7576bd9b7092eba5e92c011d5d423796aa8d2618",
+   "family": "18759980",
+   "last_update": "2008-02-25",
+   "nct": "NCT00622570",
+   "pmcid": "2575601",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 1095,
+     "interventions": [
+      "Other: Clients receive leg ulcer care in their homes"
+     ],
+     "label": "1",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "ACTIVE_COMPARATOR"
+    },
+    {
+     "article_offset": 1095,
+     "interventions": [
+      "Other: Clients randomized to nurse-led clinic"
+     ],
+     "label": "2",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "ACTIVE_COMPARATOR"
+    }
+   ],
+   "article_sha256": "0c9b109dc1156c330c69f8a91011e09404460527ed5ca645adfba0473a18c1e2",
+   "family": "19036149",
+   "last_update": "2015-11-20",
+   "nct": "NCT00656383",
+   "pmcid": "2630316",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 1025,
+     "interventions": [
+      "Drug: AZD2281"
+     ],
+     "label": "1",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 1025,
+     "interventions": [
+      "Drug: matching placebo"
+     ],
+     "label": "2",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "PLACEBO_COMPARATOR"
+    }
+   ],
+   "article_sha256": "54afee5f5bc5ab38a26f1fe511c5c4e4df4b5470cad8f73d1671a46f9f6ea5ad",
+   "family": "19238149",
+   "last_update": "2025-02-03",
+   "nct": "NCT00753545",
+   "pmcid": "5129820",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 4400,
+     "interventions": [
+      "Behavioral: behavioral dietary intervention",
+      "Other: counseling intervention",
+      "Other: educational intervention",
+      "Other: preventative dietary intervention",
+      "Procedure: quality-of-life assessment"
+     ],
+     "label": "Lifestyle counseling",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "ACTIVE_COMPARATOR"
+    },
+    {
+     "article_offset": 4400,
+     "interventions": [
+      "Procedure: quality-of-life assessment"
+     ],
+     "label": "Without Counseling",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "ACTIVE_COMPARATOR"
+    }
+   ],
+   "article_sha256": "ce5bcfc4f85fe74215cf567ef79f3dcbffa41a14da3411860a92bf038ee066d9",
+   "family": "19243603",
+   "last_update": "2020-07-24",
+   "nct": "NCT00262938",
+   "pmcid": "2656477",
+   "second_reading": true
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 2740,
+     "interventions": [
+      "Behavioral: low-carbohydrate diet"
+     ],
+     "label": "Low-carbohydrate diet",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 2740,
+     "interventions": [
+      "Behavioral: low-fat diet"
+     ],
+     "label": "Low-fat diet",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "ACTIVE_COMPARATOR"
+    }
+   ],
+   "article_sha256": "b07b4a7a5e9d78798f4a63c0776ec85303b263bde7c231586c246233a574b3fc",
+   "family": "19366978",
+   "last_update": "2019-07-12",
+   "nct": "NCT00795691",
+   "pmcid": "2699720",
+   "second_reading": true
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 4801,
+     "interventions": [
+      "Drug: Placebo"
+     ],
+     "label": "Placebo",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "PLACEBO_COMPARATOR"
+    },
+    {
+     "article_offset": 4801,
+     "interventions": [
+      "Drug: Vorapaxar"
+     ],
+     "label": "Vorapaxar",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "EXPERIMENTAL"
+    }
+   ],
+   "article_sha256": "c2d3ee9f5ea7417db3e82254abd443e29dcb41aa24b184a6d7102f194c89a023",
+   "family": "19699854",
+   "last_update": "2018-09-21",
+   "nct": "NCT00526474",
+   "pmcid": "4392433",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 7573,
+     "interventions": [
+      "Biological: bivalent killed whole cell oral cholera vaccine"
+     ],
+     "label": "1",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 7573,
+     "interventions": [
+      "Biological: Placebo"
+     ],
+     "label": "2",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "PLACEBO_COMPARATOR"
+    }
+   ],
+   "article_sha256": "a079cd06c13238ba9f5b16012416cf0e0a9dcb22ab584e92c776731f9f28505e",
+   "family": "19819004",
+   "last_update": "2014-07-31",
+   "nct": "NCT00289224",
+   "pmcid": "5021260",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 209,
+     "interventions": [
+      "Drug: Indacaterol 150 \u03bcg"
+     ],
+     "label": "Indacaterol 150 \u03bcg",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 209,
+     "interventions": [
+      "Drug: Placebo to indacaterol"
+     ],
+     "label": "Placebo to indacaterol",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "PLACEBO_COMPARATOR"
+    }
+   ],
+   "article_sha256": "b4acc13c91a37d40bda7b45bb4fdf6530eab6b0cab12ad6fdf4bde6a1b0a6b9b",
+   "family": "20211002",
+   "last_update": "2011-08-18",
+   "nct": "NCT00624286",
+   "pmcid": "2848004",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 9627,
+     "interventions": [
+      "Drug: Eribulin Mesylate"
+     ],
+     "label": "1",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 9627,
+     "interventions": [
+      "Drug: Capecitabine"
+     ],
+     "label": "2",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "ACTIVE_COMPARATOR"
+    }
+   ],
+   "article_sha256": "dcd8e2aa900273a08b2c39f19ee35b0860eb99f8c37389a4ff3f97f0823a0819",
+   "family": "20299316",
+   "last_update": "2020-06-18",
+   "nct": "NCT00337103",
+   "pmcid": "4674925",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 572,
+     "interventions": [
+      "Behavioral: Lifestyle physical activity (LPA)"
+     ],
+     "label": "1",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 572,
+     "interventions": [
+      "Behavioral: Fibromyalgia education"
+     ],
+     "label": "2",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "ACTIVE_COMPARATOR"
+    }
+   ],
+   "article_sha256": "8a203366597cd421ab0b462235577913013b26b161970fb628044de07606a0e6",
+   "family": "20353551",
+   "last_update": "2017-09-15",
+   "nct": "NCT00383084",
+   "pmcid": "2888205",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 484,
+     "interventions": [
+      "Drug: Dihydroartemisinin + Piperaquine (Artekin)"
+     ],
+     "label": "Artekin",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 484,
+     "interventions": [
+      "Drug: artesunate-sulphadoxin/pyrimethamine, chloroquine"
+     ],
+     "label": "Standard treatment",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "ACTIVE_COMPARATOR"
+    }
+   ],
+   "article_sha256": "71cf17293e8bf22a0ccadf58b12077c84b357f79df06ca66629b4c51f1738394",
+   "family": "20409302",
+   "last_update": "2018-05-09",
+   "nct": "NCT00682578",
+   "pmcid": "2864284",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 567,
+     "interventions": [
+      "Device: HBOT"
+     ],
+     "label": "HBOT",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "ACTIVE_COMPARATOR"
+    },
+    {
+     "article_offset": 567,
+     "interventions": [
+      "Device: hyperbaric air"
+     ],
+     "label": "Placebo",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "PLACEBO_COMPARATOR"
+    }
+   ],
+   "article_sha256": "abb0b76ed0ebcec73c155b5602ba69f78e28dbc8a6911a94fb7babcdbf1b6b93",
+   "family": "20427683",
+   "last_update": "2011-11-08",
+   "nct": "NCT00953186",
+   "pmcid": "2858204",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 898,
+     "interventions": [
+      "Drug: doxylamine succinate 10 mg/pyridoxine hydrochloride 10 mg"
+     ],
+     "label": "Diclectin\u00ae",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 898,
+     "interventions": [
+      "Drug: Placebo"
+     ],
+     "label": "Placebo",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "PLACEBO_COMPARATOR"
+    }
+   ],
+   "article_sha256": "ab5d4297e15851b4846445b3dbc28e7a859056ac18f9e9a737bc087b9d234b69",
+   "family": "20843504",
+   "last_update": "2021-11-23",
+   "nct": "NCT00614445",
+   "pmcid": "5771578",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 392,
+     "interventions": [
+      "Device: hand-held fan"
+     ],
+     "label": "hand-held fan",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 7153,
+     "interventions": [
+      "Device: wristband"
+     ],
+     "label": "wristband",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "PLACEBO_COMPARATOR"
+    }
+   ],
+   "article_sha256": "c542e48360baf8972fac4e5fdf1013b11ea4707fc1ae38cb5b5a852ae5fe57b6",
+   "family": "20958972",
+   "last_update": "2010-05-14",
+   "nct": "NCT01123902",
+   "pmcid": "2974661",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 819,
+     "interventions": [
+      "Drug: conventional DMARD combination"
+     ],
+     "label": "A",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "ACTIVE_COMPARATOR"
+    },
+    {
+     "article_offset": 819,
+     "interventions": [
+      "Biological: MTX plus anti-TNF"
+     ],
+     "label": "B",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "ACTIVE_COMPARATOR"
+    }
+   ],
+   "article_sha256": "205d5eb0b5a1bc64f03ccf1eb54f854c2c61cc795c8427ecaae9f63b92e5eaaf",
+   "family": "21149498",
+   "last_update": "2008-12-23",
+   "nct": "NCT00764725",
+   "pmcid": "4431324",
+   "second_reading": true
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 5661,
+     "interventions": [
+      "Drug: Everolimus"
+     ],
+     "label": "Everolimus 10 mg/day",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 5661,
+     "interventions": [
+      "Drug: Everolimus Placebo"
+     ],
+     "label": "Placebo",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "PLACEBO_COMPARATOR"
+    }
+   ],
+   "article_sha256": "cf61496cffa728c846f39cf3be8d79ab92b94061b3c57a296c59f43e5b118057",
+   "family": "21306238",
+   "last_update": "2015-07-01",
+   "nct": "NCT00510068",
+   "pmcid": "4327560",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 398,
+     "interventions": [
+      "Device: Open MRI scanner."
+     ],
+     "label": "1",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 398,
+     "interventions": [
+      "Device: Closed MRI scanner."
+     ],
+     "label": "2",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "ACTIVE_COMPARATOR"
+    }
+   ],
+   "article_sha256": "9c533ef4769e06b46837eb327cf53b7d7b64bc3a34b98d897f5ccb8516e7ebad",
+   "family": "21310075",
+   "last_update": "2011-06-23",
+   "nct": "NCT00715806",
+   "pmcid": "3877023",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 619,
+     "interventions": [
+      "Other: 3-day post-graduate course"
+     ],
+     "label": "3-day post-graduate course",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "ACTIVE_COMPARATOR"
+    },
+    {
+     "article_offset": 938,
+     "interventions": [
+      "Other: Combined implementation strategy"
+     ],
+     "label": "Combined implementation strategy",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "EXPERIMENTAL"
+    }
+   ],
+   "article_sha256": "fb56031ee5136d9c2c76a23a5cbf36d154fa2c7d34e274b0ceae3c2e22c447d3",
+   "family": "21450063",
+   "last_update": "2010-05-21",
+   "nct": "NCT01117285",
+   "pmcid": "3671244",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 174,
+     "interventions": [
+      "Biological: MRKAd5 HIV-1 gag/pol/nef"
+     ],
+     "label": "1",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 174,
+     "interventions": [
+      "Other: Placebo"
+     ],
+     "label": "2",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "PLACEBO_COMPARATOR"
+    }
+   ],
+   "article_sha256": "839991005144b5c3691e8dc7bd9e38ecc9cda191b91a9e182872c68a8458b851",
+   "family": "21570355",
+   "last_update": "2021-10-15",
+   "nct": "NCT00413725",
+   "pmcid": "4569275",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 584,
+     "interventions": [
+      "Behavioral: Invitation letter for male spouse"
+     ],
+     "label": "Invitation letter to male spouse",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 584,
+     "interventions": [
+      "Behavioral: Information letter"
+     ],
+     "label": "Information letter",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "PLACEBO_COMPARATOR"
+    }
+   ],
+   "article_sha256": "75df4b9019cb2ac93d4eab7be714ec5c8617366bae0c2b8be7db99acc2814f00",
+   "family": "21914207",
+   "last_update": "2013-01-15",
+   "nct": "NCT01144234",
+   "pmcid": "3192699",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 291,
+     "interventions": [
+      "Device: Short-stretch Bandage (Non-elastomeric)"
+     ],
+     "label": "1",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "ACTIVE_COMPARATOR"
+    },
+    {
+     "article_offset": 291,
+     "interventions": [
+      "Device: Four-layer Bandage (Elastomeric)"
+     ],
+     "label": "2",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "ACTIVE_COMPARATOR"
+    }
+   ],
+   "article_sha256": "0b231017c87e94fb0e15b3192483c8eeeb11e8d2edbc2f35c65ec8f4b634205e",
+   "family": "21995267",
+   "last_update": "2015-11-20",
+   "nct": "NCT00202267",
+   "pmcid": "3532083",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 5382,
+     "interventions": [
+      "Drug: Placebo"
+     ],
+     "label": "Placebo",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "PLACEBO_COMPARATOR"
+    },
+    {
+     "article_offset": 5382,
+     "interventions": [
+      "Drug: Ivacaftor"
+     ],
+     "label": "150 mg Ivacaftor q12h",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "EXPERIMENTAL"
+    }
+   ],
+   "article_sha256": "6c2015974e4485110fb86742eb4a6659d683310523d3e7cfa27fda8a9db3573b",
+   "family": "22047557",
+   "last_update": "2013-01-18",
+   "nct": "NCT00909532",
+   "pmcid": "4702321",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 680,
+     "interventions": [
+      "Drug: Axitinib (AG-013736)"
+     ],
+     "label": "Axitinib",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 680,
+     "interventions": [
+      "Drug: Sorafenib"
+     ],
+     "label": "Sorafenib",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "ACTIVE_COMPARATOR"
+    }
+   ],
+   "article_sha256": "43d4272af509d047c4d0164ed05d2acd4f4488ce2239c9347e31e6316a1dcbaa",
+   "family": "22056247",
+   "last_update": "2019-01-09",
+   "nct": "NCT00678392",
+   "pmcid": "3664320",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 993,
+     "interventions": [
+      "Device: Combined frontal and temporal rTMS"
+     ],
+     "label": "Combined frontal and temporal rTMS",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 993,
+     "interventions": [
+      "Device: Temporal low frequency rTMS"
+     ],
+     "label": "Temporal low frequency rTMS",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "EXPERIMENTAL"
+    }
+   ],
+   "article_sha256": "647e3bfebf132987dbe84ce857ea0529c52b4c0c1828051d7cd5bfa4609a5ad1",
+   "family": "22069382",
+   "last_update": "2016-01-08",
+   "nct": "NCT01261949",
+   "pmcid": "3208342",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 1202,
+     "interventions": [
+      "Other: intensive implementation programme"
+     ],
+     "label": "experimental",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 1100,
+     "interventions": [
+      "Other: control"
+     ],
+     "label": "control",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "ACTIVE_COMPARATOR"
+    }
+   ],
+   "article_sha256": "689d1eb11d00cfdb65a77c3a00972568cb8bf0f44d51c4ccdd33f0e9e8cd22a6",
+   "family": "22087850",
+   "last_update": "2008-07-10",
+   "nct": "NCT00509717",
+   "pmcid": "3258215",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 16237,
+     "interventions": [
+      "Other: Liquid Placebo"
+     ],
+     "label": "Placebo Group",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "PLACEBO_COMPARATOR"
+    },
+    {
+     "article_offset": 16237,
+     "interventions": [
+      "Dietary Supplement: Multi-Vitamin/Mineral Supplement"
+     ],
+     "label": "Vitamin/Mineral Supplement Group",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "EXPERIMENTAL"
+    }
+   ],
+   "article_sha256": "bd60e9e16d43114984a5268785191c9c028af513a947fecf0a7f909cbfe1ef31",
+   "family": "22151477",
+   "last_update": "2010-10-20",
+   "nct": "NCT01225198",
+   "pmcid": "3266205",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 1190,
+     "interventions": [
+      "Drug: Ruxolitinib"
+     ],
+     "label": "Ruxolitinib",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 1190,
+     "interventions": [
+      "Drug: Best Available Therapy (BAT)"
+     ],
+     "label": "Best Available Therapy (BAT)",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "ACTIVE_COMPARATOR"
+    }
+   ],
+   "article_sha256": "11d6f250e46ed16ff50d23b54307c52addf34d63517e4d2c0ce3d60ae4149847",
+   "family": "22375970",
+   "last_update": "2019-08-19",
+   "nct": "NCT00934544",
+   "pmcid": "4570722",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 7106,
+     "interventions": [
+      "Drug: Pioglitazone"
+     ],
+     "label": "Pioglitazone",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 7106,
+     "interventions": [
+      "Drug: Prednisone"
+     ],
+     "label": "Prednisone",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "EXPERIMENTAL"
+    }
+   ],
+   "article_sha256": "3d240babfb5cb109f732d535f6daa4bc01d72561d929aa8f5bd6d07e53700d4c",
+   "family": "22412837",
+   "last_update": "2019-12-02",
+   "nct": "NCT01157975",
+   "pmcid": "3296686",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 575,
+     "interventions": [
+      "Behavioral: CBT",
+      "Behavioral: EAP"
+     ],
+     "label": "CBT",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 575,
+     "interventions": [
+      "Behavioral: EAP"
+     ],
+     "label": "TAU",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "ACTIVE_COMPARATOR"
+    }
+   ],
+   "article_sha256": "7ae29cece1260407e0785de465a7d884c41aa5dda59756509a86746f83b7d40a",
+   "family": "22532849",
+   "last_update": "2012-03-19",
+   "nct": "NCT00885014",
+   "pmcid": "3330821",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 5719,
+     "interventions": [
+      "Drug: Empiric antifungal therapy based on physician discretion."
+     ],
+     "label": "2",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "ACTIVE_COMPARATOR"
+    },
+    {
+     "article_offset": 5719,
+     "interventions": [
+      "Drug: Preemptive Therapy with Anidulafungin"
+     ],
+     "label": "1",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "EXPERIMENTAL"
+    }
+   ],
+   "article_sha256": "ac0ba13938698ca853f9e7e93293fac8e43d94b6ba63fd0751af3c20087cb767",
+   "family": "22879929",
+   "last_update": "2015-02-06",
+   "nct": "NCT00672841",
+   "pmcid": "3412848",
+   "second_reading": true
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 562,
+     "interventions": [
+      "Behavioral: Self-help treatment booklet and telephone support"
+     ],
+     "label": "Treatment booklet and telephone coaching",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 562,
+     "interventions": [
+      "Behavioral: Usual care by a family physician"
+     ],
+     "label": "Usual Care",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "OTHER"
+    }
+   ],
+   "article_sha256": "36f4fa32804ebfefa160cf888b30cad3b4d53f6689b8482255b70fb3a47252ff",
+   "family": "22948337",
+   "last_update": "2018-04-13",
+   "nct": "NCT00133055",
+   "pmcid": "3552315",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 6369,
+     "interventions": [
+      "Drug: Etanercept , Methotrexate"
+     ],
+     "label": "1",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "ACTIVE_COMPARATOR"
+    },
+    {
+     "article_offset": 6369,
+     "interventions": [
+      "Drug: Methotrexate; sulfasalazine; hydroxychloroquine;leflunomide"
+     ],
+     "label": "2",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "ACTIVE_COMPARATOR"
+    }
+   ],
+   "article_sha256": "9c7613748018728befd1a13174890c886504159fdd9de7778e89721f4c2d56c5",
+   "family": "23294908",
+   "last_update": "2010-08-30",
+   "nct": "NCT00422227",
+   "pmcid": "3606371",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 6161,
+     "interventions": [
+      "Drug: Cholecalciferol"
+     ],
+     "label": "Cholecalciferol (Vitamin D)",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 6161,
+     "interventions": [
+      "Drug: Saline injection"
+     ],
+     "label": "SALINE, INTRAMUSCULAR INJECTION",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "PLACEBO_COMPARATOR"
+    }
+   ],
+   "article_sha256": "17178341a992ec18a20de7c6460ecd20922aafaeda8024d43be2a27d19fa28a1",
+   "family": "23331510",
+   "last_update": "2011-06-28",
+   "nct": "NCT01130311",
+   "pmcid": "3556334",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 374,
+     "interventions": [
+      "Device: Drug eluting balloon + Bare metal stent"
+     ],
+     "label": "DEB-BMS",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 374,
+     "interventions": [
+      "Device: drug eluting stent (Zotarolimus-eluting stent)"
+     ],
+     "label": "Drug eluting stent",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "ACTIVE_COMPARATOR"
+    }
+   ],
+   "article_sha256": "4d9a136677267fdd9e3f0ac4a75c9fe8aae159bc0bd8a47728859b27fe9d5731",
+   "family": "23394404",
+   "last_update": "2015-06-12",
+   "nct": "NCT01539603",
+   "pmcid": "5426232",
+   "second_reading": true
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 844,
+     "interventions": [
+      "Other: Experimental diet"
+     ],
+     "label": "Experimental diet",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 844,
+     "interventions": [
+      "Other: Control diet"
+     ],
+     "label": "Control diet",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "ACTIVE_COMPARATOR"
+    }
+   ],
+   "article_sha256": "7b9a721ca01aa78ff673a3ddc5039ac0f64f043f8c0ad888625fe56ecb753db0",
+   "family": "23398528",
+   "last_update": "2012-04-17",
+   "nct": "NCT00992641",
+   "pmcid": "4207773",
+   "second_reading": true
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 3105,
+     "interventions": [
+      "Other: Multimodal community program"
+     ],
+     "label": "multimodal community program",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 5997,
+     "interventions": [
+      "Procedure: general practice in primary care and education"
+     ],
+     "label": "active control",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "ACTIVE_COMPARATOR"
+    }
+   ],
+   "article_sha256": "fc7bd354174980524c33a115af202a8f434902c37fbd0ffb3e8b04b6b9409231",
+   "family": "23399032",
+   "last_update": "2019-10-01",
+   "nct": "NCT01172483",
+   "pmcid": "3575357",
+   "second_reading": true
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 586,
+     "interventions": [
+      "Behavioral: Intervention"
+     ],
+     "label": "Intervention",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": null
+    },
+    {
+     "article_offset": 682,
+     "interventions": [
+      "Behavioral: Control"
+     ],
+     "label": "Control",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": null
+    }
+   ],
+   "article_sha256": "c166101b0e3b7fd060978fd7e2ebe446a8b0e7b854fc167b6e26fe55d2da726e",
+   "family": "23497463",
+   "last_update": "2012-08-10",
+   "nct": "NCT01662817",
+   "pmcid": "3602032",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 420,
+     "interventions": [
+      "Drug: Heme Iron Polypeptide (Proferrin)"
+     ],
+     "label": "Heme Iron",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 420,
+     "interventions": [
+      "Drug: Iron sucrose (Venofer)"
+     ],
+     "label": "Venofer",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "ACTIVE_COMPARATOR"
+    }
+   ],
+   "article_sha256": "ec27f02f78910a1e1c4a8fcbd48770fce53520735311010702c6543796a3596c",
+   "family": "23514036",
+   "last_update": "2016-05-10",
+   "nct": "NCT00318812",
+   "pmcid": "3606612",
+   "second_reading": true
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 347,
+     "interventions": [
+      "Drug: Lixisenatide (AVE0010)",
+      "Device: Pen auto-injector",
+      "Drug: Metformin"
+     ],
+     "label": "Lixisenatide",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 347,
+     "interventions": [
+      "Drug: Exenatide",
+      "Device: Prefilled pen injector",
+      "Drug: Metformin"
+     ],
+     "label": "Exenatide",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "ACTIVE_COMPARATOR"
+    }
+   ],
+   "article_sha256": "7db3c2d8edd34ccd8cd915022e529291c1133dfba86b07d729b02c0d9c5194aa",
+   "family": "23537041",
+   "last_update": "2016-12-02",
+   "nct": "NCT00707031",
+   "pmcid": "3781502",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 7828,
+     "interventions": [
+      "Drug: Canagliflozin 300 mg",
+      "Drug: Metformin",
+      "Drug: Sulphonylurea"
+     ],
+     "label": "Canagliflozin 300 mg",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 7828,
+     "interventions": [
+      "Drug: Sitagliptin 100 mg",
+      "Drug: Metformin",
+      "Drug: Sulphonylurea"
+     ],
+     "label": "Sitagliptin 100 mg",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "ACTIVE_COMPARATOR"
+    }
+   ],
+   "article_sha256": "0b3c593dd74b10e93a9fa03e185019760bc4a69c4374e4a934fb0132730ee4c7",
+   "family": "23564919",
+   "last_update": "2015-01-15",
+   "nct": "NCT01137812",
+   "pmcid": "3980039",
+   "second_reading": true
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 659,
+     "interventions": [
+      "Drug: Placebo"
+     ],
+     "label": "placebo",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "PLACEBO_COMPARATOR"
+    },
+    {
+     "article_offset": 659,
+     "interventions": [
+      "Drug: celecoxib"
+     ],
+     "label": "celecoxib",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "EXPERIMENTAL"
+    }
+   ],
+   "article_sha256": "e89602ed4f37c857a7a02d6dc80bed47c23b3ef4789245c1177593296f225ef1",
+   "family": "23566419",
+   "last_update": "2018-01-09",
+   "nct": "NCT01695226",
+   "pmcid": "3672758",
+   "second_reading": true
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 6964,
+     "interventions": [
+      "Drug: docetaxel and epirubicin"
+     ],
+     "label": "chemotherapy",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "ACTIVE_COMPARATOR"
+    },
+    {
+     "article_offset": 6964,
+     "interventions": [
+      "Drug: docetaxel and epirubicin plus endostatin"
+     ],
+     "label": "chemotherapy plus endostatin",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "EXPERIMENTAL"
+    }
+   ],
+   "article_sha256": "1dd06b8976dd48f74b35fd208f0d71509a865a9c23c83b244207b2febb74c109",
+   "family": "23693018",
+   "last_update": "2010-01-20",
+   "nct": "NCT00604435",
+   "pmcid": "3664086",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 947,
+     "interventions": [
+      "Drug: cinacalcet"
+     ],
+     "label": "Cinacalcet",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 947,
+     "interventions": [
+      "Drug: control"
+     ],
+     "label": "Control",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "ACTIVE_COMPARATOR"
+    }
+   ],
+   "article_sha256": "70f85474091aaaff1a8d474f49001ce644eee4f093086e75b8838a485d1c6bab",
+   "family": "23705925",
+   "last_update": "2012-06-08",
+   "nct": "NCT01101113",
+   "pmcid": "3669111",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 698,
+     "interventions": [
+      "Drug: Boosted Lexiva"
+     ],
+     "label": "Arm A : Boosted Lexiva plus Epzicom",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 698,
+     "interventions": [
+      "Drug: Efavirenz 600mg"
+     ],
+     "label": "Arm B: Efavirenz plus Epzicom",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "EXPERIMENTAL"
+    }
+   ],
+   "article_sha256": "95a0f9b00ee09f7310b03e4be3e521e526a63be1d318599b30de42b87187a3d4",
+   "family": "23741991",
+   "last_update": "2013-07-02",
+   "nct": "NCT00727597",
+   "pmcid": "3685599",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 390,
+     "interventions": [
+      "Drug: Placebo"
+     ],
+     "label": "placebo",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "PLACEBO_COMPARATOR"
+    },
+    {
+     "article_offset": 390,
+     "interventions": [
+      "Drug: liraglutide"
+     ],
+     "label": "liraglutide",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "ACTIVE_COMPARATOR"
+    }
+   ],
+   "article_sha256": "aeb44a8d5a4c2f962dec6fce1092061d9c559ed521b5324ec8edd1f732b71bce",
+   "family": "23835684",
+   "last_update": "2017-04-21",
+   "nct": "NCT01784965",
+   "pmcid": "3781545",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 5028,
+     "interventions": [
+      "Drug: Everolimus",
+      "Drug: Basiliximab",
+      "Drug: Cyclosporine A",
+      "Drug: Corticosteroid"
+     ],
+     "label": "Everolimus + Reduced dose of cyclosporine",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 5028,
+     "interventions": [
+      "Drug: Mycophenolate mofetil (MMF)",
+      "Drug: Basiliximab",
+      "Drug: Cyclosporine A",
+      "Drug: Corticosteroid"
+     ],
+     "label": "Mycophenolate mofetil (MMF) + Standard dose of cyclosporine",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "ACTIVE_COMPARATOR"
+    }
+   ],
+   "article_sha256": "5f2481145e34c182026f0afff9767169bee5caf2d111eb20236ad585c68a2d86",
+   "family": "23866828",
+   "last_update": "2013-06-21",
+   "nct": "NCT00658320",
+   "pmcid": "3718642",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 539,
+     "interventions": [
+      "Drug: Riociguat (Adempas, BAY63-2521)"
+     ],
+     "label": "Riociguat (Adempas, BAY63-2521)_individual dose titration",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 539,
+     "interventions": [
+      "Drug: Placebo"
+     ],
+     "label": "Placebo",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "PLACEBO_COMPARATOR"
+    }
+   ],
+   "article_sha256": "791b499af409c73865a9bcd48d811e99170a94b05b6806efde239a53522b7160",
+   "family": "23883377",
+   "last_update": "2023-11-21",
+   "nct": "NCT00855465",
+   "pmcid": "5529957",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 12391,
+     "interventions": [
+      "Behavioral: Multimedia Lifestyle Improvement"
+     ],
+     "label": "Multimedia Lifestyle Improvement",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "ACTIVE_COMPARATOR"
+    },
+    {
+     "article_offset": 12391,
+     "interventions": [
+      "Behavioral: Usual Care"
+     ],
+     "label": "Usual Care",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "PLACEBO_COMPARATOR"
+    }
+   ],
+   "article_sha256": "e23a857e08883325d60fa75037e7a2f1d8d0be5407a1947e25d513ab40b6848e",
+   "family": "23965279",
+   "last_update": "2016-06-09",
+   "nct": "NCT01577719",
+   "pmcid": "3757993",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 625,
+     "interventions": [
+      "Dietary Supplement: Nutrasorb"
+     ],
+     "label": "Nutrasorb",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 625,
+     "interventions": [
+      "Dietary Supplement: Placebo"
+     ],
+     "label": "Placebo",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "PLACEBO_COMPARATOR"
+    }
+   ],
+   "article_sha256": "df95522a681079f3e50c6d2224ac26075736cea162bac79c40005a96f0ea0b05",
+   "family": "23967286",
+   "last_update": "2013-01-25",
+   "nct": "NCT01775384",
+   "pmcid": "3744465",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 4985,
+     "interventions": [
+      "Behavioral: balanced solutions"
+     ],
+     "label": "balanced",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 5182,
+     "interventions": [
+      "Behavioral: not balanced"
+     ],
+     "label": "not balanced",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "EXPERIMENTAL"
+    }
+   ],
+   "article_sha256": "e652d7f5d4820275ab962eeca27293043150f04b5bd4e65deaf9311903274388",
+   "family": "24059479",
+   "last_update": "2017-05-08",
+   "nct": "NCT01320891",
+   "pmcid": "4015738",
+   "second_reading": true
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 8055,
+     "interventions": [
+      "Dietary Supplement: Lactobacillus casei Shirota (LcS)"
+     ],
+     "label": "Seasonal Affective Rhinitis Group 1",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "ACTIVE_COMPARATOR"
+    },
+    {
+     "article_offset": 8055,
+     "interventions": [
+      "Dietary Supplement: Placebo"
+     ],
+     "label": "Seasonal Affective Rhinitis Group 2",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "PLACEBO_COMPARATOR"
+    }
+   ],
+   "article_sha256": "015c132790742faf38f044c0fa1b9b7fabc1bc59e1cd73f3abc838da6dbed09a",
+   "family": "24260122",
+   "last_update": "2012-08-23",
+   "nct": "NCT01123252",
+   "pmcid": "3829814",
+   "second_reading": true
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 572,
+     "interventions": [
+      "Procedure: SILS cholecystectomy"
+     ],
+     "label": "Group 1",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "ACTIVE_COMPARATOR"
+    },
+    {
+     "article_offset": 572,
+     "interventions": [
+      "Procedure: TPCL cholecystectomy"
+     ],
+     "label": "Group 2",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "ACTIVE_COMPARATOR"
+    }
+   ],
+   "article_sha256": "b768f2951bbba36c51a5a6721e0c9850b9318908f069a5bfb1a5a027cd924ab4",
+   "family": "24368985",
+   "last_update": "2013-01-21",
+   "nct": "NCT01772745",
+   "pmcid": "3868679",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 443,
+     "interventions": [
+      "Drug: Ferumoxytol"
+     ],
+     "label": "Ferumoxytol",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 443,
+     "interventions": [
+      "Drug: Iron Sucrose"
+     ],
+     "label": "Iron Sucrose",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "ACTIVE_COMPARATOR"
+    }
+   ],
+   "article_sha256": "54a746513a4e6670d3d86a23ade6d26ef0496bdb4fc5506e89e80650e4ff2b54",
+   "family": "24458078",
+   "last_update": "2023-07-25",
+   "nct": "NCT01052779",
+   "pmcid": "4960805",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 16001,
+     "interventions": [
+      "Drug: Interferon beta-1b group"
+     ],
+     "label": "1",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "ACTIVE_COMPARATOR"
+    },
+    {
+     "article_offset": 16001,
+     "interventions": [
+      "Drug: Interferon beta-1b/Atorvastatin group"
+     ],
+     "label": "2",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "EXPERIMENTAL"
+    }
+   ],
+   "article_sha256": "18cda894eef05c58d1ef4dc491571797d92e224e099d34af51658de4f4e80fb4",
+   "family": "24497963",
+   "last_update": "2011-09-07",
+   "nct": "NCT01111656",
+   "pmcid": "3907426",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 4441,
+     "interventions": [
+      "Other: strengthening exercise"
+     ],
+     "label": "strengthening exercise",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 4441,
+     "interventions": [
+      "Other: flexibility exercise"
+     ],
+     "label": "Flexibility exercise",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "ACTIVE_COMPARATOR"
+    }
+   ],
+   "article_sha256": "14f6d0eadc5f02f474be6a99d7675c0a98f144eb1f2ab5149f24c74b49352c83",
+   "family": "24651512",
+   "last_update": "2013-12-09",
+   "nct": "NCT02004405",
+   "pmcid": "3961245",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 975,
+     "interventions": [
+      "Drug: Sitagliptin and Lansoprazole"
+     ],
+     "label": "Sitagliptin and Lansoprazole",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 975,
+     "interventions": [
+      "Drug: Placebo"
+     ],
+     "label": "Placebo",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "PLACEBO_COMPARATOR"
+    }
+   ],
+   "article_sha256": "7904948b7e4a495d6d4149effe2fd68ebd3539b6f0e35a2f4383930e3c36f416",
+   "family": "24997559",
+   "last_update": "2017-09-18",
+   "nct": "NCT01155284",
+   "pmcid": "4283272",
+   "second_reading": true
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 12771,
+     "interventions": [
+      "Drug: Olanzapine"
+     ],
+     "label": "1",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 12771,
+     "interventions": [
+      "Drug: Placebo"
+     ],
+     "label": "2",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "PLACEBO_COMPARATOR"
+    }
+   ],
+   "article_sha256": "fd4e52a5440306eecfed4576f5a7b2079243f716257f1c553230171c2c3cd349",
+   "family": "25030264",
+   "last_update": "2015-12-16",
+   "nct": "NCT00520507",
+   "pmcid": "4223523",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 503,
+     "interventions": [
+      "Other: Aerobic and Resistance Training"
+     ],
+     "label": "Aerobic and Resistance Training",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "ACTIVE_COMPARATOR"
+    },
+    {
+     "article_offset": 503,
+     "interventions": [
+      "Other: High-Intensity Functional Training"
+     ],
+     "label": "High-intensity functional training",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "EXPERIMENTAL"
+    }
+   ],
+   "article_sha256": "0c3bc07896b2ed1191472857fd7742ac9823d1222fb0f3355330ce43fe3b7b00",
+   "family": "25086646",
+   "last_update": "2015-03-31",
+   "nct": "NCT02185872",
+   "pmcid": "4129110",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 283,
+     "interventions": [
+      "Drug: HOE901-U300 (new formulation of insulin glargine)"
+     ],
+     "label": "HOE901-U300",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 283,
+     "interventions": [
+      "Drug: Lantus (Insulin glargine)"
+     ],
+     "label": "Lantus",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "ACTIVE_COMPARATOR"
+    }
+   ],
+   "article_sha256": "f863e32d452732c8c61c2c564a4554f50eef7723377f2474a4672b8e7120c369",
+   "family": "25193531",
+   "last_update": "2022-03-23",
+   "nct": "NCT01499095",
+   "pmcid": "5049622",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 2780,
+     "interventions": [
+      "Drug: Amphotericin B Lipid emulsion"
+     ],
+     "label": "Amphotericin B lipid emulsion",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 2780,
+     "interventions": [
+      "Drug: Liposomal Amphotericin B"
+     ],
+     "label": "Liposomal Amphotericin B",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "ACTIVE_COMPARATOR"
+    }
+   ],
+   "article_sha256": "b68de5ed580ba7a5ac962f14c7b2e514e815da345f3308a5490f2c9cf5fca7b6",
+   "family": "25233346",
+   "last_update": "2011-06-02",
+   "nct": "NCT00876824",
+   "pmcid": "4169371",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 504,
+     "interventions": [
+      "Drug: capsaicin patch (qutenza)"
+     ],
+     "label": "capsaicin patch",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "ACTIVE_COMPARATOR"
+    },
+    {
+     "article_offset": 504,
+     "interventions": [
+      "Drug: Placebo"
+     ],
+     "label": "placebo patch",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "PLACEBO_COMPARATOR"
+    }
+   ],
+   "article_sha256": "ebac6464b2d8a186ccbf7a4ed37e22ad0691d67c33487b1a24cae32d39884738",
+   "family": "25290151",
+   "last_update": "2014-02-26",
+   "nct": "NCT01699854",
+   "pmcid": "4188585",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 481,
+     "interventions": [
+      "Procedure: Continuous Paravertebral block with ropivacaine",
+      "Procedure: Patient-controlled analgesia with sufentanil"
+     ],
+     "label": "PVB + PCA",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 481,
+     "interventions": [
+      "Procedure: Patient-controlled analgesia with sufentanil",
+      "Procedure: Continuous Paravertebral Block with Saline"
+     ],
+     "label": "Placebo PVB + PCA",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "PLACEBO_COMPARATOR"
+    }
+   ],
+   "article_sha256": "add9773e81da4205c12dd5f0371e13698a46a8dfb256f8ae380c8686fa2dba3f",
+   "family": "25304475",
+   "last_update": "2013-08-13",
+   "nct": "NCT01691937",
+   "pmcid": "4218764",
+   "second_reading": true
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 6222,
+     "interventions": [
+      "Drug: oxaliplatin, folinic acid, fluorouracil"
+     ],
+     "label": "FOLFOX4",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "ACTIVE_COMPARATOR"
+    },
+    {
+     "article_offset": 6222,
+     "interventions": [
+      "Drug: oxaliplatin, irinotecan, folinic acid, fluorouracil"
+     ],
+     "label": "FOLFOX7 followed by FOLFIRI",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "EXPERIMENTAL"
+    }
+   ],
+   "article_sha256": "b4e33af0fa52272d983778db8813c696a71bcc91701ec0999c6977e12674cf32",
+   "family": "25403578",
+   "last_update": "2012-05-22",
+   "nct": "NCT00268398",
+   "pmcid": "4910973",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 261,
+     "interventions": [
+      "Drug: Quetiapine fumarate XR",
+      "Drug: Lithium"
+     ],
+     "label": "1",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "ACTIVE_COMPARATOR"
+    },
+    {
+     "article_offset": 261,
+     "interventions": [
+      "Drug: Quetiapine fumarate XR",
+      "Drug: Placebo"
+     ],
+     "label": "2",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "PLACEBO_COMPARATOR"
+    }
+   ],
+   "article_sha256": "b7034f678cd3c1145e49472b9673887bd752d9f030d58c14543967ec98bb0284",
+   "family": "25505693",
+   "last_update": "2012-04-19",
+   "nct": "NCT00931723",
+   "pmcid": "4224669",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 132,
+     "interventions": [
+      "Device: Migraine Medical Device"
+     ],
+     "label": "Migraine Medical Device",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 132,
+     "interventions": [
+      "Device: Inactive Migraine Medical Device"
+     ],
+     "label": "Inactive Migraine Medical Device",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "PLACEBO_COMPARATOR"
+    }
+   ],
+   "article_sha256": "aea35c5e5167846edafda33852bb5a779cd7cd1650a18b85584ff9218333d0a2",
+   "family": "25546476",
+   "last_update": "2014-04-01",
+   "nct": "NCT01880671",
+   "pmcid": "4312979",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 823,
+     "interventions": [
+      "Drug: Chemotherapy",
+      "Radiation: Radiochemotherapy"
+     ],
+     "label": "Radiochemotherapy",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "ACTIVE_COMPARATOR"
+    },
+    {
+     "article_offset": 823,
+     "interventions": [
+      "Drug: Chemotherapy"
+     ],
+     "label": "Chemotherapy",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "ACTIVE_COMPARATOR"
+    }
+   ],
+   "article_sha256": "37c466dc60bb22cf65a52b56c4c7ab59bd8ee7a96010857ffdd05428478eaed4",
+   "family": "25582305",
+   "last_update": "2020-02-26",
+   "nct": "NCT01362127",
+   "pmcid": "4331444",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 562,
+     "interventions": [
+      "Drug: chloroquine, sulphadoxine pyrimethamine, LLIN"
+     ],
+     "label": "SP, chloroquine treatment; bed net",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "ACTIVE_COMPARATOR"
+    },
+    {
+     "article_offset": 562,
+     "interventions": [
+      "Drug: azithromycin, sulphadoxine pyrimethamine, LLIN"
+     ],
+     "label": "3 x SP plus azithromycin; bed nets",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "EXPERIMENTAL"
+    }
+   ],
+   "article_sha256": "e6f2d19951a08e32d1b62066cbfaa65d9b3dc2eefb5cbacd427eb55dfa319ac5",
+   "family": "25591391",
+   "last_update": "2013-04-23",
+   "nct": "NCT01136850",
+   "pmcid": "4305224",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 4530,
+     "interventions": [
+      "Drug: Sitagliptin"
+     ],
+     "label": "Sitagliptin",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 4530,
+     "interventions": [
+      "Drug: Placebo"
+     ],
+     "label": "Placebo",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "PLACEBO_COMPARATOR"
+    }
+   ],
+   "article_sha256": "c2376c02ed08cb5b3e855df8cd98faf57c2aa14deb4fb06e595d68f0b2ffe3aa",
+   "family": "25600421",
+   "last_update": "2021-11-23",
+   "nct": "NCT00790205",
+   "pmcid": "5864139",
+   "second_reading": true
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 6706,
+     "interventions": [
+      "Drug: methylprednisolone"
+     ],
+     "label": "Experimental Group",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "ACTIVE_COMPARATOR"
+    },
+    {
+     "article_offset": 6706,
+     "interventions": [
+      "Drug: Normal Saline (0.9%)"
+     ],
+     "label": "Placebo Group",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "PLACEBO_COMPARATOR"
+    }
+   ],
+   "article_sha256": "fbafb79be920093e997303741507495936c3d68aa4fc7ee4c35b677e945f6cbe",
+   "family": "25634565",
+   "last_update": "2014-05-28",
+   "nct": "NCT01274260",
+   "pmcid": "4815896",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 353,
+     "interventions": [
+      "Drug: Olanzapine Fluoxetine Combination (OFC)"
+     ],
+     "label": "Olanzapine/Fluoxetine Combination",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 353,
+     "interventions": [
+      "Drug: Placebo"
+     ],
+     "label": "Placebo",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "PLACEBO_COMPARATOR"
+    }
+   ],
+   "article_sha256": "b00c0cc127cf1114190c49e15b7c26222b8662a96854b6702f490cfd256abb71",
+   "family": "25721187",
+   "last_update": "2013-02-18",
+   "nct": "NCT00844857",
+   "pmcid": "5506697",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 405,
+     "interventions": [
+      "Procedure: Multidisciplinary rehabilitation"
+     ],
+     "label": "Multidisciplinary rehabilitation",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "ACTIVE_COMPARATOR"
+    },
+    {
+     "article_offset": 405,
+     "interventions": [
+      "Procedure: Interprofessional rehabilitation"
+     ],
+     "label": "Interprofessional rehabilitation",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "EXPERIMENTAL"
+    }
+   ],
+   "article_sha256": "40e173ddff4914facd38e256f781e3d5c88c2be31473802de6a14a80229e0739",
+   "family": "25768735",
+   "last_update": "2015-09-09",
+   "nct": "NCT02056951",
+   "pmcid": "4359119",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 9504,
+     "interventions": [
+      "Other: Next.Step - e-therapeutic intervention program"
+     ],
+     "label": "Next.Step",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 582,
+     "interventions": [
+      "Other: Standard treatment protocol"
+     ],
+     "label": "Standard protocol",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "ACTIVE_COMPARATOR"
+    }
+   ],
+   "article_sha256": "53cc8acf0a653bb24d8109162e6070f6cab9a100aeece84c40771c1253755318",
+   "family": "25772743",
+   "last_update": "2015-11-17",
+   "nct": "NCT01904474",
+   "pmcid": "4784348",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 667,
+     "interventions": [
+      "Dietary Supplement: zinc and selenium supplementation"
+     ],
+     "label": "zinc and selenium supplementation",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 667,
+     "interventions": [
+      "Other: rosuvastatin + placebo"
+     ],
+     "label": "rosuvastatin + placebo",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "PLACEBO_COMPARATOR"
+    }
+   ],
+   "article_sha256": "2e7bf68730fa752da1321ef8158272753a368f87d9ebcb959d9817152d5413c5",
+   "family": "25785441",
+   "last_update": "2012-03-07",
+   "nct": "NCT01547377",
+   "pmcid": "4365008",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 3444,
+     "interventions": [
+      "Drug: etanercept",
+      "Drug: Placebo",
+      "Drug: DMARD Therapy"
+     ],
+     "label": "Placebo",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "PLACEBO_COMPARATOR"
+    },
+    {
+     "article_offset": 3444,
+     "interventions": [
+      "Drug: etanercept",
+      "Drug: DMARD Therapy"
+     ],
+     "label": "Etanercept",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "EXPERIMENTAL"
+    }
+   ],
+   "article_sha256": "86a4c1ff14e5a5647e621ed591e9158779b64fe8beb84eb86f9d0c6ec06de7fa",
+   "family": "25793152",
+   "last_update": "2017-02-09",
+   "nct": "NCT01313208",
+   "pmcid": "4359699",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 610,
+     "interventions": [
+      "Dietary Supplement: Plant Sterols"
+     ],
+     "label": "Plant Sterols",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "ACTIVE_COMPARATOR"
+    },
+    {
+     "article_offset": 610,
+     "interventions": [
+      "Dietary Supplement: Placebo Product"
+     ],
+     "label": "Placebo Product",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "PLACEBO_COMPARATOR"
+    }
+   ],
+   "article_sha256": "34fe0c9249cca08b61100a8ec721eb182275cfd17873c47adf3b3abf88f8ff5d",
+   "family": "25809853",
+   "last_update": "2013-10-28",
+   "nct": "NCT01803178",
+   "pmcid": "5465806",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 688,
+     "interventions": [
+      "Drug: Omega-3"
+     ],
+     "label": "Omega-3",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 688,
+     "interventions": [
+      "Drug: placebo"
+     ],
+     "label": "Placebo",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "PLACEBO_COMPARATOR"
+    }
+   ],
+   "article_sha256": "2756a43e6323d0d295dd5dc4006107709d7cb994577614d9d3d14d9a6ec8b822",
+   "family": "25852206",
+   "last_update": "2017-03-03",
+   "nct": "NCT01686568",
+   "pmcid": "4477338",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 649,
+     "interventions": [
+      "Dietary Supplement: Viviscal Extra-Strength Supplement"
+     ],
+     "label": "Viviscal Extra-Strength Supplement",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "ACTIVE_COMPARATOR"
+    },
+    {
+     "article_offset": 649,
+     "interventions": [
+      "Other: Placebo tablet"
+     ],
+     "label": "Placebo Tablet",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "PLACEBO_COMPARATOR"
+    }
+   ],
+   "article_sha256": "046690b341e7d2a0cb1ce489de7e4a15d80117b52628fd10c280148b2967c2db",
+   "family": "25883641",
+   "last_update": "2014-11-21",
+   "nct": "NCT02297360",
+   "pmcid": "4389977",
+   "second_reading": true
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 13343,
+     "interventions": [
+      "Biological: GM-CSF"
+     ],
+     "label": "GM-CSF",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "ACTIVE_COMPARATOR"
+    },
+    {
+     "article_offset": 13343,
+     "interventions": [
+      "Biological: Talimogene laherparepvec"
+     ],
+     "label": "Talimogene Laherparepvec",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "EXPERIMENTAL"
+    }
+   ],
+   "article_sha256": "cba7e912510c686360cb001e110be8c25e78423a753dc4fb91bf52d5e67b71cd",
+   "family": "26014293",
+   "last_update": "2016-07-13",
+   "nct": "NCT00769704",
+   "pmcid": "5119624",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 7525,
+     "interventions": [
+      "Biological: GSK's investigational vaccine 692342"
+     ],
+     "label": "Group A",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 7525,
+     "interventions": [
+      "Biological: Placebo"
+     ],
+     "label": "Group B",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "PLACEBO_COMPARATOR"
+    }
+   ],
+   "article_sha256": "76e1cc5d1e0c4b08c60e3a6eaed5c08433c915bd55a2b382e1d7953fba0c403b",
+   "family": "26072017",
+   "last_update": "2018-08-17",
+   "nct": "NCT00950612",
+   "pmcid": "5845829",
+   "second_reading": true
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 928,
+     "interventions": [
+      "Drug: SB4 (proposed biosimilar to etanercept)"
+     ],
+     "label": "SB4 (proposed biosimilar to etanercept)",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 928,
+     "interventions": [
+      "Drug: Enbrel (etanercept)"
+     ],
+     "label": "Enbrel (etanercept)",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "ACTIVE_COMPARATOR"
+    }
+   ],
+   "article_sha256": "581fcbc2f3754dd19f0f8a529610be42b867e6cfc4e2d5f91b2381b732791c8b",
+   "family": "26150601",
+   "last_update": "2017-08-17",
+   "nct": "NCT01895309",
+   "pmcid": "5264222",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 977,
+     "interventions": [
+      "Dietary Supplement: Fish Oil"
+     ],
+     "label": "Fish Oil",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 977,
+     "interventions": [
+      "Dietary Supplement: Olive Oil"
+     ],
+     "label": "Placebo",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "PLACEBO_COMPARATOR"
+    }
+   ],
+   "article_sha256": "05535868320e4cde930ad23ec3938aa43531015fa8ea58d733eb50524c9300ec",
+   "family": "26283629",
+   "last_update": "2013-12-27",
+   "nct": "NCT02021513",
+   "pmcid": "4538741",
+   "second_reading": true
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 7650,
+     "interventions": [
+      "Biological: BIIB019 (Daclizumab High Yield Process)",
+      "Drug: Interferon beta-1a Placebo"
+     ],
+     "label": "Daclizumab High Yield Process 150 mg SC",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 7650,
+     "interventions": [
+      "Biological: Interferon beta-1a",
+      "Drug: Daclizumab High Yield Process Placebo"
+     ],
+     "label": "IFN \u03b2-1a 30 \u00b5g IM",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "ACTIVE_COMPARATOR"
+    }
+   ],
+   "article_sha256": "947988cbb71e72bbc8d2ed834c7ff0e887b6cf4f57adddb47c55edc801d0113d",
+   "family": "26444729",
+   "last_update": "2016-07-11",
+   "nct": "NCT01064401",
+   "pmcid": "5971365",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 14573,
+     "interventions": [
+      "Other: face-to-face consultations"
+     ],
+     "label": "face-to-face consultations",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "ACTIVE_COMPARATOR"
+    },
+    {
+     "article_offset": 14573,
+     "interventions": [
+      "Other: telephone consultations"
+     ],
+     "label": "telephone consultations",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "EXPERIMENTAL"
+    }
+   ],
+   "article_sha256": "626bf4847a231b91d7c8fe3aba5bec88bee4f55b69b6728399817ce46fd75bba",
+   "family": "26501125",
+   "last_update": "2018-12-04",
+   "nct": "NCT02319798",
+   "pmcid": "4588430",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 703,
+     "interventions": [
+      "Other: Placebo"
+     ],
+     "label": "Control",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "PLACEBO_COMPARATOR"
+    },
+    {
+     "article_offset": 703,
+     "interventions": [
+      "Drug: Praziquantel"
+     ],
+     "label": "Praziquantel",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "EXPERIMENTAL"
+    }
+   ],
+   "article_sha256": "efbd61b1ff3657f75a4a875baee04aca2ba20fb0c16aaad3511ee3534094d72d",
+   "family": "26511959",
+   "last_update": "2016-01-26",
+   "nct": "NCT00486863",
+   "pmcid": "4752899",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 294,
+     "interventions": [
+      "Drug: Gemcitabine Hydrochloride",
+      "Other: Hydrocortisone/Placebo"
+     ],
+     "label": "Arm I (gemcitabine hydrochloride and placebo)",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "ACTIVE_COMPARATOR"
+    },
+    {
+     "article_offset": 294,
+     "interventions": [
+      "Drug: Gemcitabine Hydrochloride",
+      "Drug: Vismodegib"
+     ],
+     "label": "Arm II (gemcitabine hydrochloride and vismodegib)",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "EXPERIMENTAL"
+    }
+   ],
+   "article_sha256": "9afe6db94805479a3a2f83b69ef744072cc2e5d219ec17860843128cbe62f9fb",
+   "family": "26527777",
+   "last_update": "2024-11-19",
+   "nct": "NCT01064622",
+   "pmcid": "4678179",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 6038,
+     "interventions": [
+      "Device: SmartCare"
+     ],
+     "label": "SmartCare",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 6038,
+     "interventions": [
+      "Other: Conventional weaning protocol"
+     ],
+     "label": "Conventional weaning protocol",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "ACTIVE_COMPARATOR"
+    }
+   ],
+   "article_sha256": "3a3a5575640491227b5c91649907a4d1add55b325e549a030d9149cba8053c60",
+   "family": "26580673",
+   "last_update": "2014-04-24",
+   "nct": "NCT02122016",
+   "pmcid": "4511442",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 5479,
+     "interventions": [
+      "Drug: LEO 90100"
+     ],
+     "label": "LEO 90100",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 5479,
+     "interventions": [
+      "Drug: Vehicle"
+     ],
+     "label": "Vehicle",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "PLACEBO_COMPARATOR"
+    }
+   ],
+   "article_sha256": "4578c1a0cfe8ff537d906ee0215430faeb3610c3a33618cb730a7f07bc4d03cb",
+   "family": "26659941",
+   "last_update": "2025-03-10",
+   "nct": "NCT01866163",
+   "pmcid": "5120636",
+   "second_reading": true
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 741,
+     "interventions": [
+      "Other: Standard Care"
+     ],
+     "label": "Standard Care",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "OTHER"
+    },
+    {
+     "article_offset": 741,
+     "interventions": [
+      "Other: Supplemental PN"
+     ],
+     "label": "Supplemental PN",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "EXPERIMENTAL"
+    }
+   ],
+   "article_sha256": "3246afcf2d60bd238253f3bb3755e0d2d574357e062a11ea6e1bea57f1e8c049",
+   "family": "26703919",
+   "last_update": "2016-08-02",
+   "nct": "NCT01847534",
+   "pmcid": "5781264",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 9707,
+     "interventions": [
+      "Drug: Arm A: Pemetrexed Cisplatin"
+     ],
+     "label": "Arm A Pemetrexed Cisplatin",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "ACTIVE_COMPARATOR"
+    },
+    {
+     "article_offset": 9845,
+     "interventions": [
+      "Drug: Arm B Pemetrexed, Cisplatin and MK-0646"
+     ],
+     "label": "Arm B Permetrexed, Cisplatin, MK-0646",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "EXPERIMENTAL"
+    }
+   ],
+   "article_sha256": "addc7b92737596da46262add2d15ef20c62b254055ab5c4ecb8c78176b868f53",
+   "family": "26793618",
+   "last_update": "2014-11-07",
+   "nct": "NCT00799240",
+   "pmcid": "4710681",
+   "second_reading": true
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 809,
+     "interventions": [
+      "Behavioral: Standard care"
+     ],
+     "label": "Standard care (SC)",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "ACTIVE_COMPARATOR"
+    },
+    {
+     "article_offset": 572,
+     "interventions": [
+      "Behavioral: CAPSYS"
+     ],
+     "label": "Interventional care (IC)",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "EXPERIMENTAL"
+    }
+   ],
+   "article_sha256": "a57ffee80803a2841bf64a320fba8351a0ce8db4f3e4cb557e3dce9360331094",
+   "family": "26861865",
+   "last_update": "2016-02-18",
+   "nct": "NCT02444715",
+   "pmcid": "4748685",
+   "second_reading": true
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 10362,
+     "interventions": [
+      "Drug: insulin degludec",
+      "Drug: liraglutide"
+     ],
+     "label": "IDeg + Lira",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 10362,
+     "interventions": [
+      "Drug: placebo",
+      "Drug: liraglutide"
+     ],
+     "label": "Placebo + Lira",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "EXPERIMENTAL"
+    }
+   ],
+   "article_sha256": "12464acf218629ab0058a90c530e68ac8a37e1ddc0d5704aa14918fc9ae7b2d5",
+   "family": "26990378",
+   "last_update": "2017-09-25",
+   "nct": "NCT01664247",
+   "pmcid": "5074260",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 18853,
+     "interventions": [
+      "Behavioral: Capacity Enhancement"
+     ],
+     "label": "Capacity Enhancement",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 19094,
+     "interventions": [
+      "Behavioral: Standard Dissemination"
+     ],
+     "label": "Standard Dissemination",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "ACTIVE_COMPARATOR"
+    }
+   ],
+   "article_sha256": "1ac4c4300b51ec0845322fe9231b229ae98cc74355b3e73a38d6cfd562d80404",
+   "family": "27193768",
+   "last_update": "2019-06-20",
+   "nct": "NCT01740219",
+   "pmcid": "4870813",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 5169,
+     "interventions": [
+      "Behavioral: Routine"
+     ],
+     "label": "Control",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "PLACEBO_COMPARATOR"
+    },
+    {
+     "article_offset": 5169,
+     "interventions": [
+      "Behavioral: Intensified anticipatory guidance"
+     ],
+     "label": "Intervention",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "EXPERIMENTAL"
+    }
+   ],
+   "article_sha256": "26a34015678c6cd132cb3e4cdf3062558bd36b5edf2e0963fb694c9127b923d2",
+   "family": "27212955",
+   "last_update": "2013-05-21",
+   "nct": "NCT01859065",
+   "pmcid": "4860224",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 5931,
+     "interventions": [
+      "Drug: Rebamipide effervescent granules",
+      "Drug: Naproxen tablet"
+     ],
+     "label": "Rebamipide & Naproxen",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 5696,
+     "interventions": [
+      "Drug: Placebo effervescent granules",
+      "Drug: Naproxen tablet"
+     ],
+     "label": "Placebo & Naproxen",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "PLACEBO_COMPARATOR"
+    }
+   ],
+   "article_sha256": "2887e3c24441a5709fb9fc405ff034e48cc7f909323f9286023a1b780daa25d3",
+   "family": "27259970",
+   "last_update": "2017-03-20",
+   "nct": "NCT02632812",
+   "pmcid": "4893238",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 663,
+     "interventions": [
+      "Other: Standard care in orthopaedic outpatient clinic"
+     ],
+     "label": "Standard consultation",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "ACTIVE_COMPARATOR"
+    },
+    {
+     "article_offset": 663,
+     "interventions": [
+      "Other: Telemedicine consultation"
+     ],
+     "label": "Telemedicine consultation",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "EXPERIMENTAL"
+    }
+   ],
+   "article_sha256": "aa1831de084f6afe366db118cf916e87138492df03a4545be80354ddcbff88e0",
+   "family": "27608768",
+   "last_update": "2015-12-17",
+   "nct": "NCT00616837",
+   "pmcid": "5017045",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 175,
+     "interventions": [
+      "Radiation: radiation therapy"
+     ],
+     "label": "radiotherapy",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "OTHER"
+    },
+    {
+     "article_offset": 175,
+     "interventions": [
+      "Drug: temozolomide"
+     ],
+     "label": "Temozolomide",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "EXPERIMENTAL"
+    }
+   ],
+   "article_sha256": "0c820b916b04e3faaf341409654b78725665fafee11a116a5fd92010ea776a63",
+   "family": "27686943",
+   "last_update": "2016-10-12",
+   "nct": "NCT00182819",
+   "pmcid": "5124485",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 3716,
+     "interventions": [
+      "Drug: Actos (Pioglitazone)"
+     ],
+     "label": "Actos",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 3716,
+     "interventions": [
+      "Drug: Acarbose"
+     ],
+     "label": "Acarbose",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "ACTIVE_COMPARATOR"
+    }
+   ],
+   "article_sha256": "50a757b0dc217f8f6bfad976ff17a20ac355f3aff91bcc14c816e76247647d42",
+   "family": "27812149",
+   "last_update": "2011-01-05",
+   "nct": "NCT01175486",
+   "pmcid": "5094682",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 6794,
+     "interventions": [
+      "Drug: Gefitinib and Nimotuzumab"
+     ],
+     "label": "Gefitinib plus Nimotuzumab",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 6794,
+     "interventions": [
+      "Drug: Gefitinib"
+     ],
+     "label": "Gefitinib alone",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "ACTIVE_COMPARATOR"
+    }
+   ],
+   "article_sha256": "9b9b0d5fec363c5cc9883fe01e17dbcd1b2f39f0cb71bebf9d571daba699f5ed",
+   "family": "27823977",
+   "last_update": "2014-12-02",
+   "nct": "NCT01498562",
+   "pmcid": "5362536",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 1122,
+     "interventions": [
+      "Drug: 5-fluorouracil/salicylic acid"
+     ],
+     "label": "5-fluorouracil/salicylic acid",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 1122,
+     "interventions": [
+      "Drug: Vehicle"
+     ],
+     "label": "Vehicle",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "PLACEBO_COMPARATOR"
+    }
+   ],
+   "article_sha256": "76170ce0eadbcd14b015e268b1fb3ad6e101ec2f99da632d2ceb827cc8423adc",
+   "family": "27995485",
+   "last_update": "2016-08-05",
+   "nct": "NCT02289768",
+   "pmcid": "5336430",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 6582,
+     "interventions": [
+      "Drug: Cyclophosphamide (drug)"
+     ],
+     "label": "1",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 6582,
+     "interventions": [
+      "Drug: Methylprednisolone (drug)"
+     ],
+     "label": "2",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "ACTIVE_COMPARATOR"
+    }
+   ],
+   "article_sha256": "635ce0c19cd3dd146dc851ec7a37ec01ad2280363f8588d43dfd3d55ff8d856c",
+   "family": "28045953",
+   "last_update": "2012-03-15",
+   "nct": "NCT00241254",
+   "pmcid": "5207788",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 956,
+     "interventions": [
+      "Drug: Dovitinib",
+      "Drug: Fulvestrant"
+     ],
+     "label": "Fulvestrant + Dovitinib active",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 956,
+     "interventions": [
+      "Drug: Fulvestrant",
+      "Drug: Dovitinib Placebo"
+     ],
+     "label": "Fulvestrant + Dovitinib placebo",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "PLACEBO_COMPARATOR"
+    }
+   ],
+   "article_sha256": "8d7374b5fc0e81e7a4f5e17412bf761cb60e1c3cee7f800db08460edc2557c77",
+   "family": "28183331",
+   "last_update": "2016-07-11",
+   "nct": "NCT01528345",
+   "pmcid": "5301372",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 321,
+     "interventions": [
+      "Behavioral: High Intensity Interval Training"
+     ],
+     "label": "High Intensity Interval Training",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 321,
+     "interventions": [
+      "Behavioral: Moderate Intensity Interval Training"
+     ],
+     "label": "Moderate Intensity Interval Training",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "ACTIVE_COMPARATOR"
+    }
+   ],
+   "article_sha256": "8673d1fed96641df9d794de949f19f2868650588b56916e15ed8e94fa711abe0",
+   "family": "28198783",
+   "last_update": "2016-10-25",
+   "nct": "NCT02738385",
+   "pmcid": "5883528",
+   "second_reading": true
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 881,
+     "interventions": [
+      "Dietary Supplement: beta-alanine"
+     ],
+     "label": "Beta-alanine supplementation",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 881,
+     "interventions": [
+      "Dietary Supplement: Placebo"
+     ],
+     "label": "Placebo supplementation",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "PLACEBO_COMPARATOR"
+    }
+   ],
+   "article_sha256": "0132bb2554069837a775d99d40fdac68702ff37be50c4b1fcb01924c555eba60",
+   "family": "28349262",
+   "last_update": "2016-06-30",
+   "nct": "NCT02819505",
+   "pmcid": "5388709",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 8159,
+     "interventions": [
+      "Behavioral: Motivational Interviewing"
+     ],
+     "label": "Motivational Interviewing",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 8159,
+     "interventions": [
+      "Behavioral: Attention Control"
+     ],
+     "label": "Attention Control",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "ACTIVE_COMPARATOR"
+    }
+   ],
+   "article_sha256": "01065463d653e5a63d9baedabd61dc64f9927801a1725d55b28ef91fce8e5807",
+   "family": "28743313",
+   "last_update": "2017-03-20",
+   "nct": "NCT02649634",
+   "pmcid": "5526285",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 9770,
+     "interventions": [
+      "Behavioral: Contraceptive app instant messages",
+      "Other: Mobile phone app"
+     ],
+     "label": "Intervention",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 11184,
+     "interventions": [
+      "Other: Mobile phone app"
+     ],
+     "label": "Control",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "PLACEBO_COMPARATOR"
+    }
+   ],
+   "article_sha256": "20245a0c90d148782aa5d770d41d73b1da17eaa87e92d2aef22f756b81c51732",
+   "family": "28939582",
+   "last_update": "2018-02-07",
+   "nct": "NCT02905513",
+   "pmcid": "5809875",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 570,
+     "interventions": [
+      "Biological: ELAD treatment"
+     ],
+     "label": "ELAD Treatment",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 570,
+     "interventions": [
+      "Other: Standard of care (Control)"
+     ],
+     "label": "Standard of care (Control)",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "OTHER"
+    }
+   ],
+   "article_sha256": "b36ea068d779800ed64564db08179e4f72dee24aba473ca9719c6d3e2e7b12bb",
+   "family": "29171941",
+   "last_update": "2019-02-15",
+   "nct": "NCT01471028",
+   "pmcid": "5873437",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 688,
+     "interventions": [
+      "Drug: Vitamin D3"
+     ],
+     "label": "Vitamin D",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "ACTIVE_COMPARATOR"
+    },
+    {
+     "article_offset": 688,
+     "interventions": [
+      "Behavioral: Lifestyle advice"
+     ],
+     "label": "Lifestyle measures",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "ACTIVE_COMPARATOR"
+    }
+   ],
+   "article_sha256": "72f1014352fe1fd8f4f4119aea616a83196cd60a514f3e875f99d246e4cb6986",
+   "family": "29242845",
+   "last_update": "2011-08-18",
+   "nct": "NCT01237769",
+   "pmcid": "5728078",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 255,
+     "interventions": [
+      "Device: MDT-2113 Drug-Eluting Balloon"
+     ],
+     "label": "MDT-2113 Drug-Eluting Balloon",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 255,
+     "interventions": [
+      "Device: Standard angioplasty balloon"
+     ],
+     "label": "Standard angioplasty balloon",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "ACTIVE_COMPARATOR"
+    }
+   ],
+   "article_sha256": "6518e68f2e475c48299870c4a69214cba9d96eb4152b9e32c3944705a7958219",
+   "family": "29264999",
+   "last_update": "2019-01-31",
+   "nct": "NCT01947478",
+   "pmcid": "5774613",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 561,
+     "interventions": [
+      "Device: conventional bronchoscopy"
+     ],
+     "label": "bronchoscopic guidance",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "ACTIVE_COMPARATOR"
+    },
+    {
+     "article_offset": 561,
+     "interventions": [
+      "Device: VivaSight-SL tube"
+     ],
+     "label": "tube mounted camera guidance",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "EXPERIMENTAL"
+    }
+   ],
+   "article_sha256": "4b567a14255f96b89ebdf2a5e1c568934dc67bd1dee197b4181dd19ad96f4551",
+   "family": "29284503",
+   "last_update": "2017-03-23",
+   "nct": "NCT02861001",
+   "pmcid": "5747130",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 564,
+     "interventions": [
+      "Drug: Liraglutide"
+     ],
+     "label": "liraglutide",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "ACTIVE_COMPARATOR"
+    },
+    {
+     "article_offset": 564,
+     "interventions": [
+      "Drug: Metformin"
+     ],
+     "label": "Metformin",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "ACTIVE_COMPARATOR"
+    }
+   ],
+   "article_sha256": "3c7cb1f92ac05241d8467fd5f166a3bb1c3f8b8475e4df9ef3c2770548142476",
+   "family": "29310645",
+   "last_update": "2021-03-05",
+   "nct": "NCT03010683",
+   "pmcid": "5759220",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 389,
+     "interventions": [
+      "Drug: Placebo"
+     ],
+     "label": "1",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "PLACEBO_COMPARATOR"
+    },
+    {
+     "article_offset": 389,
+     "interventions": [
+      "Drug: Arimoclomol"
+     ],
+     "label": "2",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "ACTIVE_COMPARATOR"
+    }
+   ],
+   "article_sha256": "1fd6dd1d4c447fa788409ede6729e5e02c121f3e83ed14085ffee73caeb42aa9",
+   "family": "29367439",
+   "last_update": "2019-01-11",
+   "nct": "NCT00706147",
+   "pmcid": "5818014",
+   "second_reading": true
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 1026,
+     "interventions": [
+      "Other: Telepsychiatry collaborative program"
+     ],
+     "label": "Telepsychiatry collaborative program",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 11435,
+     "interventions": [
+      "Other: Usual care"
+     ],
+     "label": "Usual care",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "ACTIVE_COMPARATOR"
+    }
+   ],
+   "article_sha256": "10b62e1a81ebece5b7ff55db0f9303c603825c86daa173cc8525e07d6d9f33f1",
+   "family": "29386172",
+   "last_update": "2016-05-17",
+   "nct": "NCT01860443",
+   "pmcid": "5812981",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 6823,
+     "interventions": [
+      "Behavioral: Weight Watchers"
+     ],
+     "label": "Intervention",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 7402,
+     "interventions": [
+      "Other: Self guided handout"
+     ],
+     "label": "Self-Guided Control Group",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "OTHER"
+    }
+   ],
+   "article_sha256": "75fd62a510b318c142aa32dbd63b988b5f2287349acfcaeb4fe9fc8c4628f0cb",
+   "family": "29388385",
+   "last_update": "2017-02-03",
+   "nct": "NCT03042208",
+   "pmcid": "5838794",
+   "second_reading": true
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 7419,
+     "interventions": [
+      "Procedure: Piezosurgery"
+     ],
+     "label": "Piezosurgery",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 7419,
+     "interventions": [
+      "Radiation: ER:YAG laser"
+     ],
+     "label": "ER:YAG Laser",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "EXPERIMENTAL"
+    }
+   ],
+   "article_sha256": "6acc6a61a59979e0609682aa266eaf436854b354b0d98d26077682da0d4e1220",
+   "family": "29454369",
+   "last_update": "2016-06-10",
+   "nct": "NCT02606331",
+   "pmcid": "5816528",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 633,
+     "interventions": [
+      "Biological: Imprime PGG\u00ae Injection",
+      "Biological: Bevacizumab",
+      "Drug: Paclitaxel",
+      "Drug: Carboplatin"
+     ],
+     "label": "1",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "article_offset": 633,
+     "interventions": [
+      "Biological: Bevacizumab",
+      "Drug: Paclitaxel",
+      "Drug: Carboplatin"
+     ],
+     "label": "2",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "OTHER"
+    }
+   ],
+   "article_sha256": "cdb6aa939ceb16b864ffcf87538586076cb7c08c8c02d6d5e3836a0c5423934f",
+   "family": "29486797",
+   "last_update": "2017-03-03",
+   "nct": "NCT00874107",
+   "pmcid": "5830087",
+   "second_reading": true
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 789,
+     "interventions": [
+      "Biological: sipuleucel-T"
+     ],
+     "label": "sipuleucel-T",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "ACTIVE_COMPARATOR"
+    },
+    {
+     "article_offset": 789,
+     "interventions": [
+      "Biological: sipuleucel-T",
+      "Biological: DNA Vaccine"
+     ],
+     "label": "sipuleucel-T with DNA Vaccine",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "EXPERIMENTAL"
+    }
+   ],
+   "article_sha256": "d8db01f1be3ac2c1c6fe0951e768fe9a329441b693022ed595918130c0e121e5",
+   "family": "29534736",
+   "last_update": "2021-06-18",
+   "nct": "NCT01706458",
+   "pmcid": "5850960",
+   "second_reading": false
+  },
+  {
+   "arms": [
+    {
+     "article_offset": 8071,
+     "interventions": [
+      "Drug: Placebo"
+     ],
+     "label": "Placebo",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+     "type": "PLACEBO_COMPARATOR"
+    },
+    {
+     "article_offset": 8071,
+     "interventions": [
+      "Drug: Adalimumab"
+     ],
+     "label": "Adalimumab",
+     "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+     "type": "ACTIVE_COMPARATOR"
+    }
+   ],
+   "article_sha256": "4d6e0bf72d5ac272f5b8825fbb5c73ae9559d601a0c4b99470e4f942a80ae1cb",
+   "family": "29556419",
+   "last_update": "2019-01-04",
+   "nct": "NCT01029847",
+   "pmcid": "5856914",
+   "second_reading": true
+  }
+ ],
+ "seed_sha256": "eb5c039a274710951be2cac243583668db411c22bd44b668cfa0be67186cbf3d"
+}

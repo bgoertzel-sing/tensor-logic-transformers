@@ -1,0 +1,31 @@
+{
+ "both_keep": 45,
+ "decision": {
+  "agree": 54,
+  "kappa": 0.9364,
+  "n": 55,
+  "observed": 0.9818
+ },
+ "decision_differs": [
+  "28143599"
+ ],
+ "decision_with_reason": {
+  "agree": 54,
+  "kappa": 0.9403,
+  "n": 55,
+  "observed": 0.9818
+ },
+ "excluded_as_D": [
+  "28143599"
+ ],
+ "first_reader_gave_one_offset_for_both_arms": 39,
+ "matching_checked_by": "the first reader, reading the text at both offsets; not blind",
+ "matching_differs": [],
+ "sample": 55,
+ "second_sha256": "05e0f784539801a70bf4c4d03199236719f354b03c8038f59075b65f4b71a36b",
+ "table_first_second": {
+  "exclude/exclude": 9,
+  "keep/exclude": 1,
+  "keep/keep": 45
+ }
+}
