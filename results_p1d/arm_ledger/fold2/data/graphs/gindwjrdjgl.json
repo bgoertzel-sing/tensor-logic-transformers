@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 567,
+   "interventions": [
+    "Device: HBOT"
+   ],
+   "label": "HBOT",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "ACTIVE_COMPARATOR"
+  },
+  {
+   "article_offset": 567,
+   "interventions": [
+    "Device: hyperbaric air"
+   ],
+   "label": "Placebo",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "PLACEBO_COMPARATOR"
+  }
+ ],
+ "article_sha256": "abb0b76ed0ebcec73c155b5602ba69f78e28dbc8a6911a94fb7babcdbf1b6b93",
+ "family": "20427683",
+ "last_update": "2011-11-08",
+ "layout_swapped": false,
+ "nct": "NCT00953186",
+ "pmcid": "2858204",
+ "second_reading": false
+}

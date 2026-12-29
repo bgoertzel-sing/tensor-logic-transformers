@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 4801,
+   "interventions": [
+    "Drug: Placebo"
+   ],
+   "label": "Placebo",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "PLACEBO_COMPARATOR"
+  },
+  {
+   "article_offset": 4801,
+   "interventions": [
+    "Drug: Vorapaxar"
+   ],
+   "label": "Vorapaxar",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "EXPERIMENTAL"
+  }
+ ],
+ "article_sha256": "c2d3ee9f5ea7417db3e82254abd443e29dcb41aa24b184a6d7102f194c89a023",
+ "family": "19699854",
+ "last_update": "2018-09-21",
+ "layout_swapped": false,
+ "nct": "NCT00526474",
+ "pmcid": "4392433",
+ "second_reading": false
+}

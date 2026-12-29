@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 398,
+   "interventions": [
+    "Device: Open MRI scanner."
+   ],
+   "label": "1",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "EXPERIMENTAL"
+  },
+  {
+   "article_offset": 398,
+   "interventions": [
+    "Device: Closed MRI scanner."
+   ],
+   "label": "2",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "ACTIVE_COMPARATOR"
+  }
+ ],
+ "article_sha256": "9c533ef4769e06b46837eb327cf53b7d7b64bc3a34b98d897f5ccb8516e7ebad",
+ "family": "21310075",
+ "last_update": "2011-06-23",
+ "layout_swapped": false,
+ "nct": "NCT00715806",
+ "pmcid": "3877023",
+ "second_reading": false
+}

@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 5479,
+   "interventions": [
+    "Drug: LEO 90100"
+   ],
+   "label": "LEO 90100",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "EXPERIMENTAL"
+  },
+  {
+   "article_offset": 5479,
+   "interventions": [
+    "Drug: Vehicle"
+   ],
+   "label": "Vehicle",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "PLACEBO_COMPARATOR"
+  }
+ ],
+ "article_sha256": "4578c1a0cfe8ff537d906ee0215430faeb3610c3a33618cb730a7f07bc4d03cb",
+ "family": "26659941",
+ "last_update": "2025-03-10",
+ "layout_swapped": false,
+ "nct": "NCT01866163",
+ "pmcid": "5120636",
+ "second_reading": true
+}

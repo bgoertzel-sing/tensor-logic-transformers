@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 7573,
+   "interventions": [
+    "Biological: bivalent killed whole cell oral cholera vaccine"
+   ],
+   "label": "1",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "EXPERIMENTAL"
+  },
+  {
+   "article_offset": 7573,
+   "interventions": [
+    "Biological: Placebo"
+   ],
+   "label": "2",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "PLACEBO_COMPARATOR"
+  }
+ ],
+ "article_sha256": "a079cd06c13238ba9f5b16012416cf0e0a9dcb22ab584e92c776731f9f28505e",
+ "family": "19819004",
+ "last_update": "2014-07-31",
+ "layout_swapped": false,
+ "nct": "NCT00289224",
+ "pmcid": "5021260",
+ "second_reading": false
+}

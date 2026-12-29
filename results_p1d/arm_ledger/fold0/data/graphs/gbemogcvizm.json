@@ -1,0 +1,35 @@
+{
+ "arms": [
+  {
+   "article_offset": 5028,
+   "interventions": [
+    "Drug: Everolimus",
+    "Drug: Basiliximab",
+    "Drug: Cyclosporine A",
+    "Drug: Corticosteroid"
+   ],
+   "label": "Everolimus + Reduced dose of cyclosporine",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "EXPERIMENTAL"
+  },
+  {
+   "article_offset": 5028,
+   "interventions": [
+    "Drug: Mycophenolate mofetil (MMF)",
+    "Drug: Basiliximab",
+    "Drug: Cyclosporine A",
+    "Drug: Corticosteroid"
+   ],
+   "label": "Mycophenolate mofetil (MMF) + Standard dose of cyclosporine",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "ACTIVE_COMPARATOR"
+  }
+ ],
+ "article_sha256": "5f2481145e34c182026f0afff9767169bee5caf2d111eb20236ad585c68a2d86",
+ "family": "23866828",
+ "last_update": "2013-06-21",
+ "layout_swapped": false,
+ "nct": "NCT00658320",
+ "pmcid": "3718642",
+ "second_reading": false
+}

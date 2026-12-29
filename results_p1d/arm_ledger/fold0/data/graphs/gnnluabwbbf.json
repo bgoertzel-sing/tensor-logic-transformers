@@ -1,0 +1,31 @@
+{
+ "arms": [
+  {
+   "article_offset": 294,
+   "interventions": [
+    "Drug: Gemcitabine Hydrochloride",
+    "Drug: Vismodegib"
+   ],
+   "label": "Arm II (gemcitabine hydrochloride and vismodegib)",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "EXPERIMENTAL"
+  },
+  {
+   "article_offset": 294,
+   "interventions": [
+    "Drug: Gemcitabine Hydrochloride",
+    "Other: Hydrocortisone/Placebo"
+   ],
+   "label": "Arm I (gemcitabine hydrochloride and placebo)",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "ACTIVE_COMPARATOR"
+  }
+ ],
+ "article_sha256": "9afe6db94805479a3a2f83b69ef744072cc2e5d219ec17860843128cbe62f9fb",
+ "family": "26527777",
+ "last_update": "2024-11-19",
+ "layout_swapped": true,
+ "nct": "NCT01064622",
+ "pmcid": "4678179",
+ "second_reading": false
+}

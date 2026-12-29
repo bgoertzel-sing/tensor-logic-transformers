@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 7153,
+   "interventions": [
+    "Device: wristband"
+   ],
+   "label": "wristband",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "PLACEBO_COMPARATOR"
+  },
+  {
+   "article_offset": 392,
+   "interventions": [
+    "Device: hand-held fan"
+   ],
+   "label": "hand-held fan",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "EXPERIMENTAL"
+  }
+ ],
+ "article_sha256": "c542e48360baf8972fac4e5fdf1013b11ea4707fc1ae38cb5b5a852ae5fe57b6",
+ "family": "20958972",
+ "last_update": "2010-05-14",
+ "layout_swapped": true,
+ "nct": "NCT01123902",
+ "pmcid": "2974661",
+ "second_reading": false
+}

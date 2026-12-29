@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 7419,
+   "interventions": [
+    "Procedure: Piezosurgery"
+   ],
+   "label": "Piezosurgery",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "EXPERIMENTAL"
+  },
+  {
+   "article_offset": 7419,
+   "interventions": [
+    "Radiation: ER:YAG laser"
+   ],
+   "label": "ER:YAG Laser",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "EXPERIMENTAL"
+  }
+ ],
+ "article_sha256": "6acc6a61a59979e0609682aa266eaf436854b354b0d98d26077682da0d4e1220",
+ "family": "29454369",
+ "last_update": "2016-06-10",
+ "layout_swapped": false,
+ "nct": "NCT02606331",
+ "pmcid": "5816528",
+ "second_reading": false
+}

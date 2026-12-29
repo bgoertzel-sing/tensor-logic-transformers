@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 949,
+   "interventions": [
+    "Device: Litebook treatment devices"
+   ],
+   "label": "LED phototherapy device",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "EXPERIMENTAL"
+  },
+  {
+   "article_offset": 1295,
+   "interventions": [
+    "Device: Inactivated negative ion generator"
+   ],
+   "label": "Inactivated Negative Ion Generator",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "PLACEBO_COMPARATOR"
+  }
+ ],
+ "article_sha256": "063b1639dc8f3e16482f22f7b6b5a071b159e206c612cfaa2a648ca4b9841289",
+ "family": "17683643",
+ "last_update": "2013-03-06",
+ "layout_swapped": false,
+ "nct": "NCT00139997",
+ "pmcid": "1971065",
+ "second_reading": false
+}

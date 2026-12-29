@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 374,
+   "interventions": [
+    "Device: drug eluting stent (Zotarolimus-eluting stent)"
+   ],
+   "label": "Drug eluting stent",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "ACTIVE_COMPARATOR"
+  },
+  {
+   "article_offset": 374,
+   "interventions": [
+    "Device: Drug eluting balloon + Bare metal stent"
+   ],
+   "label": "DEB-BMS",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "EXPERIMENTAL"
+  }
+ ],
+ "article_sha256": "4d9a136677267fdd9e3f0ac4a75c9fe8aae159bc0bd8a47728859b27fe9d5731",
+ "family": "23394404",
+ "last_update": "2015-06-12",
+ "layout_swapped": true,
+ "nct": "NCT01539603",
+ "pmcid": "5426232",
+ "second_reading": true
+}

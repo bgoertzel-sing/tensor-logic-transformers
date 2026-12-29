@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 2780,
+   "interventions": [
+    "Drug: Amphotericin B Lipid emulsion"
+   ],
+   "label": "Amphotericin B lipid emulsion",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "EXPERIMENTAL"
+  },
+  {
+   "article_offset": 2780,
+   "interventions": [
+    "Drug: Liposomal Amphotericin B"
+   ],
+   "label": "Liposomal Amphotericin B",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "ACTIVE_COMPARATOR"
+  }
+ ],
+ "article_sha256": "b68de5ed580ba7a5ac962f14c7b2e514e815da345f3308a5490f2c9cf5fca7b6",
+ "family": "25233346",
+ "last_update": "2011-06-02",
+ "layout_swapped": false,
+ "nct": "NCT00876824",
+ "pmcid": "4169371",
+ "second_reading": false
+}

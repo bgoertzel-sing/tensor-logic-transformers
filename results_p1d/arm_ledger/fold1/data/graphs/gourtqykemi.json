@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 6706,
+   "interventions": [
+    "Drug: Normal Saline (0.9%)"
+   ],
+   "label": "Placebo Group",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "PLACEBO_COMPARATOR"
+  },
+  {
+   "article_offset": 6706,
+   "interventions": [
+    "Drug: methylprednisolone"
+   ],
+   "label": "Experimental Group",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "ACTIVE_COMPARATOR"
+  }
+ ],
+ "article_sha256": "fbafb79be920093e997303741507495936c3d68aa4fc7ee4c35b677e945f6cbe",
+ "family": "25634565",
+ "last_update": "2014-05-28",
+ "layout_swapped": true,
+ "nct": "NCT01274260",
+ "pmcid": "4815896",
+ "second_reading": false
+}

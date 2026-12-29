@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 610,
+   "interventions": [
+    "Dietary Supplement: Plant Sterols"
+   ],
+   "label": "Plant Sterols",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "ACTIVE_COMPARATOR"
+  },
+  {
+   "article_offset": 610,
+   "interventions": [
+    "Dietary Supplement: Placebo Product"
+   ],
+   "label": "Placebo Product",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "PLACEBO_COMPARATOR"
+  }
+ ],
+ "article_sha256": "34fe0c9249cca08b61100a8ec721eb182275cfd17873c47adf3b3abf88f8ff5d",
+ "family": "25809853",
+ "last_update": "2013-10-28",
+ "layout_swapped": false,
+ "nct": "NCT01803178",
+ "pmcid": "5465806",
+ "second_reading": false
+}

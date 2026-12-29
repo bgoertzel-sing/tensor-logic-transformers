@@ -1,0 +1,33 @@
+{
+ "arms": [
+  {
+   "article_offset": 7828,
+   "interventions": [
+    "Drug: Canagliflozin 300 mg",
+    "Drug: Metformin",
+    "Drug: Sulphonylurea"
+   ],
+   "label": "Canagliflozin 300 mg",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "EXPERIMENTAL"
+  },
+  {
+   "article_offset": 7828,
+   "interventions": [
+    "Drug: Sitagliptin 100 mg",
+    "Drug: Metformin",
+    "Drug: Sulphonylurea"
+   ],
+   "label": "Sitagliptin 100 mg",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "ACTIVE_COMPARATOR"
+  }
+ ],
+ "article_sha256": "0b3c593dd74b10e93a9fa03e185019760bc4a69c4374e4a934fb0132730ee4c7",
+ "family": "23564919",
+ "last_update": "2015-01-15",
+ "layout_swapped": false,
+ "nct": "NCT01137812",
+ "pmcid": "3980039",
+ "second_reading": true
+}

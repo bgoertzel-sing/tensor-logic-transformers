@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 16001,
+   "interventions": [
+    "Drug: Interferon beta-1b group"
+   ],
+   "label": "1",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "ACTIVE_COMPARATOR"
+  },
+  {
+   "article_offset": 16001,
+   "interventions": [
+    "Drug: Interferon beta-1b/Atorvastatin group"
+   ],
+   "label": "2",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "EXPERIMENTAL"
+  }
+ ],
+ "article_sha256": "18cda894eef05c58d1ef4dc491571797d92e224e099d34af51658de4f4e80fb4",
+ "family": "24497963",
+ "last_update": "2011-09-07",
+ "layout_swapped": false,
+ "nct": "NCT01111656",
+ "pmcid": "3907426",
+ "second_reading": false
+}

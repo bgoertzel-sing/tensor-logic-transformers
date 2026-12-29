@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 5182,
+   "interventions": [
+    "Behavioral: not balanced"
+   ],
+   "label": "not balanced",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "EXPERIMENTAL"
+  },
+  {
+   "article_offset": 4985,
+   "interventions": [
+    "Behavioral: balanced solutions"
+   ],
+   "label": "balanced",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "EXPERIMENTAL"
+  }
+ ],
+ "article_sha256": "e652d7f5d4820275ab962eeca27293043150f04b5bd4e65deaf9311903274388",
+ "family": "24059479",
+ "last_update": "2017-05-08",
+ "layout_swapped": true,
+ "nct": "NCT01320891",
+ "pmcid": "4015738",
+ "second_reading": true
+}

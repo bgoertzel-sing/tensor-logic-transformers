@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 12771,
+   "interventions": [
+    "Drug: Olanzapine"
+   ],
+   "label": "1",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "EXPERIMENTAL"
+  },
+  {
+   "article_offset": 12771,
+   "interventions": [
+    "Drug: Placebo"
+   ],
+   "label": "2",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "PLACEBO_COMPARATOR"
+  }
+ ],
+ "article_sha256": "fd4e52a5440306eecfed4576f5a7b2079243f716257f1c553230171c2c3cd349",
+ "family": "25030264",
+ "last_update": "2015-12-16",
+ "layout_swapped": false,
+ "nct": "NCT00520507",
+ "pmcid": "4223523",
+ "second_reading": false
+}

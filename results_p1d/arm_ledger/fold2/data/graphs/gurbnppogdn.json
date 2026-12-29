@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 698,
+   "interventions": [
+    "Drug: Boosted Lexiva"
+   ],
+   "label": "Arm A : Boosted Lexiva plus Epzicom",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "EXPERIMENTAL"
+  },
+  {
+   "article_offset": 698,
+   "interventions": [
+    "Drug: Efavirenz 600mg"
+   ],
+   "label": "Arm B: Efavirenz plus Epzicom",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "EXPERIMENTAL"
+  }
+ ],
+ "article_sha256": "95a0f9b00ee09f7310b03e4be3e521e526a63be1d318599b30de42b87187a3d4",
+ "family": "23741991",
+ "last_update": "2013-07-02",
+ "layout_swapped": false,
+ "nct": "NCT00727597",
+ "pmcid": "3685599",
+ "second_reading": false
+}

@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 8159,
+   "interventions": [
+    "Behavioral: Motivational Interviewing"
+   ],
+   "label": "Motivational Interviewing",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "EXPERIMENTAL"
+  },
+  {
+   "article_offset": 8159,
+   "interventions": [
+    "Behavioral: Attention Control"
+   ],
+   "label": "Attention Control",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "ACTIVE_COMPARATOR"
+  }
+ ],
+ "article_sha256": "01065463d653e5a63d9baedabd61dc64f9927801a1725d55b28ef91fce8e5807",
+ "family": "28743313",
+ "last_update": "2017-03-20",
+ "layout_swapped": false,
+ "nct": "NCT02649634",
+ "pmcid": "5526285",
+ "second_reading": false
+}

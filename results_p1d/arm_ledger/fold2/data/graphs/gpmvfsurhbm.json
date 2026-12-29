@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 3105,
+   "interventions": [
+    "Other: Multimodal community program"
+   ],
+   "label": "multimodal community program",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "EXPERIMENTAL"
+  },
+  {
+   "article_offset": 5997,
+   "interventions": [
+    "Procedure: general practice in primary care and education"
+   ],
+   "label": "active control",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "ACTIVE_COMPARATOR"
+  }
+ ],
+ "article_sha256": "fc7bd354174980524c33a115af202a8f434902c37fbd0ffb3e8b04b6b9409231",
+ "family": "23399032",
+ "last_update": "2019-10-01",
+ "layout_swapped": false,
+ "nct": "NCT01172483",
+ "pmcid": "3575357",
+ "second_reading": true
+}

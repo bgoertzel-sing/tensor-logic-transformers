@@ -21,7 +21,7 @@ P=results_p1d
 echo "commit $(git rev-parse HEAD)"
 
 echo "== 1. committed checksums and frozen registry records"
-( cd $P && for f in arm_family_list arm_folds arm_scores; do sha256sum -c --quiet $f.SHA256SUMS; done )
+( cd $P && for f in arm_family_list arm_folds arm_scores arm_ledger; do sha256sum -c --quiet $f.SHA256SUMS; done )
 ( cd "$EVID" && sha256sum -c --quiet "$OUT/clone/$P/ctgov.SHA256SUMS" )
 
 echo "== 2. families, scripted exclusions, sample and packets"

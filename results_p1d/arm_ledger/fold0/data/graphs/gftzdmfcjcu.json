@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 1025,
+   "interventions": [
+    "Drug: AZD2281"
+   ],
+   "label": "1",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "EXPERIMENTAL"
+  },
+  {
+   "article_offset": 1025,
+   "interventions": [
+    "Drug: matching placebo"
+   ],
+   "label": "2",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "PLACEBO_COMPARATOR"
+  }
+ ],
+ "article_sha256": "54afee5f5bc5ab38a26f1fe511c5c4e4df4b5470cad8f73d1671a46f9f6ea5ad",
+ "family": "19238149",
+ "last_update": "2025-02-03",
+ "layout_swapped": false,
+ "nct": "NCT00753545",
+ "pmcid": "5129820",
+ "second_reading": false
+}

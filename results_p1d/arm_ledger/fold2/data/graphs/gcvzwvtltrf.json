@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 6369,
+   "interventions": [
+    "Drug: Methotrexate; sulfasalazine; hydroxychloroquine;leflunomide"
+   ],
+   "label": "2",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "ACTIVE_COMPARATOR"
+  },
+  {
+   "article_offset": 6369,
+   "interventions": [
+    "Drug: Etanercept , Methotrexate"
+   ],
+   "label": "1",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "ACTIVE_COMPARATOR"
+  }
+ ],
+ "article_sha256": "9c7613748018728befd1a13174890c886504159fdd9de7778e89721f4c2d56c5",
+ "family": "23294908",
+ "last_update": "2010-08-30",
+ "layout_swapped": true,
+ "nct": "NCT00422227",
+ "pmcid": "3606371",
+ "second_reading": false
+}

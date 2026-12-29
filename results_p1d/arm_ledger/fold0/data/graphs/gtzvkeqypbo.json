@@ -1,0 +1,31 @@
+{
+ "arms": [
+  {
+   "article_offset": 10362,
+   "interventions": [
+    "Drug: placebo",
+    "Drug: liraglutide"
+   ],
+   "label": "Placebo + Lira",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "EXPERIMENTAL"
+  },
+  {
+   "article_offset": 10362,
+   "interventions": [
+    "Drug: insulin degludec",
+    "Drug: liraglutide"
+   ],
+   "label": "IDeg + Lira",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "EXPERIMENTAL"
+  }
+ ],
+ "article_sha256": "12464acf218629ab0058a90c530e68ac8a37e1ddc0d5704aa14918fc9ae7b2d5",
+ "family": "26990378",
+ "last_update": "2017-09-25",
+ "layout_swapped": true,
+ "nct": "NCT01664247",
+ "pmcid": "5074260",
+ "second_reading": false
+}

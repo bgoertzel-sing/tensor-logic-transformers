@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 12391,
+   "interventions": [
+    "Behavioral: Usual Care"
+   ],
+   "label": "Usual Care",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "PLACEBO_COMPARATOR"
+  },
+  {
+   "article_offset": 12391,
+   "interventions": [
+    "Behavioral: Multimedia Lifestyle Improvement"
+   ],
+   "label": "Multimedia Lifestyle Improvement",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "ACTIVE_COMPARATOR"
+  }
+ ],
+ "article_sha256": "e23a857e08883325d60fa75037e7a2f1d8d0be5407a1947e25d513ab40b6848e",
+ "family": "23965279",
+ "last_update": "2016-06-09",
+ "layout_swapped": true,
+ "nct": "NCT01577719",
+ "pmcid": "3757993",
+ "second_reading": false
+}

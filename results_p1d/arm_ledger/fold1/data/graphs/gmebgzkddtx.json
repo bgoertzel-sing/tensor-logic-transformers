@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 19094,
+   "interventions": [
+    "Behavioral: Standard Dissemination"
+   ],
+   "label": "Standard Dissemination",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "ACTIVE_COMPARATOR"
+  },
+  {
+   "article_offset": 18853,
+   "interventions": [
+    "Behavioral: Capacity Enhancement"
+   ],
+   "label": "Capacity Enhancement",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "EXPERIMENTAL"
+  }
+ ],
+ "article_sha256": "1ac4c4300b51ec0845322fe9231b229ae98cc74355b3e73a38d6cfd562d80404",
+ "family": "27193768",
+ "last_update": "2019-06-20",
+ "layout_swapped": true,
+ "nct": "NCT01740219",
+ "pmcid": "4870813",
+ "second_reading": false
+}

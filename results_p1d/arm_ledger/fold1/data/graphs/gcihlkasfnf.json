@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 420,
+   "interventions": [
+    "Drug: Heme Iron Polypeptide (Proferrin)"
+   ],
+   "label": "Heme Iron",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "EXPERIMENTAL"
+  },
+  {
+   "article_offset": 420,
+   "interventions": [
+    "Drug: Iron sucrose (Venofer)"
+   ],
+   "label": "Venofer",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "ACTIVE_COMPARATOR"
+  }
+ ],
+ "article_sha256": "ec27f02f78910a1e1c4a8fcbd48770fce53520735311010702c6543796a3596c",
+ "family": "23514036",
+ "last_update": "2016-05-10",
+ "layout_swapped": false,
+ "nct": "NCT00318812",
+ "pmcid": "3606612",
+ "second_reading": true
+}

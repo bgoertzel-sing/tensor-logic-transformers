@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 975,
+   "interventions": [
+    "Drug: Placebo"
+   ],
+   "label": "Placebo",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "PLACEBO_COMPARATOR"
+  },
+  {
+   "article_offset": 975,
+   "interventions": [
+    "Drug: Sitagliptin and Lansoprazole"
+   ],
+   "label": "Sitagliptin and Lansoprazole",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "EXPERIMENTAL"
+  }
+ ],
+ "article_sha256": "7904948b7e4a495d6d4149effe2fd68ebd3539b6f0e35a2f4383930e3c36f416",
+ "family": "24997559",
+ "last_update": "2017-09-18",
+ "layout_swapped": true,
+ "nct": "NCT01155284",
+ "pmcid": "4283272",
+ "second_reading": true
+}

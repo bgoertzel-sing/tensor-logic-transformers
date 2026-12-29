@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 8055,
+   "interventions": [
+    "Dietary Supplement: Placebo"
+   ],
+   "label": "Seasonal Affective Rhinitis Group 2",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "PLACEBO_COMPARATOR"
+  },
+  {
+   "article_offset": 8055,
+   "interventions": [
+    "Dietary Supplement: Lactobacillus casei Shirota (LcS)"
+   ],
+   "label": "Seasonal Affective Rhinitis Group 1",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "ACTIVE_COMPARATOR"
+  }
+ ],
+ "article_sha256": "015c132790742faf38f044c0fa1b9b7fabc1bc59e1cd73f3abc838da6dbed09a",
+ "family": "24260122",
+ "last_update": "2012-08-23",
+ "layout_swapped": true,
+ "nct": "NCT01123252",
+ "pmcid": "3829814",
+ "second_reading": true
+}

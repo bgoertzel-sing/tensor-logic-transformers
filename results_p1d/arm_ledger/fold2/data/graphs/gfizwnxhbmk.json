@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 8071,
+   "interventions": [
+    "Drug: Adalimumab"
+   ],
+   "label": "Adalimumab",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "ACTIVE_COMPARATOR"
+  },
+  {
+   "article_offset": 8071,
+   "interventions": [
+    "Drug: Placebo"
+   ],
+   "label": "Placebo",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "PLACEBO_COMPARATOR"
+  }
+ ],
+ "article_sha256": "4d6e0bf72d5ac272f5b8825fbb5c73ae9559d601a0c4b99470e4f942a80ae1cb",
+ "family": "29556419",
+ "last_update": "2019-01-04",
+ "layout_swapped": true,
+ "nct": "NCT01029847",
+ "pmcid": "5856914",
+ "second_reading": true
+}

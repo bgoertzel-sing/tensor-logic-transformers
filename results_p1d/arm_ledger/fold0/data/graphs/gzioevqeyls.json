@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 209,
+   "interventions": [
+    "Drug: Placebo to indacaterol"
+   ],
+   "label": "Placebo to indacaterol",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "PLACEBO_COMPARATOR"
+  },
+  {
+   "article_offset": 209,
+   "interventions": [
+    "Drug: Indacaterol 150 \u03bcg"
+   ],
+   "label": "Indacaterol 150 \u03bcg",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "EXPERIMENTAL"
+  }
+ ],
+ "article_sha256": "b4acc13c91a37d40bda7b45bb4fdf6530eab6b0cab12ad6fdf4bde6a1b0a6b9b",
+ "family": "20211002",
+ "last_update": "2011-08-18",
+ "layout_swapped": true,
+ "nct": "NCT00624286",
+ "pmcid": "2848004",
+ "second_reading": false
+}

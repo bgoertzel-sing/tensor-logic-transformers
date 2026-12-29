@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 564,
+   "interventions": [
+    "Drug: Liraglutide"
+   ],
+   "label": "liraglutide",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "ACTIVE_COMPARATOR"
+  },
+  {
+   "article_offset": 564,
+   "interventions": [
+    "Drug: Metformin"
+   ],
+   "label": "Metformin",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "ACTIVE_COMPARATOR"
+  }
+ ],
+ "article_sha256": "3c7cb1f92ac05241d8467fd5f166a3bb1c3f8b8475e4df9ef3c2770548142476",
+ "family": "29310645",
+ "last_update": "2021-03-05",
+ "layout_swapped": false,
+ "nct": "NCT03010683",
+ "pmcid": "5759220",
+ "second_reading": false
+}

@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 562,
+   "interventions": [
+    "Behavioral: Self-help treatment booklet and telephone support"
+   ],
+   "label": "Treatment booklet and telephone coaching",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "EXPERIMENTAL"
+  },
+  {
+   "article_offset": 562,
+   "interventions": [
+    "Behavioral: Usual care by a family physician"
+   ],
+   "label": "Usual Care",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "OTHER"
+  }
+ ],
+ "article_sha256": "36f4fa32804ebfefa160cf888b30cad3b4d53f6689b8482255b70fb3a47252ff",
+ "family": "22948337",
+ "last_update": "2018-04-13",
+ "layout_swapped": false,
+ "nct": "NCT00133055",
+ "pmcid": "3552315",
+ "second_reading": false
+}

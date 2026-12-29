@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 572,
+   "interventions": [
+    "Procedure: TPCL cholecystectomy"
+   ],
+   "label": "Group 2",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "ACTIVE_COMPARATOR"
+  },
+  {
+   "article_offset": 572,
+   "interventions": [
+    "Procedure: SILS cholecystectomy"
+   ],
+   "label": "Group 1",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "ACTIVE_COMPARATOR"
+  }
+ ],
+ "article_sha256": "b768f2951bbba36c51a5a6721e0c9850b9318908f069a5bfb1a5a027cd924ab4",
+ "family": "24368985",
+ "last_update": "2013-01-21",
+ "layout_swapped": true,
+ "nct": "NCT01772745",
+ "pmcid": "3868679",
+ "second_reading": false
+}

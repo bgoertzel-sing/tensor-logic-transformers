@@ -1,0 +1,31 @@
+{
+ "arms": [
+  {
+   "article_offset": 481,
+   "interventions": [
+    "Procedure: Patient-controlled analgesia with sufentanil",
+    "Procedure: Continuous Paravertebral Block with Saline"
+   ],
+   "label": "Placebo PVB + PCA",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "PLACEBO_COMPARATOR"
+  },
+  {
+   "article_offset": 481,
+   "interventions": [
+    "Procedure: Continuous Paravertebral block with ropivacaine",
+    "Procedure: Patient-controlled analgesia with sufentanil"
+   ],
+   "label": "PVB + PCA",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "EXPERIMENTAL"
+  }
+ ],
+ "article_sha256": "add9773e81da4205c12dd5f0371e13698a46a8dfb256f8ae380c8686fa2dba3f",
+ "family": "25304475",
+ "last_update": "2013-08-13",
+ "layout_swapped": true,
+ "nct": "NCT01691937",
+ "pmcid": "4218764",
+ "second_reading": true
+}

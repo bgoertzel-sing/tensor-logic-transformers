@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 1100,
+   "interventions": [
+    "Other: control"
+   ],
+   "label": "control",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "ACTIVE_COMPARATOR"
+  },
+  {
+   "article_offset": 1202,
+   "interventions": [
+    "Other: intensive implementation programme"
+   ],
+   "label": "experimental",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "EXPERIMENTAL"
+  }
+ ],
+ "article_sha256": "689d1eb11d00cfdb65a77c3a00972568cb8bf0f44d51c4ccdd33f0e9e8cd22a6",
+ "family": "22087850",
+ "last_update": "2008-07-10",
+ "layout_swapped": true,
+ "nct": "NCT00509717",
+ "pmcid": "3258215",
+ "second_reading": false
+}

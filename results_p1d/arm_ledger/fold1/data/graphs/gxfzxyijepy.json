@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 283,
+   "interventions": [
+    "Drug: Lantus (Insulin glargine)"
+   ],
+   "label": "Lantus",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "ACTIVE_COMPARATOR"
+  },
+  {
+   "article_offset": 283,
+   "interventions": [
+    "Drug: HOE901-U300 (new formulation of insulin glargine)"
+   ],
+   "label": "HOE901-U300",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "EXPERIMENTAL"
+  }
+ ],
+ "article_sha256": "f863e32d452732c8c61c2c564a4554f50eef7723377f2474a4672b8e7120c369",
+ "family": "25193531",
+ "last_update": "2022-03-23",
+ "layout_swapped": true,
+ "nct": "NCT01499095",
+ "pmcid": "5049622",
+ "second_reading": false
+}

@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 881,
+   "interventions": [
+    "Dietary Supplement: Placebo"
+   ],
+   "label": "Placebo supplementation",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "PLACEBO_COMPARATOR"
+  },
+  {
+   "article_offset": 881,
+   "interventions": [
+    "Dietary Supplement: beta-alanine"
+   ],
+   "label": "Beta-alanine supplementation",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "EXPERIMENTAL"
+  }
+ ],
+ "article_sha256": "0132bb2554069837a775d99d40fdac68702ff37be50c4b1fcb01924c555eba60",
+ "family": "28349262",
+ "last_update": "2016-06-30",
+ "layout_swapped": true,
+ "nct": "NCT02819505",
+ "pmcid": "5388709",
+ "second_reading": false
+}

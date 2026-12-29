@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 353,
+   "interventions": [
+    "Drug: Placebo"
+   ],
+   "label": "Placebo",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "PLACEBO_COMPARATOR"
+  },
+  {
+   "article_offset": 353,
+   "interventions": [
+    "Drug: Olanzapine Fluoxetine Combination (OFC)"
+   ],
+   "label": "Olanzapine/Fluoxetine Combination",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "EXPERIMENTAL"
+  }
+ ],
+ "article_sha256": "b00c0cc127cf1114190c49e15b7c26222b8662a96854b6702f490cfd256abb71",
+ "family": "25721187",
+ "last_update": "2013-02-18",
+ "layout_swapped": true,
+ "nct": "NCT00844857",
+ "pmcid": "5506697",
+ "second_reading": false
+}

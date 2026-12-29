@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 6794,
+   "interventions": [
+    "Drug: Gefitinib"
+   ],
+   "label": "Gefitinib alone",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "ACTIVE_COMPARATOR"
+  },
+  {
+   "article_offset": 6794,
+   "interventions": [
+    "Drug: Gefitinib and Nimotuzumab"
+   ],
+   "label": "Gefitinib plus Nimotuzumab",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "EXPERIMENTAL"
+  }
+ ],
+ "article_sha256": "9b9b0d5fec363c5cc9883fe01e17dbcd1b2f39f0cb71bebf9d571daba699f5ed",
+ "family": "27823977",
+ "last_update": "2014-12-02",
+ "layout_swapped": true,
+ "nct": "NCT01498562",
+ "pmcid": "5362536",
+ "second_reading": false
+}

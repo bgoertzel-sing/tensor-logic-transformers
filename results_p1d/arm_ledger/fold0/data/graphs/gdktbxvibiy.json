@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 993,
+   "interventions": [
+    "Device: Temporal low frequency rTMS"
+   ],
+   "label": "Temporal low frequency rTMS",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "EXPERIMENTAL"
+  },
+  {
+   "article_offset": 993,
+   "interventions": [
+    "Device: Combined frontal and temporal rTMS"
+   ],
+   "label": "Combined frontal and temporal rTMS",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "EXPERIMENTAL"
+  }
+ ],
+ "article_sha256": "647e3bfebf132987dbe84ce857ea0529c52b4c0c1828051d7cd5bfa4609a5ad1",
+ "family": "22069382",
+ "last_update": "2016-01-08",
+ "layout_swapped": true,
+ "nct": "NCT01261949",
+ "pmcid": "3208342",
+ "second_reading": false
+}

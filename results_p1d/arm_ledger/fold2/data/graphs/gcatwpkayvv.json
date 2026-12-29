@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 4441,
+   "interventions": [
+    "Other: strengthening exercise"
+   ],
+   "label": "strengthening exercise",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "EXPERIMENTAL"
+  },
+  {
+   "article_offset": 4441,
+   "interventions": [
+    "Other: flexibility exercise"
+   ],
+   "label": "Flexibility exercise",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "ACTIVE_COMPARATOR"
+  }
+ ],
+ "article_sha256": "14f6d0eadc5f02f474be6a99d7675c0a98f144eb1f2ab5149f24c74b49352c83",
+ "family": "24651512",
+ "last_update": "2013-12-09",
+ "layout_swapped": false,
+ "nct": "NCT02004405",
+ "pmcid": "3961245",
+ "second_reading": false
+}

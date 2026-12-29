@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 572,
+   "interventions": [
+    "Behavioral: Lifestyle physical activity (LPA)"
+   ],
+   "label": "1",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "EXPERIMENTAL"
+  },
+  {
+   "article_offset": 572,
+   "interventions": [
+    "Behavioral: Fibromyalgia education"
+   ],
+   "label": "2",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "ACTIVE_COMPARATOR"
+  }
+ ],
+ "article_sha256": "8a203366597cd421ab0b462235577913013b26b161970fb628044de07606a0e6",
+ "family": "20353551",
+ "last_update": "2017-09-15",
+ "layout_swapped": false,
+ "nct": "NCT00383084",
+ "pmcid": "2888205",
+ "second_reading": false
+}

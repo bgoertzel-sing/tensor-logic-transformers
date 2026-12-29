@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 572,
+   "interventions": [
+    "Behavioral: CAPSYS"
+   ],
+   "label": "Interventional care (IC)",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "EXPERIMENTAL"
+  },
+  {
+   "article_offset": 809,
+   "interventions": [
+    "Behavioral: Standard care"
+   ],
+   "label": "Standard care (SC)",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "ACTIVE_COMPARATOR"
+  }
+ ],
+ "article_sha256": "a57ffee80803a2841bf64a320fba8351a0ce8db4f3e4cb557e3dce9360331094",
+ "family": "26861865",
+ "last_update": "2016-02-18",
+ "layout_swapped": true,
+ "nct": "NCT02444715",
+ "pmcid": "4748685",
+ "second_reading": true
+}

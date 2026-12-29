@@ -1,0 +1,32 @@
+{
+ "arms": [
+  {
+   "article_offset": 3444,
+   "interventions": [
+    "Drug: etanercept",
+    "Drug: Placebo",
+    "Drug: DMARD Therapy"
+   ],
+   "label": "Placebo",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "PLACEBO_COMPARATOR"
+  },
+  {
+   "article_offset": 3444,
+   "interventions": [
+    "Drug: etanercept",
+    "Drug: DMARD Therapy"
+   ],
+   "label": "Etanercept",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "EXPERIMENTAL"
+  }
+ ],
+ "article_sha256": "86a4c1ff14e5a5647e621ed591e9158779b64fe8beb84eb86f9d0c6ec06de7fa",
+ "family": "25793152",
+ "last_update": "2017-02-09",
+ "layout_swapped": false,
+ "nct": "NCT01313208",
+ "pmcid": "4359699",
+ "second_reading": false
+}

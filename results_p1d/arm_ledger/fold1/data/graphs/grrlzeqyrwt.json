@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 9627,
+   "interventions": [
+    "Drug: Capecitabine"
+   ],
+   "label": "2",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "ACTIVE_COMPARATOR"
+  },
+  {
+   "article_offset": 9627,
+   "interventions": [
+    "Drug: Eribulin Mesylate"
+   ],
+   "label": "1",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "EXPERIMENTAL"
+  }
+ ],
+ "article_sha256": "dcd8e2aa900273a08b2c39f19ee35b0860eb99f8c37389a4ff3f97f0823a0819",
+ "family": "20299316",
+ "last_update": "2020-06-18",
+ "layout_swapped": true,
+ "nct": "NCT00337103",
+ "pmcid": "4674925",
+ "second_reading": false
+}

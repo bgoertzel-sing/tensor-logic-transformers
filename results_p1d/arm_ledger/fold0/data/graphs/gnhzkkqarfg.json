@@ -1,0 +1,30 @@
+{
+ "arms": [
+  {
+   "article_offset": 823,
+   "interventions": [
+    "Drug: Chemotherapy",
+    "Radiation: Radiochemotherapy"
+   ],
+   "label": "Radiochemotherapy",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "ACTIVE_COMPARATOR"
+  },
+  {
+   "article_offset": 823,
+   "interventions": [
+    "Drug: Chemotherapy"
+   ],
+   "label": "Chemotherapy",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "ACTIVE_COMPARATOR"
+  }
+ ],
+ "article_sha256": "37c466dc60bb22cf65a52b56c4c7ab59bd8ee7a96010857ffdd05428478eaed4",
+ "family": "25582305",
+ "last_update": "2020-02-26",
+ "layout_swapped": false,
+ "nct": "NCT01362127",
+ "pmcid": "4331444",
+ "second_reading": false
+}

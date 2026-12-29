@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 562,
+   "interventions": [
+    "Drug: chloroquine, sulphadoxine pyrimethamine, LLIN"
+   ],
+   "label": "SP, chloroquine treatment; bed net",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "ACTIVE_COMPARATOR"
+  },
+  {
+   "article_offset": 562,
+   "interventions": [
+    "Drug: azithromycin, sulphadoxine pyrimethamine, LLIN"
+   ],
+   "label": "3 x SP plus azithromycin; bed nets",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "EXPERIMENTAL"
+  }
+ ],
+ "article_sha256": "e6f2d19951a08e32d1b62066cbfaa65d9b3dc2eefb5cbacd427eb55dfa319ac5",
+ "family": "25591391",
+ "last_update": "2013-04-23",
+ "layout_swapped": false,
+ "nct": "NCT01136850",
+ "pmcid": "4305224",
+ "second_reading": false
+}
