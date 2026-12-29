@@ -1,0 +1,3160 @@
+{
+ "counts": {
+  "excluded": {
+   "M2": 1,
+   "M4": 45
+  },
+  "families": 265,
+  "records_not_used_same_family": 10,
+  "second_pass_sample": 55,
+  "to_screen": 219,
+  "two_arm_records": 275
+ },
+ "families": [
+  {
+   "excluded": null,
+   "family": "17482982",
+   "last_update": "2014-09-18",
+   "nct": "NCT00106288",
+   "pmcid": "2784386",
+   "pmid": "19804626",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00106288"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "17644623",
+   "last_update": "2023-08-02",
+   "nct": "NCT00017953",
+   "pmcid": "5423967",
+   "pmid": "28349174",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00017953"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "17683643",
+   "last_update": "2013-03-06",
+   "nct": "NCT00139997",
+   "pmcid": "1971065",
+   "pmid": "17683643",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00139997"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "17699008",
+   "last_update": "2019-03-08",
+   "nct": "NCT00128661",
+   "pmcid": "3714284",
+   "pmid": "23873171",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00128661"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "17700015",
+   "last_update": "2013-04-04",
+   "nct": "NCT00209378",
+   "pmcid": "4161888",
+   "pmid": "25128022",
+   "second_pass": true,
+   "two_arm_ncts": [
+    "NCT00209378"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "18244892",
+   "last_update": "2012-03-07",
+   "nct": "NCT00054925",
+   "pmcid": "2956327",
+   "pmid": "20663751",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00054925"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "18556683",
+   "last_update": "2008-01-30",
+   "nct": "NCT00604864",
+   "pmcid": "2517154",
+   "pmid": "18556683",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00604864"
+   ]
+  },
+  {
+   "excluded": "M4",
+   "family": "18718007",
+   "last_update": "2009-03-19",
+   "nct": "NCT00116480",
+   "pmcid": "2529259",
+   "pmid": "18718007",
+   "two_arm_ncts": [
+    "NCT00116480"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "18759980",
+   "last_update": "2008-02-25",
+   "nct": "NCT00622570",
+   "pmcid": "2575601",
+   "pmid": "18759980",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00622570"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "18765432",
+   "last_update": "2024-05-16",
+   "nct": "NCT00092677",
+   "pmcid": "4322313",
+   "pmid": "25685360",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00092677"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "19036149",
+   "last_update": "2015-11-20",
+   "nct": "NCT00656383",
+   "pmcid": "2630316",
+   "pmid": "19036149",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00656383"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "19238149",
+   "last_update": "2025-02-03",
+   "nct": "NCT00753545",
+   "pmcid": "5129820",
+   "pmid": "27824811",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00753545"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "19243603",
+   "last_update": "2020-07-24",
+   "nct": "NCT00262938",
+   "pmcid": "2656477",
+   "pmid": "19243603",
+   "second_pass": true,
+   "two_arm_ncts": [
+    "NCT00262938"
+   ]
+  },
+  {
+   "excluded": "M4",
+   "family": "19284933",
+   "last_update": "2008-02-21",
+   "nct": "NCT00285376",
+   "pmcid": "4048141",
+   "pmid": "24940525",
+   "two_arm_ncts": [
+    "NCT00285376",
+    "NCT00683592"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "19364999",
+   "last_update": "2018-03-21",
+   "nct": "NCT00131079",
+   "pmcid": "3066231",
+   "pmid": "21479243",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00131079"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "19366978",
+   "last_update": "2019-07-12",
+   "nct": "NCT00795691",
+   "pmcid": "2699720",
+   "pmid": "19366978",
+   "second_pass": true,
+   "two_arm_ncts": [
+    "NCT00795691"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "19699854",
+   "last_update": "2018-09-21",
+   "nct": "NCT00526474",
+   "pmcid": "4392433",
+   "pmid": "25792124",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00526474"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "19819004",
+   "last_update": "2014-07-31",
+   "nct": "NCT00289224",
+   "pmcid": "5021260",
+   "pmid": "27622507",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00289224"
+   ]
+  },
+  {
+   "excluded": "M4",
+   "family": "19823185",
+   "last_update": "2011-12-06",
+   "nct": "NCT00808275",
+   "pmcid": "2836833",
+   "pmid": "19823185",
+   "two_arm_ncts": [
+    "NCT00808275"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "19922649",
+   "last_update": "2009-09-30",
+   "nct": "NCT00881322",
+   "pmcid": "2784472",
+   "pmid": "19922649",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00881322"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "20191922",
+   "last_update": "2010-08-11",
+   "nct": "NCT00403091",
+   "pmcid": "3467590",
+   "pmid": "22991217",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00403091"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "20200301",
+   "last_update": "2009-09-15",
+   "nct": "NCT00405418",
+   "pmcid": "2875419",
+   "pmid": "20200301",
+   "second_pass": true,
+   "two_arm_ncts": [
+    "NCT00405418"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "20211002",
+   "last_update": "2011-08-18",
+   "nct": "NCT00624286",
+   "pmcid": "2848004",
+   "pmid": "20211002",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00624286"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "20299316",
+   "last_update": "2020-06-18",
+   "nct": "NCT00337103",
+   "pmcid": "4674925",
+   "pmid": "27391598",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00337103",
+    "NCT00388726"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "20353551",
+   "last_update": "2017-09-15",
+   "nct": "NCT00383084",
+   "pmcid": "2888205",
+   "pmid": "20353551",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00383084"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "20409302",
+   "last_update": "2018-05-09",
+   "nct": "NCT00682578",
+   "pmcid": "2864284",
+   "pmid": "20409302",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00682578"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "20427683",
+   "last_update": "2011-11-08",
+   "nct": "NCT00953186",
+   "pmcid": "2858204",
+   "pmid": "20427683",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00953186"
+   ]
+  },
+  {
+   "excluded": "M4",
+   "family": "20805274",
+   "last_update": "2010-05-10",
+   "nct": "NCT01120119",
+   "pmcid": "2928344",
+   "pmid": "20805274",
+   "two_arm_ncts": [
+    "NCT01120119"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "20843504",
+   "last_update": "2021-11-23",
+   "nct": "NCT00614445",
+   "pmcid": "5771578",
+   "pmid": "29342163",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00614445"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "20958972",
+   "last_update": "2010-05-14",
+   "nct": "NCT01123902",
+   "pmcid": "2974661",
+   "pmid": "20958972",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01123902"
+   ]
+  },
+  {
+   "excluded": "M4",
+   "family": "21118502",
+   "last_update": "2010-06-07",
+   "nct": "NCT01138852",
+   "pmcid": "3009979",
+   "pmid": "21118502",
+   "two_arm_ncts": [
+    "NCT01138852"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "21122147",
+   "last_update": "2010-05-07",
+   "nct": "NCT01119690",
+   "pmcid": "3017527",
+   "pmid": "21122147",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01119690"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "21149498",
+   "last_update": "2008-12-23",
+   "nct": "NCT00764725",
+   "pmcid": "4431324",
+   "pmid": "24737786",
+   "second_pass": true,
+   "two_arm_ncts": [
+    "NCT00764725"
+   ]
+  },
+  {
+   "excluded": "M4",
+   "family": "21270788",
+   "last_update": "2012-05-09",
+   "nct": "NCT00598325",
+   "pmcid": "4106715",
+   "pmid": "21270788",
+   "two_arm_ncts": [
+    "NCT00598325"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "21306238",
+   "last_update": "2015-07-01",
+   "nct": "NCT00510068",
+   "pmcid": "4327560",
+   "pmid": "25479584",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00510068"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "21310075",
+   "last_update": "2011-06-23",
+   "nct": "NCT00715806",
+   "pmcid": "3877023",
+   "pmid": "24391767",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00715806"
+   ]
+  },
+  {
+   "excluded": "M4",
+   "family": "21353720",
+   "last_update": "2022-09-08",
+   "nct": "NCT00433563",
+   "pmcid": "5555437",
+   "pmid": "28642008",
+   "two_arm_ncts": [
+    "NCT00433563"
+   ]
+  },
+  {
+   "excluded": "M4",
+   "family": "21400557",
+   "last_update": "2012-07-30",
+   "nct": "NCT00956566",
+   "pmcid": "3816862",
+   "pmid": "23963894",
+   "two_arm_ncts": [
+    "NCT00956566"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "21450063",
+   "last_update": "2010-05-21",
+   "nct": "NCT01117285",
+   "pmcid": "3671244",
+   "pmid": "23718565",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01117285"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "21570355",
+   "last_update": "2021-10-15",
+   "nct": "NCT00413725",
+   "pmcid": "4569275",
+   "pmid": "26368824",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00413725"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "21745374",
+   "last_update": "2011-03-02",
+   "nct": "NCT01306578",
+   "pmcid": "3387601",
+   "pmid": "21745374",
+   "second_pass": true,
+   "two_arm_ncts": [
+    "NCT01306578"
+   ]
+  },
+  {
+   "excluded": "M4",
+   "family": "21745716",
+   "last_update": "2014-02-20",
+   "nct": "NCT01255215",
+   "pmcid": "5815237",
+   "pmid": "29448936",
+   "two_arm_ncts": [
+    "NCT01255215"
+   ]
+  },
+  {
+   "excluded": "M4",
+   "family": "21906390",
+   "last_update": "2018-08-08",
+   "nct": "NCT00181285",
+   "pmcid": "3179725",
+   "pmid": "21906390",
+   "two_arm_ncts": [
+    "NCT00181285"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "21914207",
+   "last_update": "2013-01-15",
+   "nct": "NCT01144234",
+   "pmcid": "3192699",
+   "pmid": "21914207",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01144234"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "21952978",
+   "last_update": "2016-06-01",
+   "nct": "NCT01458951",
+   "pmcid": "5881763",
+   "pmid": "29028981",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01458951",
+    "NCT01465763"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "21970555",
+   "last_update": "2010-12-20",
+   "nct": "NCT00647244",
+   "pmcid": "3315554",
+   "pmid": "22479327",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00647244"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "21995267",
+   "last_update": "2015-11-20",
+   "nct": "NCT00202267",
+   "pmcid": "3532083",
+   "pmid": "23031428",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00202267"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "22047557",
+   "last_update": "2013-01-18",
+   "nct": "NCT00909532",
+   "pmcid": "4702321",
+   "pmid": "26135562",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00909532"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "22056247",
+   "last_update": "2019-01-09",
+   "nct": "NCT00678392",
+   "pmcid": "3664320",
+   "pmid": "23630366",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00678392"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "22069382",
+   "last_update": "2016-01-08",
+   "nct": "NCT01261949",
+   "pmcid": "3208342",
+   "pmid": "22069382",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01261949"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "22080588",
+   "last_update": "2015-11-20",
+   "nct": "NCT00691483",
+   "pmcid": "3281242",
+   "pmid": "22080588",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00691483"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "22087850",
+   "last_update": "2008-07-10",
+   "nct": "NCT00509717",
+   "pmcid": "3258215",
+   "pmid": "22087850",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00509717"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "22124605",
+   "last_update": "2012-10-25",
+   "nct": "NCT00945165",
+   "pmcid": "3329820",
+   "pmid": "22399700",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00945165"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "22151477",
+   "last_update": "2010-10-20",
+   "nct": "NCT01225198",
+   "pmcid": "3266205",
+   "pmid": "22151477",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01225198"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "22210571",
+   "last_update": "2016-10-19",
+   "nct": "NCT00760526",
+   "pmcid": "3263860",
+   "pmid": "22210571",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00760526"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "22319592",
+   "last_update": "2012-07-27",
+   "nct": "NCT01062945",
+   "pmcid": "3272014",
+   "pmid": "22319592",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01062945"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "22375970",
+   "last_update": "2019-08-19",
+   "nct": "NCT00934544",
+   "pmcid": "4570722",
+   "pmid": "26380150",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00934544"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "22412837",
+   "last_update": "2019-12-02",
+   "nct": "NCT01157975",
+   "pmcid": "3296686",
+   "pmid": "22412837",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01157975"
+   ]
+  },
+  {
+   "excluded": "M4",
+   "family": "22490643",
+   "last_update": "2017-04-05",
+   "nct": "NCT01495039",
+   "pmcid": "3681386",
+   "pmid": "22490643",
+   "two_arm_ncts": [
+    "NCT01495039"
+   ]
+  },
+  {
+   "excluded": "M4",
+   "family": "22514617",
+   "last_update": "2012-12-21",
+   "nct": "NCT00832754",
+   "pmcid": "4824463",
+   "pmid": "27055275",
+   "two_arm_ncts": [
+    "NCT00832754"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "22532849",
+   "last_update": "2012-03-19",
+   "nct": "NCT00885014",
+   "pmcid": "3330821",
+   "pmid": "22532849",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00885014"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "22683137",
+   "last_update": "2015-09-15",
+   "nct": "NCT00359762",
+   "pmcid": "4558893",
+   "pmid": "26338040",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00359762"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "22747846",
+   "last_update": "2012-02-22",
+   "nct": "NCT00790959",
+   "pmcid": "4223282",
+   "pmid": "25377588",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00790959"
+   ]
+  },
+  {
+   "excluded": "M4",
+   "family": "22839577",
+   "last_update": "2012-08-24",
+   "nct": "NCT00322530",
+   "pmcid": "3580725",
+   "pmid": "22839577",
+   "two_arm_ncts": [
+    "NCT00322530",
+    "NCT00675818"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "22879929",
+   "last_update": "2015-02-06",
+   "nct": "NCT00672841",
+   "pmcid": "3412848",
+   "pmid": "22879929",
+   "second_pass": true,
+   "two_arm_ncts": [
+    "NCT00672841"
+   ]
+  },
+  {
+   "excluded": "M4",
+   "family": "22912618",
+   "last_update": "2012-02-10",
+   "nct": "NCT01078948",
+   "pmcid": "3421236",
+   "pmid": "22912618",
+   "two_arm_ncts": [
+    "NCT01078948"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "22915624",
+   "last_update": "2012-01-18",
+   "nct": "NCT00420199",
+   "pmcid": "3711370",
+   "pmid": "22915624",
+   "second_pass": true,
+   "two_arm_ncts": [
+    "NCT00420199"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "22948337",
+   "last_update": "2018-04-13",
+   "nct": "NCT00133055",
+   "pmcid": "3552315",
+   "pmid": "22948337",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00133055"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "22965294",
+   "last_update": "2019-09-16",
+   "nct": "NCT00598663",
+   "pmcid": "3483098",
+   "pmid": "22965294",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00598663"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "23046818",
+   "last_update": "2021-02-18",
+   "nct": "NCT00708370",
+   "pmcid": "3539990",
+   "pmid": "23046818",
+   "second_pass": true,
+   "two_arm_ncts": [
+    "NCT00708370"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "23056520",
+   "last_update": "2013-12-03",
+   "nct": "NCT00850837",
+   "pmcid": "3466198",
+   "pmid": "23056520",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00850837"
+   ]
+  },
+  {
+   "excluded": "M4",
+   "family": "23062276",
+   "last_update": "2011-10-12",
+   "nct": "NCT00924222",
+   "pmcid": "3682293",
+   "pmid": "23062276",
+   "two_arm_ncts": [
+    "NCT00924222"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "23150149",
+   "last_update": "2012-10-18",
+   "nct": "NCT00298870",
+   "pmcid": "3641305",
+   "pmid": "23150149",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00298870"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "23152962",
+   "last_update": "2012-05-07",
+   "nct": "NCT01592734",
+   "pmcid": "3511173",
+   "pmid": "23152962",
+   "second_pass": true,
+   "two_arm_ncts": [
+    "NCT01592734"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "23294908",
+   "last_update": "2010-08-30",
+   "nct": "NCT00422227",
+   "pmcid": "3606371",
+   "pmid": "23294908",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00422227"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "23331510",
+   "last_update": "2011-06-28",
+   "nct": "NCT01130311",
+   "pmcid": "3556334",
+   "pmid": "23331510",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01130311"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "23364320",
+   "last_update": "2019-05-03",
+   "nct": "NCT00447759",
+   "pmcid": "4364332",
+   "pmid": "25888477",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00447759"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "23394404",
+   "last_update": "2015-06-12",
+   "nct": "NCT01539603",
+   "pmcid": "5426232",
+   "pmid": "28480650",
+   "second_pass": true,
+   "two_arm_ncts": [
+    "NCT01539603"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "23398528",
+   "last_update": "2012-04-17",
+   "nct": "NCT00992641",
+   "pmcid": "4207773",
+   "pmid": "25340768",
+   "second_pass": true,
+   "two_arm_ncts": [
+    "NCT00992641"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "23399032",
+   "last_update": "2019-10-01",
+   "nct": "NCT01172483",
+   "pmcid": "3575357",
+   "pmid": "23399032",
+   "second_pass": true,
+   "two_arm_ncts": [
+    "NCT01172483"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "23412078",
+   "last_update": "2012-01-02",
+   "nct": "NCT01173549",
+   "pmcid": "3714520",
+   "pmid": "23412078",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01173549"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "23430598",
+   "last_update": "2014-04-25",
+   "nct": "NCT01645137",
+   "pmcid": "4431716",
+   "pmid": "25974071",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01645137"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "23494214",
+   "last_update": "2018-08-20",
+   "nct": "NCT01235975",
+   "pmcid": "3634976",
+   "pmid": "23494214",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01235975"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "23497463",
+   "last_update": "2012-08-10",
+   "nct": "NCT01662817",
+   "pmcid": "3602032",
+   "pmid": "23497463",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01662817"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "23510513",
+   "last_update": "2012-11-07",
+   "nct": "NCT01296997",
+   "pmcid": "3599792",
+   "pmid": "23510513",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01296997"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "23514036",
+   "last_update": "2016-05-10",
+   "nct": "NCT00318812",
+   "pmcid": "3606612",
+   "pmid": "23514036",
+   "second_pass": true,
+   "two_arm_ncts": [
+    "NCT00318812"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "23537041",
+   "last_update": "2016-12-02",
+   "nct": "NCT00707031",
+   "pmcid": "3781502",
+   "pmid": "23698396",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00707031",
+    "NCT01147250"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "23537967",
+   "last_update": "2015-07-22",
+   "nct": "NCT01347580",
+   "pmcid": "5623480",
+   "pmid": "28939567",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01347580"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "23564919",
+   "last_update": "2015-01-15",
+   "nct": "NCT01137812",
+   "pmcid": "3980039",
+   "pmid": "24585202",
+   "second_pass": true,
+   "two_arm_ncts": [
+    "NCT01137812"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "23566419",
+   "last_update": "2018-01-09",
+   "nct": "NCT01695226",
+   "pmcid": "3672758",
+   "pmid": "23566419",
+   "second_pass": true,
+   "two_arm_ncts": [
+    "NCT01695226"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "23594787",
+   "last_update": "2012-12-11",
+   "nct": "NCT00824785",
+   "pmcid": "3669518",
+   "pmid": "23594787",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00824785"
+   ]
+  },
+  {
+   "excluded": "M4",
+   "family": "23648075",
+   "last_update": "2013-06-25",
+   "nct": "NCT00942292",
+   "pmcid": "3659039",
+   "pmid": "23648075",
+   "two_arm_ncts": [
+    "NCT00942292"
+   ]
+  },
+  {
+   "excluded": "M4",
+   "family": "23691171",
+   "last_update": "2013-01-21",
+   "nct": "NCT01033929",
+   "pmcid": "3653866",
+   "pmid": "23691171",
+   "two_arm_ncts": [
+    "NCT01033929",
+    "NCT01241188"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "23693018",
+   "last_update": "2010-01-20",
+   "nct": "NCT00604435",
+   "pmcid": "3664086",
+   "pmid": "23693018",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00604435"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "23705925",
+   "last_update": "2012-06-08",
+   "nct": "NCT01101113",
+   "pmcid": "3669111",
+   "pmid": "23705925",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01101113"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "23716765",
+   "last_update": "2011-05-11",
+   "nct": "NCT01352130",
+   "pmcid": "3658334",
+   "pmid": "23716765",
+   "second_pass": true,
+   "two_arm_ncts": [
+    "NCT01352130"
+   ]
+  },
+  {
+   "excluded": "M4",
+   "family": "23726851",
+   "last_update": "2014-05-16",
+   "nct": "NCT00321854",
+   "pmcid": "3714436",
+   "pmid": "23726851",
+   "two_arm_ncts": [
+    "NCT00321854"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "23733403",
+   "last_update": "2010-09-16",
+   "nct": "NCT00322153",
+   "pmcid": "3680656",
+   "pmid": "23733403",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00322153"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "23741991",
+   "last_update": "2013-07-02",
+   "nct": "NCT00727597",
+   "pmcid": "3685599",
+   "pmid": "23741991",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00727597"
+   ]
+  },
+  {
+   "excluded": "M4",
+   "family": "23742058",
+   "last_update": "2021-06-21",
+   "nct": "NCT01495325",
+   "pmcid": "4338635",
+   "pmid": "25487196",
+   "two_arm_ncts": [
+    "NCT01495325"
+   ]
+  },
+  {
+   "excluded": "M4",
+   "family": "23767916",
+   "last_update": "2012-09-05",
+   "nct": "NCT01005095",
+   "pmcid": "3691658",
+   "pmid": "23767916",
+   "two_arm_ncts": [
+    "NCT01005095"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "23769235",
+   "last_update": "2026-03-27",
+   "nct": "NCT00931463",
+   "pmcid": "4344344",
+   "pmid": "25723472",
+   "second_pass": true,
+   "two_arm_ncts": [
+    "NCT00931463"
+   ]
+  },
+  {
+   "excluded": "M4",
+   "family": "23770971",
+   "last_update": "2017-06-20",
+   "nct": "NCT01031108",
+   "pmcid": "5588958",
+   "pmid": "28912956",
+   "two_arm_ncts": [
+    "NCT01031108"
+   ]
+  },
+  {
+   "excluded": "M4",
+   "family": "23805231",
+   "last_update": "2013-12-11",
+   "nct": "NCT01399502",
+   "pmcid": "3689826",
+   "pmid": "23805231",
+   "two_arm_ncts": [
+    "NCT01399502"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "23835333",
+   "last_update": "2017-05-22",
+   "nct": "NCT00129259",
+   "pmcid": "3806618",
+   "pmid": "23835333",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00129259"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "23835684",
+   "last_update": "2017-04-21",
+   "nct": "NCT01784965",
+   "pmcid": "3781545",
+   "pmid": "23835684",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01784965"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "23866828",
+   "last_update": "2013-06-21",
+   "nct": "NCT00658320",
+   "pmcid": "3718642",
+   "pmid": "23866828",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00658320"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "23883377",
+   "last_update": "2023-11-21",
+   "nct": "NCT00855465",
+   "pmcid": "5529957",
+   "pmid": "28011757",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00855465"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "23886346",
+   "last_update": "2007-12-14",
+   "nct": "NCT00573950",
+   "pmcid": "3733748",
+   "pmid": "23886346",
+   "second_pass": true,
+   "two_arm_ncts": [
+    "NCT00573950"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "23965279",
+   "last_update": "2016-06-09",
+   "nct": "NCT01577719",
+   "pmcid": "3757993",
+   "pmid": "23965279",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01577719"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "23967286",
+   "last_update": "2013-01-25",
+   "nct": "NCT01775384",
+   "pmcid": "3744465",
+   "pmid": "23967286",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01775384"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "24059479",
+   "last_update": "2017-05-08",
+   "nct": "NCT01320891",
+   "pmcid": "4015738",
+   "pmid": "24059479",
+   "second_pass": true,
+   "two_arm_ncts": [
+    "NCT01320891"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "24066145",
+   "last_update": "2012-11-06",
+   "nct": "NCT00375024",
+   "pmcid": "3774725",
+   "pmid": "24066145",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00375024"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "24069230",
+   "last_update": "2018-03-22",
+   "nct": "NCT01123915",
+   "pmcid": "3775760",
+   "pmid": "24069230",
+   "second_pass": true,
+   "two_arm_ncts": [
+    "NCT01123915"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "24102055",
+   "last_update": "2014-11-17",
+   "nct": "NCT01248143",
+   "pmcid": "3786468",
+   "pmid": "24102055",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01248143"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "24260122",
+   "last_update": "2012-08-23",
+   "nct": "NCT01123252",
+   "pmcid": "3829814",
+   "pmid": "24260122",
+   "second_pass": true,
+   "two_arm_ncts": [
+    "NCT01123252"
+   ]
+  },
+  {
+   "excluded": "M4",
+   "family": "24271093",
+   "last_update": "2011-05-17",
+   "nct": "NCT01354561",
+   "pmcid": "4207147",
+   "pmid": "24271093",
+   "two_arm_ncts": [
+    "NCT01354561"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "24288556",
+   "last_update": "2011-06-22",
+   "nct": "NCT00758017",
+   "pmcid": "3830844",
+   "pmid": "24288556",
+   "second_pass": true,
+   "two_arm_ncts": [
+    "NCT00758017"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "24330619",
+   "last_update": "2011-09-20",
+   "nct": "NCT01398150",
+   "pmcid": "3878739",
+   "pmid": "24330619",
+   "second_pass": true,
+   "two_arm_ncts": [
+    "NCT01398150"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "24368985",
+   "last_update": "2013-01-21",
+   "nct": "NCT01772745",
+   "pmcid": "3868679",
+   "pmid": "24368985",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01772745"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "24458078",
+   "last_update": "2023-07-25",
+   "nct": "NCT01052779",
+   "pmcid": "4960805",
+   "pmid": "27462400",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01052779",
+    "NCT01114204"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "24497963",
+   "last_update": "2011-09-07",
+   "nct": "NCT01111656",
+   "pmcid": "3907426",
+   "pmid": "24497963",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01111656"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "24528942",
+   "last_update": "2022-02-17",
+   "nct": "NCT01983774",
+   "pmcid": "3931289",
+   "pmid": "24528942",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01983774"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "24651512",
+   "last_update": "2013-12-09",
+   "nct": "NCT02004405",
+   "pmcid": "3961245",
+   "pmid": "24651512",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT02004405"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "24689056",
+   "last_update": "2012-01-18",
+   "nct": "NCT00757159",
+   "pmcid": "3932837",
+   "pmid": "24689056",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00757159"
+   ]
+  },
+  {
+   "excluded": "M4",
+   "family": "24835009",
+   "last_update": "2010-03-09",
+   "nct": "NCT00530829",
+   "pmcid": "4023937",
+   "pmid": "24835009",
+   "two_arm_ncts": [
+    "NCT00530829"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "24948413",
+   "last_update": "2010-05-20",
+   "nct": "NCT00845364",
+   "pmcid": "4324609",
+   "pmid": "24948413",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00845364"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "24997559",
+   "last_update": "2017-09-18",
+   "nct": "NCT01155284",
+   "pmcid": "4283272",
+   "pmid": "24997559",
+   "second_pass": true,
+   "two_arm_ncts": [
+    "NCT01155284"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "25030264",
+   "last_update": "2015-12-16",
+   "nct": "NCT00520507",
+   "pmcid": "4223523",
+   "pmid": "25030264",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00520507"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "25086646",
+   "last_update": "2015-03-31",
+   "nct": "NCT02185872",
+   "pmcid": "4129110",
+   "pmid": "25086646",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT02185872"
+   ]
+  },
+  {
+   "excluded": "M4",
+   "family": "25100106",
+   "last_update": "2013-01-31",
+   "nct": "NCT00828191",
+   "pmcid": "4164149",
+   "pmid": "25100106",
+   "two_arm_ncts": [
+    "NCT00828191"
+   ]
+  },
+  {
+   "excluded": "M4",
+   "family": "25139609",
+   "last_update": "2012-06-27",
+   "nct": "NCT01526044",
+   "pmcid": "4161875",
+   "pmid": "25139609",
+   "two_arm_ncts": [
+    "NCT01526044"
+   ]
+  },
+  {
+   "excluded": "M4",
+   "family": "25193490",
+   "last_update": "2014-04-22",
+   "nct": "NCT02120430",
+   "pmcid": "4177066",
+   "pmid": "25193490",
+   "two_arm_ncts": [
+    "NCT02120430"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "25193531",
+   "last_update": "2022-03-23",
+   "nct": "NCT01499095",
+   "pmcid": "5049622",
+   "pmid": "26172084",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01499095"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "25233346",
+   "last_update": "2011-06-02",
+   "nct": "NCT00876824",
+   "pmcid": "4169371",
+   "pmid": "25233346",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00876824"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "25267661",
+   "last_update": "2013-08-28",
+   "nct": "NCT01525511",
+   "pmcid": "4249579",
+   "pmid": "25267661",
+   "second_pass": true,
+   "two_arm_ncts": [
+    "NCT01525511"
+   ]
+  },
+  {
+   "excluded": "M4",
+   "family": "25278086",
+   "last_update": "2018-08-17",
+   "nct": "NCT00808444",
+   "pmcid": "4286912",
+   "pmid": "25278086",
+   "two_arm_ncts": [
+    "NCT00808444",
+    "NCT01119625"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "25290151",
+   "last_update": "2014-02-26",
+   "nct": "NCT01699854",
+   "pmcid": "4188585",
+   "pmid": "25290151",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01699854"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "25304475",
+   "last_update": "2013-08-13",
+   "nct": "NCT01691937",
+   "pmcid": "4218764",
+   "pmid": "25304475",
+   "second_pass": true,
+   "two_arm_ncts": [
+    "NCT01691937"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "25338053",
+   "last_update": "2016-07-29",
+   "nct": "NCT01429246",
+   "pmcid": "4206289",
+   "pmid": "25338053",
+   "second_pass": true,
+   "two_arm_ncts": [
+    "NCT01429246"
+   ]
+  },
+  {
+   "excluded": "M4",
+   "family": "25349017",
+   "last_update": "2015-07-07",
+   "nct": "NCT01565564",
+   "pmcid": "4213554",
+   "pmid": "25349017",
+   "two_arm_ncts": [
+    "NCT01565564"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "25350981",
+   "last_update": "2014-05-20",
+   "nct": "NCT00633880",
+   "pmcid": "4354798",
+   "pmid": "25350981",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00633880"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "25403578",
+   "last_update": "2012-05-22",
+   "nct": "NCT00268398",
+   "pmcid": "4910973",
+   "pmid": "27310205",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00268398"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "25425655",
+   "last_update": "2016-01-21",
+   "nct": "NCT01278082",
+   "pmcid": "4717436",
+   "pmid": "25425655",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01278082"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "25451347",
+   "last_update": "2013-11-11",
+   "nct": "NCT00909779",
+   "pmcid": "4251615",
+   "pmid": "25451347",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00909779"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "25505693",
+   "last_update": "2012-04-19",
+   "nct": "NCT00931723",
+   "pmcid": "4224669",
+   "pmid": "25505693",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00931723"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "25536256",
+   "last_update": "2022-10-19",
+   "nct": "NCT00860470",
+   "pmcid": "5073953",
+   "pmid": "27769295",
+   "second_pass": true,
+   "two_arm_ncts": [
+    "NCT00860470"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "25539637",
+   "last_update": "2020-02-05",
+   "nct": "NCT01571427",
+   "pmcid": "4307639",
+   "pmid": "25539637",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01571427"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "25546476",
+   "last_update": "2014-04-01",
+   "nct": "NCT01880671",
+   "pmcid": "4312979",
+   "pmid": "25546476",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01880671"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "25582305",
+   "last_update": "2020-02-26",
+   "nct": "NCT01362127",
+   "pmcid": "4331444",
+   "pmid": "25582305",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01362127"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "25583442",
+   "last_update": "2013-08-30",
+   "nct": "NCT01356381",
+   "pmcid": "4399299",
+   "pmid": "25664602",
+   "second_pass": true,
+   "two_arm_ncts": [
+    "NCT01356381"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "25591391",
+   "last_update": "2013-04-23",
+   "nct": "NCT01136850",
+   "pmcid": "4305224",
+   "pmid": "25591391",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01136850"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "25600421",
+   "last_update": "2021-11-23",
+   "nct": "NCT00790205",
+   "pmcid": "5864139",
+   "pmid": "27630212",
+   "second_pass": true,
+   "two_arm_ncts": [
+    "NCT00790205"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "25634565",
+   "last_update": "2014-05-28",
+   "nct": "NCT01274260",
+   "pmcid": "4815896",
+   "pmid": "27066464",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01274260"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "25652604",
+   "last_update": "2022-01-26",
+   "nct": "NCT00603954",
+   "pmcid": "4332717",
+   "pmid": "25652604",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00603954"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "25721187",
+   "last_update": "2013-02-18",
+   "nct": "NCT00844857",
+   "pmcid": "5506697",
+   "pmid": "28706563",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00844857"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "25768735",
+   "last_update": "2015-09-09",
+   "nct": "NCT02056951",
+   "pmcid": "4359119",
+   "pmid": "25768735",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT02056951"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "25772743",
+   "last_update": "2015-11-17",
+   "nct": "NCT01904474",
+   "pmcid": "4784348",
+   "pmid": "26966545",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01904474"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "25785441",
+   "last_update": "2012-03-07",
+   "nct": "NCT01547377",
+   "pmcid": "4365008",
+   "pmid": "25785441",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01547377"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "25793152",
+   "last_update": "2017-02-09",
+   "nct": "NCT01313208",
+   "pmcid": "4359699",
+   "pmid": "25793152",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01313208"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "25809853",
+   "last_update": "2013-10-28",
+   "nct": "NCT01803178",
+   "pmcid": "5465806",
+   "pmid": "28620471",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01803178"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "25840894",
+   "last_update": "2016-10-07",
+   "nct": "NCT01688557",
+   "pmcid": "5411411",
+   "pmid": "27631316",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01688557"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "25852206",
+   "last_update": "2017-03-03",
+   "nct": "NCT01686568",
+   "pmcid": "4477338",
+   "pmid": "25852206",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01686568"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "25883641",
+   "last_update": "2014-11-21",
+   "nct": "NCT02297360",
+   "pmcid": "4389977",
+   "pmid": "25883641",
+   "second_pass": true,
+   "two_arm_ncts": [
+    "NCT02297360"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "25884155",
+   "last_update": "2026-03-13",
+   "nct": "NCT01900743",
+   "pmcid": "4369830",
+   "pmid": "25884155",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01900743"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "25937837",
+   "last_update": "2015-02-27",
+   "nct": "NCT01038921",
+   "pmcid": "4416300",
+   "pmid": "25937837",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01038921"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "26014293",
+   "last_update": "2016-07-13",
+   "nct": "NCT00769704",
+   "pmcid": "5119624",
+   "pmid": "27895500",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00769704"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "26059205",
+   "last_update": "2015-06-02",
+   "nct": "NCT02109003",
+   "pmcid": "4461648",
+   "pmid": "26059205",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT02109003"
+   ]
+  },
+  {
+   "excluded": "M4",
+   "family": "26059264",
+   "last_update": "2017-10-04",
+   "nct": "NCT02299791",
+   "pmcid": "4461907",
+   "pmid": "26059264",
+   "two_arm_ncts": [
+    "NCT02299791"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "26072017",
+   "last_update": "2018-08-17",
+   "nct": "NCT00950612",
+   "pmcid": "5845829",
+   "pmid": "26072017",
+   "second_pass": true,
+   "two_arm_ncts": [
+    "NCT00950612"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "26080804",
+   "last_update": "2017-04-28",
+   "nct": "NCT00782015",
+   "pmcid": "4469426",
+   "pmid": "26080804",
+   "second_pass": true,
+   "two_arm_ncts": [
+    "NCT00782015"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "26137975",
+   "last_update": "2016-12-30",
+   "nct": "NCT00664521",
+   "pmcid": "5057363",
+   "pmid": "26137975",
+   "second_pass": true,
+   "two_arm_ncts": [
+    "NCT00664521"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "26141305",
+   "last_update": "2017-08-24",
+   "nct": "NCT02047227",
+   "pmcid": "5850777",
+   "pmid": "28137754",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT02047227"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "26150601",
+   "last_update": "2017-08-17",
+   "nct": "NCT01895309",
+   "pmcid": "5264222",
+   "pmid": "26150601",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01895309"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "26283629",
+   "last_update": "2013-12-27",
+   "nct": "NCT02021513",
+   "pmcid": "4538741",
+   "pmid": "26283629",
+   "second_pass": true,
+   "two_arm_ncts": [
+    "NCT02021513"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "26297574",
+   "last_update": "2019-08-09",
+   "nct": "NCT02319616",
+   "pmcid": "4546316",
+   "pmid": "26297574",
+   "second_pass": true,
+   "two_arm_ncts": [
+    "NCT02319616"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "26338825",
+   "last_update": "2013-10-29",
+   "nct": "NCT01607918",
+   "pmcid": "5099199",
+   "pmid": "26338825",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01607918"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "26435889",
+   "last_update": "2015-11-23",
+   "nct": "NCT00902330",
+   "pmcid": "4584261",
+   "pmid": "26435889",
+   "second_pass": true,
+   "two_arm_ncts": [
+    "NCT00902330"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "26444729",
+   "last_update": "2016-07-11",
+   "nct": "NCT01064401",
+   "pmcid": "5971365",
+   "pmid": "28485186",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01064401"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "26501125",
+   "last_update": "2018-12-04",
+   "nct": "NCT02319798",
+   "pmcid": "4588430",
+   "pmid": "26501125",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT02319798"
+   ]
+  },
+  {
+   "excluded": "M4",
+   "family": "26509605",
+   "last_update": "2014-11-18",
+   "nct": "NCT01263860",
+   "pmcid": "4624894",
+   "pmid": "26509605",
+   "two_arm_ncts": [
+    "NCT01263860"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "26511959",
+   "last_update": "2016-01-26",
+   "nct": "NCT00486863",
+   "pmcid": "4752899",
+   "pmid": "26511959",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00486863"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "26527777",
+   "last_update": "2024-11-19",
+   "nct": "NCT01064622",
+   "pmcid": "4678179",
+   "pmid": "26527777",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01064622"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "26529126",
+   "last_update": "2015-05-29",
+   "nct": "NCT01820026",
+   "pmcid": "5498774",
+   "pmid": "28721080",
+   "second_pass": true,
+   "two_arm_ncts": [
+    "NCT01820026"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "26580673",
+   "last_update": "2014-04-24",
+   "nct": "NCT02122016",
+   "pmcid": "4511442",
+   "pmid": "26580673",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT02122016"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "26628263",
+   "last_update": "2014-06-06",
+   "nct": "NCT00628355",
+   "pmcid": "4667406",
+   "pmid": "26628263",
+   "second_pass": true,
+   "two_arm_ncts": [
+    "NCT00628355"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "26659941",
+   "last_update": "2025-03-10",
+   "nct": "NCT01866163",
+   "pmcid": "5120636",
+   "pmid": "27714595",
+   "second_pass": true,
+   "two_arm_ncts": [
+    "NCT01866163"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "26703919",
+   "last_update": "2016-08-02",
+   "nct": "NCT01847534",
+   "pmcid": "5781264",
+   "pmid": "29361959",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01847534"
+   ]
+  },
+  {
+   "excluded": "M4",
+   "family": "26718418",
+   "last_update": "2015-05-06",
+   "nct": "NCT01369173",
+   "pmcid": "5332296",
+   "pmid": "27966572",
+   "two_arm_ncts": [
+    "NCT01369173"
+   ]
+  },
+  {
+   "excluded": "M4",
+   "family": "26756747",
+   "last_update": "2015-01-08",
+   "nct": "NCT01175902",
+   "pmcid": "4710520",
+   "pmid": "26756747",
+   "two_arm_ncts": [
+    "NCT01175902"
+   ]
+  },
+  {
+   "excluded": "M4",
+   "family": "26762175",
+   "last_update": "2015-12-09",
+   "nct": "NCT02625311",
+   "pmcid": "4711101",
+   "pmid": "26762175",
+   "two_arm_ncts": [
+    "NCT02625311"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "26793618",
+   "last_update": "2014-11-07",
+   "nct": "NCT00799240",
+   "pmcid": "4710681",
+   "pmid": "26793618",
+   "second_pass": true,
+   "two_arm_ncts": [
+    "NCT00799240"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "26811165",
+   "last_update": "2015-02-27",
+   "nct": "NCT01230892",
+   "pmcid": "4859395",
+   "pmid": "26811165",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01230892"
+   ]
+  },
+  {
+   "excluded": "M2",
+   "family": "26813208",
+   "last_update": "2026-03-19",
+   "nct": "NCT00856947",
+   "pmcid": null,
+   "pmid": null,
+   "two_arm_ncts": [
+    "NCT00856947",
+    "NCT00920621"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "26835147",
+   "last_update": "2014-10-10",
+   "nct": "NCT01015456",
+   "pmcid": "4716419",
+   "pmid": "26835147",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01015456"
+   ]
+  },
+  {
+   "excluded": "M4",
+   "family": "26861663",
+   "last_update": "2021-11-24",
+   "nct": "NCT02285621",
+   "pmcid": "5525241",
+   "pmid": "28770254",
+   "two_arm_ncts": [
+    "NCT02285621"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "26861865",
+   "last_update": "2016-02-18",
+   "nct": "NCT02444715",
+   "pmcid": "4748685",
+   "pmid": "26861865",
+   "second_pass": true,
+   "two_arm_ncts": [
+    "NCT02444715"
+   ]
+  },
+  {
+   "excluded": "M4",
+   "family": "26864194",
+   "last_update": "2016-09-07",
+   "nct": "NCT01849198",
+   "pmcid": "5561588",
+   "pmid": "28818054",
+   "two_arm_ncts": [
+    "NCT01849198"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "26973849",
+   "last_update": "2016-07-18",
+   "nct": "NCT01143272",
+   "pmcid": "4785405",
+   "pmid": "26973849",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01143272"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "26990378",
+   "last_update": "2017-09-25",
+   "nct": "NCT01664247",
+   "pmcid": "5074260",
+   "pmid": "26990378",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01664247"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "27051670",
+   "last_update": "2016-06-15",
+   "nct": "NCT01964001",
+   "pmcid": "4804082",
+   "pmid": "27051670",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01964001"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "27173813",
+   "last_update": "2017-07-21",
+   "nct": "NCT02468141",
+   "pmcid": "5758845",
+   "pmid": "29441116",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT02468141"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "27193768",
+   "last_update": "2019-06-20",
+   "nct": "NCT01740219",
+   "pmcid": "4870813",
+   "pmid": "27193768",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01740219"
+   ]
+  },
+  {
+   "excluded": "M4",
+   "family": "27207965",
+   "last_update": "2008-08-27",
+   "nct": "NCT00742040",
+   "pmcid": "4889193",
+   "pmid": "27207965",
+   "two_arm_ncts": [
+    "NCT00742040"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "27208316",
+   "last_update": "2018-10-29",
+   "nct": "NCT02137512",
+   "pmcid": "5876016",
+   "pmid": "27208316",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT02137512"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "27212955",
+   "last_update": "2013-05-21",
+   "nct": "NCT01859065",
+   "pmcid": "4860224",
+   "pmid": "27212955",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01859065"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "27215274",
+   "last_update": "2016-06-23",
+   "nct": "NCT02280876",
+   "pmcid": "4877819",
+   "pmid": "27215274",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT02280876"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "27259970",
+   "last_update": "2017-03-20",
+   "nct": "NCT02632812",
+   "pmcid": "4893238",
+   "pmid": "27259970",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT02632812"
+   ]
+  },
+  {
+   "excluded": "M4",
+   "family": "27300170",
+   "last_update": "2013-12-18",
+   "nct": "NCT01389063",
+   "pmcid": "5019971",
+   "pmid": "27300170",
+   "two_arm_ncts": [
+    "NCT01389063"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "27434092",
+   "last_update": "2015-05-29",
+   "nct": "NCT01618526",
+   "pmcid": "4951149",
+   "pmid": "27434092",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01618526"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "27495295",
+   "last_update": "2017-11-20",
+   "nct": "NCT01433484",
+   "pmcid": "5372065",
+   "pmid": "28405344",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01433484"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "27509102",
+   "last_update": "2018-10-30",
+   "nct": "NCT00925301",
+   "pmcid": "5502308",
+   "pmid": "27834756",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00925301",
+    "NCT01218659"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "27568011",
+   "last_update": "2016-02-02",
+   "nct": "NCT02671396",
+   "pmcid": "5002324",
+   "pmid": "27568011",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT02671396"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "27608768",
+   "last_update": "2015-12-17",
+   "nct": "NCT00616837",
+   "pmcid": "5017045",
+   "pmid": "27608768",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00616837"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "27686943",
+   "last_update": "2016-10-12",
+   "nct": "NCT00182819",
+   "pmcid": "5124485",
+   "pmid": "27686946",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00182819"
+   ]
+  },
+  {
+   "excluded": "M4",
+   "family": "27716165",
+   "last_update": "2016-08-05",
+   "nct": "NCT02856672",
+   "pmcid": "5054611",
+   "pmid": "27716165",
+   "two_arm_ncts": [
+    "NCT02856672"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "27812149",
+   "last_update": "2011-01-05",
+   "nct": "NCT01175486",
+   "pmcid": "5094682",
+   "pmid": "27812149",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01175486"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "27823977",
+   "last_update": "2014-12-02",
+   "nct": "NCT01498562",
+   "pmcid": "5362536",
+   "pmid": "27823977",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01498562"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "27871236",
+   "last_update": "2016-09-26",
+   "nct": "NCT02155010",
+   "pmcid": "5117579",
+   "pmid": "27871236",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT02155010"
+   ]
+  },
+  {
+   "excluded": "M4",
+   "family": "27903247",
+   "last_update": "2008-01-18",
+   "nct": "NCT00597311",
+   "pmcid": "5131536",
+   "pmid": "27903247",
+   "two_arm_ncts": [
+    "NCT00597311"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "27938358",
+   "last_update": "2026-03-19",
+   "nct": "NCT01577082",
+   "pmcid": "5148913",
+   "pmid": "27938358",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01577082"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "27995485",
+   "last_update": "2016-08-05",
+   "nct": "NCT02289768",
+   "pmcid": "5336430",
+   "pmid": "27995485",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT02289768"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "28045953",
+   "last_update": "2012-03-15",
+   "nct": "NCT00241254",
+   "pmcid": "5207788",
+   "pmid": "28045953",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00241254"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "28066708",
+   "last_update": "2021-02-16",
+   "nct": "NCT02772978",
+   "pmcid": "5200917",
+   "pmid": "28066708",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT02772978"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "28094136",
+   "last_update": "2016-10-11",
+   "nct": "NCT02727231",
+   "pmcid": "5379244",
+   "pmid": "28094136",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT02727231"
+   ]
+  },
+  {
+   "excluded": "M4",
+   "family": "28103816",
+   "last_update": "2016-08-16",
+   "nct": "NCT01402206",
+   "pmcid": "5244530",
+   "pmid": "28103816",
+   "two_arm_ncts": [
+    "NCT01402206"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "28143599",
+   "last_update": "2019-04-03",
+   "nct": "NCT00488540",
+   "pmcid": "5282794",
+   "pmid": "28143599",
+   "second_pass": true,
+   "two_arm_ncts": [
+    "NCT00488540"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "28183331",
+   "last_update": "2016-07-11",
+   "nct": "NCT01528345",
+   "pmcid": "5301372",
+   "pmid": "28183331",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01528345"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "28187138",
+   "last_update": "2016-09-19",
+   "nct": "NCT02904980",
+   "pmcid": "5302797",
+   "pmid": "28187138",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT02904980"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "28198783",
+   "last_update": "2016-10-25",
+   "nct": "NCT02738385",
+   "pmcid": "5883528",
+   "pmid": "29615070",
+   "second_pass": true,
+   "two_arm_ncts": [
+    "NCT02738385"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "28261500",
+   "last_update": "2018-09-24",
+   "nct": "NCT02190045",
+   "pmcid": "5316445",
+   "pmid": "28261500",
+   "second_pass": true,
+   "two_arm_ncts": [
+    "NCT02190045"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "28349262",
+   "last_update": "2016-06-30",
+   "nct": "NCT02819505",
+   "pmcid": "5388709",
+   "pmid": "28349262",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT02819505"
+   ]
+  },
+  {
+   "excluded": "M4",
+   "family": "28350830",
+   "last_update": "2020-11-18",
+   "nct": "NCT02161809",
+   "pmcid": "5369693",
+   "pmid": "28350830",
+   "two_arm_ncts": [
+    "NCT02161809"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "28356431",
+   "last_update": "2023-08-21",
+   "nct": "NCT01405300",
+   "pmcid": "5404215",
+   "pmid": "28356431",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01405300"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "28521773",
+   "last_update": "2014-05-19",
+   "nct": "NCT01686451",
+   "pmcid": "5437665",
+   "pmid": "28521773",
+   "second_pass": true,
+   "two_arm_ncts": [
+    "NCT01686451"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "28549436",
+   "last_update": "2013-01-17",
+   "nct": "NCT01510535",
+   "pmcid": "5446739",
+   "pmid": "28549436",
+   "second_pass": true,
+   "two_arm_ncts": [
+    "NCT01510535"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "28584187",
+   "last_update": "2016-12-13",
+   "nct": "NCT01970475",
+   "pmcid": "5629940",
+   "pmid": "28584187",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01970475"
+   ]
+  },
+  {
+   "excluded": "M4",
+   "family": "28634491",
+   "last_update": "2017-10-27",
+   "nct": "NCT03033121",
+   "pmcid": "5467351",
+   "pmid": "28634491",
+   "two_arm_ncts": [
+    "NCT03033121"
+   ]
+  },
+  {
+   "excluded": "M4",
+   "family": "28693500",
+   "last_update": "2025-12-22",
+   "nct": "NCT02844101",
+   "pmcid": "5504551",
+   "pmid": "28693500",
+   "two_arm_ncts": [
+    "NCT02844101"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "28743313",
+   "last_update": "2017-03-20",
+   "nct": "NCT02649634",
+   "pmcid": "5526285",
+   "pmid": "28743313",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT02649634"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "28768528",
+   "last_update": "2018-08-15",
+   "nct": "NCT01088191",
+   "pmcid": "5541727",
+   "pmid": "28768528",
+   "second_pass": true,
+   "two_arm_ncts": [
+    "NCT01088191"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "28939582",
+   "last_update": "2018-02-07",
+   "nct": "NCT02905513",
+   "pmcid": "5809875",
+   "pmid": "29433506",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT02905513"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "28970956",
+   "last_update": "2011-11-07",
+   "nct": "NCT01142271",
+   "pmcid": "5620095",
+   "pmid": "28970956",
+   "second_pass": true,
+   "two_arm_ncts": [
+    "NCT01142271"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "29094315",
+   "last_update": "2018-07-02",
+   "nct": "NCT02799784",
+   "pmcid": "5702366",
+   "pmid": "29094315",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT02799784"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "29171941",
+   "last_update": "2019-02-15",
+   "nct": "NCT01471028",
+   "pmcid": "5873437",
+   "pmid": "29171941",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01471028"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "29204372",
+   "last_update": "2015-04-01",
+   "nct": "NCT02340507",
+   "pmcid": "5684963",
+   "pmid": "29204372",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT02340507"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "29242845",
+   "last_update": "2011-08-18",
+   "nct": "NCT01237769",
+   "pmcid": "5728078",
+   "pmid": "29242845",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01237769"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "29264999",
+   "last_update": "2019-01-31",
+   "nct": "NCT01947478",
+   "pmcid": "5774613",
+   "pmid": "29264999",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01947478"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "29269199",
+   "last_update": "2018-01-09",
+   "nct": "NCT01585935",
+   "pmcid": "5830079",
+   "pmid": "29269199",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01585935"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "29284503",
+   "last_update": "2017-03-23",
+   "nct": "NCT02861001",
+   "pmcid": "5747130",
+   "pmid": "29284503",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT02861001"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "29299814",
+   "last_update": "2018-11-05",
+   "nct": "NCT02906358",
+   "pmcid": "5910333",
+   "pmid": "29299814",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT02906358"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "29310645",
+   "last_update": "2021-03-05",
+   "nct": "NCT03010683",
+   "pmcid": "5759220",
+   "pmid": "29310645",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT03010683"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "29353339",
+   "last_update": "2026-04-22",
+   "nct": "NCT00451893",
+   "pmcid": "5960495",
+   "pmid": "29353339",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT00451893"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "29367439",
+   "last_update": "2019-01-11",
+   "nct": "NCT00706147",
+   "pmcid": "5818014",
+   "pmid": "29367439",
+   "second_pass": true,
+   "two_arm_ncts": [
+    "NCT00706147"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "29386172",
+   "last_update": "2016-05-17",
+   "nct": "NCT01860443",
+   "pmcid": "5812981",
+   "pmid": "29386172",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01860443"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "29388385",
+   "last_update": "2017-02-03",
+   "nct": "NCT03042208",
+   "pmcid": "5838794",
+   "pmid": "29388385",
+   "second_pass": true,
+   "two_arm_ncts": [
+    "NCT03042208"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "29392234",
+   "last_update": "2016-08-16",
+   "nct": "NCT02252926",
+   "pmcid": "5777682",
+   "pmid": "29392234",
+   "second_pass": true,
+   "two_arm_ncts": [
+    "NCT02252926"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "29410606",
+   "last_update": "2017-11-06",
+   "nct": "NCT02923102",
+   "pmcid": "5781260",
+   "pmid": "29410606",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT02923102"
+   ]
+  },
+  {
+   "excluded": "M4",
+   "family": "29437598",
+   "last_update": "2019-03-08",
+   "nct": "NCT02152813",
+   "pmcid": "5850185",
+   "pmid": "29437598",
+   "two_arm_ncts": [
+    "NCT02152813"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "29454369",
+   "last_update": "2016-06-10",
+   "nct": "NCT02606331",
+   "pmcid": "5816528",
+   "pmid": "29454369",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT02606331"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "29486797",
+   "last_update": "2017-03-03",
+   "nct": "NCT00874107",
+   "pmcid": "5830087",
+   "pmid": "29486797",
+   "second_pass": true,
+   "two_arm_ncts": [
+    "NCT00874107"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "29534736",
+   "last_update": "2021-06-18",
+   "nct": "NCT01706458",
+   "pmcid": "5850960",
+   "pmid": "29534736",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT01706458"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "29556419",
+   "last_update": "2019-01-04",
+   "nct": "NCT01029847",
+   "pmcid": "5856914",
+   "pmid": "29556419",
+   "second_pass": true,
+   "two_arm_ncts": [
+    "NCT01029847"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "29559834",
+   "last_update": "2017-01-04",
+   "nct": "NCT02593721",
+   "pmcid": "5859768",
+   "pmid": "29559834",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT02593721"
+   ]
+  },
+  {
+   "excluded": null,
+   "family": "29861800",
+   "last_update": "2018-04-25",
+   "nct": "NCT03507907",
+   "pmcid": "5976899",
+   "pmid": "29861800",
+   "second_pass": false,
+   "two_arm_ncts": [
+    "NCT03507907"
+   ]
+  }
+ ],
+ "seed_sha256": "eb5c039a274710951be2cac243583668db411c22bd44b668cfa0be67186cbf3d"
+}
