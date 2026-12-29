@@ -1,0 +1,14 @@
+trial	census_status	decision	reason_from_design_fields	contrasts	crossover	early_endpoint	late_endpoint
+NCT00471952	eligible	in	arms and both endpoints registered	caffeine-D	yes	pain free at 2 h	L1; the registered title is pain free at 24 h without re-treatment, accepted as L2 if continuity from 2 h is not stated
+NCT01596166	eligible	in	arms and both endpoints registered	ketorolac-D	no	pain free at 2 h	L1; registered at 25 h, accepted as 24 h (census D7)
+NCT04360044	eligible	in	four arms and both endpoints registered	thc-cbd-I1; thc-cbd-I2; thc-cbd-D1; thc-cbd-D2	yes	pain free at 2 h	L1
+NCT01814189	unclear	in	arms and 2 h endpoint readable; registered late outcomes run to 48 h, so a 24 h value may not exist	promethazine-D	no	complete headache relief at 2 h	L1 to L3 at 24 h only; a 48 h value is not a substitute
+NCT04384367	unclear	in	four arms and 2 h endpoint readable; no late endpoint registered	naproxen-I; naproxen-D	no	pain free at 2 h	L1 to L3 if published
+PMID 15222892	unclear	in	arms, 2 h pain freedom and 24 h recurrence after it readable in the methods	rofecoxib-D; tolfenamic-D	yes	pain free at 2 h	L1, else L3 (2 h pain free minus recurrence by 24 h)
+NCT00758836	unclear	in	arms, sizes and 2 h endpoint readable; no late endpoint registered	ibuprofen-D; acetaminophen-D	no	pain free at 2 h	L1 to L3 if published
+NCT01090050	unclear	out	development pair (sumatriptan + naproxen): never a new case		-	-	-
+NCT01300546	unclear	out	development pair (sumatriptan + naproxen): never a new case		-	-	-
+PMID 12100094	unclear	out	randomisation and both endpoints not readable		-	-	-
+PMID 35670115	unclear	out	readable design names pain-score change only; neither 2 h pain freedom nor sustained pain freedom is named		-	-	-
+PMID 41100185	unclear	out	base regimen, block drug and both endpoints not readable		-	-	-
+PMID 18644036	unclear	out	control arm, randomised contrast and both endpoints not readable		-	-	-

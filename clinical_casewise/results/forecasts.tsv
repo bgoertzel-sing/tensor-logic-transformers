@@ -1,0 +1,66 @@
+contrast	trial	type	separates	status	reader	early	method	forecast	round_lo	round_hi	wide_lo	wide_hi
+caffeine-D	NCT00471952	D	yes	not published	-		weakness					
+caffeine-D	NCT00471952	D	yes	not published	-		neutral					
+caffeine-D	NCT00471952	D	yes	not published	-		unconditional					
+caffeine-D	NCT00471952	D	yes	not published	-		class_pooling					
+caffeine-D	NCT00471952	D	yes	not published	-		mechanism					
+ketorolac-D	NCT01596166	D	no	not published	-		weakness					
+ketorolac-D	NCT01596166	D	no	not published	-		neutral					
+ketorolac-D	NCT01596166	D	no	not published	-		unconditional					
+ketorolac-D	NCT01596166	D	no	not published	-		class_pooling					
+ketorolac-D	NCT01596166	D	no	not published	-		mechanism					
+thc-cbd-I1	NCT04360044	I	yes	not published	-		weakness					
+thc-cbd-I1	NCT04360044	I	yes	not published	-		neutral					
+thc-cbd-I1	NCT04360044	I	yes	not published	-		unconditional					
+thc-cbd-I1	NCT04360044	I	yes	not published	-		class_pooling					
+thc-cbd-I1	NCT04360044	I	yes	not published	-		mechanism					
+thc-cbd-I2	NCT04360044	I	yes	not published	-		weakness					
+thc-cbd-I2	NCT04360044	I	yes	not published	-		neutral					
+thc-cbd-I2	NCT04360044	I	yes	not published	-		unconditional					
+thc-cbd-I2	NCT04360044	I	yes	not published	-		class_pooling					
+thc-cbd-I2	NCT04360044	I	yes	not published	-		mechanism					
+thc-cbd-D1	NCT04360044	D	yes	not published	-		weakness					
+thc-cbd-D1	NCT04360044	D	yes	not published	-		neutral					
+thc-cbd-D1	NCT04360044	D	yes	not published	-		unconditional					
+thc-cbd-D1	NCT04360044	D	yes	not published	-		class_pooling					
+thc-cbd-D1	NCT04360044	D	yes	not published	-		mechanism					
+thc-cbd-D2	NCT04360044	D	yes	not published	-		weakness					
+thc-cbd-D2	NCT04360044	D	yes	not published	-		neutral					
+thc-cbd-D2	NCT04360044	D	yes	not published	-		unconditional					
+thc-cbd-D2	NCT04360044	D	yes	not published	-		class_pooling					
+thc-cbd-D2	NCT04360044	D	yes	not published	-		mechanism					
+promethazine-D	NCT01814189	D	yes	not published	-		weakness					
+promethazine-D	NCT01814189	D	yes	not published	-		neutral					
+promethazine-D	NCT01814189	D	yes	not published	-		unconditional					
+promethazine-D	NCT01814189	D	yes	not published	-		class_pooling					
+promethazine-D	NCT01814189	D	yes	not published	-		mechanism					
+naproxen-I	NCT04384367	I	no	not published	-		weakness					
+naproxen-I	NCT04384367	I	no	not published	-		neutral					
+naproxen-I	NCT04384367	I	no	not published	-		unconditional					
+naproxen-I	NCT04384367	I	no	not published	-		class_pooling					
+naproxen-I	NCT04384367	I	no	not published	-		mechanism					
+naproxen-D	NCT04384367	D	no	not published	-		weakness					
+naproxen-D	NCT04384367	D	no	not published	-		neutral					
+naproxen-D	NCT04384367	D	no	not published	-		unconditional					
+naproxen-D	NCT04384367	D	no	not published	-		class_pooling					
+naproxen-D	NCT04384367	D	no	not published	-		mechanism					
+rofecoxib-D	PMID 15222892	D	no	not published	-		weakness					
+rofecoxib-D	PMID 15222892	D	no	not published	-		neutral					
+rofecoxib-D	PMID 15222892	D	no	not published	-		unconditional					
+rofecoxib-D	PMID 15222892	D	no	not published	-		class_pooling					
+rofecoxib-D	PMID 15222892	D	no	not published	-		mechanism					
+tolfenamic-D	PMID 15222892	D	no	not published	-		weakness					
+tolfenamic-D	PMID 15222892	D	no	not published	-		neutral					
+tolfenamic-D	PMID 15222892	D	no	not published	-		unconditional					
+tolfenamic-D	PMID 15222892	D	no	not published	-		class_pooling					
+tolfenamic-D	PMID 15222892	D	no	not published	-		mechanism					
+ibuprofen-D	NCT00758836	D	no	not published	-		weakness					
+ibuprofen-D	NCT00758836	D	no	not published	-		neutral					
+ibuprofen-D	NCT00758836	D	no	not published	-		unconditional					
+ibuprofen-D	NCT00758836	D	no	not published	-		class_pooling					
+ibuprofen-D	NCT00758836	D	no	not published	-		mechanism					
+acetaminophen-D	NCT00758836	D	no	not published	-		weakness					
+acetaminophen-D	NCT00758836	D	no	not published	-		neutral					
+acetaminophen-D	NCT00758836	D	no	not published	-		unconditional					
+acetaminophen-D	NCT00758836	D	no	not published	-		class_pooling					
+acetaminophen-D	NCT00758836	D	no	not published	-		mechanism					
