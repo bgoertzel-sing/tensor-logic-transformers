@@ -1,0 +1,16 @@
+dev_arm_a {'type_valid_programs': 74, 'seconds': 0.054, 'kept': ['armOf^-1', 'armOf', 'armOf^-1', 'armOf', 'armOf^-1'], 'kept_bce': 0.012911318985368703, 'kept_exact_on_training': True, 'kept_train_errors': 0}
+dev_arm_b {'type_valid_programs': 34, 'seconds': 0.057, 'kept': ['armOf^-1', 'id', 'id', 'receives^-1', 'id'], 'kept_bce': 0.018149927917809467, 'kept_exact_on_training': True, 'kept_train_errors': 0}
+dev_arm_c {'type_valid_programs': 16, 'seconds': 0.02, 'kept': ['armName^-1', 'id', 'id', 'receives^-1', 'id'], 'kept_bce': 0.01814992791780946, 'kept_exact_on_training': True, 'kept_train_errors': 0}
+dev_arm_d {'type_valid_programs': 20, 'seconds': 0.012, 'kept': ['armOf^-1', 'receives', 'armOf^-1', 'receives', 'id'], 'kept_bce': 0.017283118494862533, 'kept_exact_on_training': True, 'kept_train_errors': 0}
+dev_arm_e {'type_valid_programs': 12, 'seconds': 0.015, 'kept': ['armName^-1', 'id', 'id', 'receives^-1', 'armOf'], 'kept_bce': 0.01813666491801099, 'kept_exact_on_training': True, 'kept_train_errors': 0}
+dev_arm_f {'type_valid_programs': 17, 'seconds': 0.013, 'kept': ['id', 'id', 'receives^-1', 'receives', 'receives^-1'], 'kept_bce': 0.01568103967869515, 'kept_exact_on_training': True, 'kept_train_errors': 0}
+dev_bib_a {'type_valid_programs': 148, 'seconds': 0.222, 'kept': ['year', 'year^-1', 'year', 'year^-1', 'year'], 'kept_bce': 0.015430051947104248, 'kept_exact_on_training': True, 'kept_train_errors': 0}
+dev_bib_b {'type_valid_programs': 36, 'seconds': 0.041, 'kept': ['inJournal^-1', 'inJournal', 'inJournal^-1', 'inJournal', 'inJournal^-1'], 'kept_bce': 0.014366870653062185, 'kept_exact_on_training': True, 'kept_train_errors': 0}
+dev_bib_c {'type_valid_programs': 111, 'seconds': 0.178, 'kept': ['cites', 'id', 'id', 'year^-1', 'id'], 'kept_bce': 0.01814992791780947, 'kept_exact_on_training': True, 'kept_train_errors': 0}
+dev_bib_d {'type_valid_programs': 45, 'seconds': 0.068, 'kept': ['cites', 'inJournal', 'cites', 'inJournal', 'id'], 'kept_bce': 0.015785053835374516, 'kept_exact_on_training': True, 'kept_train_errors': 0}
+dev_bib_e {'type_valid_programs': 15, 'seconds': 0.025, 'kept': ['cites', 'id', 'id', 'year^-1', 'inJournal'], 'kept_bce': 0.018042295302495646, 'kept_exact_on_training': True, 'kept_train_errors': 0}
+dev_bib_f {'type_valid_programs': 468, 'seconds': 0.649, 'kept': ['cites^-1', 'cites', 'id', 'id', 'cites^-1'], 'kept_bce': 0.015788835426018964, 'kept_exact_on_training': True, 'kept_train_errors': 0}
+dev_evt_a {'type_valid_programs': 74, 'seconds': 0.13, 'kept': ['hasEvent', 'hasEvent^-1', 'hasEvent', 'hasEvent^-1', 'hasEvent'], 'kept_bce': 0.013907300363072682, 'kept_exact_on_training': True, 'kept_train_errors': 0}
+dev_evt_b {'type_valid_programs': 34, 'seconds': 0.077, 'kept': ['hasEvent', 'id', 'eventDate^-1', 'id', 'id'], 'kept_bce': 0.018149927917809457, 'kept_exact_on_training': True, 'kept_train_errors': 0}
+dev_evt_c {'type_valid_programs': 16, 'seconds': 0.031, 'kept': ['eventType^-1', 'id', 'eventDate^-1', 'id', 'id'], 'kept_bce': 0.01814992791780946, 'kept_exact_on_training': True, 'kept_train_errors': 0}
+dev_evt_d {'type_valid_programs': 10, 'seconds': 0.023, 'kept': ['hasEvent', 'id', 'eventDate^-1', 'id', 'eventType'], 'kept_bce': 0.018120600681186098, 'kept_exact_on_training': True, 'kept_train_errors': 0}

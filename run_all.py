@@ -115,6 +115,11 @@ def main(argv=None):
     ap.add_argument("--threads", type=int, default=4)
     ap.add_argument("--setting", choices=sorted(H.SETTINGS), default="S0",
                     help="F3 setting (S0 = F3 as first fixed; F3a = the setting chosen in docs/F3a_PLAN.md)")
+    ap.add_argument("--f3b", default=None,
+                    help="P1b-2 candidate adopted as F3b (docs/P1b2_PLAN.md): its recipe and start policy replace "
+                         "the setting's training; starts 4000 + 100 s + i")
+    ap.add_argument("--exclude-pool-seeds", nargs="*", default=[],
+                    help="generator seeds of earlier pools whose ids the new held-out graphs must not use")
     ap.add_argument("--heldout-seed", default=None,
                     help="generator seed of NEW held-out graphs; the original held-out panel is then kept as 'seen'")
     a = ap.parse_args(argv)
@@ -150,6 +155,10 @@ def run(a):
         for g, _ in pool:
             used.update(g["entities"])
             used.add(g["graph_id"][1:])
+        for ps in a.exclude_pool_seeds:   # F3b run: also disjoint from the F3a held-out and development pools
+            for g, _ in generate_pool(a.per_world, seed=ps, used=set(used)):
+                used.update(g["entities"])
+                used.add(g["graph_id"][1:])
         fresh = generate_pool(a.per_world, seed=a.heldout_seed, used=used)
         fresh = [(g, v) for g, v in fresh if panel_of(g["graph_id"]) == "heldout"]
         new_ids = {g["graph_id"] for g, _ in fresh}
@@ -298,6 +307,18 @@ def run(a):
         for g in gs:
             labels.update(gold_tr[g["graph_id"]])
         b = H.Batch(gs, ops, task, labels)
+        if a.f3b:
+            for s in a.seeds:
+                for init, (theta, loss, extra) in _train_f3b(b, a.f3b, s).items():
+                    runs[(task, s, init)] = (theta, loss)
+                    p = "models/all_inits/%s_s%d_init%d.json" % (task, s, init)
+                    jdump(os.path.join(root, p), {"task": task, "seed": s, "init": init, "train_loss": loss,
+                                                  "steps": a.steps, "lr": H.LR, "f3b": a.f3b, **extra,
+                                                  **H.weights_json(theta, ops)})
+                    written.append(p)
+                    log("train %s seed %d init %d: loss %.6g export %s" % (
+                        task, s, init, loss, readable([ops[int(k)] for k in torch.argmax(theta, 1)])))
+            continue
         for s in a.seeds:
             for i in range(3):
                 init = 10 * s + i
@@ -313,7 +334,7 @@ def run(a):
                 log("train %s seed %d init %d: loss %.6g (%.1fs) export %s" % (
                     task, s, init, loss, time.time() - t0,
                     readable([ops[int(k)] for k in torch.argmax(theta, 1)])))
-    led.end("train", written, {"optimizer": "Adam", "lr": H.LR, "steps": a.steps, "setting": a.setting,
+    led.end("train", written, {"optimizer": "Adam", "lr": H.LR, "steps": a.steps, "setting": a.setting, "f3b": a.f3b,
                                "setting_cfg": H.SETTINGS[a.setting],
                                "loss": "per-candidate BCE on sigmoid(8(s-0.5)), mean over candidates (selection: plain BCE at final T)",
                                "inits": "10s, 10s+1, 10s+2"})
@@ -325,7 +346,7 @@ def run(a):
     for task in a.tasks:
         ops = H.library(vocab[TASKS[task]["world"]])
         for s in a.seeds:
-            cands = [(runs[(task, s, 10 * s + i)][1], 10 * s + i) for i in range(3)]
+            cands = [(v[1], k[2]) for k, v in sorted(runs.items()) if k[0] == task and k[1] == s]
             loss, init = min(cands)
             chosen[(task, s)] = init
             p = "models/%s_s%d.weights.json" % (task, s)
@@ -521,10 +542,32 @@ def run(a):
     return 0
 
 
+def _train_f3b(b, cand, s):
+    """F3b training of one (task, seed): {init: (theta, plain BCE, record)} of the starts trained to the end.
+    Policy B32x4 trains every start 100 steps and reruns the 4 lowest to 2,000 (same run, deterministic)."""
+    from candidates_p1b2 import CANDIDATES, POLICIES, RECIPES, gate_inits
+    from tlt.train_p1b2 import PROBE_STEP, train_start
+    rname, pname = CANDIDATES[cand]
+    recipe, pol = RECIPES[rname], POLICIES[pname]
+    inits = gate_inits(s, pol["probes"])
+    if pol["keep_after_probe"] < pol["probes"]:
+        probes = {i: train_start(b, i, recipe, steps=PROBE_STEP)[2] for i in inits}
+        keep = sorted(inits, key=lambda i: (probes[i], i))[:pol["keep_after_probe"]]
+    else:
+        probes, keep = {}, inits
+    out = {}
+    for i in sorted(keep):
+        th, loss, p100 = train_start(b, i, recipe)
+        out[i] = (th, loss, {"recipe": rname, "policy": pname, "plain_bce_step100": p100,
+                             "probe_losses_of_seed": {str(k): v for k, v in sorted(probes.items())}})
+    return out
+
+
 def build_summary(rows, a, programs, taus, chosen, runs, checks, nearmiss, enum, split):
     S = {"config": {"per_world": a.per_world, "steps": a.steps, "seeds": a.seeds, "tasks": a.tasks,
                     "train_pct": TRAIN_PCT, "split_seed_string": "tlt-p1-split-2026-12-28",
-                    "setting": a.setting, "setting_cfg": H.SETTINGS[a.setting], "heldout_seed": a.heldout_seed},
+                    "setting": a.setting, "setting_cfg": H.SETTINGS[a.setting], "heldout_seed": a.heldout_seed,
+                    "f3b": a.f3b, "exclude_pool_seeds": a.exclude_pool_seeds},
          "families": {"train": sum(v == "train" for v in split.values()), "heldout": sum(v == "heldout" for v in split.values()),
                       "seen": sum(v == "seen" for v in split.values())}}
     S["by_seed"] = {s: M.summarize([r for r in rows if r["seed"] == s]) for s in a.seeds}

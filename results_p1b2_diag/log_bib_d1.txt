@@ -1,0 +1,12 @@
+bib_d1 2000 0.03006 9 Ans(Y) <- listedUnder(U, A1) & listedUnder(U, W) & listedFirst(A2, V) & cites(W, V) & cites(W, Y) ham 2 barrier 0.0498
+bib_d1 2001 0.01329 0 Ans(Y) <- cites(A1, U) & cites(A2, U) & cites(A2, Y) ham 0 barrier 0.0000
+bib_d1 2002 0.02969 9 Ans(Y) <- listedUnder(U, A1) & listedUnder(U, W) & listedFirst(A2, V) & cites(W, V) & cites(W, Y) ham 2 barrier 0.0289
+bib_d1 2003 0.02981 9 Ans(Y) <- listedFirst(A1, U) & cites(W, U) & listedUnder(V, A2) & listedUnder(V, W) & cites(W, Y) ham 2 barrier 0.0288
+bib_d1 2004 0.03021 9 Ans(Y) <- listedFirst(A1, U) & cites(W, U) & listedUnder(V, A2) & listedUnder(V, W) & cites(W, Y) ham 2 barrier 0.0467
+bib_d1 2005 0.02985 9 Ans(Y) <- listedFirst(A1, U) & cites(W, U) & listedUnder(V, A2) & listedUnder(V, W) & cites(W, Y) ham 2 barrier 0.0295
+bib_d1 2006 0.02927 9 Ans(Y) <- listedUnder(U, A1) & listedUnder(U, W) & listedFirst(A2, V) & cites(W, V) & cites(W, Y) ham 2 barrier 0.0317
+bib_d1 2007 0.03008 9 Ans(Y) <- listedFirst(A1, U) & cites(W, U) & listedUnder(V, A2) & listedUnder(V, W) & cites(W, Y) ham 2 barrier 0.0269
+bib_d1 2008 0.02926 9 Ans(Y) <- listedUnder(U, A1) & listedUnder(U, W) & listedFirst(A2, V) & cites(W, V) & cites(W, Y) ham 2 barrier 0.0316
+bib_d1 2009 0.03161 9 Ans(Y) <- listedFirst(A1, U) & listedFirst(W, U) & listedUnder(V, A2) & listedUnder(V, W) & cites(W, Y) ham 2 barrier 0.0440
+bib_d1 2010 0.03014 9 Ans(Y) <- listedUnder(U, A1) & listedUnder(U, W) & listedFirst(A2, V) & cites(W, V) & cites(W, Y) ham 2 barrier 0.0506
+bib_d1 2011 0.02948 9 Ans(Y) <- listedUnder(U, A1) & listedUnder(U, W) & listedFirst(A2, V) & cites(W, V) & cites(W, Y) ham 2 barrier 0.0307

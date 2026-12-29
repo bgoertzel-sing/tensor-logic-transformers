@@ -1,0 +1,719 @@
+{
+ "cfg": {
+  "id_bias": 0.0,
+  "init_std": 1.0,
+  "name": "F3a start",
+  "pos_weight": "none"
+ },
+ "exact": 23,
+ "n_starts": 32,
+ "questions": 415,
+ "recipe": "R1",
+ "rule": "dev_bib_a",
+ "starts": {
+  "3000": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9034,
+    0.8907,
+    0.7989,
+    0.8027,
+    0.9785
+   ],
+   "plain_bce": 0.17947617928932127,
+   "plain_bce_step100": 0.3285449265942957,
+   "program": [
+    "listedUnder",
+    "listedUnder^-1",
+    "inJournal",
+    "inJournal^-1",
+    "year"
+   ],
+   "readable": "Ans(Y) <- listedUnder(A1, U) & listedUnder(W, U) & inJournal(A2, V) & inJournal(W, V) & year(W, Y)",
+   "seconds": 44.73,
+   "train_errors": 150
+  },
+  "3001": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9861,
+    0.9723,
+    0.9988,
+    0.9978,
+    0.9973
+   ],
+   "plain_bce": 0.016359130880642725,
+   "plain_bce_step100": 0.3278044560253836,
+   "program": [
+    "cites^-1",
+    "cites",
+    "year",
+    "year^-1",
+    "year"
+   ],
+   "readable": "Ans(Y) <- cites(U, A1) & cites(U, W) & year(A2, V) & year(W, V) & year(W, Y)",
+   "seconds": 48.17,
+   "train_errors": 0
+  },
+  "3002": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.8028,
+    0.8085,
+    0.7809,
+    0.8042,
+    0.9828
+   ],
+   "plain_bce": 0.17955143676260893,
+   "plain_bce_step100": 0.3180426693861579,
+   "program": [
+    "inJournal",
+    "inJournal^-1",
+    "listedUnder",
+    "listedUnder^-1",
+    "year"
+   ],
+   "readable": "Ans(Y) <- inJournal(A1, U) & inJournal(W, U) & listedUnder(A2, V) & listedUnder(W, V) & year(W, Y)",
+   "seconds": 46.06,
+   "train_errors": 150
+  },
+  "3003": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9987,
+    0.9989,
+    0.9888,
+    0.6979,
+    0.9963
+   ],
+   "plain_bce": 0.016842280283738895,
+   "plain_bce_step100": 0.3311747006591195,
+   "program": [
+    "year",
+    "year^-1",
+    "listedUnder",
+    "cites",
+    "year"
+   ],
+   "readable": "Ans(Y) <- year(A1, U) & year(W, U) & listedUnder(A2, V) & cites(V, W) & year(W, Y)",
+   "seconds": 43.56,
+   "train_errors": 0
+  },
+  "3004": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9974,
+    0.9985,
+    0.6158,
+    0.9166,
+    0.9966
+   ],
+   "plain_bce": 0.01637848874576748,
+   "plain_bce_step100": 0.3266304795227799,
+   "program": [
+    "year",
+    "year^-1",
+    "cites^-1",
+    "cites",
+    "year"
+   ],
+   "readable": "Ans(Y) <- year(A1, U) & year(W, U) & cites(V, A2) & cites(V, W) & year(W, Y)",
+   "seconds": 41.29,
+   "train_errors": 0
+  },
+  "3005": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9981,
+    0.9974,
+    0.9383,
+    0.6494,
+    0.9972
+   ],
+   "plain_bce": 0.01638018594658176,
+   "plain_bce_step100": 0.019296896870659323,
+   "program": [
+    "year",
+    "year^-1",
+    "cites^-1",
+    "cites",
+    "year"
+   ],
+   "readable": "Ans(Y) <- year(A1, U) & year(W, U) & cites(V, A2) & cites(V, W) & year(W, Y)",
+   "seconds": 45.37,
+   "train_errors": 0
+  },
+  "3006": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.7276,
+    0.8293,
+    0.9985,
+    0.9989,
+    0.9971
+   ],
+   "plain_bce": 0.016373524596575532,
+   "plain_bce_step100": 0.019141497264350226,
+   "program": [
+    "cites^-1",
+    "cites",
+    "year",
+    "year^-1",
+    "year"
+   ],
+   "readable": "Ans(Y) <- cites(U, A1) & cites(U, W) & year(A2, V) & year(W, V) & year(W, Y)",
+   "seconds": 41.79,
+   "train_errors": 0
+  },
+  "3007": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9996,
+    0.997,
+    0.9991,
+    0.9995,
+    0.9981
+   ],
+   "plain_bce": 0.01826596080185815,
+   "plain_bce_step100": 0.3293709618153805,
+   "program": [
+    "listedUnder",
+    "listedUnder^-1",
+    "id",
+    "id",
+    "year"
+   ],
+   "readable": "Ans(Y) <- listedUnder(A1, U) & listedUnder(A2, U) & year(A2, Y)",
+   "seconds": 42.71,
+   "train_errors": 0
+  },
+  "3008": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.997,
+    0.9974,
+    0.9994,
+    0.9994,
+    0.9915
+   ],
+   "plain_bce": 0.01554696227000047,
+   "plain_bce_step100": 0.017932443656176796,
+   "program": [
+    "year",
+    "year^-1",
+    "year",
+    "year^-1",
+    "year"
+   ],
+   "readable": "Ans(Y) <- year(A1, U) & year(W, U) & year(A2, V) & year(W, V) & year(W, Y)",
+   "seconds": 41.5,
+   "train_errors": 0
+  },
+  "3009": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.7035,
+    0.7549,
+    0.7466,
+    0.7465,
+    0.9985
+   ],
+   "plain_bce": 0.1729973002040476,
+   "plain_bce_step100": 0.18115661981336437,
+   "program": [
+    "listedUnder",
+    "listedUnder^-1",
+    "inJournal",
+    "inJournal^-1",
+    "year"
+   ],
+   "readable": "Ans(Y) <- listedUnder(A1, U) & listedUnder(W, U) & inJournal(A2, V) & inJournal(W, V) & year(W, Y)",
+   "seconds": 46.74,
+   "train_errors": 150
+  },
+  "3010": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.7428,
+    0.7427,
+    0.6996,
+    0.7525,
+    0.9989
+   ],
+   "plain_bce": 0.17279254767168128,
+   "plain_bce_step100": 0.2351786239574087,
+   "program": [
+    "inJournal",
+    "inJournal^-1",
+    "listedUnder",
+    "listedUnder^-1",
+    "year"
+   ],
+   "readable": "Ans(Y) <- inJournal(A1, U) & inJournal(W, U) & listedUnder(A2, V) & listedUnder(W, V) & year(W, Y)",
+   "seconds": 49.45,
+   "train_errors": 150
+  },
+  "3011": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.998,
+    0.998,
+    0.9102,
+    0.5137,
+    0.9991
+   ],
+   "plain_bce": 0.016380840797927718,
+   "plain_bce_step100": 0.26572645308608556,
+   "program": [
+    "year",
+    "year^-1",
+    "cites^-1",
+    "cites",
+    "year"
+   ],
+   "readable": "Ans(Y) <- year(A1, U) & year(W, U) & cites(V, A2) & cites(V, W) & year(W, Y)",
+   "seconds": 40.4,
+   "train_errors": 0
+  },
+  "3012": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.7907,
+    0.803,
+    0.8028,
+    0.8138,
+    0.9817
+   ],
+   "plain_bce": 0.17956742330204178,
+   "plain_bce_step100": 0.33038971302849685,
+   "program": [
+    "listedUnder",
+    "listedUnder^-1",
+    "inJournal",
+    "inJournal^-1",
+    "year"
+   ],
+   "readable": "Ans(Y) <- listedUnder(A1, U) & listedUnder(W, U) & inJournal(A2, V) & inJournal(W, V) & year(W, Y)",
+   "seconds": 43.08,
+   "train_errors": 150
+  },
+  "3013": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.8076,
+    0.8093,
+    0.8012,
+    0.8172,
+    0.973
+   ],
+   "plain_bce": 0.17953190282673917,
+   "plain_bce_step100": 0.18359522339158924,
+   "program": [
+    "inJournal",
+    "inJournal^-1",
+    "listedUnder",
+    "listedUnder^-1",
+    "year"
+   ],
+   "readable": "Ans(Y) <- inJournal(A1, U) & inJournal(W, U) & listedUnder(A2, V) & listedUnder(W, V) & year(W, Y)",
+   "seconds": 41.43,
+   "train_errors": 150
+  },
+  "3014": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9992,
+    0.9988,
+    0.9955,
+    0.5484,
+    0.9994
+   ],
+   "plain_bce": 0.017422314661148824,
+   "plain_bce_step100": 0.020280643841566814,
+   "program": [
+    "id",
+    "id",
+    "cites^-1",
+    "cites",
+    "year"
+   ],
+   "readable": "Ans(Y) <- cites(V, A2) & cites(V, A1) & year(A1, Y)",
+   "seconds": 34.97,
+   "train_errors": 0
+  },
+  "3015": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.6497,
+    0.9544,
+    0.9986,
+    0.999,
+    0.9993
+   ],
+   "plain_bce": 0.01741506349323682,
+   "plain_bce_step100": 0.20718711935626064,
+   "program": [
+    "cites^-1",
+    "cites",
+    "id",
+    "id",
+    "year"
+   ],
+   "readable": "Ans(Y) <- cites(U, A1) & cites(U, A2) & year(A2, Y)",
+   "seconds": 37.77,
+   "train_errors": 0
+  },
+  "3016": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9985,
+    0.9921,
+    0.999,
+    0.9994,
+    0.9981
+   ],
+   "plain_bce": 0.01826725284339644,
+   "plain_bce_step100": 0.329254475399882,
+   "program": [
+    "listedUnder",
+    "listedUnder^-1",
+    "id",
+    "id",
+    "year"
+   ],
+   "readable": "Ans(Y) <- listedUnder(A1, U) & listedUnder(A2, U) & year(A2, Y)",
+   "seconds": 41.7,
+   "train_errors": 0
+  },
+  "3017": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9995,
+    0.9969,
+    0.9997,
+    0.9945,
+    0.9944
+   ],
+   "plain_bce": 0.015545112028731748,
+   "plain_bce_step100": 0.017873320710531666,
+   "program": [
+    "year",
+    "year^-1",
+    "year",
+    "year^-1",
+    "year"
+   ],
+   "readable": "Ans(Y) <- year(A1, U) & year(W, U) & year(A2, V) & year(W, V) & year(W, Y)",
+   "seconds": 39.01,
+   "train_errors": 0
+  },
+  "3018": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9966,
+    0.9971,
+    0.9972,
+    0.9969,
+    0.996
+   ],
+   "plain_bce": 0.015553923366382972,
+   "plain_bce_step100": 0.01811802825692786,
+   "program": [
+    "year",
+    "year^-1",
+    "year",
+    "year^-1",
+    "year"
+   ],
+   "readable": "Ans(Y) <- year(A1, U) & year(W, U) & year(A2, V) & year(W, V) & year(W, Y)",
+   "seconds": 43.0,
+   "train_errors": 0
+  },
+  "3019": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9998,
+    0.9801,
+    0.9993,
+    0.998,
+    0.9974
+   ],
+   "plain_bce": 0.01742504873240407,
+   "plain_bce_step100": 0.3192855479178699,
+   "program": [
+    "cites^-1",
+    "cites",
+    "id",
+    "id",
+    "year"
+   ],
+   "readable": "Ans(Y) <- cites(U, A1) & cites(U, A2) & year(A2, Y)",
+   "seconds": 42.48,
+   "train_errors": 0
+  },
+  "3020": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.5968,
+    0.8844,
+    0.9977,
+    0.9984,
+    0.9969
+   ],
+   "plain_bce": 0.016376441851947362,
+   "plain_bce_step100": 0.2693222444439615,
+   "program": [
+    "cites^-1",
+    "cites",
+    "year",
+    "year^-1",
+    "year"
+   ],
+   "readable": "Ans(Y) <- cites(U, A1) & cites(U, W) & year(A2, V) & year(W, V) & year(W, Y)",
+   "seconds": 39.25,
+   "train_errors": 0
+  },
+  "3021": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9992,
+    0.9992,
+    0.9992,
+    0.9992,
+    0.9988
+   ],
+   "plain_bce": 0.01828096366180794,
+   "plain_bce_step100": 0.1848058333315732,
+   "program": [
+    "id",
+    "id",
+    "inJournal",
+    "inJournal^-1",
+    "year"
+   ],
+   "readable": "Ans(Y) <- inJournal(A2, V) & inJournal(A1, V) & year(A1, Y)",
+   "seconds": 38.54,
+   "train_errors": 0
+  },
+  "3022": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9995,
+    0.9989,
+    0.9988,
+    0.9993,
+    0.9995
+   ],
+   "plain_bce": 0.018264708148381957,
+   "plain_bce_step100": 0.021020059079012443,
+   "program": [
+    "year",
+    "id",
+    "year",
+    "id",
+    "id"
+   ],
+   "readable": "Ans(Y) <- year(A1, Y) & year(A2, Y)",
+   "seconds": 40.87,
+   "train_errors": 0
+  },
+  "3023": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9989,
+    0.9996,
+    0.9985,
+    0.9807,
+    0.9977
+   ],
+   "plain_bce": 0.018274027874532122,
+   "plain_bce_step100": 0.33341516165364943,
+   "program": [
+    "id",
+    "id",
+    "listedUnder",
+    "listedUnder^-1",
+    "year"
+   ],
+   "readable": "Ans(Y) <- listedUnder(A2, V) & listedUnder(A1, V) & year(A1, Y)",
+   "seconds": 43.9,
+   "train_errors": 0
+  },
+  "3024": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.7465,
+    0.7463,
+    0.7007,
+    0.7551,
+    0.9954
+   ],
+   "plain_bce": 0.1731662803843663,
+   "plain_bce_step100": 0.32753135078088946,
+   "program": [
+    "inJournal",
+    "inJournal^-1",
+    "listedUnder",
+    "listedUnder^-1",
+    "year"
+   ],
+   "readable": "Ans(Y) <- inJournal(A1, U) & inJournal(W, U) & listedUnder(A2, V) & listedUnder(W, V) & year(W, Y)",
+   "seconds": 42.96,
+   "train_errors": 150
+  },
+  "3025": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9555,
+    0.9268,
+    0.9983,
+    0.999,
+    0.9989
+   ],
+   "plain_bce": 0.017414928735990664,
+   "plain_bce_step100": 0.0211906666214186,
+   "program": [
+    "cites^-1",
+    "cites",
+    "id",
+    "id",
+    "year"
+   ],
+   "readable": "Ans(Y) <- cites(U, A1) & cites(U, A2) & year(A2, Y)",
+   "seconds": 44.54,
+   "train_errors": 0
+  },
+  "3026": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.999,
+    0.9995,
+    0.998,
+    0.99,
+    0.999
+   ],
+   "plain_bce": 0.01826265796708249,
+   "plain_bce_step100": 0.32529809409559257,
+   "program": [
+    "id",
+    "id",
+    "listedUnder",
+    "listedUnder^-1",
+    "year"
+   ],
+   "readable": "Ans(Y) <- listedUnder(A2, V) & listedUnder(A1, V) & year(A1, Y)",
+   "seconds": 42.92,
+   "train_errors": 0
+  },
+  "3027": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9641,
+    0.9687,
+    0.9988,
+    0.9989,
+    0.9992
+   ],
+   "plain_bce": 0.017375079008584805,
+   "plain_bce_step100": 0.17694961664562647,
+   "program": [
+    "cites^-1",
+    "cites",
+    "id",
+    "id",
+    "year"
+   ],
+   "readable": "Ans(Y) <- cites(U, A1) & cites(U, A2) & year(A2, Y)",
+   "seconds": 43.26,
+   "train_errors": 0
+  },
+  "3028": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.7847,
+    0.8052,
+    0.8141,
+    0.8081,
+    0.9659
+   ],
+   "plain_bce": 0.17955237266160987,
+   "plain_bce_step100": 0.19071446427849853,
+   "program": [
+    "listedUnder",
+    "listedUnder^-1",
+    "inJournal",
+    "inJournal^-1",
+    "year"
+   ],
+   "readable": "Ans(Y) <- listedUnder(A1, U) & listedUnder(W, U) & inJournal(A2, V) & inJournal(W, V) & year(W, Y)",
+   "seconds": 40.2,
+   "train_errors": 150
+  },
+  "3029": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.7007,
+    0.9734,
+    0.999,
+    0.9989,
+    0.9993
+   ],
+   "plain_bce": 0.017571649457084223,
+   "plain_bce_step100": 0.32611640241235806,
+   "program": [
+    "listedUnder",
+    "cites",
+    "id",
+    "id",
+    "year"
+   ],
+   "readable": "Ans(Y) <- listedUnder(A1, U) & cites(U, A2) & year(A2, Y)",
+   "seconds": 43.03,
+   "train_errors": 0
+  },
+  "3030": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9986,
+    0.9994,
+    0.8931,
+    0.6605,
+    0.9956
+   ],
+   "plain_bce": 0.016374869610506694,
+   "plain_bce_step100": 0.01921828464690131,
+   "program": [
+    "year",
+    "year^-1",
+    "cites^-1",
+    "cites",
+    "year"
+   ],
+   "readable": "Ans(Y) <- year(A1, U) & year(W, U) & cites(V, A2) & cites(V, W) & year(W, Y)",
+   "seconds": 41.89,
+   "train_errors": 0
+  },
+  "3031": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.7011,
+    0.7533,
+    0.7433,
+    0.7443,
+    0.9981
+   ],
+   "plain_bce": 0.1728652765565634,
+   "plain_bce_step100": 0.33041531881122727,
+   "program": [
+    "listedUnder",
+    "listedUnder^-1",
+    "inJournal",
+    "inJournal^-1",
+    "year"
+   ],
+   "readable": "Ans(Y) <- listedUnder(A1, U) & listedUnder(W, U) & inJournal(A2, V) & inJournal(W, V) & year(W, Y)",
+   "seconds": 39.55,
+   "train_errors": 150
+  }
+ }
+}

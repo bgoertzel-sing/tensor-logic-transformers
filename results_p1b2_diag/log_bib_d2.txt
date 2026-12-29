@@ -1,0 +1,12 @@
+bib_d2 2000 0.14992 267 Ans(Y) <- cites(A1, U) & listedFirst(W, U) & inJournal(V, A2) & listedFirst(W, V) & listedFirst(W, Y) ham 3 barrier 0.0749
+bib_d2 2001 0.12737 293 Ans(Y) <- cites(A1, U) & inJournal(U, A2) & inJournal(Y, A2) ham 3 barrier 0.0191
+bib_d2 2002 0.14991 267 Ans(Y) <- cites(A1, U) & listedFirst(W, U) & inJournal(V, A2) & listedFirst(W, V) & listedFirst(W, Y) ham 3 barrier 0.0777
+bib_d2 2003 0.14991 267 Ans(Y) <- cites(A1, U) & listedFirst(W, U) & inJournal(V, A2) & listedFirst(W, V) & listedFirst(W, Y) ham 3 barrier 0.0761
+bib_d2 2004 0.14990 267 Ans(Y) <- cites(A1, U) & listedFirst(W, U) & inJournal(V, A2) & listedFirst(W, V) & listedFirst(W, Y) ham 3 barrier 0.0762
+bib_d2 2005 0.14991 267 Ans(Y) <- cites(A1, U) & listedFirst(W, U) & inJournal(V, A2) & listedFirst(W, V) & listedFirst(W, Y) ham 3 barrier 0.0750
+bib_d2 2006 0.14991 267 Ans(Y) <- cites(A1, U) & listedFirst(W, U) & inJournal(V, A2) & listedFirst(W, V) & listedFirst(W, Y) ham 3 barrier 0.0761
+bib_d2 2007 0.14121 347 Ans(Y) <- inJournal(V, A2) & cites(A1, V) & cites(A1, Y) ham 3 barrier 0.0827
+bib_d2 2008 0.14990 267 Ans(Y) <- cites(A1, U) & listedFirst(W, U) & inJournal(V, A2) & listedFirst(W, V) & listedFirst(W, Y) ham 3 barrier 0.0754
+bib_d2 2009 0.12733 293 Ans(Y) <- cites(A1, U) & inJournal(U, A2) & inJournal(Y, A2) ham 3 barrier 0.0191
+bib_d2 2010 0.13034 345 Ans(Y) <- cites(A1, U) & listedFirst(W, U) & inJournal(V, A2) & listedFirst(W, V) & cites(W, Y) ham 3 barrier 0.0868
+bib_d2 2011 0.14991 267 Ans(Y) <- cites(A1, U) & listedFirst(W, U) & inJournal(V, A2) & listedFirst(W, V) & listedFirst(W, Y) ham 3 barrier 0.0745

@@ -1,0 +1,719 @@
+{
+ "cfg": {
+  "id_bias": 2.5,
+  "init_std": 1.0,
+  "name": "identity-leaning start",
+  "pos_weight": "none"
+ },
+ "exact": 31,
+ "n_starts": 32,
+ "questions": 1856,
+ "recipe": "R3",
+ "rule": "dev_evt_d",
+ "starts": {
+  "3000": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9995,
+    0.9999,
+    0.9991,
+    0.9982,
+    0.9987
+   ],
+   "plain_bce": 0.01818495962475492,
+   "plain_bce_step100": 0.019807599197899865,
+   "program": [
+    "hasEvent",
+    "id",
+    "id",
+    "eventDate^-1",
+    "eventType"
+   ],
+   "readable": "Ans(Y) <- hasEvent(A1, W) & eventDate(W, A2) & eventType(W, Y)",
+   "seconds": 65.08,
+   "train_errors": 0
+  },
+  "3001": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9998,
+    0.9985,
+    0.9999,
+    0.9994,
+    0.9975
+   ],
+   "plain_bce": 0.018184287288827938,
+   "plain_bce_step100": 0.019797086691304474,
+   "program": [
+    "id",
+    "hasEvent",
+    "id",
+    "eventDate^-1",
+    "eventType"
+   ],
+   "readable": "Ans(Y) <- hasEvent(A1, W) & eventDate(W, A2) & eventType(W, Y)",
+   "seconds": 63.14,
+   "train_errors": 0
+  },
+  "3002": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9972,
+    0.9999,
+    0.9993,
+    0.9995,
+    0.9989
+   ],
+   "plain_bce": 0.018181590455812555,
+   "plain_bce_step100": 0.01976021621303088,
+   "program": [
+    "hasEvent",
+    "id",
+    "eventDate^-1",
+    "id",
+    "eventType"
+   ],
+   "readable": "Ans(Y) <- hasEvent(A1, W) & eventDate(W, A2) & eventType(W, Y)",
+   "seconds": 61.0,
+   "train_errors": 0
+  },
+  "3003": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9983,
+    0.9999,
+    0.9998,
+    0.9992,
+    0.9979
+   ],
+   "plain_bce": 0.01818493553403413,
+   "plain_bce_step100": 0.019773831289447354,
+   "program": [
+    "hasEvent",
+    "id",
+    "id",
+    "eventDate^-1",
+    "eventType"
+   ],
+   "readable": "Ans(Y) <- hasEvent(A1, W) & eventDate(W, A2) & eventType(W, Y)",
+   "seconds": 67.17,
+   "train_errors": 0
+  },
+  "3004": {
+   "adam_steps": 2000,
+   "max_w": [
+    1.0,
+    0.9967,
+    0.9992,
+    0.9999,
+    0.999
+   ],
+   "plain_bce": 0.018180317776380343,
+   "plain_bce_step100": 0.019839792426764584,
+   "program": [
+    "id",
+    "hasEvent",
+    "eventDate^-1",
+    "id",
+    "eventType"
+   ],
+   "readable": "Ans(Y) <- hasEvent(A1, W) & eventDate(W, A2) & eventType(W, Y)",
+   "seconds": 61.61,
+   "train_errors": 0
+  },
+  "3005": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9995,
+    0.9992,
+    0.9995,
+    0.9999,
+    0.9974
+   ],
+   "plain_bce": 0.018182425727122822,
+   "plain_bce_step100": 0.01968662718759936,
+   "program": [
+    "hasEvent",
+    "id",
+    "eventDate^-1",
+    "id",
+    "eventType"
+   ],
+   "readable": "Ans(Y) <- hasEvent(A1, W) & eventDate(W, A2) & eventType(W, Y)",
+   "seconds": 64.47,
+   "train_errors": 0
+  },
+  "3006": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9998,
+    0.9971,
+    0.9999,
+    0.9997,
+    0.9985
+   ],
+   "plain_bce": 0.01817803436789604,
+   "plain_bce_step100": 0.019636649892535586,
+   "program": [
+    "id",
+    "hasEvent",
+    "id",
+    "eventDate^-1",
+    "eventType"
+   ],
+   "readable": "Ans(Y) <- hasEvent(A1, W) & eventDate(W, A2) & eventType(W, Y)",
+   "seconds": 47.99,
+   "train_errors": 0
+  },
+  "3007": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9999,
+    0.9991,
+    0.9996,
+    0.9999,
+    0.997
+   ],
+   "plain_bce": 0.018182256640065248,
+   "plain_bce_step100": 0.019769036299256353,
+   "program": [
+    "id",
+    "hasEvent",
+    "eventDate^-1",
+    "id",
+    "eventType"
+   ],
+   "readable": "Ans(Y) <- hasEvent(A1, W) & eventDate(W, A2) & eventType(W, Y)",
+   "seconds": 49.73,
+   "train_errors": 0
+  },
+  "3008": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9998,
+    0.9981,
+    0.9996,
+    0.9982,
+    0.9993
+   ],
+   "plain_bce": 0.01818951746185365,
+   "plain_bce_step100": 0.019980012471633005,
+   "program": [
+    "id",
+    "hasEvent",
+    "id",
+    "eventDate^-1",
+    "eventType"
+   ],
+   "readable": "Ans(Y) <- hasEvent(A1, W) & eventDate(W, A2) & eventType(W, Y)",
+   "seconds": 33.79,
+   "train_errors": 0
+  },
+  "3009": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9994,
+    0.999,
+    0.998,
+    1.0,
+    0.9987
+   ],
+   "plain_bce": 0.018188656706708366,
+   "plain_bce_step100": 0.01989053803046766,
+   "program": [
+    "id",
+    "hasEvent",
+    "eventDate^-1",
+    "id",
+    "eventType"
+   ],
+   "readable": "Ans(Y) <- hasEvent(A1, W) & eventDate(W, A2) & eventType(W, Y)",
+   "seconds": 37.39,
+   "train_errors": 0
+  },
+  "3010": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9996,
+    0.9988,
+    0.9998,
+    0.9999,
+    0.9974
+   ],
+   "plain_bce": 0.018180885539131483,
+   "plain_bce_step100": 0.019642533590970606,
+   "program": [
+    "id",
+    "hasEvent",
+    "eventDate^-1",
+    "id",
+    "eventType"
+   ],
+   "readable": "Ans(Y) <- hasEvent(A1, W) & eventDate(W, A2) & eventType(W, Y)",
+   "seconds": 30.98,
+   "train_errors": 0
+  },
+  "3011": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9999,
+    0.9973,
+    0.9999,
+    0.9989,
+    0.9988
+   ],
+   "plain_bce": 0.018179506626561016,
+   "plain_bce_step100": 0.019619531927484148,
+   "program": [
+    "id",
+    "hasEvent",
+    "id",
+    "eventDate^-1",
+    "eventType"
+   ],
+   "readable": "Ans(Y) <- hasEvent(A1, W) & eventDate(W, A2) & eventType(W, Y)",
+   "seconds": 30.86,
+   "train_errors": 0
+  },
+  "3012": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9995,
+    0.9993,
+    0.9991,
+    0.9996,
+    0.9978
+   ],
+   "plain_bce": 0.01818727855055913,
+   "plain_bce_step100": 0.019804884466868334,
+   "program": [
+    "id",
+    "hasEvent",
+    "eventDate^-1",
+    "id",
+    "eventType"
+   ],
+   "readable": "Ans(Y) <- hasEvent(A1, W) & eventDate(W, A2) & eventType(W, Y)",
+   "seconds": 36.91,
+   "train_errors": 0
+  },
+  "3013": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9999,
+    0.9979,
+    0.9998,
+    0.9977,
+    0.9997
+   ],
+   "plain_bce": 0.018181450853837267,
+   "plain_bce_step100": 0.019741730643095506,
+   "program": [
+    "id",
+    "hasEvent",
+    "id",
+    "eventDate^-1",
+    "eventType"
+   ],
+   "readable": "Ans(Y) <- hasEvent(A1, W) & eventDate(W, A2) & eventType(W, Y)",
+   "seconds": 36.04,
+   "train_errors": 0
+  },
+  "3014": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9999,
+    0.9976,
+    0.9992,
+    0.9999,
+    0.9984
+   ],
+   "plain_bce": 0.018185163004732014,
+   "plain_bce_step100": 0.01986385508634919,
+   "program": [
+    "id",
+    "hasEvent",
+    "eventDate^-1",
+    "id",
+    "eventType"
+   ],
+   "readable": "Ans(Y) <- hasEvent(A1, W) & eventDate(W, A2) & eventType(W, Y)",
+   "seconds": 31.57,
+   "train_errors": 0
+  },
+  "3015": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9995,
+    0.999,
+    0.9982,
+    0.9995,
+    0.9988
+   ],
+   "plain_bce": 0.018189969018894515,
+   "plain_bce_step100": 0.019936727980134166,
+   "program": [
+    "id",
+    "hasEvent",
+    "eventDate^-1",
+    "id",
+    "eventType"
+   ],
+   "readable": "Ans(Y) <- hasEvent(A1, W) & eventDate(W, A2) & eventType(W, Y)",
+   "seconds": 30.83,
+   "train_errors": 0
+  },
+  "3016": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9972,
+    0.9999,
+    0.9985,
+    0.9999,
+    0.9994
+   ],
+   "plain_bce": 0.018178818450148668,
+   "plain_bce_step100": 0.01964956520261044,
+   "program": [
+    "hasEvent",
+    "id",
+    "eventDate^-1",
+    "id",
+    "eventType"
+   ],
+   "readable": "Ans(Y) <- hasEvent(A1, W) & eventDate(W, A2) & eventType(W, Y)",
+   "seconds": 30.43,
+   "train_errors": 0
+  },
+  "3017": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9997,
+    0.9986,
+    0.9989,
+    0.9999,
+    0.9982
+   ],
+   "plain_bce": 0.01818393389628042,
+   "plain_bce_step100": 0.01963454762684061,
+   "program": [
+    "id",
+    "hasEvent",
+    "eventDate^-1",
+    "id",
+    "eventType"
+   ],
+   "readable": "Ans(Y) <- hasEvent(A1, W) & eventDate(W, A2) & eventType(W, Y)",
+   "seconds": 30.59,
+   "train_errors": 0
+  },
+  "3018": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9973,
+    0.9998,
+    0.9997,
+    0.9996,
+    0.9986
+   ],
+   "plain_bce": 0.018184503665789768,
+   "plain_bce_step100": 0.019891280659477664,
+   "program": [
+    "hasEvent",
+    "id",
+    "id",
+    "eventDate^-1",
+    "eventType"
+   ],
+   "readable": "Ans(Y) <- hasEvent(A1, W) & eventDate(W, A2) & eventType(W, Y)",
+   "seconds": 38.45,
+   "train_errors": 0
+  },
+  "3019": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9982,
+    1.0,
+    0.9999,
+    0.9995,
+    0.9978
+   ],
+   "plain_bce": 0.018185428158490877,
+   "plain_bce_step100": 0.019794321384207274,
+   "program": [
+    "hasEvent",
+    "id",
+    "id",
+    "eventDate^-1",
+    "eventType"
+   ],
+   "readable": "Ans(Y) <- hasEvent(A1, W) & eventDate(W, A2) & eventType(W, Y)",
+   "seconds": 31.79,
+   "train_errors": 0
+  },
+  "3020": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9992,
+    0.9999,
+    0.9989,
+    0.9988,
+    0.9987
+   ],
+   "plain_bce": 0.018180933110898002,
+   "plain_bce_step100": 0.01967336983723162,
+   "program": [
+    "hasEvent",
+    "id",
+    "eventDate^-1",
+    "id",
+    "eventType"
+   ],
+   "readable": "Ans(Y) <- hasEvent(A1, W) & eventDate(W, A2) & eventType(W, Y)",
+   "seconds": 28.07,
+   "train_errors": 0
+  },
+  "3021": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.999,
+    0.9999,
+    0.9987,
+    0.9993,
+    0.9982
+   ],
+   "plain_bce": 0.018184831737938688,
+   "plain_bce_step100": 0.019716715942311194,
+   "program": [
+    "hasEvent",
+    "id",
+    "eventDate^-1",
+    "id",
+    "eventType"
+   ],
+   "readable": "Ans(Y) <- hasEvent(A1, W) & eventDate(W, A2) & eventType(W, Y)",
+   "seconds": 32.61,
+   "train_errors": 0
+  },
+  "3022": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9999,
+    0.9985,
+    0.9999,
+    0.9991,
+    0.9979
+   ],
+   "plain_bce": 0.018185843242792606,
+   "plain_bce_step100": 0.019797784181513633,
+   "program": [
+    "id",
+    "hasEvent",
+    "id",
+    "eventDate^-1",
+    "eventType"
+   ],
+   "readable": "Ans(Y) <- hasEvent(A1, W) & eventDate(W, A2) & eventType(W, Y)",
+   "seconds": 30.21,
+   "train_errors": 0
+  },
+  "3023": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9999,
+    0.9985,
+    0.9999,
+    0.9984,
+    0.9984
+   ],
+   "plain_bce": 0.018185383300504336,
+   "plain_bce_step100": 0.01974235546734446,
+   "program": [
+    "id",
+    "hasEvent",
+    "id",
+    "eventDate^-1",
+    "eventType"
+   ],
+   "readable": "Ans(Y) <- hasEvent(A1, W) & eventDate(W, A2) & eventType(W, Y)",
+   "seconds": 31.64,
+   "train_errors": 0
+  },
+  "3024": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9999,
+    0.9983,
+    0.9998,
+    0.9997,
+    0.9976
+   ],
+   "plain_bce": 0.01818269890144902,
+   "plain_bce_step100": 0.0197241260245003,
+   "program": [
+    "id",
+    "hasEvent",
+    "id",
+    "eventDate^-1",
+    "eventType"
+   ],
+   "readable": "Ans(Y) <- hasEvent(A1, W) & eventDate(W, A2) & eventType(W, Y)",
+   "seconds": 35.48,
+   "train_errors": 0
+  },
+  "3025": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9999,
+    0.9978,
+    0.9987,
+    0.9999,
+    0.9985
+   ],
+   "plain_bce": 0.01818372621394426,
+   "plain_bce_step100": 0.019732078802491622,
+   "program": [
+    "id",
+    "hasEvent",
+    "eventDate^-1",
+    "id",
+    "eventType"
+   ],
+   "readable": "Ans(Y) <- hasEvent(A1, W) & eventDate(W, A2) & eventType(W, Y)",
+   "seconds": 31.9,
+   "train_errors": 0
+  },
+  "3026": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9999,
+    0.9984,
+    0.9999,
+    0.9991,
+    0.9978
+   ],
+   "plain_bce": 0.018186105798795947,
+   "plain_bce_step100": 0.019829372525403736,
+   "program": [
+    "id",
+    "hasEvent",
+    "id",
+    "eventDate^-1",
+    "eventType"
+   ],
+   "readable": "Ans(Y) <- hasEvent(A1, W) & eventDate(W, A2) & eventType(W, Y)",
+   "seconds": 31.54,
+   "train_errors": 0
+  },
+  "3027": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9991,
+    0.999,
+    1.0,
+    0.998,
+    0.9987
+   ],
+   "plain_bce": 0.018191305683699928,
+   "plain_bce_step100": 0.020059247214571915,
+   "program": [
+    "id",
+    "hasEvent",
+    "id",
+    "eventDate^-1",
+    "eventType"
+   ],
+   "readable": "Ans(Y) <- hasEvent(A1, W) & eventDate(W, A2) & eventType(W, Y)",
+   "seconds": 31.35,
+   "train_errors": 0
+  },
+  "3028": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9991,
+    0.9996,
+    0.998,
+    0.9998,
+    0.9987
+   ],
+   "plain_bce": 0.01818642856872479,
+   "plain_bce_step100": 0.019783529706382457,
+   "program": [
+    "hasEvent",
+    "id",
+    "eventDate^-1",
+    "id",
+    "eventType"
+   ],
+   "readable": "Ans(Y) <- hasEvent(A1, W) & eventDate(W, A2) & eventType(W, Y)",
+   "seconds": 35.0,
+   "train_errors": 0
+  },
+  "3029": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9971,
+    1.0,
+    0.9984,
+    0.9999,
+    0.9993
+   ],
+   "plain_bce": 0.0181791223103391,
+   "plain_bce_step100": 0.019687247204141597,
+   "program": [
+    "hasEvent",
+    "id",
+    "eventDate^-1",
+    "id",
+    "eventType"
+   ],
+   "readable": "Ans(Y) <- hasEvent(A1, W) & eventDate(W, A2) & eventType(W, Y)",
+   "seconds": 36.1,
+   "train_errors": 0
+  },
+  "3030": {
+   "adam_steps": 2000,
+   "max_w": [
+    1.0,
+    0.999,
+    0.9999,
+    0.9985,
+    0.9979
+   ],
+   "plain_bce": 0.018185066401859646,
+   "plain_bce_step100": 0.019740014761108704,
+   "program": [
+    "id",
+    "hasEvent",
+    "id",
+    "eventDate^-1",
+    "eventType"
+   ],
+   "readable": "Ans(Y) <- hasEvent(A1, W) & eventDate(W, A2) & eventType(W, Y)",
+   "seconds": 23.87,
+   "train_errors": 0
+  },
+  "3031": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9995,
+    0.6312,
+    0.9999,
+    0.6312,
+    0.6312
+   ],
+   "plain_bce": 0.17949124351508977,
+   "plain_bce_step100": 0.19929464549038056,
+   "program": [
+    "hasEvent",
+    "eventType",
+    "eventDate^-1",
+    "eventType",
+    "id"
+   ],
+   "readable": "Ans(Y) <- hasEvent(A1, U) & eventType(U, Y) & eventDate(V, A2) & eventType(V, Y)",
+   "seconds": 24.36,
+   "train_errors": 792
+  }
+ }
+}

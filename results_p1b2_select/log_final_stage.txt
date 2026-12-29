@@ -1,0 +1,4 @@
+chosen: C6
+[  812.43s] near misses evt_d3: {'split witness: M has an event of type K; dates of any event of M': {'heldout_questions': 396, 'heldout_differ': 262, 'train_differ': 458}, 'drop M: dates of any event of type K': {'heldout_questions': 396, 'heldout_differ': 380, 'train_differ': 680}, "layout: date of M's first-printed event": {'heldout_questions': 396, 'heldout_differ': 258, 'train_differ': 469}}
+[  814.24s] ledger verified: 907 files; gate: {0: {'export_all_exact': True, 'agreement': 1.0, 'pass': True}, 1: {'export_all_exact': True, 'agreement': 1.0, 'pass': True}, 2: {'export_all_exact': True, 'agreement': 1.0, 'pass': True}}
+[  814.24s] run time 814.8s; peak RSS self 412716 KiB, children max 351312 KiB

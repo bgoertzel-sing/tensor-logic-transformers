@@ -1,0 +1,23 @@
+	Command being timed: "python3 run_all.py --out results_p1b2_gate --setting S1 --f3b C6 --heldout-seed tlt-p1b2-heldout-F3b-2026-12-29 --exclude-pool-seeds tlt-p1b-heldout-F3a-2026-12-29 tlt-p1b2-dev-2026-12-29"
+	User time (seconds): 3160.79
+	System time (seconds): 39.16
+	Percent of CPU this job got: 392%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 13:36.18
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 412716
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 28
+	Minor (reclaiming a frame) page faults: 14872107
+	Voluntary context switches: 488
+	Involuntary context switches: 50324
+	Swaps: 0
+	File system inputs: 3176
+	File system outputs: 27912
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
