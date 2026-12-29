@@ -1,0 +1,12 @@
+evt_x3 2000 0.16908 600 Ans(Y) <- eventType(U, A1) & hasEvent(Y, U) & eventDate(V, A2) & hasEvent(Y, V) ham 3 barrier 0.0399
+evt_x3 2001 0.01819 0 Ans(Y) <- eventType(W, A1) & eventDate(W, A2) & hasEvent(Y, W) ham 0 barrier 0.0000
+evt_x3 2002 0.01819 0 Ans(Y) <- eventType(W, A1) & eventDate(W, A2) & hasEvent(Y, W) ham 0 barrier 0.0000
+evt_x3 2003 0.01819 0 Ans(Y) <- eventType(W, A1) & eventDate(W, A2) & hasEvent(Y, W) ham 0 barrier 0.0000
+evt_x3 2004 0.01819 0 Ans(Y) <- eventType(W, A1) & eventDate(W, A2) & hasEvent(Y, W) ham 0 barrier 0.0000
+evt_x3 2005 0.01819 0 Ans(Y) <- eventType(W, A1) & eventDate(W, A2) & hasEvent(Y, W) ham 0 barrier 0.0000
+evt_x3 2006 0.01820 0 Ans(Y) <- eventType(W, A1) & eventDate(W, A2) & hasEvent(Y, W) ham 0 barrier 0.0000
+evt_x3 2007 0.01819 0 Ans(Y) <- eventType(W, A1) & eventDate(W, A2) & hasEvent(Y, W) ham 0 barrier 0.0000
+evt_x3 2008 0.01818 0 Ans(Y) <- eventType(W, A1) & eventDate(W, A2) & hasEvent(Y, W) ham 0 barrier 0.0000
+evt_x3 2009 0.01819 0 Ans(Y) <- eventType(W, A1) & eventDate(W, A2) & hasEvent(Y, W) ham 0 barrier 0.0000
+evt_x3 2010 0.17300 600 Ans(Y) <- eventType(U, A1) & hasEvent(Y, U) & eventDate(V, A2) & hasEvent(Y, V) ham 3 barrier 0.1093
+evt_x3 2011 0.01819 0 Ans(Y) <- eventType(W, A1) & eventDate(W, A2) & hasEvent(Y, W) ham 0 barrier 0.0000

@@ -1,0 +1,12 @@
+arm_d2 2000 0.13269 293 Ans(Y) <- shownFirst(A1, U) & shownFirst(W, U) & armName(V, A2) & armOf(V, W) & armOf(Y, W) ham 4 barrier 0.1624
+arm_d2 2001 0.13398 293 Ans(Y) <- shownFirst(A1, U) & shownFirst(W, U) & armName(V, A2) & armOf(V, W) & armOf(Y, W) ham 4 barrier 0.1586
+arm_d2 2002 0.13398 293 Ans(Y) <- armName(V, A2) & armOf(V, A1) & armOf(Y, A1) ham 3 barrier 0.1034
+arm_d2 2003 0.13213 293 Ans(Y) <- armName(V, A2) & armOf(V, A1) & armOf(Y, A1) ham 3 barrier 0.0765
+arm_d2 2004 0.01820 0 Ans(Y) <- armOf(Y, A1) & armName(Y, A2) ham 0 barrier 0.0000
+arm_d2 2005 0.13398 293 Ans(Y) <- shownFirst(A1, U) & shownFirst(W, U) & armName(V, A2) & armOf(V, W) & armOf(Y, W) ham 4 barrier 0.1571
+arm_d2 2006 0.13398 293 Ans(Y) <- shownFirst(A1, U) & shownFirst(W, U) & armName(V, A2) & armOf(V, W) & armOf(Y, W) ham 4 barrier 0.1587
+arm_d2 2007 0.13398 293 Ans(Y) <- shownFirst(A1, U) & shownFirst(W, U) & armName(V, A2) & armOf(V, W) & armOf(Y, W) ham 4 barrier 0.1580
+arm_d2 2008 0.13204 293 Ans(Y) <- armName(V, A2) & armOf(V, A1) & armOf(Y, A1) ham 3 barrier 0.0761
+arm_d2 2009 0.13284 293 Ans(Y) <- shownFirst(A1, U) & shownFirst(W, U) & armName(V, A2) & armOf(V, W) & armOf(Y, W) ham 4 barrier 0.1622
+arm_d2 2010 0.13354 293 Ans(Y) <- shownFirst(A1, U) & shownFirst(W, U) & armName(V, A2) & armOf(V, W) & armOf(Y, W) ham 4 barrier 0.1614
+arm_d2 2011 0.13398 293 Ans(Y) <- shownFirst(A1, U) & shownFirst(W, U) & armName(V, A2) & armOf(V, W) & armOf(Y, W) ham 4 barrier 0.1578
