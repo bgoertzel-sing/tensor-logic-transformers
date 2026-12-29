@@ -13,6 +13,7 @@ export P1E_EVIDENCE="$tmp/ev"
 cd "$tmp/code"
 python3 map_all.py
 python3 count.py
+python3 verify.py
 python3 power.py
 cd - > /dev/null
 for f in count.json examples.json power.json; do cmp "$tmp/code/results/$f" "results/$f" && echo "same: $f"; done

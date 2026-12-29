@@ -14,6 +14,7 @@ Rerun from the cached replies, without network: `census/reproduce.sh`
 | `mapping.py`, `map_all.py` | accept or refuse name matches; write `mapping.json` |
 | `prepare.py` | copies the census inputs and stores which arm is shown first |
 | `count.py` | splits, leak checks, planted case and the count |
+| `verify.py` | recomputes the class-level figures with separate set logic and compares them with `count.py` |
 | `power.py` | how many disagreeing families an interval needs |
 | `sample_check.py` | draws the samples for the hand check |
 | `results/` | outputs |
