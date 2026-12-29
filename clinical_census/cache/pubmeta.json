@@ -1,0 +1,2296 @@
+{
+ "11252291": {
+  "chemicals": [
+   "Serotonin Receptor Agonists",
+   "Sumatriptan"
+  ],
+  "mesh": [
+   "Acute Disease",
+   "Drug Interactions",
+   "Humans",
+   "Migraine Disorders",
+   "Serotonin Receptor Agonists",
+   "Sumatriptan"
+  ],
+  "pubtypes": [
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't",
+   "Systematic Review"
+  ]
+ },
+ "11817980": {
+  "chemicals": [
+   "Indoles",
+   "Serotonin Receptor Agonists",
+   "Tryptamines",
+   "almotriptan"
+  ],
+  "mesh": [
+   "Animals",
+   "Drug Interactions",
+   "Humans",
+   "Indoles",
+   "Migraine Disorders",
+   "Serotonin Receptor Agonists",
+   "Tryptamines"
+  ],
+  "pubtypes": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "11844897": {
+  "chemicals": [
+   "Aspirin",
+   "Metoclopramide",
+   "Oxazolidinones",
+   "Serotonin Receptor Agonists",
+   "Tryptamines",
+   "zolmitriptan"
+  ],
+  "mesh": [
+   "Acute Disease",
+   "Administration, Oral",
+   "Adolescent",
+   "Adult",
+   "Aged",
+   "Aspirin",
+   "Double-Blind Method",
+   "Drug Therapy, Combination",
+   "Female",
+   "Humans",
+   "Male",
+   "Metoclopramide",
+   "Middle Aged",
+   "Migraine Disorders",
+   "Oxazolidinones",
+   "Serotonin Receptor Agonists",
+   "Treatment Outcome",
+   "Tryptamines"
+  ],
+  "pubtypes": [
+   "Clinical Trial",
+   "Comparative Study",
+   "Journal Article",
+   "Multicenter Study",
+   "Randomized Controlled Trial",
+   "Research Support, Non-U.S. Gov't"
+  ]
+ },
+ "11966860": {
+  "chemicals": [
+   "Serotonin Receptor Agonists",
+   "Sumatriptan",
+   "Tryptamines"
+  ],
+  "mesh": [
+   "Acute Disease",
+   "Decision Support Techniques",
+   "Endpoint Determination",
+   "Humans",
+   "Meta-Analysis as Topic",
+   "Migraine Disorders",
+   "Patient Satisfaction",
+   "Randomized Controlled Trials as Topic",
+   "Serotonin Receptor Agonists",
+   "Sumatriptan",
+   "Treatment Outcome",
+   "Tryptamines"
+  ],
+  "pubtypes": [
+   "Journal Article"
+  ]
+ },
+ "12044621": {
+  "chemicals": [
+   "Analgesics",
+   "Serotonin Receptor Agonists"
+  ],
+  "mesh": [
+   "Acute Disease",
+   "Analgesics",
+   "Clinical Trials as Topic",
+   "Humans",
+   "Migraine Disorders",
+   "Serotonin Receptor Agonists"
+  ],
+  "pubtypes": [
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't",
+   "Systematic Review"
+  ]
+ },
+ "12056924": {
+  "chemicals": [
+   "Indoles",
+   "Serotonin Receptor Agonists",
+   "Tryptamines",
+   "almotriptan"
+  ],
+  "mesh": [
+   "Clinical Trials as Topic",
+   "Dose-Response Relationship, Drug",
+   "Humans",
+   "Indoles",
+   "Migraine Disorders",
+   "Serotonin Receptor Agonists",
+   "Treatment Outcome",
+   "Tryptamines"
+  ],
+  "pubtypes": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "12100094": {
+  "chemicals": [
+   "Anti-Inflammatory Agents, Non-Steroidal",
+   "Cyclooxygenase Inhibitors",
+   "Lactones",
+   "Serotonin Receptor Agonists",
+   "Sulfones",
+   "Triazoles",
+   "Tryptamines",
+   "rizatriptan",
+   "rofecoxib"
+  ],
+  "mesh": [
+   "Adolescent",
+   "Adult",
+   "Anti-Inflammatory Agents, Non-Steroidal",
+   "Cyclooxygenase Inhibitors",
+   "Drug Therapy, Combination",
+   "Female",
+   "Humans",
+   "Lactones",
+   "Male",
+   "Middle Aged",
+   "Migraine Disorders",
+   "Nausea",
+   "Pilot Projects",
+   "Prospective Studies",
+   "Recurrence",
+   "Serotonin Receptor Agonists",
+   "Sulfones",
+   "Triazoles",
+   "Tryptamines"
+  ],
+  "pubtypes": [
+   "Clinical Trial",
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ]
+ },
+ "12921494": {
+  "chemicals": [
+   "Oxazolidinones",
+   "Serotonin Receptor Agonists",
+   "Tryptamines",
+   "zolmitriptan"
+  ],
+  "mesh": [
+   "Administration, Intranasal",
+   "Adolescent",
+   "Adult",
+   "Aged",
+   "Cross-Over Studies",
+   "Double-Blind Method",
+   "Female",
+   "Humans",
+   "Male",
+   "Middle Aged",
+   "Migraine Disorders",
+   "Oxazolidinones",
+   "Patient Satisfaction",
+   "Serotonin Receptor Agonists",
+   "Time Factors",
+   "Treatment Outcome",
+   "Tryptamines"
+  ],
+  "pubtypes": [
+   "Clinical Trial",
+   "Journal Article",
+   "Multicenter Study",
+   "Randomized Controlled Trial",
+   "Research Support, Non-U.S. Gov't"
+  ]
+ },
+ "12940804": {
+  "chemicals": [
+   "Anti-Inflammatory Agents, Non-Steroidal",
+   "Antiemetics",
+   "Caffeine",
+   "Central Nervous System Stimulants",
+   "Drug Combinations",
+   "Indomethacin",
+   "Prochlorperazine",
+   "Serotonin Receptor Agonists",
+   "Sumatriptan",
+   "Suppositories"
+  ],
+  "mesh": [
+   "Acute Disease",
+   "Adult",
+   "Anti-Inflammatory Agents, Non-Steroidal",
+   "Antiemetics",
+   "Caffeine",
+   "Central Nervous System Stimulants",
+   "Cross-Over Studies",
+   "Drug Combinations",
+   "Female",
+   "Humans",
+   "Indomethacin",
+   "Male",
+   "Migraine Disorders",
+   "Prochlorperazine",
+   "Recurrence",
+   "Research Design",
+   "Serotonin Receptor Agonists",
+   "Sumatriptan",
+   "Suppositories",
+   "Treatment Outcome"
+  ],
+  "pubtypes": [
+   "Clinical Trial",
+   "Comparative Study",
+   "Journal Article",
+   "Multicenter Study",
+   "Randomized Controlled Trial"
+  ]
+ },
+ "15222892": {
+  "chemicals": [
+   "Anti-Inflammatory Agents, Non-Steroidal",
+   "Cyclooxygenase Inhibitors",
+   "Lactones",
+   "Serotonin Receptor Agonists",
+   "Sulfones",
+   "Triazoles",
+   "Tryptamines",
+   "ortho-Aminobenzoates",
+   "rizatriptan",
+   "rofecoxib",
+   "tolfenamic acid"
+  ],
+  "mesh": [
+   "Acute Disease",
+   "Adolescent",
+   "Adult",
+   "Aged",
+   "Anti-Inflammatory Agents, Non-Steroidal",
+   "Cyclooxygenase Inhibitors",
+   "Drug Therapy, Combination",
+   "Female",
+   "Humans",
+   "Lactones",
+   "Male",
+   "Middle Aged",
+   "Migraine Disorders",
+   "Secondary Prevention",
+   "Serotonin Receptor Agonists",
+   "Sulfones",
+   "Treatment Outcome",
+   "Triazoles",
+   "Tryptamines",
+   "ortho-Aminobenzoates"
+  ],
+  "pubtypes": [
+   "Clinical Trial",
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ]
+ },
+ "15482357": {
+  "chemicals": [
+   "Aspirin",
+   "Ibuprofen",
+   "Sumatriptan"
+  ],
+  "mesh": [
+   "Adult",
+   "Aspirin",
+   "Chemistry, Pharmaceutical",
+   "Chi-Square Distribution",
+   "Confidence Intervals",
+   "Cross-Over Studies",
+   "Double-Blind Method",
+   "Female",
+   "Humans",
+   "Ibuprofen",
+   "Male",
+   "Middle Aged",
+   "Migraine Disorders",
+   "Sumatriptan"
+  ],
+  "pubtypes": [
+   "Clinical Trial",
+   "Comparative Study",
+   "Journal Article",
+   "Multicenter Study",
+   "Randomized Controlled Trial",
+   "Research Support, Non-U.S. Gov't"
+  ]
+ },
+ "15697326": {
+  "chemicals": [
+   "Oxazolidinones",
+   "Serotonin Receptor Agonists",
+   "Sumatriptan",
+   "Tryptamines",
+   "zolmitriptan"
+  ],
+  "mesh": [
+   "Administration, Intranasal",
+   "Adolescent",
+   "Adult",
+   "Aged",
+   "Double-Blind Method",
+   "Drug Tolerance",
+   "Female",
+   "Humans",
+   "Male",
+   "Middle Aged",
+   "Migraine Disorders",
+   "Oxazolidinones",
+   "Pain Measurement",
+   "Reaction Time",
+   "Recurrence",
+   "Serotonin Receptor Agonists",
+   "Sumatriptan",
+   "Time Factors",
+   "Treatment Outcome",
+   "Tryptamines"
+  ],
+  "pubtypes": [
+   "Clinical Trial",
+   "Comparative Study",
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Research Support, Non-U.S. Gov't"
+  ]
+ },
+ "15701219": {
+  "chemicals": [
+   "Placebos",
+   "Sumatriptan",
+   "Tablets",
+   "Vasoconstrictor Agents"
+  ],
+  "mesh": [
+   "Adult",
+   "Chemistry, Pharmaceutical",
+   "Double-Blind Method",
+   "Female",
+   "Humans",
+   "Male",
+   "Middle Aged",
+   "Migraine Disorders",
+   "Placebos",
+   "Solubility",
+   "Sumatriptan",
+   "Tablets",
+   "Treatment Outcome",
+   "Vasoconstrictor Agents"
+  ],
+  "pubtypes": [
+   "Clinical Trial",
+   "Journal Article",
+   "Multicenter Study",
+   "Randomized Controlled Trial",
+   "Research Support, Non-U.S. Gov't"
+  ]
+ },
+ "15836571": {
+  "chemicals": [
+   "Serotonin Receptor Agonists",
+   "Sumatriptan"
+  ],
+  "mesh": [
+   "Adult",
+   "Aged",
+   "Cross-Over Studies",
+   "Dose-Response Relationship, Drug",
+   "Female",
+   "Humans",
+   "Injections, Subcutaneous",
+   "Male",
+   "Middle Aged",
+   "Migraine Disorders",
+   "Patient Satisfaction",
+   "Pilot Projects",
+   "Prospective Studies",
+   "Serotonin Receptor Agonists",
+   "Sumatriptan",
+   "Treatment Outcome"
+  ],
+  "pubtypes": [
+   "Clinical Trial",
+   "Comparative Study",
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Research Support, Non-U.S. Gov't"
+  ]
+ },
+ "15920336": {
+  "chemicals": [
+   "Indoles",
+   "Serotonin Receptor Agonists",
+   "Tryptamines",
+   "almotriptan"
+  ],
+  "mesh": [
+   "Germany",
+   "Humans",
+   "Indoles",
+   "Migraine Disorders",
+   "Product Surveillance, Postmarketing",
+   "Randomized Controlled Trials as Topic",
+   "Serotonin Receptor Agonists",
+   "Spain",
+   "Treatment Outcome",
+   "Tryptamines"
+  ],
+  "pubtypes": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "16109111": {
+  "chemicals": [
+   "Anti-Inflammatory Agents, Non-Steroidal",
+   "Naproxen",
+   "Serotonin Receptor Agonists",
+   "Sumatriptan"
+  ],
+  "mesh": [
+   "Acute Disease",
+   "Adult",
+   "Anti-Inflammatory Agents, Non-Steroidal",
+   "Double-Blind Method",
+   "Drug Synergism",
+   "Drug Therapy, Combination",
+   "Fatigue",
+   "Female",
+   "Humans",
+   "Male",
+   "Middle Aged",
+   "Migraine Disorders",
+   "Naproxen",
+   "Prospective Studies",
+   "Serotonin Receptor Agonists",
+   "Sumatriptan",
+   "Tinnitus",
+   "Treatment Outcome"
+  ],
+  "pubtypes": [
+   "Journal Article",
+   "Multicenter Study",
+   "Randomized Controlled Trial",
+   "Research Support, Non-U.S. Gov't"
+  ]
+ },
+ "1653141": {
+  "chemicals": [
+   "Indoles",
+   "Sulfonamides",
+   "Sumatriptan",
+   "Vasoconstrictor Agents"
+  ],
+  "mesh": [
+   "Absorption",
+   "Administration, Intranasal",
+   "Adult",
+   "Disability Evaluation",
+   "Double-Blind Method",
+   "Female",
+   "Humans",
+   "Indoles",
+   "Male",
+   "Middle Aged",
+   "Migraine Disorders",
+   "Nausea",
+   "Recurrence",
+   "Sulfonamides",
+   "Sumatriptan",
+   "Vasoconstrictor Agents",
+   "Vomiting"
+  ],
+  "pubtypes": [
+   "Clinical Trial",
+   "Journal Article",
+   "Multicenter Study",
+   "Randomized Controlled Trial"
+  ]
+ },
+ "16618262": {
+  "chemicals": [
+   "Acetaminophen",
+   "Analgesics, Non-Narcotic",
+   "Anti-Inflammatory Agents, Non-Steroidal",
+   "Aspirin",
+   "Caffeine",
+   "Central Nervous System Stimulants",
+   "Ibuprofen"
+  ],
+  "mesh": [
+   "Acetaminophen",
+   "Adult",
+   "Analgesics, Non-Narcotic",
+   "Anti-Inflammatory Agents, Non-Steroidal",
+   "Aspirin",
+   "Caffeine",
+   "Central Nervous System Stimulants",
+   "Double-Blind Method",
+   "Drug Therapy, Combination",
+   "Female",
+   "Humans",
+   "Ibuprofen",
+   "Male",
+   "Migraine Disorders"
+  ],
+  "pubtypes": [
+   "Comparative Study",
+   "Journal Article",
+   "Multicenter Study",
+   "Randomized Controlled Trial"
+  ]
+ },
+ "17156263": {
+  "chemicals": [
+   "Oxazolidinones",
+   "Serotonin Receptor Agonists",
+   "Tryptamines",
+   "almotriptan",
+   "zolmitriptan"
+  ],
+  "mesh": [
+   "Acute Disease",
+   "Adolescent",
+   "Adult",
+   "Aged",
+   "Double-Blind Method",
+   "Female",
+   "Humans",
+   "Male",
+   "Middle Aged",
+   "Migraine Disorders",
+   "Oxazolidinones",
+   "Patient Satisfaction",
+   "Serotonin Receptor Agonists",
+   "Treatment Outcome",
+   "Tryptamines"
+  ],
+  "pubtypes": [
+   "Comparative Study",
+   "Journal Article",
+   "Multicenter Study",
+   "Randomized Controlled Trial",
+   "Research Support, Non-U.S. Gov't"
+  ]
+ },
+ "17355546": {
+  "chemicals": [
+   "Caffeine",
+   "Ergotamine",
+   "Phosphodiesterase Inhibitors",
+   "Serotonin Receptor Agonists",
+   "Tryptamines",
+   "Vasoconstrictor Agents",
+   "almotriptan"
+  ],
+  "mesh": [
+   "Acute Disease",
+   "Adult",
+   "Caffeine",
+   "Cross-Over Studies",
+   "Double-Blind Method",
+   "Drug Therapy, Combination",
+   "Ergotamine",
+   "Female",
+   "Humans",
+   "Male",
+   "Migraine Disorders",
+   "Nausea",
+   "Patient Satisfaction",
+   "Phosphodiesterase Inhibitors",
+   "Photophobia",
+   "Serotonin Receptor Agonists",
+   "Treatment Outcome",
+   "Tryptamines",
+   "Vasoconstrictor Agents"
+  ],
+  "pubtypes": [
+   "Comparative Study",
+   "Journal Article",
+   "Multicenter Study",
+   "Randomized Controlled Trial"
+  ]
+ },
+ "17405970": {
+  "chemicals": [
+   "Anti-Inflammatory Agents, Non-Steroidal",
+   "Drug Combinations",
+   "Naproxen",
+   "Sumatriptan",
+   "Tablets",
+   "Vasoconstrictor Agents"
+  ],
+  "mesh": [
+   "Adult",
+   "Anti-Inflammatory Agents, Non-Steroidal",
+   "Double-Blind Method",
+   "Drug Combinations",
+   "Female",
+   "Humans",
+   "Male",
+   "Middle Aged",
+   "Migraine Disorders",
+   "Naproxen",
+   "Sumatriptan",
+   "Tablets",
+   "Vasoconstrictor Agents"
+  ],
+  "pubtypes": [
+   "Comparative Study",
+   "Journal Article",
+   "Multicenter Study",
+   "Randomized Controlled Trial",
+   "Research Support, Non-U.S. Gov't"
+  ]
+ },
+ "17627707": {
+  "chemicals": [
+   "Analgesics",
+   "Caffeine",
+   "Drug Combinations",
+   "Indomethacin",
+   "Indoprocaf",
+   "Prochlorperazine",
+   "Sumatriptan"
+  ],
+  "mesh": [
+   "Administration, Oral",
+   "Adolescent",
+   "Adult",
+   "Analgesics",
+   "Caffeine",
+   "Double-Blind Method",
+   "Drug Combinations",
+   "Female",
+   "Humans",
+   "Indomethacin",
+   "Male",
+   "Middle Aged",
+   "Migraine Disorders",
+   "Prochlorperazine",
+   "Recurrence",
+   "Sumatriptan",
+   "Treatment Outcome"
+  ],
+  "pubtypes": [
+   "Comparative Study",
+   "Journal Article",
+   "Multicenter Study",
+   "Randomized Controlled Trial",
+   "Research Support, Non-U.S. Gov't"
+  ]
+ },
+ "17914062": {
+  "chemicals": [
+   "Azepines",
+   "Calcitonin Gene-Related Peptide Receptor Antagonists",
+   "Imidazoles",
+   "Receptors, Calcitonin Gene-Related Peptide",
+   "telcagepant"
+  ],
+  "mesh": [
+   "Administration, Oral",
+   "Adult",
+   "Azepines",
+   "Calcitonin Gene-Related Peptide Receptor Antagonists",
+   "Dose-Response Relationship, Drug",
+   "Double-Blind Method",
+   "Female",
+   "Humans",
+   "Imidazoles",
+   "Male",
+   "Migraine Disorders",
+   "Receptors, Calcitonin Gene-Related Peptide",
+   "Time Factors"
+  ],
+  "pubtypes": [
+   "Comparative Study",
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ]
+ },
+ "18606965": {
+  "chemicals": [
+   "Naproxen",
+   "Sumatriptan"
+  ],
+  "mesh": [
+   "Adult",
+   "Aged",
+   "Double-Blind Method",
+   "Drug Therapy, Combination",
+   "Female",
+   "Humans",
+   "Male",
+   "Middle Aged",
+   "Migraine Disorders",
+   "Naproxen",
+   "Nausea",
+   "Sumatriptan",
+   "Treatment Outcome"
+  ],
+  "pubtypes": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ]
+ },
+ "18644036": {
+  "chemicals": [
+   "Anti-Inflammatory Agents, Non-Steroidal",
+   "Diclofenac",
+   "Serotonin Receptor Agonists",
+   "Tryptamines",
+   "aceclofenac",
+   "almotriptan"
+  ],
+  "mesh": [
+   "Adult",
+   "Anti-Inflammatory Agents, Non-Steroidal",
+   "Diclofenac",
+   "Drug Therapy, Combination",
+   "Female",
+   "Humans",
+   "Logistic Models",
+   "Male",
+   "Middle Aged",
+   "Migraine Disorders",
+   "Multivariate Analysis",
+   "Physical Stimulation",
+   "Pilot Projects",
+   "Prevalence",
+   "Serotonin Receptor Agonists",
+   "Somatosensory Disorders",
+   "Treatment Outcome",
+   "Tryptamines"
+  ],
+  "pubtypes": [
+   "Journal Article",
+   "Multicenter Study",
+   "Randomized Controlled Trial"
+  ]
+ },
+ "19031496": {
+  "chemicals": [
+   "Dexamethasone",
+   "Triazoles",
+   "Tryptamines",
+   "rizatriptan"
+  ],
+  "mesh": [
+   "Cross-Over Studies",
+   "Dexamethasone",
+   "Drug Therapy, Combination",
+   "Female",
+   "Headache",
+   "Humans",
+   "Menstruation",
+   "Triazoles",
+   "Tryptamines"
+  ],
+  "pubtypes": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ]
+ },
+ "19418289": {
+  "chemicals": [
+   "Analgesics, Non-Narcotic",
+   "Caffeine",
+   "Ergotamine",
+   "Tryptamines",
+   "almotriptan"
+  ],
+  "mesh": [
+   "Analgesics, Non-Narcotic",
+   "Caffeine",
+   "Cost-Benefit Analysis",
+   "Costs and Cost Analysis",
+   "Ergotamine",
+   "Health Care Costs",
+   "Humans",
+   "Migraine Disorders",
+   "Patient Satisfaction",
+   "Quality of Life",
+   "Treatment Outcome",
+   "Tryptamines"
+  ],
+  "pubtypes": [
+   "Comparative Study",
+   "English Abstract",
+   "Journal Article"
+  ]
+ },
+ "19486178": {
+  "chemicals": [
+   "Cyclooxygenase Inhibitors",
+   "Naproxen",
+   "Serotonin Receptor Agonists",
+   "Sumatriptan",
+   "Tryptamines"
+  ],
+  "mesh": [
+   "Adolescent",
+   "Adult",
+   "Aged",
+   "Cross-Over Studies",
+   "Cyclooxygenase Inhibitors",
+   "Dose-Response Relationship, Drug",
+   "Double-Blind Method",
+   "Drug Administration Schedule",
+   "Drug Tolerance",
+   "Female",
+   "Half-Life",
+   "Humans",
+   "Male",
+   "Middle Aged",
+   "Migraine Disorders",
+   "Naproxen",
+   "Serotonin Receptor Agonists",
+   "Sumatriptan",
+   "Treatment Outcome",
+   "Tryptamines",
+   "Young Adult"
+  ],
+  "pubtypes": [
+   "Journal Article",
+   "Multicenter Study",
+   "Randomized Controlled Trial",
+   "Research Support, Non-U.S. Gov't"
+  ]
+ },
+ "19546766": {
+  "chemicals": [
+   "Drug Combinations",
+   "Naproxen",
+   "Sumatriptan"
+  ],
+  "mesh": [
+   "Administration, Oral",
+   "Adult",
+   "Double-Blind Method",
+   "Drug Combinations",
+   "Dysmenorrhea",
+   "Female",
+   "Humans",
+   "Migraine Disorders",
+   "Naproxen",
+   "Sumatriptan"
+  ],
+  "pubtypes": [
+   "Journal Article",
+   "Multicenter Study",
+   "Randomized Controlled Trial",
+   "Research Support, Non-U.S. Gov't"
+  ]
+ },
+ "20393963": {
+  "chemicals": [
+   "Anti-Inflammatory Agents, Non-Steroidal",
+   "Antiemetics",
+   "Aspirin",
+   "Metoclopramide",
+   "Sumatriptan"
+  ],
+  "mesh": [
+   "Adult",
+   "Anti-Inflammatory Agents, Non-Steroidal",
+   "Antiemetics",
+   "Aspirin",
+   "Drug Therapy, Combination",
+   "Humans",
+   "Metoclopramide",
+   "Migraine Disorders",
+   "Nausea",
+   "Photophobia",
+   "Randomized Controlled Trials as Topic",
+   "Sumatriptan",
+   "Vomiting"
+  ],
+  "pubtypes": [
+   "Journal Article",
+   "Meta-Analysis",
+   "Systematic Review"
+  ]
+ },
+ "20927770": {
+  "chemicals": [
+   "Analgesics, Non-Narcotic",
+   "Antiemetics",
+   "Ibuprofen"
+  ],
+  "mesh": [
+   "Administration, Oral",
+   "Adult",
+   "Analgesics, Non-Narcotic",
+   "Antiemetics",
+   "Drug Therapy, Combination",
+   "Humans",
+   "Ibuprofen",
+   "Migraine Disorders",
+   "Randomized Controlled Trials as Topic"
+  ],
+  "pubtypes": [
+   "Journal Article",
+   "Meta-Analysis",
+   "Systematic Review"
+  ]
+ },
+ "20937606": {
+  "chemicals": [
+   "Analgesics",
+   "Azepines",
+   "Calcitonin Gene-Related Peptide Receptor Antagonists",
+   "Imidazoles",
+   "Oxazolidinones",
+   "Serotonin 5-HT1 Receptor Antagonists",
+   "Tryptamines",
+   "telcagepant",
+   "zolmitriptan"
+  ],
+  "mesh": [
+   "Adult",
+   "Analgesics",
+   "Azepines",
+   "Calcitonin Gene-Related Peptide Receptor Antagonists",
+   "Double-Blind Method",
+   "Female",
+   "Humans",
+   "Imidazoles",
+   "Male",
+   "Migraine Disorders",
+   "Oxazolidinones",
+   "Pain",
+   "Research Design",
+   "Serotonin 5-HT1 Receptor Antagonists",
+   "Tryptamines"
+  ],
+  "pubtypes": [
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Research Support, N.I.H., Extramural",
+   "Research Support, Non-U.S. Gov't"
+  ]
+ },
+ "21069700": {
+  "chemicals": [
+   "Acetaminophen",
+   "Analgesics, Non-Narcotic",
+   "Antiemetics",
+   "Metoclopramide",
+   "Sumatriptan"
+  ],
+  "mesh": [
+   "Acetaminophen",
+   "Adult",
+   "Analgesics, Non-Narcotic",
+   "Antiemetics",
+   "Drug Therapy, Combination",
+   "Humans",
+   "Hyperacusis",
+   "Metoclopramide",
+   "Migraine Disorders",
+   "Photophobia",
+   "Randomized Controlled Trials as Topic",
+   "Sumatriptan"
+  ],
+  "pubtypes": [
+   "Journal Article",
+   "Meta-Analysis",
+   "Systematic Review"
+  ]
+ },
+ "21179523": {
+  "chemicals": [],
+  "mesh": [],
+  "pubtypes": [
+   "Journal Article"
+  ]
+ },
+ "21227540": {
+  "chemicals": [
+   "Analgesics",
+   "Metoclopramide"
+  ],
+  "mesh": [
+   "Acute Disease",
+   "Adult",
+   "Akathisia, Drug-Induced",
+   "Analgesics",
+   "Dose-Response Relationship, Drug",
+   "Double-Blind Method",
+   "Emergency Service, Hospital",
+   "Female",
+   "Humans",
+   "Infusions, Intraventricular",
+   "Male",
+   "Metoclopramide",
+   "Migraine without Aura",
+   "Pain Measurement",
+   "Sleep Stages",
+   "Treatment Outcome"
+  ],
+  "pubtypes": [
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Research Support, N.I.H., Extramural"
+  ]
+ },
+ "21383045": {
+  "chemicals": [
+   "2-(8-(3,5-difluorophenyl)-10-oxo-6,9-diazaspiro(4.5)dec-9-yl)-N-(2'-oxo-1,1',2',3-tetrahydrospiro(indene-2,3'-pyrrolo(2,3-b)pyridin)-5-yl)acetamide",
+   "Bridged Bicyclo Compounds, Heterocyclic",
+   "Calcitonin Gene-Related Peptide Receptor Antagonists",
+   "Spiro Compounds"
+  ],
+  "mesh": [
+   "Acute Disease",
+   "Adult",
+   "Bridged Bicyclo Compounds, Heterocyclic",
+   "Calcitonin Gene-Related Peptide Receptor Antagonists",
+   "Dose-Response Relationship, Drug",
+   "Female",
+   "Humans",
+   "Male",
+   "Middle Aged",
+   "Migraine Disorders",
+   "Placebo Effect",
+   "Severity of Illness Index",
+   "Spiro Compounds",
+   "Treatment Outcome"
+  ],
+  "pubtypes": [
+   "Journal Article",
+   "Multicenter Study",
+   "Randomized Controlled Trial",
+   "Research Support, Non-U.S. Gov't"
+  ]
+ },
+ "21457238": {
+  "chemicals": [
+   "Acetaminophen",
+   "Analgesics",
+   "Anti-Inflammatory Agents, Non-Steroidal",
+   "Azepines",
+   "Calcitonin Gene-Related Peptide Receptor Antagonists",
+   "Ibuprofen",
+   "Imidazoles",
+   "Receptors, Calcitonin Gene-Related Peptide",
+   "telcagepant"
+  ],
+  "mesh": [
+   "Acetaminophen",
+   "Adult",
+   "Analgesics",
+   "Anti-Inflammatory Agents, Non-Steroidal",
+   "Azepines",
+   "Calcitonin Gene-Related Peptide Receptor Antagonists",
+   "Double-Blind Method",
+   "Drug Therapy, Combination",
+   "Female",
+   "Humans",
+   "Ibuprofen",
+   "Imidazoles",
+   "Male",
+   "Middle Aged",
+   "Migraine Disorders",
+   "Receptors, Calcitonin Gene-Related Peptide"
+  ],
+  "pubtypes": [
+   "Comparative Study",
+   "Journal Article",
+   "Multicenter Study",
+   "Randomized Controlled Trial",
+   "Research Support, Non-U.S. Gov't"
+  ]
+ },
+ "22103635": {
+  "chemicals": [
+   "Barbiturates",
+   "Drug Combinations",
+   "Naproxen",
+   "Sumatriptan",
+   "butalbital"
+  ],
+  "mesh": [
+   "Adolescent",
+   "Adult",
+   "Aged",
+   "Barbiturates",
+   "Cross-Over Studies",
+   "Double-Blind Method",
+   "Drug Combinations",
+   "Female",
+   "Humans",
+   "Male",
+   "Middle Aged",
+   "Migraine Disorders",
+   "Naproxen",
+   "Sumatriptan",
+   "Young Adult"
+  ],
+  "pubtypes": [
+   "Clinical Trial, Phase III",
+   "Comparative Study",
+   "Journal Article",
+   "Multicenter Study",
+   "Randomized Controlled Trial"
+  ]
+ },
+ "22336852": {
+  "chemicals": [
+   "Analgesics",
+   "Antiemetics",
+   "Diclofenac",
+   "Sumatriptan"
+  ],
+  "mesh": [
+   "Acute Disease",
+   "Adult",
+   "Analgesics",
+   "Antiemetics",
+   "Diclofenac",
+   "Drug Therapy, Combination",
+   "Humans",
+   "Hyperacusis",
+   "Migraine Disorders",
+   "Nausea",
+   "Photophobia",
+   "Sumatriptan"
+  ],
+  "pubtypes": [
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't",
+   "Systematic Review"
+  ]
+ },
+ "22336869": {
+  "chemicals": [
+   "Serotonin 5-HT1 Receptor Agonists",
+   "Sumatriptan"
+  ],
+  "mesh": [
+   "Acute Disease",
+   "Adult",
+   "Humans",
+   "Injections, Subcutaneous",
+   "Migraine Disorders",
+   "Pain Management",
+   "Randomized Controlled Trials as Topic",
+   "Serotonin 5-HT1 Receptor Agonists",
+   "Sumatriptan",
+   "Time Factors"
+  ],
+  "pubtypes": [
+   "Journal Article",
+   "Meta-Analysis",
+   "Research Support, Non-U.S. Gov't",
+   "Systematic Review"
+  ]
+ },
+ "22585767": {
+  "chemicals": [
+   "Naproxen",
+   "Placebos",
+   "Sumatriptan"
+  ],
+  "mesh": [
+   "Adolescent",
+   "Child",
+   "Dose-Response Relationship, Drug",
+   "Double-Blind Method",
+   "Drug Therapy, Combination",
+   "Female",
+   "Humans",
+   "Male",
+   "Migraine Disorders",
+   "Naproxen",
+   "Pain Measurement",
+   "Placebos",
+   "Single-Blind Method",
+   "Sumatriptan",
+   "Treatment Outcome"
+  ],
+  "pubtypes": [
+   "Comparative Study",
+   "Journal Article",
+   "Multicenter Study",
+   "Randomized Controlled Trial",
+   "Research Support, Non-U.S. Gov't"
+  ]
+ },
+ "23054063": {
+  "chemicals": [
+   "Acetaminophen",
+   "Analgesics, Non-Narcotic",
+   "Caffeine",
+   "Sumatriptan",
+   "Vasoconstrictor Agents"
+  ],
+  "mesh": [
+   "Acetaminophen",
+   "Adult",
+   "Analgesics, Non-Narcotic",
+   "Caffeine",
+   "Double-Blind Method",
+   "Drug Therapy, Combination",
+   "Female",
+   "Follow-Up Studies",
+   "Humans",
+   "Male",
+   "Migraine Disorders",
+   "Pain Measurement",
+   "Sumatriptan",
+   "Treatment Outcome",
+   "Vasoconstrictor Agents"
+  ],
+  "pubtypes": [
+   "Comparative Study",
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Research Support, Non-U.S. Gov't"
+  ]
+ },
+ "23575981": {
+  "chemicals": [
+   "Analgesics",
+   "Tryptamines"
+  ],
+  "mesh": [
+   "Adolescent",
+   "Analgesics",
+   "Child",
+   "Drug Therapy, Combination",
+   "Humans",
+   "Migraine Disorders",
+   "Tryptamines"
+  ],
+  "pubtypes": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "23633348": {
+  "chemicals": [
+   "Analgesics, Non-Narcotic",
+   "Antiemetics",
+   "Ibuprofen"
+  ],
+  "mesh": [
+   "Administration, Oral",
+   "Adult",
+   "Analgesics, Non-Narcotic",
+   "Antiemetics",
+   "Drug Therapy, Combination",
+   "Humans",
+   "Ibuprofen",
+   "Migraine Disorders",
+   "Randomized Controlled Trials as Topic"
+  ],
+  "pubtypes": [
+   "Journal Article",
+   "Meta-Analysis",
+   "Research Support, Non-U.S. Gov't",
+   "Systematic Review"
+  ]
+ },
+ "23633349": {
+  "chemicals": [
+   "Acetaminophen",
+   "Analgesics, Non-Narcotic",
+   "Antiemetics",
+   "Metoclopramide",
+   "Sumatriptan"
+  ],
+  "mesh": [
+   "Acetaminophen",
+   "Acute Disease",
+   "Adult",
+   "Analgesics, Non-Narcotic",
+   "Antiemetics",
+   "Drug Therapy, Combination",
+   "Humans",
+   "Hyperacusis",
+   "Metoclopramide",
+   "Migraine Disorders",
+   "Photophobia",
+   "Randomized Controlled Trials as Topic",
+   "Sumatriptan"
+  ],
+  "pubtypes": [
+   "Journal Article",
+   "Meta-Analysis",
+   "Research Support, Non-U.S. Gov't",
+   "Systematic Review"
+  ]
+ },
+ "23633350": {
+  "chemicals": [
+   "Anti-Inflammatory Agents, Non-Steroidal",
+   "Antiemetics",
+   "Aspirin",
+   "Metoclopramide",
+   "Sumatriptan"
+  ],
+  "mesh": [
+   "Adult",
+   "Anti-Inflammatory Agents, Non-Steroidal",
+   "Antiemetics",
+   "Aspirin",
+   "Drug Therapy, Combination",
+   "Humans",
+   "Metoclopramide",
+   "Migraine Disorders",
+   "Nausea",
+   "Photophobia",
+   "Randomized Controlled Trials as Topic",
+   "Sumatriptan",
+   "Vomiting"
+  ],
+  "pubtypes": [
+   "Journal Article",
+   "Meta-Analysis",
+   "Research Support, Non-U.S. Gov't",
+   "Systematic Review"
+  ]
+ },
+ "23633360": {
+  "chemicals": [
+   "Analgesics",
+   "Antiemetics",
+   "Diclofenac",
+   "Sumatriptan"
+  ],
+  "mesh": [
+   "Acute Disease",
+   "Adult",
+   "Analgesics",
+   "Antiemetics",
+   "Diclofenac",
+   "Drug Therapy, Combination",
+   "Female",
+   "Humans",
+   "Male",
+   "Migraine Disorders",
+   "Nausea",
+   "Randomized Controlled Trials as Topic",
+   "Sumatriptan"
+  ],
+  "pubtypes": [
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't",
+   "Systematic Review"
+  ]
+ },
+ "23695052": {
+  "chemicals": [
+   "Carbazoles",
+   "Contraceptives, Oral, Hormonal",
+   "Oxazolidinones",
+   "Serotonin Receptor Agonists",
+   "Triazoles",
+   "Tryptamines",
+   "almotriptan",
+   "frovatriptan",
+   "rizatriptan",
+   "zolmitriptan"
+  ],
+  "mesh": [
+   "Carbazoles",
+   "Contraceptives, Oral, Hormonal",
+   "Cross-Over Studies",
+   "Double-Blind Method",
+   "Female",
+   "Humans",
+   "Menstruation",
+   "Migraine Disorders",
+   "Multicenter Studies as Topic",
+   "Oxazolidinones",
+   "Premenstrual Syndrome",
+   "Randomized Controlled Trials as Topic",
+   "Serotonin Receptor Agonists",
+   "Triazoles",
+   "Tryptamines"
+  ],
+  "pubtypes": [
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't"
+  ]
+ },
+ "24020994": {
+  "chemicals": [
+   "Anti-Inflammatory Agents, Non-Steroidal",
+   "Drug Combinations",
+   "Naproxen",
+   "Serotonin 5-HT1 Receptor Agonists",
+   "Sumatriptan"
+  ],
+  "mesh": [
+   "Adolescent",
+   "Adult",
+   "Aged",
+   "Anti-Inflammatory Agents, Non-Steroidal",
+   "Chronic Disease",
+   "Double-Blind Method",
+   "Drug Combinations",
+   "Humans",
+   "Middle Aged",
+   "Migraine Disorders",
+   "Naproxen",
+   "Pilot Projects",
+   "Serotonin 5-HT1 Receptor Agonists",
+   "Sumatriptan",
+   "Treatment Outcome",
+   "Young Adult"
+  ],
+  "pubtypes": [
+   "Comparative Study",
+   "Journal Article",
+   "Multicenter Study",
+   "Randomized Controlled Trial"
+  ]
+ },
+ "24142263": {
+  "chemicals": [
+   "Anti-Inflammatory Agents, Non-Steroidal",
+   "Antiemetics",
+   "Naproxen",
+   "Piperidines",
+   "Sumatriptan",
+   "Tryptamines",
+   "naratriptan"
+  ],
+  "mesh": [
+   "Adult",
+   "Anti-Inflammatory Agents, Non-Steroidal",
+   "Antiemetics",
+   "Drug Therapy, Combination",
+   "Humans",
+   "Migraine Disorders",
+   "Naproxen",
+   "Nausea",
+   "Piperidines",
+   "Randomized Controlled Trials as Topic",
+   "Sumatriptan",
+   "Tryptamines",
+   "Vomiting"
+  ],
+  "pubtypes": [
+   "Journal Article",
+   "Meta-Analysis",
+   "Research Support, Non-U.S. Gov't",
+   "Systematic Review"
+  ]
+ },
+ "24142431": {
+  "chemicals": [
+   "Anti-Inflammatory Agents, Non-Steroidal",
+   "Drug Combinations",
+   "Naproxen",
+   "Serotonin 5-HT1 Receptor Agonists",
+   "Sumatriptan"
+  ],
+  "mesh": [
+   "Acute Disease",
+   "Adult",
+   "Anti-Inflammatory Agents, Non-Steroidal",
+   "Drug Combinations",
+   "Drug Therapy, Combination",
+   "Humans",
+   "Migraine Disorders",
+   "Naproxen",
+   "Randomized Controlled Trials as Topic",
+   "Serotonin 5-HT1 Receptor Agonists",
+   "Sumatriptan"
+  ],
+  "pubtypes": [
+   "Journal Article",
+   "Meta-Analysis",
+   "Research Support, Non-U.S. Gov't",
+   "Systematic Review"
+  ]
+ },
+ "24363238": {
+  "chemicals": [
+   "Analgesics",
+   "Anti-Inflammatory Agents, Non-Steroidal",
+   "Carbazoles",
+   "Drug Combinations",
+   "Ketoprofen",
+   "Serotonin Receptor Agonists",
+   "Tromethamine",
+   "Tryptamines",
+   "dexketoprofen trometamol",
+   "frovatriptan"
+  ],
+  "mesh": [
+   "Adult",
+   "Analgesics",
+   "Anti-Inflammatory Agents, Non-Steroidal",
+   "Carbazoles",
+   "Double-Blind Method",
+   "Drug Combinations",
+   "Female",
+   "Humans",
+   "Ketoprofen",
+   "Male",
+   "Middle Aged",
+   "Migraine Disorders",
+   "Serotonin Receptor Agonists",
+   "Tromethamine",
+   "Tryptamines"
+  ],
+  "pubtypes": [
+   "Journal Article",
+   "Multicenter Study",
+   "Randomized Controlled Trial",
+   "Research Support, Non-U.S. Gov't"
+  ]
+ },
+ "24867846": {
+  "chemicals": [
+   "Anti-Inflammatory Agents, Non-Steroidal",
+   "Carbazoles",
+   "Ketoprofen",
+   "Serotonin Receptor Agonists",
+   "Tromethamine",
+   "Tryptamines",
+   "dexketoprofen trometamol",
+   "frovatriptan"
+  ],
+  "mesh": [
+   "Adolescent",
+   "Adult",
+   "Aged",
+   "Anti-Inflammatory Agents, Non-Steroidal",
+   "Carbazoles",
+   "Double-Blind Method",
+   "Drug Therapy, Combination",
+   "Female",
+   "Humans",
+   "Ketoprofen",
+   "Male",
+   "Middle Aged",
+   "Migraine with Aura",
+   "Migraine without Aura",
+   "Pain Management",
+   "Pilot Projects",
+   "Serotonin Receptor Agonists",
+   "Time Factors",
+   "Treatment Outcome",
+   "Tromethamine",
+   "Tryptamines",
+   "Young Adult"
+  ],
+  "pubtypes": [
+   "Comparative Study",
+   "Journal Article",
+   "Multicenter Study",
+   "Randomized Controlled Trial",
+   "Research Support, Non-U.S. Gov't"
+  ]
+ },
+ "24944400": {
+  "chemicals": [],
+  "mesh": [],
+  "pubtypes": [
+   "Journal Article"
+  ]
+ },
+ "25053749": {
+  "chemicals": [
+   "Analgesics",
+   "Anti-Inflammatory Agents, Non-Steroidal",
+   "Carbazoles",
+   "Serotonin Receptor Agonists",
+   "Tryptamines",
+   "frovatriptan"
+  ],
+  "mesh": [
+   "Adult",
+   "Analgesics",
+   "Anti-Inflammatory Agents, Non-Steroidal",
+   "Carbazoles",
+   "Double-Blind Method",
+   "Drug Therapy, Combination",
+   "Female",
+   "Humans",
+   "Menstruation Disturbances",
+   "Migraine Disorders",
+   "Serotonin Receptor Agonists",
+   "Tryptamines"
+  ],
+  "pubtypes": [
+   "Journal Article",
+   "Multicenter Study",
+   "Randomized Controlled Trial",
+   "Research Support, Non-U.S. Gov't"
+  ]
+ },
+ "25355310": {
+  "chemicals": [
+   "Lactose",
+   "Radiopharmaceuticals",
+   "Serotonin 5-HT1 Receptor Agonists",
+   "Sodium Pertechnetate Tc 99m",
+   "Sumatriptan"
+  ],
+  "mesh": [
+   "Administration, Inhalation",
+   "Adolescent",
+   "Adult",
+   "Aged",
+   "Chemistry, Pharmaceutical",
+   "Double-Blind Method",
+   "Female",
+   "Humans",
+   "Lactose",
+   "Male",
+   "Middle Aged",
+   "Migraine Disorders",
+   "Outcome Assessment, Health Care",
+   "Radiopharmaceuticals",
+   "Serotonin 5-HT1 Receptor Agonists",
+   "Severity of Illness Index",
+   "Sodium Pertechnetate Tc 99m",
+   "Sumatriptan",
+   "Treatment Outcome",
+   "Young Adult"
+  ],
+  "pubtypes": [
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Research Support, Non-U.S. Gov't"
+  ]
+ },
+ "25941016": {
+  "chemicals": [
+   "Powders",
+   "Serotonin 5-HT1 Receptor Agonists",
+   "Sumatriptan"
+  ],
+  "mesh": [
+   "Administration, Intranasal",
+   "Administration, Oral",
+   "Adult",
+   "Cross-Over Studies",
+   "Double-Blind Method",
+   "Drug Administration Schedule",
+   "Drug Delivery Systems",
+   "Female",
+   "Humans",
+   "Male",
+   "Middle Aged",
+   "Migraine Disorders",
+   "Powders",
+   "Serotonin 5-HT1 Receptor Agonists",
+   "Sumatriptan",
+   "Treatment Outcome"
+  ],
+  "pubtypes": [
+   "Clinical Trial, Phase II",
+   "Clinical Trial, Phase III",
+   "Comparative Study",
+   "Journal Article",
+   "Multicenter Study",
+   "Randomized Controlled Trial",
+   "Research Support, Non-U.S. Gov't"
+  ]
+ },
+ "26017535": {
+  "chemicals": [
+   "Anti-Inflammatory Agents, Non-Steroidal",
+   "Carbazoles",
+   "Ketoprofen",
+   "Serotonin Receptor Agonists",
+   "Tromethamine",
+   "Tryptamines",
+   "dexketoprofen trometamol",
+   "frovatriptan"
+  ],
+  "mesh": [
+   "Anti-Inflammatory Agents, Non-Steroidal",
+   "Carbazoles",
+   "Dose-Response Relationship, Drug",
+   "Double-Blind Method",
+   "Drug Therapy, Combination",
+   "Female",
+   "Follow-Up Studies",
+   "Humans",
+   "Ketoprofen",
+   "Male",
+   "Migraine Disorders",
+   "Pain Measurement",
+   "Serotonin Receptor Agonists",
+   "Time Factors",
+   "Treatment Outcome",
+   "Tromethamine",
+   "Tryptamines"
+  ],
+  "pubtypes": [
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Research Support, Non-U.S. Gov't"
+  ]
+ },
+ "26628293": {
+  "chemicals": [
+   "Drug Combinations",
+   "Naproxen",
+   "Sumatriptan",
+   "sumatriptan-naproxen"
+  ],
+  "mesh": [
+   "Drug Combinations",
+   "Humans",
+   "Migraine Disorders",
+   "Naproxen",
+   "Sumatriptan"
+  ],
+  "pubtypes": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "27091010": {
+  "chemicals": [
+   "Acetaminophen",
+   "Analgesics, Non-Narcotic",
+   "Dihydroergotamine",
+   "Ibuprofen",
+   "Serotonin Receptor Agonists",
+   "Tryptamines"
+  ],
+  "mesh": [
+   "Acetaminophen",
+   "Adolescent",
+   "Analgesics, Non-Narcotic",
+   "Child",
+   "Dihydroergotamine",
+   "Humans",
+   "Ibuprofen",
+   "Migraine Disorders",
+   "Serotonin Receptor Agonists",
+   "Time Factors",
+   "Tryptamines"
+  ],
+  "pubtypes": [
+   "Journal Article",
+   "Meta-Analysis",
+   "Research Support, Non-U.S. Gov't",
+   "Systematic Review"
+  ]
+ },
+ "27096438": {
+  "chemicals": [
+   "Anti-Inflammatory Agents, Non-Steroidal",
+   "Drug Combinations",
+   "Naproxen",
+   "Serotonin 5-HT1 Receptor Agonists",
+   "Sumatriptan"
+  ],
+  "mesh": [
+   "Acute Disease",
+   "Adult",
+   "Anti-Inflammatory Agents, Non-Steroidal",
+   "Drug Combinations",
+   "Drug Therapy, Combination",
+   "Humans",
+   "Migraine Disorders",
+   "Naproxen",
+   "Randomized Controlled Trials as Topic",
+   "Serotonin 5-HT1 Receptor Agonists",
+   "Sumatriptan"
+  ],
+  "pubtypes": [
+   "Journal Article",
+   "Meta-Analysis",
+   "Research Support, Non-U.S. Gov't",
+   "Systematic Review"
+  ]
+ },
+ "27757013": {
+  "chemicals": [
+   "Anti-Inflammatory Agents, Non-Steroidal",
+   "Carbazoles",
+   "Ketoprofen",
+   "Triazoles",
+   "Tromethamine",
+   "Tryptamines",
+   "dexketoprofen trometamol",
+   "frovatriptan",
+   "rizatriptan"
+  ],
+  "mesh": [
+   "Anti-Inflammatory Agents, Non-Steroidal",
+   "Carbazoles",
+   "Cross-Over Studies",
+   "Double-Blind Method",
+   "Drug Therapy, Combination",
+   "Female",
+   "Humans",
+   "Italy",
+   "Ketoprofen",
+   "Male",
+   "Migraine Disorders",
+   "Randomized Controlled Trials as Topic",
+   "Triazoles",
+   "Tromethamine",
+   "Tryptamines"
+  ],
+  "pubtypes": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "28084009": {
+  "chemicals": [
+   "Acetaminophen",
+   "Analgesics",
+   "Aspirin",
+   "Codeine",
+   "Dipyrone",
+   "Plant Oils",
+   "peppermint oil"
+  ],
+  "mesh": [
+   "Acetaminophen",
+   "Administration, Oral",
+   "Adult",
+   "Aged",
+   "Analgesics",
+   "Aspirin",
+   "Codeine",
+   "Dipyrone",
+   "Humans",
+   "Mentha piperita",
+   "Middle Aged",
+   "Pain Measurement",
+   "Plant Oils",
+   "Randomized Controlled Trials as Topic",
+   "Tension-Type Headache",
+   "Time Factors",
+   "Treatment Outcome"
+  ],
+  "pubtypes": [
+   "Journal Article",
+   "Meta-Analysis",
+   "Research Support, Non-U.S. Gov't",
+   "Systematic Review"
+  ]
+ },
+ "28497569": {
+  "chemicals": [
+   "Powders",
+   "Sumatriptan",
+   "Vasoconstrictor Agents"
+  ],
+  "mesh": [
+   "Administration, Intranasal",
+   "Administration, Oral",
+   "Adolescent",
+   "Adult",
+   "Aged",
+   "Comparative Effectiveness Research",
+   "Cross-Over Studies",
+   "Double-Blind Method",
+   "Humans",
+   "Least-Squares Analysis",
+   "Middle Aged",
+   "Migraine Disorders",
+   "Powders",
+   "Respiration",
+   "Sumatriptan",
+   "Time Factors",
+   "Treatment Outcome",
+   "Vasoconstrictor Agents",
+   "Young Adult"
+  ],
+  "pubtypes": [
+   "Clinical Trial, Phase III",
+   "Comparative Study",
+   "Journal Article",
+   "Multicenter Study",
+   "Randomized Controlled Trial"
+  ]
+ },
+ "28507605": {
+  "chemicals": [],
+  "mesh": [],
+  "pubtypes": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "30214271": {
+  "chemicals": [],
+  "mesh": [],
+  "pubtypes": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "31340760": {
+  "chemicals": [
+   "Benzamides",
+   "Benzimidazoles",
+   "Biphenyl Compounds",
+   "Botulinum Toxins, Type A",
+   "Piperidines",
+   "Pyridines",
+   "Tetrazoles",
+   "candesartan",
+   "lasmiditan"
+  ],
+  "mesh": [
+   "Adult",
+   "Benzamides",
+   "Benzimidazoles",
+   "Biphenyl Compounds",
+   "Botulinum Toxins, Type A",
+   "Double-Blind Method",
+   "Female",
+   "Humans",
+   "Male",
+   "Middle Aged",
+   "Migraine Disorders",
+   "Piperidines",
+   "Pyridines",
+   "Tetrazoles",
+   "Treatment Outcome"
+  ],
+  "pubtypes": [
+   "Clinical Trial, Phase III",
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ]
+ },
+ "31389059": {
+  "chemicals": [
+   "Anti-Inflammatory Agents, Non-Steroidal",
+   "Calcitonin Gene-Related Peptide Receptor Antagonists",
+   "Serotonin 5-HT1 Receptor Agonists"
+  ],
+  "mesh": [
+   "Administration, Oral",
+   "Anti-Inflammatory Agents, Non-Steroidal",
+   "Arteries",
+   "Calcitonin Gene-Related Peptide Receptor Antagonists",
+   "Humans",
+   "Migraine Disorders",
+   "Nociception",
+   "Randomized Controlled Trials as Topic",
+   "Serotonin 5-HT1 Receptor Agonists",
+   "Thalamus",
+   "Time Factors",
+   "Treatment Outcome",
+   "Trigeminal Ganglion",
+   "Vasoconstriction"
+  ],
+  "pubtypes": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "31744319": {
+  "chemicals": [
+   "Benzamides",
+   "Piperidines",
+   "Pyridines",
+   "Serotonin Receptor Agonists",
+   "Tryptamines",
+   "lasmiditan"
+  ],
+  "mesh": [
+   "Adult",
+   "Benzamides",
+   "Dose-Response Relationship, Drug",
+   "Female",
+   "Humans",
+   "Male",
+   "Middle Aged",
+   "Migraine Disorders",
+   "Piperidines",
+   "Pyridines",
+   "Serotonin Receptor Agonists",
+   "Treatment Outcome",
+   "Tryptamines"
+  ],
+  "pubtypes": [
+   "Clinical Trial, Phase III",
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ]
+ },
+ "34128998": {
+  "chemicals": [
+   "Analgesics",
+   "Analgesics, Opioid",
+   "Anti-Inflammatory Agents, Non-Steroidal",
+   "Antiemetics",
+   "Calcitonin Gene-Related Peptide Receptor Antagonists",
+   "Ergot Alkaloids",
+   "Serotonin Receptor Agonists",
+   "Tryptamines"
+  ],
+  "mesh": [
+   "Analgesics",
+   "Analgesics, Opioid",
+   "Anti-Inflammatory Agents, Non-Steroidal",
+   "Antiemetics",
+   "Calcitonin Gene-Related Peptide Receptor Antagonists",
+   "Electric Stimulation Therapy",
+   "Ergot Alkaloids",
+   "Evidence-Based Medicine",
+   "Humans",
+   "Migraine Disorders",
+   "Pain Measurement",
+   "Serotonin Receptor Agonists",
+   "Tryptamines"
+  ],
+  "pubtypes": [
+   "Journal Article",
+   "Meta-Analysis",
+   "Research Support, U.S. Gov't, P.H.S.",
+   "Systematic Review"
+  ]
+ },
+ "34447267": {
+  "chemicals": [],
+  "mesh": [],
+  "pubtypes": [
+   "Journal Article"
+  ]
+ },
+ "34519136": {
+  "chemicals": [
+   "Acetaminophen",
+   "Analgesics, Non-Narcotic",
+   "Aspirin",
+   "Caffeine"
+  ],
+  "mesh": [
+   "Acetaminophen",
+   "Analgesics, Non-Narcotic",
+   "Aspirin",
+   "Caffeine",
+   "Humans",
+   "Migraine Disorders",
+   "Randomized Controlled Trials as Topic"
+  ],
+  "pubtypes": [
+   "Journal Article",
+   "Meta-Analysis",
+   "Systematic Review"
+  ]
+ },
+ "35661128": {
+  "chemicals": [],
+  "mesh": [],
+  "pubtypes": [
+   "Journal Article"
+  ]
+ },
+ "35670115": {
+  "chemicals": [
+   "Ketorolac",
+   "Metoclopramide"
+  ],
+  "mesh": [
+   "Adolescent",
+   "Child",
+   "Double-Blind Method",
+   "Emergency Service, Hospital",
+   "Headache",
+   "Humans",
+   "Ketorolac",
+   "Metoclopramide",
+   "Migraine Disorders",
+   "Treatment Outcome"
+  ],
+  "pubtypes": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ]
+ },
+ "38644702": {
+  "chemicals": [
+   "Analgesics",
+   "Metoclopramide"
+  ],
+  "mesh": [
+   "Analgesics",
+   "Emergency Service, Hospital",
+   "Humans",
+   "Metoclopramide",
+   "Migraine Disorders",
+   "Pain Management",
+   "Randomized Controlled Trials as Topic"
+  ],
+  "pubtypes": [
+   "Journal Article",
+   "Network Meta-Analysis",
+   "Systematic Review"
+  ]
+ },
+ "41100185": {
+  "chemicals": [
+   "Acetaminophen",
+   "Anesthetics, Local",
+   "Ketorolac",
+   "Lidocaine",
+   "Methylprednisolone",
+   "Metoclopramide"
+  ],
+  "mesh": [
+   "Acetaminophen",
+   "Adult",
+   "Anesthetics, Local",
+   "Emergency Service, Hospital",
+   "Female",
+   "Humans",
+   "Ketorolac",
+   "Lidocaine",
+   "Male",
+   "Methylprednisolone",
+   "Metoclopramide",
+   "Middle Aged",
+   "Migraine Disorders",
+   "Nerve Block",
+   "Prospective Studies",
+   "Treatment Outcome",
+   "Young Adult"
+  ],
+  "pubtypes": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ]
+ },
+ "41357877": {
+  "chemicals": [],
+  "mesh": [],
+  "pubtypes": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "42601183": {
+  "chemicals": [],
+  "mesh": [],
+  "pubtypes": [
+   "Journal Article"
+  ]
+ },
+ "42773786": {
+  "chemicals": [],
+  "mesh": [],
+  "pubtypes": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "42812259": {
+  "chemicals": [
+   "Benzamides",
+   "Ibuprofen",
+   "Nonprescription Drugs",
+   "Piperidines",
+   "Pyridines",
+   "Pyrroles",
+   "lasmiditan",
+   "rimegepant sulfate",
+   "ubrogepant"
+  ],
+  "mesh": [
+   "Adult",
+   "Benzamides",
+   "Humans",
+   "Ibuprofen",
+   "Migraine Disorders",
+   "Nonprescription Drugs",
+   "Piperidines",
+   "Pyridines",
+   "Pyrroles",
+   "Randomized Controlled Trials as Topic"
+  ],
+  "pubtypes": [
+   "Comparative Study",
+   "Journal Article",
+   "Network Meta-Analysis",
+   "Systematic Review"
+  ]
+ },
+ "8164015": {
+  "chemicals": [
+   "Sumatriptan",
+   "Tablets"
+  ],
+  "mesh": [
+   "Acute Disease",
+   "Administration, Oral",
+   "Adult",
+   "Double-Blind Method",
+   "Female",
+   "Fever",
+   "Humans",
+   "Hypesthesia",
+   "Incidence",
+   "Male",
+   "Middle Aged",
+   "Migraine Disorders",
+   "Nausea",
+   "Sumatriptan",
+   "Tablets"
+  ],
+  "pubtypes": [
+   "Clinical Trial",
+   "Journal Article",
+   "Multicenter Study",
+   "Randomized Controlled Trial"
+  ]
+ },
+ "9482363": {
+  "chemicals": [
+   "Acetaminophen",
+   "Analgesics",
+   "Aspirin",
+   "Caffeine"
+  ],
+  "mesh": [
+   "Acetaminophen",
+   "Adult",
+   "Analgesics",
+   "Aspirin",
+   "Caffeine",
+   "Double-Blind Method",
+   "Drug Therapy, Combination",
+   "Female",
+   "Humans",
+   "Male",
+   "Migraine Disorders",
+   "Pain Measurement",
+   "Severity of Illness Index",
+   "Treatment Outcome"
+  ],
+  "pubtypes": [
+   "Clinical Trial",
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Research Support, Non-U.S. Gov't"
+  ]
+ }
+}

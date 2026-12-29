@@ -1,0 +1,20 @@
+Development residuals (dev_data.py):
+  MOMENTUM I_E = -2.5030, I_S = +1.3789 (paper: observed +1.38), r_I = +3.1966
+  MOMENTUM D_E = +2.4374, D_S = +4.9043, r_D = +3.1342
+  r_I(SN) = 2.64 - b I_E(MO) = +4.4577; neutral check b I_E + r/3 = -0.3318 (paper -0.33)
+  r_I(FR) = (r_I(SN) + r_I(MO))/2 - 5.00 = -1.1728
+  r_D(SN) = 2 x 3.0835 - r_D(MO) = +3.0328; r_D(FR) unknown, bounded by the paper's statement (see reproduce)
+
+[PASS] meloxicam fold: three tied shortest gates: ['adjunct = naproxen', 'adjunct in M01A', 'base = sumatriptan'] coverage {'adjunct in M01A': 40, 'adjunct = naproxen': 8, 'base = sumatriptan': 8}
+[PASS] meloxicam fold: coverages 8, 8, 40: {'adjunct in M01A': 40, 'adjunct = naproxen': 8, 'base = sumatriptan': 8}
+[PASS] meloxicam fold: selected gate is the NSAID gate, forecast +2.64, neutral -0.33: selected [adjunct in M01A], forecast +2.640, neutral -0.332, observed +1.379
+[PASS] acetaminophen fold: always-on gate selected: ['always on'], delta 3.827, error 5.000 (paper 5.00)
+[PASS] 7.3 positive grammar: unique shortest minimizer is the NSAID gate: ['adjunct in M01A'] for every r_D(FR) <= 1.386 (paper states this minimizer, so r_D(FR) is in that range)
+[PASS] 7.3 with negation: tied pair NSAID / not acetaminophen: ['adjunct != acetaminophen', 'adjunct in M01A'] for every r_D(FR) <= 1.386
+[PASS] 7.3 coverages 40/64 and 56/64; breadth selects not-acetaminophen; delta 3.0835: {'adjunct in M01A': 40, 'adjunct != acetaminophen': 56}, selected [adjunct != acetaminophen], delta [3.0835, 3.0835]
+[PASS] Figure 5 activations (B1 B2 Sm Mo Fr Tullo Bigal): {'adjunct in M01A': [1, 1, 1, 1, 0, 1, 0], 'adjunct != acetaminophen': [1, 1, 1, 1, 0, 1, 1]}
+
+Main-count interaction fit (all five, negation): S* = ['adjunct != acetaminophen', 'adjunct in M01A'], coverage {'adjunct in M01A': 40, 'adjunct != acetaminophen': 56}
+Main-count direct fit (all five, negation): S* = ['adjunct != acetaminophen', 'adjunct in M01A'] for r_D(FR) <= 1.386
+
+0 failures
