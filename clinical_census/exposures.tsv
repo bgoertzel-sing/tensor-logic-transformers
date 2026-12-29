@@ -4,3 +4,6 @@ time_utc	trial	source	kind	new_trial
 2026-12-29T17:34	Brandes 1 and 2	ClinicalTrials.gov NCT00434083, NCT00433732, full record	full record of an open development trial fetched; no posted outcome measures	no
 2026-12-29T17:35	MOMENTUM	ClinicalTrials.gov NCT03896009, full record	full record of an open development trial fetched, results section included; titles printed	no
 2026-12-29T17:35	MOMENTUM; NCT00300924	ClinicalTrials.gov term queries	HasResults flag shown, no outcome value; NCT00300924 taken to be Freitag, to be confirmed	no (to be confirmed)
+2026-12-29T17:36	MOMENTUM	FDA clinical review NDA 215431, pages with the four-arm tables	results of an open development trial read; pages naming another study were withheld	no
+2026-12-29T17:36	Smith	PubMed 16109111, full abstract	results of an open development trial read	no
+2026-12-29T17:42	(one registry record, id not shown)	ClinicalTrials.gov, ad hoc field check	part of one outcome-measure definition shown; no result requested or returned	not checked
