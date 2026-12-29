@@ -1,0 +1,69 @@
+{
+ "exact": 0,
+ "inits": {
+  "2000": {
+   "plain_bce": 0.1340021048060866,
+   "program": "Ans(Y) <- shownFirst(A1, U) & shownFirst(W, U) & armName(V, A2) & armOf(V, W) & armOf(Y, W)",
+   "train_errors": 293
+  },
+  "2001": {
+   "plain_bce": 0.13400541464766524,
+   "program": "Ans(Y) <- shownFirst(A1, U) & shownFirst(W, U) & armName(V, A2) & armOf(V, W) & armOf(Y, W)",
+   "train_errors": 293
+  },
+  "2002": {
+   "plain_bce": 0.1340010471715872,
+   "program": "Ans(Y) <- shownFirst(A1, U) & shownFirst(W, U) & armName(V, A2) & armOf(V, W) & armOf(Y, W)",
+   "train_errors": 293
+  },
+  "2003": {
+   "plain_bce": 0.13399759596112226,
+   "program": "Ans(Y) <- shownFirst(A1, U) & shownFirst(W, U) & armName(V, A2) & armOf(V, W) & armOf(Y, W)",
+   "train_errors": 293
+  },
+  "2004": {
+   "plain_bce": 0.13400378294325752,
+   "program": "Ans(Y) <- shownFirst(A1, U) & shownFirst(W, U) & armName(V, A2) & armOf(V, W) & armOf(Y, W)",
+   "train_errors": 293
+  },
+  "2005": {
+   "plain_bce": 0.13399518311929684,
+   "program": "Ans(Y) <- shownFirst(A1, U) & shownFirst(W, U) & armName(V, A2) & armOf(V, W) & armOf(Y, W)",
+   "train_errors": 293
+  },
+  "2006": {
+   "plain_bce": 0.13400970371018464,
+   "program": "Ans(Y) <- shownFirst(A1, U) & shownFirst(W, U) & armName(V, A2) & armOf(V, W) & armOf(Y, W)",
+   "train_errors": 293
+  },
+  "2007": {
+   "plain_bce": 0.13400531129415724,
+   "program": "Ans(Y) <- shownFirst(A1, U) & shownFirst(W, U) & armName(V, A2) & armOf(V, W) & armOf(Y, W)",
+   "train_errors": 293
+  },
+  "2008": {
+   "plain_bce": 0.13400005450458105,
+   "program": "Ans(Y) <- shownFirst(A1, U) & shownFirst(W, U) & armName(V, A2) & armOf(V, W) & armOf(Y, W)",
+   "train_errors": 293
+  },
+  "2009": {
+   "plain_bce": 0.13400940889587507,
+   "program": "Ans(Y) <- shownFirst(A1, U) & shownFirst(W, U) & armName(V, A2) & armOf(V, W) & armOf(Y, W)",
+   "train_errors": 293
+  },
+  "2010": {
+   "plain_bce": 0.13399903769899035,
+   "program": "Ans(Y) <- shownFirst(A1, U) & shownFirst(W, U) & armName(V, A2) & armOf(V, W) & armOf(Y, W)",
+   "train_errors": 293
+  },
+  "2011": {
+   "plain_bce": 0.13399836754272076,
+   "program": "Ans(Y) <- shownFirst(A1, U) & shownFirst(W, U) & armName(V, A2) & armOf(V, W) & armOf(Y, W)",
+   "train_errors": 293
+  }
+ },
+ "questions": 732,
+ "seconds": 313.3,
+ "setting": "S4",
+ "task": "arm_d2"
+}

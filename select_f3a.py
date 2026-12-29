@@ -67,7 +67,7 @@ def main(argv=None):
     tasks = a.tasks or sorted(specs)
     for setting in a.settings:
         for task in tasks:
-            outp = os.path.join(a.out, "%s_%s.json" % (setting, task))
+            outp = os.path.join(a.out, "%s%s_%s.json" % ("x" if a.extra else "", setting, task))
             if os.path.exists(outp):
                 continue
             world = specs[task]["world"]
