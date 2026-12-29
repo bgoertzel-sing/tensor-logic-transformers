@@ -121,3 +121,10 @@ sumatriptan, adjunct = naproxen (8/64 each) and adjunct is an NSAID (40/64).
   from the Cochrane review of sumatriptan plus naproxen (CD008541, by DOI), which also reports trials outside the
   open set. `dev_rows.py` fetches it, keeps in memory only, and prints or saves only table rows whose first cell names
   Brandes 2007 or Smith 2005, plus the header rows of those tables; the full text is never saved or shown.
+- D3 (17:40 UTC, before the census search and before any count). Section 2 said a drug belongs to every level-3
+  class of every ATC code it has. The RxClass replies (cached) show that rule is wrong in two ways: RxClass also
+  returns codes reached only through combination products (naproxen gets N02C from sumatriptan/naproxen, naltrexone
+  N02A from oxycodone/naltrexone), and codes for local or topical forms (naproxen G02C vaginal, M02A topical). With
+  them the meloxicam fold would have a fourth tied gate (adjunct in G02C), not the paper's three. New rule: keep only
+  codes whose RxClass minConcept is the single ingredient (tty IN), and drop the ATC groups for local use (A01, C05,
+  D, G01, G02, M02, R01, R02, S). Checked so far only on the roster drugs, dexamethasone and aspirin.
