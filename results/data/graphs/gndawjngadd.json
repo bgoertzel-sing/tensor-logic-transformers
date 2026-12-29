@@ -1,0 +1,273 @@
+{
+ "entities": {
+  "ablldxwjsq": "Date",
+  "gsppixtfiy": "Date",
+  "ibgfajqvbm": "Date",
+  "iroackroxq": "Manuscript",
+  "islfadcdza": "EventType",
+  "itrmxhkiuv": "Event",
+  "ixbudwfcea": "Date",
+  "juxtqpkhei": "Event",
+  "karcorticl": "Event",
+  "kcigftbmxr": "Manuscript",
+  "mersvdowwf": "Event",
+  "mupkmxhlgx": "Date",
+  "nkrcyyaxvp": "EventType",
+  "npzrctsvct": "Event",
+  "pjkpcbcjuf": "Date",
+  "psmrmplazu": "Event",
+  "scxsnjwvkl": "Event",
+  "stzbjrjzlr": "Date",
+  "tjqftganok": "Event",
+  "vxfvppdnsf": "Manuscript",
+  "xgirkvhoju": "Manuscript",
+  "yivywiuvig": "Event",
+  "zpbasezovu": "EventType",
+  "zswzvgnikd": "Date"
+ },
+ "facts": [
+  [
+   "hasEvent",
+   "iroackroxq",
+   "itrmxhkiuv"
+  ],
+  [
+   "eventType",
+   "itrmxhkiuv",
+   "zpbasezovu"
+  ],
+  [
+   "eventDate",
+   "itrmxhkiuv",
+   "ablldxwjsq"
+  ],
+  [
+   "firstEvent",
+   "iroackroxq",
+   "itrmxhkiuv"
+  ],
+  [
+   "hasEvent",
+   "vxfvppdnsf",
+   "tjqftganok"
+  ],
+  [
+   "eventType",
+   "tjqftganok",
+   "nkrcyyaxvp"
+  ],
+  [
+   "eventDate",
+   "tjqftganok",
+   "stzbjrjzlr"
+  ],
+  [
+   "hasEvent",
+   "vxfvppdnsf",
+   "psmrmplazu"
+  ],
+  [
+   "eventType",
+   "psmrmplazu",
+   "islfadcdza"
+  ],
+  [
+   "eventDate",
+   "psmrmplazu",
+   "ixbudwfcea"
+  ],
+  [
+   "hasEvent",
+   "vxfvppdnsf",
+   "npzrctsvct"
+  ],
+  [
+   "eventType",
+   "npzrctsvct",
+   "islfadcdza"
+  ],
+  [
+   "eventDate",
+   "npzrctsvct",
+   "ablldxwjsq"
+  ],
+  [
+   "hasEvent",
+   "vxfvppdnsf",
+   "juxtqpkhei"
+  ],
+  [
+   "eventType",
+   "juxtqpkhei",
+   "zpbasezovu"
+  ],
+  [
+   "eventDate",
+   "juxtqpkhei",
+   "stzbjrjzlr"
+  ],
+  [
+   "firstEvent",
+   "vxfvppdnsf",
+   "psmrmplazu"
+  ],
+  [
+   "hasEvent",
+   "kcigftbmxr",
+   "scxsnjwvkl"
+  ],
+  [
+   "eventType",
+   "scxsnjwvkl",
+   "islfadcdza"
+  ],
+  [
+   "eventDate",
+   "scxsnjwvkl",
+   "zswzvgnikd"
+  ],
+  [
+   "hasEvent",
+   "kcigftbmxr",
+   "karcorticl"
+  ],
+  [
+   "eventType",
+   "karcorticl",
+   "zpbasezovu"
+  ],
+  [
+   "eventDate",
+   "karcorticl",
+   "ablldxwjsq"
+  ],
+  [
+   "firstEvent",
+   "kcigftbmxr",
+   "scxsnjwvkl"
+  ],
+  [
+   "hasEvent",
+   "xgirkvhoju",
+   "yivywiuvig"
+  ],
+  [
+   "eventType",
+   "yivywiuvig",
+   "nkrcyyaxvp"
+  ],
+  [
+   "eventDate",
+   "yivywiuvig",
+   "ibgfajqvbm"
+  ],
+  [
+   "hasEvent",
+   "xgirkvhoju",
+   "mersvdowwf"
+  ],
+  [
+   "eventType",
+   "mersvdowwf",
+   "zpbasezovu"
+  ],
+  [
+   "eventDate",
+   "mersvdowwf",
+   "ibgfajqvbm"
+  ],
+  [
+   "firstEvent",
+   "xgirkvhoju",
+   "mersvdowwf"
+  ]
+ ],
+ "graph_id": "gndawjngadd",
+ "queries": [
+  {
+   "a1": "iroackroxq",
+   "a2": "nkrcyyaxvp",
+   "answer_type": "Date",
+   "qid": "gndawjngadd:0",
+   "task": "evt_d3"
+  },
+  {
+   "a1": "iroackroxq",
+   "a2": "islfadcdza",
+   "answer_type": "Date",
+   "qid": "gndawjngadd:1",
+   "task": "evt_d3"
+  },
+  {
+   "a1": "iroackroxq",
+   "a2": "zpbasezovu",
+   "answer_type": "Date",
+   "qid": "gndawjngadd:2",
+   "task": "evt_d3"
+  },
+  {
+   "a1": "vxfvppdnsf",
+   "a2": "nkrcyyaxvp",
+   "answer_type": "Date",
+   "qid": "gndawjngadd:3",
+   "task": "evt_d3"
+  },
+  {
+   "a1": "vxfvppdnsf",
+   "a2": "islfadcdza",
+   "answer_type": "Date",
+   "qid": "gndawjngadd:4",
+   "task": "evt_d3"
+  },
+  {
+   "a1": "vxfvppdnsf",
+   "a2": "zpbasezovu",
+   "answer_type": "Date",
+   "qid": "gndawjngadd:5",
+   "task": "evt_d3"
+  },
+  {
+   "a1": "kcigftbmxr",
+   "a2": "nkrcyyaxvp",
+   "answer_type": "Date",
+   "qid": "gndawjngadd:6",
+   "task": "evt_d3"
+  },
+  {
+   "a1": "kcigftbmxr",
+   "a2": "islfadcdza",
+   "answer_type": "Date",
+   "qid": "gndawjngadd:7",
+   "task": "evt_d3"
+  },
+  {
+   "a1": "kcigftbmxr",
+   "a2": "zpbasezovu",
+   "answer_type": "Date",
+   "qid": "gndawjngadd:8",
+   "task": "evt_d3"
+  },
+  {
+   "a1": "xgirkvhoju",
+   "a2": "nkrcyyaxvp",
+   "answer_type": "Date",
+   "qid": "gndawjngadd:9",
+   "task": "evt_d3"
+  },
+  {
+   "a1": "xgirkvhoju",
+   "a2": "islfadcdza",
+   "answer_type": "Date",
+   "qid": "gndawjngadd:10",
+   "task": "evt_d3"
+  },
+  {
+   "a1": "xgirkvhoju",
+   "a2": "zpbasezovu",
+   "answer_type": "Date",
+   "qid": "gndawjngadd:11",
+   "task": "evt_d3"
+  }
+ ],
+ "world": "evt"
+}
