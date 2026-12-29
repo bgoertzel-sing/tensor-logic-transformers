@@ -1,0 +1,52 @@
+{
+ "candidates": {
+  "arm_d1": "every entity of type Regimen in the panel",
+  "arm_d2": "every entity of type Arm in the panel",
+  "arm_d3": "every entity of type Regimen in the panel",
+  "bib_d1": "every entity of type Ref in the panel",
+  "bib_d2": "every entity of type Ref in the panel",
+  "bib_d3": "every entity of type Year in the panel",
+  "evt_d3": "every entity of type Date in the panel"
+ },
+ "roster": {
+  "arm": [
+   "Arm",
+   "Name",
+   "Regimen",
+   "Trial"
+  ],
+  "bib": [
+   "Journal",
+   "Paper",
+   "Ref",
+   "Year"
+  ],
+  "evt": [
+   "Date",
+   "Event",
+   "EventType",
+   "Manuscript"
+  ]
+ },
+ "vocab": {
+  "arm": [
+   "armName",
+   "armOf",
+   "receives",
+   "shownFirst"
+  ],
+  "bib": [
+   "cites",
+   "inJournal",
+   "listedFirst",
+   "listedUnder",
+   "year"
+  ],
+  "evt": [
+   "eventDate",
+   "eventType",
+   "firstEvent",
+   "hasEvent"
+  ]
+ }
+}

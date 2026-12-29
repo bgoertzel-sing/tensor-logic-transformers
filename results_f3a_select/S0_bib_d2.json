@@ -1,0 +1,69 @@
+{
+ "exact": 0,
+ "inits": {
+  "2000": {
+   "plain_bce": 0.14991726422361107,
+   "program": "Ans(Y) <- cites(A1, U) & listedFirst(W, U) & inJournal(V, A2) & listedFirst(W, V) & listedFirst(W, Y)",
+   "train_errors": 267
+  },
+  "2001": {
+   "plain_bce": 0.14991670570601778,
+   "program": "Ans(Y) <- cites(A1, U) & listedFirst(W, U) & inJournal(V, A2) & listedFirst(W, V) & listedFirst(W, Y)",
+   "train_errors": 267
+  },
+  "2002": {
+   "plain_bce": 0.14991585410684885,
+   "program": "Ans(Y) <- cites(A1, U) & listedFirst(W, U) & inJournal(V, A2) & listedFirst(W, V) & listedFirst(W, Y)",
+   "train_errors": 267
+  },
+  "2003": {
+   "plain_bce": 0.1499157028620198,
+   "program": "Ans(Y) <- cites(A1, U) & listedFirst(W, U) & inJournal(V, A2) & listedFirst(W, V) & listedFirst(W, Y)",
+   "train_errors": 267
+  },
+  "2004": {
+   "plain_bce": 0.14991398341733597,
+   "program": "Ans(Y) <- cites(A1, U) & listedFirst(W, U) & inJournal(V, A2) & listedFirst(W, V) & listedFirst(W, Y)",
+   "train_errors": 267
+  },
+  "2005": {
+   "plain_bce": 0.14991558109103092,
+   "program": "Ans(Y) <- cites(A1, U) & listedFirst(W, U) & inJournal(V, A2) & listedFirst(W, V) & listedFirst(W, Y)",
+   "train_errors": 267
+  },
+  "2006": {
+   "plain_bce": 0.1499146846794195,
+   "program": "Ans(Y) <- cites(A1, U) & listedFirst(W, U) & inJournal(V, A2) & listedFirst(W, V) & listedFirst(W, Y)",
+   "train_errors": 267
+  },
+  "2007": {
+   "plain_bce": 0.14991694069932704,
+   "program": "Ans(Y) <- cites(A1, U) & listedFirst(W, U) & inJournal(V, A2) & listedFirst(W, V) & listedFirst(W, Y)",
+   "train_errors": 267
+  },
+  "2008": {
+   "plain_bce": 0.14991366783566648,
+   "program": "Ans(Y) <- cites(A1, U) & listedFirst(W, U) & inJournal(V, A2) & listedFirst(W, V) & listedFirst(W, Y)",
+   "train_errors": 267
+  },
+  "2009": {
+   "plain_bce": 0.1499168606417997,
+   "program": "Ans(Y) <- cites(A1, U) & listedFirst(W, U) & inJournal(V, A2) & listedFirst(W, V) & listedFirst(W, Y)",
+   "train_errors": 267
+  },
+  "2010": {
+   "plain_bce": 0.14991665393367262,
+   "program": "Ans(Y) <- cites(A1, U) & listedFirst(W, U) & inJournal(V, A2) & listedFirst(W, V) & listedFirst(W, Y)",
+   "train_errors": 267
+  },
+  "2011": {
+   "plain_bce": 0.14991579354276202,
+   "program": "Ans(Y) <- cites(A1, U) & listedFirst(W, U) & inJournal(V, A2) & listedFirst(W, V) & listedFirst(W, Y)",
+   "train_errors": 267
+  }
+ },
+ "questions": 944,
+ "seconds": 590.8,
+ "setting": "S0",
+ "task": "bib_d2"
+}

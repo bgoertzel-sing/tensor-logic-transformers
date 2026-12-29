@@ -1,0 +1,1773 @@
+{
+ "_seconds": 531.8,
+ "arm_d1": {
+  "extra_inits": {
+   "1000": {
+    "program": "Ans(Y) <- receives(A1, U) & receives(W, U) & armOf(A2, V) & armOf(W, V) & receives(W, Y)",
+    "train_errors": 54,
+    "train_loss": 0.06264533906224837
+   },
+   "1001": {
+    "program": "Ans(Y) <- armOf(A1, U) & armOf(W, U) & receives(A2, V) & receives(W, V) & receives(W, Y)",
+    "train_errors": 54,
+    "train_loss": 0.06264997525616021
+   },
+   "1002": {
+    "program": "Ans(Y) <- armOf(A1, U) & armOf(W, U) & receives(A2, V) & receives(W, V) & receives(W, Y)",
+    "train_errors": 54,
+    "train_loss": 0.06265023919919856
+   },
+   "1003": {
+    "program": "Ans(Y) <- armOf(A1, U) & armOf(W, U) & receives(A2, V) & receives(W, V) & receives(W, Y)",
+    "train_errors": 54,
+    "train_loss": 0.06263480171862303
+   },
+   "1004": {
+    "program": "Ans(Y) <- receives(A1, U) & receives(W, U) & armOf(A2, V) & armOf(W, V) & receives(W, Y)",
+    "train_errors": 54,
+    "train_loss": 0.06264319688034603
+   },
+   "1005": {
+    "program": "Ans(Y) <- receives(A1, U) & receives(W, U) & armOf(A2, V) & armOf(W, V) & receives(W, Y)",
+    "train_errors": 54,
+    "train_loss": 0.062638246499031
+   },
+   "1006": {
+    "program": "Ans(Y) <- receives(A1, U) & receives(W, U) & armOf(A2, V) & armOf(W, V) & receives(W, Y)",
+    "train_errors": 54,
+    "train_loss": 0.06265078333764143
+   },
+   "1007": {
+    "program": "Ans(Y) <- receives(A1, U) & receives(W, U) & armOf(A2, V) & armOf(W, V) & receives(W, Y)",
+    "train_errors": 54,
+    "train_loss": 0.06265019768474057
+   },
+   "1008": {
+    "program": "Ans(Y) <- receives(A1, U) & receives(W, U) & armOf(A2, V) & armOf(W, V) & receives(W, Y)",
+    "train_errors": 54,
+    "train_loss": 0.06264176108175662
+   },
+   "1009": {
+    "program": "Ans(Y) <- receives(A1, U) & receives(W, U) & armOf(A2, V) & armOf(W, V) & receives(W, Y)",
+    "train_errors": 54,
+    "train_loss": 0.06264079444171605
+   }
+  },
+  "extra_inits_train_exact": 0,
+  "gold_program": "Ans(Y) <- receives(A2, Y)",
+  "gold_program_train_errors": 0,
+  "gold_program_train_loss": 0.018149927917809505,
+  "inits": {
+   "0": {
+    "program": "Ans(Y) <- receives(A1, U) & receives(W, U) & armOf(A2, V) & armOf(W, V) & receives(W, Y)",
+    "train_errors": 54,
+    "train_loss": 0.06264040931129117
+   },
+   "1": {
+    "program": "Ans(Y) <- receives(A1, U) & receives(W, U) & armOf(A2, V) & armOf(W, V) & receives(W, Y)",
+    "train_errors": 54,
+    "train_loss": 0.0626443946400377
+   },
+   "2": {
+    "program": "Ans(Y) <- armOf(A1, U) & armOf(W, U) & receives(A2, V) & receives(W, V) & receives(W, Y)",
+    "train_errors": 54,
+    "train_loss": 0.06264392391924146
+   },
+   "10": {
+    "program": "Ans(Y) <- receives(A1, U) & receives(W, U) & armOf(A2, V) & armOf(W, V) & receives(W, Y)",
+    "train_errors": 54,
+    "train_loss": 0.06267033255947321
+   },
+   "11": {
+    "program": "Ans(Y) <- receives(A1, U) & receives(W, U) & armOf(A2, V) & armOf(W, V) & receives(W, Y)",
+    "train_errors": 54,
+    "train_loss": 0.06263973230818792
+   },
+   "12": {
+    "program": "Ans(Y) <- armOf(A1, U) & armOf(W, U) & receives(A2, V) & receives(W, V) & receives(W, Y)",
+    "train_errors": 54,
+    "train_loss": 0.06265207209877849
+   },
+   "20": {
+    "program": "Ans(Y) <- armOf(A1, U) & armOf(W, U) & receives(A2, V) & receives(W, V) & receives(W, Y)",
+    "train_errors": 54,
+    "train_loss": 0.06263624271682516
+   },
+   "21": {
+    "program": "Ans(Y) <- receives(A1, U) & receives(W, U) & armOf(A2, V) & armOf(W, V) & receives(W, Y)",
+    "train_errors": 54,
+    "train_loss": 0.06264701558746585
+   },
+   "22": {
+    "program": "Ans(Y) <- receives(A1, U) & receives(W, U) & armOf(A2, V) & armOf(W, V) & receives(W, Y)",
+    "train_errors": 54,
+    "train_loss": 0.06264118221780608
+   }
+  },
+  "selected_slots_top2": {
+   "0": [
+    [
+     [
+      0.9987561099696775,
+      "receives"
+     ],
+     [
+      0.0006293065772804026,
+      "armOf"
+     ]
+    ],
+    [
+     [
+      0.9987616700352383,
+      "receives^-1"
+     ],
+     [
+      0.0006375529150811214,
+      "armOf^-1"
+     ]
+    ],
+    [
+     [
+      0.6475152192737773,
+      "armOf"
+     ],
+     [
+      0.3481325957706136,
+      "receives"
+     ]
+    ],
+    [
+     [
+      0.6216957167081322,
+      "armOf^-1"
+     ],
+     [
+      0.34827343949157713,
+      "receives^-1"
+     ]
+    ],
+    [
+     [
+      0.999158219840655,
+      "receives"
+     ],
+     [
+      0.00011376276932506668,
+      "armOf^-1"
+     ]
+    ]
+   ],
+   "1": [
+    [
+     [
+      0.9987265137031128,
+      "receives"
+     ],
+     [
+      0.0006510705562003512,
+      "armOf"
+     ]
+    ],
+    [
+     [
+      0.9986983912227737,
+      "receives^-1"
+     ],
+     [
+      0.0006028884533163197,
+      "armOf^-1"
+     ]
+    ],
+    [
+     [
+      0.6477270809452307,
+      "armOf"
+     ],
+     [
+      0.3482196377046562,
+      "receives"
+     ]
+    ],
+    [
+     [
+      0.6215150946915516,
+      "armOf^-1"
+     ],
+     [
+      0.3484545503007691,
+      "receives^-1"
+     ]
+    ],
+    [
+     [
+      0.9991713908788609,
+      "receives"
+     ],
+     [
+      0.0001187054397455486,
+      "shownFirst"
+     ]
+    ]
+   ],
+   "2": [
+    [
+     [
+      0.6469740012780593,
+      "armOf"
+     ],
+     [
+      0.34815607693121703,
+      "receives"
+     ]
+    ],
+    [
+     [
+      0.6219605356412119,
+      "armOf^-1"
+     ],
+     [
+      0.3484687001872064,
+      "receives^-1"
+     ]
+    ],
+    [
+     [
+      0.9987414106988735,
+      "receives"
+     ],
+     [
+      0.0006155126450247731,
+      "armOf"
+     ]
+    ],
+    [
+     [
+      0.9987432581884527,
+      "receives^-1"
+     ],
+     [
+      0.0006029052755839235,
+      "armOf^-1"
+     ]
+    ],
+    [
+     [
+      0.9992190579404574,
+      "receives"
+     ],
+     [
+      0.00011183476262393045,
+      "receives^-1"
+     ]
+    ]
+   ]
+  },
+  "selected_train_errors": [
+   54,
+   54,
+   54
+  ]
+ },
+ "arm_d2": {
+  "extra_inits": {
+   "1000": {
+    "program": "Ans(Y) <- shownFirst(A1, U) & shownFirst(W, U) & armName(V, A2) & armOf(V, W) & armOf(Y, W)",
+    "train_errors": 293,
+    "train_loss": 0.13397927297868867
+   },
+   "1001": {
+    "program": "Ans(Y) <- shownFirst(A1, U) & shownFirst(W, U) & armName(V, A2) & armOf(V, W) & armOf(Y, W)",
+    "train_errors": 293,
+    "train_loss": 0.1339712736096915
+   },
+   "1002": {
+    "program": "Ans(Y) <- shownFirst(A1, U) & shownFirst(W, U) & armName(V, A2) & armOf(V, W) & armOf(Y, W)",
+    "train_errors": 293,
+    "train_loss": 0.1339312074213281
+   },
+   "1003": {
+    "program": "Ans(Y) <- shownFirst(A1, U) & shownFirst(W, U) & armName(V, A2) & armOf(V, W) & armOf(Y, W)",
+    "train_errors": 293,
+    "train_loss": 0.1339750733112939
+   },
+   "1004": {
+    "program": "Ans(Y) <- shownFirst(A1, U) & shownFirst(W, U) & armName(V, A2) & armOf(V, W) & armOf(Y, W)",
+    "train_errors": 293,
+    "train_loss": 0.13284947518923976
+   },
+   "1005": {
+    "program": "Ans(Y) <- shownFirst(A1, U) & shownFirst(W, U) & armName(V, A2) & armOf(V, W) & armOf(Y, W)",
+    "train_errors": 293,
+    "train_loss": 0.13397889815678427
+   },
+   "1006": {
+    "program": "Ans(Y) <- shownFirst(A1, U) & shownFirst(W, U) & armName(V, A2) & armOf(V, W) & armOf(Y, W)",
+    "train_errors": 293,
+    "train_loss": 0.13397849602160727
+   },
+   "1007": {
+    "program": "Ans(Y) <- shownFirst(A1, U) & shownFirst(W, U) & armName(V, A2) & armOf(V, W) & armOf(Y, W)",
+    "train_errors": 293,
+    "train_loss": 0.1336299616376376
+   },
+   "1008": {
+    "program": "Ans(Y) <- shownFirst(A1, U) & shownFirst(W, U) & armName(V, A2) & armOf(V, W) & armOf(Y, W)",
+    "train_errors": 293,
+    "train_loss": 0.13398082160861077
+   },
+   "1009": {
+    "program": "Ans(Y) <- shownFirst(A1, U) & shownFirst(W, U) & armName(V, A2) & armOf(V, W) & armOf(Y, W)",
+    "train_errors": 293,
+    "train_loss": 0.13398021287753487
+   }
+  },
+  "extra_inits_train_exact": 0,
+  "gold_program": "Ans(Y) <- armOf(Y, A1) & armName(Y, A2)",
+  "gold_program_train_errors": 0,
+  "gold_program_train_loss": 0.018149927917809474,
+  "inits": {
+   "0": {
+    "program": "Ans(Y) <- shownFirst(A1, U) & shownFirst(W, U) & armName(V, A2) & armOf(V, W) & armOf(Y, W)",
+    "train_errors": 293,
+    "train_loss": 0.1339795092217669
+   },
+   "1": {
+    "program": "Ans(Y) <- shownFirst(A1, U) & shownFirst(W, U) & armName(V, A2) & armOf(V, W) & armOf(Y, W)",
+    "train_errors": 293,
+    "train_loss": 0.1339806042609206
+   },
+   "2": {
+    "program": "Ans(Y) <- armOf(U, A1) & shownFirst(W, U) & armName(V, A2) & armOf(V, W) & armOf(Y, W)",
+    "train_errors": 293,
+    "train_loss": 0.1289669172835491
+   },
+   "10": {
+    "program": "Ans(Y) <- shownFirst(A1, U) & shownFirst(W, U) & armName(V, A2) & armOf(V, W) & armOf(Y, W)",
+    "train_errors": 293,
+    "train_loss": 0.13395137496370108
+   },
+   "11": {
+    "program": "Ans(Y) <- armOf(U, A1) & shownFirst(W, U) & armName(V, A2) & armOf(V, W) & armOf(Y, W)",
+    "train_errors": 293,
+    "train_loss": 0.12897575405898157
+   },
+   "12": {
+    "program": "Ans(Y) <- shownFirst(A1, U) & shownFirst(W, U) & armName(V, A2) & armOf(V, W) & armOf(Y, W)",
+    "train_errors": 293,
+    "train_loss": 0.1339758775750211
+   },
+   "20": {
+    "program": "Ans(Y) <- armOf(U, A1) & shownFirst(W, U) & armName(V, A2) & armOf(V, W) & armOf(Y, W)",
+    "train_errors": 293,
+    "train_loss": 0.12891896467782013
+   },
+   "21": {
+    "program": "Ans(Y) <- shownFirst(A1, U) & shownFirst(W, U) & armName(V, A2) & armOf(V, W) & armOf(Y, W)",
+    "train_errors": 293,
+    "train_loss": 0.1339798561466458
+   },
+   "22": {
+    "program": "Ans(Y) <- shownFirst(A1, U) & shownFirst(W, U) & armName(V, A2) & armOf(V, W) & armOf(Y, W)",
+    "train_errors": 293,
+    "train_loss": 0.13278103045241074
+   }
+  },
+  "selected_slots_top2": {
+   "0": [
+    [
+     [
+      0.9976200680407784,
+      "armOf^-1"
+     ],
+     [
+      0.0020604634940399047,
+      "shownFirst"
+     ]
+    ],
+    [
+     [
+      0.7550792836442582,
+      "shownFirst^-1"
+     ],
+     [
+      0.24351072889963277,
+      "armName"
+     ]
+    ],
+    [
+     [
+      0.9994771311511118,
+      "armName^-1"
+     ],
+     [
+      0.00010460879391825241,
+      "id"
+     ]
+    ],
+    [
+     [
+      0.7499261373202042,
+      "armOf"
+     ],
+     [
+      0.24362977260326757,
+      "armName"
+     ]
+    ],
+    [
+     [
+      0.7440839696007049,
+      "armOf^-1"
+     ],
+     [
+      0.2436495356709361,
+      "armName^-1"
+     ]
+    ]
+   ],
+   "1": [
+    [
+     [
+      0.9972016469042468,
+      "armOf^-1"
+     ],
+     [
+      0.00242979363418918,
+      "shownFirst"
+     ]
+    ],
+    [
+     [
+      0.7553885879639708,
+      "shownFirst^-1"
+     ],
+     [
+      0.2431466242552823,
+      "armName"
+     ]
+    ],
+    [
+     [
+      0.9994663667686047,
+      "armName^-1"
+     ],
+     [
+      9.709614429824679e-05,
+      "id"
+     ]
+    ],
+    [
+     [
+      0.7497516490773062,
+      "armOf"
+     ],
+     [
+      0.2432511316934752,
+      "armName"
+     ]
+    ],
+    [
+     [
+      0.7436091284476687,
+      "armOf^-1"
+     ],
+     [
+      0.24329315250109512,
+      "armName^-1"
+     ]
+    ]
+   ],
+   "2": [
+    [
+     [
+      0.9986795002688827,
+      "armOf^-1"
+     ],
+     [
+      0.0011425202871989967,
+      "shownFirst"
+     ]
+    ],
+    [
+     [
+      0.753425882095313,
+      "shownFirst^-1"
+     ],
+     [
+      0.24561441272427853,
+      "armName"
+     ]
+    ],
+    [
+     [
+      0.9997003859880527,
+      "armName^-1"
+     ],
+     [
+      5.697179075157222e-05,
+      "id"
+     ]
+    ],
+    [
+     [
+      0.7513165244559084,
+      "armOf"
+     ],
+     [
+      0.24571669266292973,
+      "armName"
+     ]
+    ],
+    [
+     [
+      0.7468711626471459,
+      "armOf^-1"
+     ],
+     [
+      0.24574001690534827,
+      "armName^-1"
+     ]
+    ]
+   ]
+  },
+  "selected_train_errors": [
+   293,
+   293,
+   293
+  ]
+ },
+ "arm_d3": {
+  "gold_program": "Ans(Y) <- armOf(W, A1) & armName(W, A2) & receives(W, Y)",
+  "gold_program_train_errors": 0,
+  "gold_program_train_loss": 0.01814579681951159,
+  "inits": {
+   "0": {
+    "program": "Ans(Y) <- armOf(W, A1) & armName(W, A2) & receives(W, Y)",
+    "train_errors": 0,
+    "train_loss": 0.018201218540247734
+   },
+   "1": {
+    "program": "Ans(Y) <- armOf(U, A1) & receives(U, Y) & armName(V, A2) & receives(V, Y)",
+    "train_errors": 178,
+    "train_loss": 0.10767059463470476
+   },
+   "2": {
+    "program": "Ans(Y) <- armOf(W, A1) & armName(W, A2) & receives(W, Y)",
+    "train_errors": 0,
+    "train_loss": 0.018201999092367478
+   },
+   "10": {
+    "program": "Ans(Y) <- armOf(W, A1) & armName(W, A2) & receives(W, Y)",
+    "train_errors": 0,
+    "train_loss": 0.018200574108825918
+   },
+   "11": {
+    "program": "Ans(Y) <- armOf(W, A1) & armName(W, A2) & receives(W, Y)",
+    "train_errors": 0,
+    "train_loss": 0.01820319756359362
+   },
+   "12": {
+    "program": "Ans(Y) <- armOf(W, A1) & armName(W, A2) & receives(W, Y)",
+    "train_errors": 0,
+    "train_loss": 0.01820695062013742
+   },
+   "20": {
+    "program": "Ans(Y) <- armOf(U, A1) & receives(U, Y) & armName(V, A2) & receives(V, Y)",
+    "train_errors": 178,
+    "train_loss": 0.1076701024458519
+   },
+   "21": {
+    "program": "Ans(Y) <- armOf(W, A1) & armName(W, A2) & receives(W, Y)",
+    "train_errors": 0,
+    "train_loss": 0.018200281442550523
+   },
+   "22": {
+    "program": "Ans(Y) <- armOf(W, A1) & armName(W, A2) & receives(W, Y)",
+    "train_errors": 0,
+    "train_loss": 0.018203749411996643
+   }
+  },
+  "selected_slots_top2": {
+   "0": [
+    [
+     [
+      0.999353816190337,
+      "id"
+     ],
+     [
+      0.0004854076962254872,
+      "armOf^-1"
+     ]
+    ],
+    [
+     [
+      0.9988904356124184,
+      "armOf^-1"
+     ],
+     [
+      0.0008258038735166575,
+      "id"
+     ]
+    ],
+    [
+     [
+      0.9992517072060236,
+      "id"
+     ],
+     [
+      0.000616247802768319,
+      "armName^-1"
+     ]
+    ],
+    [
+     [
+      0.9990682164466554,
+      "armName^-1"
+     ],
+     [
+      0.0006713116395747531,
+      "id"
+     ]
+    ],
+    [
+     [
+      0.9993887372476725,
+      "receives"
+     ],
+     [
+      0.0003062863632174096,
+      "id"
+     ]
+    ]
+   ],
+   "1": [
+    [
+     [
+      0.9991579338567036,
+      "id"
+     ],
+     [
+      0.0006350122302202219,
+      "armOf^-1"
+     ]
+    ],
+    [
+     [
+      0.9990795782173613,
+      "armOf^-1"
+     ],
+     [
+      0.000628602941671994,
+      "id"
+     ]
+    ],
+    [
+     [
+      0.9992559786305363,
+      "id"
+     ],
+     [
+      0.0006214795431805955,
+      "armName^-1"
+     ]
+    ],
+    [
+     [
+      0.9991423642176481,
+      "armName^-1"
+     ],
+     [
+      0.0006301918393748988,
+      "id"
+     ]
+    ],
+    [
+     [
+      0.9993593785806716,
+      "receives"
+     ],
+     [
+      0.00028373403365663613,
+      "id"
+     ]
+    ]
+   ],
+   "2": [
+    [
+     [
+      0.9991400554562366,
+      "armOf^-1"
+     ],
+     [
+      0.0005614263819943673,
+      "id"
+     ]
+    ],
+    [
+     [
+      0.9990326577892915,
+      "id"
+     ],
+     [
+      0.0007151500076430948,
+      "armOf^-1"
+     ]
+    ],
+    [
+     [
+      0.9992968307177003,
+      "armName^-1"
+     ],
+     [
+      0.0005567270996841919,
+      "id"
+     ]
+    ],
+    [
+     [
+      0.999140299494232,
+      "id"
+     ],
+     [
+      0.0006732676776979114,
+      "armName^-1"
+     ]
+    ],
+    [
+     [
+      0.9993586562045016,
+      "receives"
+     ],
+     [
+      0.0002090511126098291,
+      "id"
+     ]
+    ]
+   ]
+  },
+  "selected_train_errors": [
+   0,
+   0,
+   0
+  ]
+ },
+ "bib_d1": {
+  "extra_inits": {
+   "1000": {
+    "program": "Ans(Y) <- listedFirst(A1, U) & cites(W, U) & listedUnder(V, A2) & listedUnder(V, W) & cites(W, Y)",
+    "train_errors": 9,
+    "train_loss": 0.02985961556008679
+   },
+   "1001": {
+    "program": "Ans(Y) <- listedUnder(U, A1) & listedUnder(U, W) & listedFirst(A2, V) & cites(W, V) & cites(W, Y)",
+    "train_errors": 9,
+    "train_loss": 0.029869861059958445
+   },
+   "1002": {
+    "program": "Ans(Y) <- listedFirst(A1, U) & cites(W, U) & listedUnder(V, A2) & listedUnder(V, W) & cites(W, Y)",
+    "train_errors": 9,
+    "train_loss": 0.029859135401685857
+   },
+   "1003": {
+    "program": "Ans(Y) <- listedFirst(A1, U) & cites(W, U) & listedUnder(V, A2) & listedUnder(V, W) & cites(W, Y)",
+    "train_errors": 9,
+    "train_loss": 0.029848981405186735
+   },
+   "1004": {
+    "program": "Ans(Y) <- listedFirst(A1, U) & cites(W, U) & listedUnder(V, A2) & listedUnder(V, W) & cites(W, Y)",
+    "train_errors": 9,
+    "train_loss": 0.02985666201456019
+   },
+   "1005": {
+    "program": "Ans(Y) <- listedFirst(A1, U) & cites(W, U) & listedUnder(V, A2) & listedUnder(V, W) & cites(W, Y)",
+    "train_errors": 9,
+    "train_loss": 0.029859236293293536
+   },
+   "1006": {
+    "program": "Ans(Y) <- listedUnder(U, A1) & listedUnder(U, W) & listedFirst(A2, V) & cites(W, V) & cites(W, Y)",
+    "train_errors": 9,
+    "train_loss": 0.029848555589705984
+   },
+   "1007": {
+    "program": "Ans(Y) <- listedUnder(U, A1) & listedUnder(U, W) & listedFirst(A2, V) & cites(W, V) & cites(W, Y)",
+    "train_errors": 9,
+    "train_loss": 0.02983752478496755
+   },
+   "1008": {
+    "program": "Ans(Y) <- listedUnder(U, A1) & listedUnder(U, W) & listedFirst(A2, V) & cites(W, V) & cites(W, Y)",
+    "train_errors": 9,
+    "train_loss": 0.03000199691737711
+   },
+   "1009": {
+    "program": "Ans(Y) <- listedUnder(U, A1) & listedUnder(U, W) & listedFirst(A2, V) & cites(W, V) & cites(W, Y)",
+    "train_errors": 9,
+    "train_loss": 0.029890912609075514
+   }
+  },
+  "extra_inits_train_exact": 0,
+  "gold_program": "Ans(Y) <- cites(A2, Y)",
+  "gold_program_train_errors": 0,
+  "gold_program_train_loss": 0.01814992791780954,
+  "inits": {
+   "0": {
+    "program": "Ans(Y) <- listedFirst(A1, U) & cites(W, U) & listedUnder(V, A2) & listedUnder(V, W) & cites(W, Y)",
+    "train_errors": 9,
+    "train_loss": 0.029850548016278015
+   },
+   "1": {
+    "program": "Ans(Y) <- listedFirst(A1, U) & cites(W, U) & listedUnder(V, A2) & listedUnder(V, W) & cites(W, Y)",
+    "train_errors": 9,
+    "train_loss": 0.029867353855352708
+   },
+   "2": {
+    "program": "Ans(Y) <- listedUnder(U, A1) & listedUnder(U, W) & listedFirst(A2, V) & cites(W, V) & cites(W, Y)",
+    "train_errors": 9,
+    "train_loss": 0.029840297017964965
+   },
+   "10": {
+    "program": "Ans(Y) <- listedUnder(U, A1) & listedUnder(U, W) & listedFirst(A2, V) & cites(W, V) & cites(W, Y)",
+    "train_errors": 9,
+    "train_loss": 0.030019653958483827
+   },
+   "11": {
+    "program": "Ans(Y) <- listedFirst(A1, U) & cites(W, U) & listedUnder(V, A2) & listedUnder(V, W) & cites(W, Y)",
+    "train_errors": 9,
+    "train_loss": 0.030219870780006465
+   },
+   "12": {
+    "program": "Ans(Y) <- listedUnder(U, A1) & listedUnder(U, W) & listedFirst(A2, V) & cites(W, V) & cites(W, Y)",
+    "train_errors": 9,
+    "train_loss": 0.02987259213192357
+   },
+   "20": {
+    "program": "Ans(Y) <- listedUnder(U, A1) & listedUnder(U, W) & cites(A2, V) & listedUnder(V, W) & cites(W, Y)",
+    "train_errors": 9,
+    "train_loss": 0.0314293239667203
+   },
+   "21": {
+    "program": "Ans(Y) <- listedUnder(U, A1) & listedUnder(U, W) & listedFirst(A2, V) & cites(W, V) & cites(W, Y)",
+    "train_errors": 9,
+    "train_loss": 0.02993297023705458
+   },
+   "22": {
+    "program": "Ans(Y) <- listedFirst(A1, U) & cites(W, U) & listedUnder(V, A2) & listedUnder(V, W) & cites(W, Y)",
+    "train_errors": 9,
+    "train_loss": 0.029828024524036396
+   }
+  },
+  "selected_slots_top2": {
+   "0": [
+    [
+     [
+      0.7856391408690871,
+      "listedUnder^-1"
+     ],
+     [
+      0.21052222042925026,
+      "listedFirst"
+     ]
+    ],
+    [
+     [
+      0.9884474108699215,
+      "listedUnder"
+     ],
+     [
+      0.0058058230591545995,
+      "cites^-1"
+     ]
+    ],
+    [
+     [
+      0.8053732851206915,
+      "listedFirst"
+     ],
+     [
+      0.16300564044812427,
+      "cites"
+     ]
+    ],
+    [
+     [
+      0.960556860249017,
+      "cites^-1"
+     ],
+     [
+      0.02972329865665852,
+      "listedUnder"
+     ]
+    ],
+    [
+     [
+      0.9705478111219339,
+      "cites"
+     ],
+     [
+      0.017389025701769745,
+      "listedUnder^-1"
+     ]
+    ]
+   ],
+   "1": [
+    [
+     [
+      0.7868328344686738,
+      "listedUnder^-1"
+     ],
+     [
+      0.2100643197542572,
+      "listedFirst"
+     ]
+    ],
+    [
+     [
+      0.9885753552047936,
+      "listedUnder"
+     ],
+     [
+      0.006500036582594877,
+      "cites^-1"
+     ]
+    ],
+    [
+     [
+      0.7933180280057771,
+      "listedFirst"
+     ],
+     [
+      0.16958099481855216,
+      "cites"
+     ]
+    ],
+    [
+     [
+      0.943554435272751,
+      "cites^-1"
+     ],
+     [
+      0.04721515501893138,
+      "listedUnder"
+     ]
+    ],
+    [
+     [
+      0.9756533522170469,
+      "cites"
+     ],
+     [
+      0.01448830732381302,
+      "listedUnder^-1"
+     ]
+    ]
+   ],
+   "2": [
+    [
+     [
+      0.8126179109537282,
+      "listedFirst"
+     ],
+     [
+      0.1562564497342924,
+      "cites"
+     ]
+    ],
+    [
+     [
+      0.9679794149161519,
+      "cites^-1"
+     ],
+     [
+      0.02286222594901981,
+      "listedUnder"
+     ]
+    ],
+    [
+     [
+      0.7847881130169337,
+      "listedUnder^-1"
+     ],
+     [
+      0.21058958617116197,
+      "listedFirst"
+     ]
+    ],
+    [
+     [
+      0.9861005245167382,
+      "listedUnder"
+     ],
+     [
+      0.006101594092240346,
+      "cites^-1"
+     ]
+    ],
+    [
+     [
+      0.9751212169596203,
+      "cites"
+     ],
+     [
+      0.015648836378828503,
+      "listedUnder^-1"
+     ]
+    ]
+   ]
+  },
+  "selected_train_errors": [
+   9,
+   9,
+   9
+  ]
+ },
+ "bib_d2": {
+  "extra_inits": {
+   "1000": {
+    "program": "Ans(Y) <- cites(A1, U) & listedFirst(W, U) & inJournal(V, A2) & listedFirst(W, V) & listedFirst(W, Y)",
+    "train_errors": 267,
+    "train_loss": 0.14991576743539212
+   },
+   "1001": {
+    "program": "Ans(Y) <- cites(A1, U) & listedFirst(W, U) & inJournal(V, A2) & listedFirst(W, V) & listedFirst(W, Y)",
+    "train_errors": 267,
+    "train_loss": 0.14991635183021942
+   },
+   "1002": {
+    "program": "Ans(Y) <- cites(A1, U) & listedFirst(W, U) & inJournal(V, A2) & listedFirst(W, V) & listedFirst(W, Y)",
+    "train_errors": 267,
+    "train_loss": 0.149916171861167
+   },
+   "1003": {
+    "program": "Ans(Y) <- cites(A1, U) & listedFirst(W, U) & inJournal(V, A2) & listedFirst(W, V) & listedFirst(W, Y)",
+    "train_errors": 267,
+    "train_loss": 0.1499165259853169
+   },
+   "1004": {
+    "program": "Ans(Y) <- cites(A1, U) & listedFirst(W, U) & inJournal(V, A2) & listedFirst(W, V) & listedFirst(W, Y)",
+    "train_errors": 267,
+    "train_loss": 0.14991648602434168
+   },
+   "1005": {
+    "program": "Ans(Y) <- cites(A1, U) & listedFirst(W, U) & inJournal(V, A2) & listedFirst(W, V) & listedFirst(W, Y)",
+    "train_errors": 267,
+    "train_loss": 0.1499167831752345
+   },
+   "1006": {
+    "program": "Ans(Y) <- cites(A1, U) & listedFirst(W, U) & inJournal(V, A2) & listedFirst(W, V) & listedFirst(W, Y)",
+    "train_errors": 267,
+    "train_loss": 0.14991501033142587
+   },
+   "1007": {
+    "program": "Ans(Y) <- cites(A1, U) & listedFirst(W, U) & inJournal(V, A2) & listedFirst(W, V) & listedFirst(W, Y)",
+    "train_errors": 267,
+    "train_loss": 0.14991536602183594
+   },
+   "1008": {
+    "program": "Ans(Y) <- cites(A1, U) & listedFirst(W, U) & inJournal(V, A2) & listedFirst(W, V) & listedFirst(W, Y)",
+    "train_errors": 267,
+    "train_loss": 0.1499157389062695
+   },
+   "1009": {
+    "program": "Ans(Y) <- cites(A1, U) & listedFirst(W, U) & inJournal(V, A2) & listedFirst(W, V) & listedFirst(W, Y)",
+    "train_errors": 267,
+    "train_loss": 0.14991711377035324
+   }
+  },
+  "extra_inits_train_exact": 0,
+  "gold_program": "Ans(Y) <- cites(A1, Y) & inJournal(Y, A2)",
+  "gold_program_train_errors": 0,
+  "gold_program_train_loss": 0.018149927917809467,
+  "inits": {
+   "0": {
+    "program": "Ans(Y) <- cites(A1, U) & listedFirst(W, U) & inJournal(V, A2) & listedFirst(W, V) & listedFirst(W, Y)",
+    "train_errors": 267,
+    "train_loss": 0.14991602081285776
+   },
+   "1": {
+    "program": "Ans(Y) <- cites(A1, U) & listedFirst(W, U) & inJournal(V, A2) & listedFirst(W, V) & listedFirst(W, Y)",
+    "train_errors": 267,
+    "train_loss": 0.14991567821021873
+   },
+   "2": {
+    "program": "Ans(Y) <- cites(A1, U) & listedFirst(W, U) & inJournal(V, A2) & listedFirst(W, V) & listedFirst(W, Y)",
+    "train_errors": 267,
+    "train_loss": 0.1499151427499289
+   },
+   "10": {
+    "program": "Ans(Y) <- cites(A1, U) & listedFirst(W, U) & inJournal(V, A2) & listedFirst(W, V) & listedFirst(W, Y)",
+    "train_errors": 267,
+    "train_loss": 0.1499151134509864
+   },
+   "11": {
+    "program": "Ans(Y) <- cites(A1, U) & listedFirst(W, U) & inJournal(V, A2) & listedFirst(W, V) & listedFirst(W, Y)",
+    "train_errors": 267,
+    "train_loss": 0.1499157632758433
+   },
+   "12": {
+    "program": "Ans(Y) <- cites(A1, U) & listedFirst(W, U) & inJournal(V, A2) & listedFirst(W, V) & listedFirst(W, Y)",
+    "train_errors": 267,
+    "train_loss": 0.1499154039731899
+   },
+   "20": {
+    "program": "Ans(Y) <- cites(A1, U) & listedFirst(W, U) & inJournal(V, A2) & listedFirst(W, V) & listedFirst(W, Y)",
+    "train_errors": 267,
+    "train_loss": 0.14991753663371404
+   },
+   "21": {
+    "program": "Ans(Y) <- cites(A1, U) & listedFirst(W, U) & inJournal(V, A2) & listedFirst(W, V) & listedFirst(W, Y)",
+    "train_errors": 267,
+    "train_loss": 0.1499149961373213
+   },
+   "22": {
+    "program": "Ans(Y) <- cites(A1, U) & listedFirst(W, U) & inJournal(V, A2) & listedFirst(W, V) & listedFirst(W, Y)",
+    "train_errors": 267,
+    "train_loss": 0.14991659491333906
+   }
+  },
+  "selected_slots_top2": {
+   "0": [
+    [
+     [
+      0.4822299776620141,
+      "cites"
+     ],
+     [
+      0.33952604027531486,
+      "listedFirst"
+     ]
+    ],
+    [
+     [
+      0.9680450900013883,
+      "listedFirst^-1"
+     ],
+     [
+      0.018811333949074506,
+      "listedUnder"
+     ]
+    ],
+    [
+     [
+      0.7912117950362376,
+      "inJournal^-1"
+     ],
+     [
+      0.023476452202536784,
+      "cites"
+     ]
+    ],
+    [
+     [
+      0.5053457529778433,
+      "listedFirst^-1"
+     ],
+     [
+      0.27374722108805294,
+      "cites^-1"
+     ]
+    ],
+    [
+     [
+      0.38246531646276377,
+      "listedFirst"
+     ],
+     [
+      0.37550253587963134,
+      "cites"
+     ]
+    ]
+   ],
+   "1": [
+    [
+     [
+      0.4819279479649417,
+      "cites"
+     ],
+     [
+      0.3393458965954945,
+      "listedFirst"
+     ]
+    ],
+    [
+     [
+      0.9698693902806367,
+      "listedFirst^-1"
+     ],
+     [
+      0.019034928293884076,
+      "listedUnder"
+     ]
+    ],
+    [
+     [
+      0.7774131297055615,
+      "inJournal^-1"
+     ],
+     [
+      0.0249935290793,
+      "listedFirst"
+     ]
+    ],
+    [
+     [
+      0.5068605063262295,
+      "listedFirst^-1"
+     ],
+     [
+      0.2746996521484908,
+      "cites^-1"
+     ]
+    ],
+    [
+     [
+      0.3874891885429144,
+      "listedFirst"
+     ],
+     [
+      0.38050475831512237,
+      "cites"
+     ]
+    ]
+   ],
+   "2": [
+    [
+     [
+      0.48476425045532584,
+      "cites"
+     ],
+     [
+      0.34133115962314065,
+      "listedFirst"
+     ]
+    ],
+    [
+     [
+      0.9671602235690208,
+      "listedFirst^-1"
+     ],
+     [
+      0.018867889006110437,
+      "listedUnder"
+     ]
+    ],
+    [
+     [
+      0.7788545841966451,
+      "inJournal^-1"
+     ],
+     [
+      0.02369495880641822,
+      "inJournal"
+     ]
+    ],
+    [
+     [
+      0.5085895257335327,
+      "listedFirst^-1"
+     ],
+     [
+      0.2755629861608147,
+      "cites^-1"
+     ]
+    ],
+    [
+     [
+      0.3843512074188015,
+      "listedFirst"
+     ],
+     [
+      0.3773888883451627,
+      "cites"
+     ]
+    ]
+   ]
+  },
+  "selected_train_errors": [
+   267,
+   267,
+   267
+  ]
+ },
+ "bib_d3": {
+  "extra_inits": {
+   "1000": {
+    "program": "Ans(Y) <- cites(A1, U) & year(U, Y) & inJournal(V, A2) & year(V, Y)",
+    "train_errors": 264,
+    "train_loss": 0.153525132222074
+   },
+   "1001": {
+    "program": "Ans(Y) <- cites(A1, W) & inJournal(W, A2) & year(W, Y)",
+    "train_errors": 0,
+    "train_loss": 0.01806085838461734
+   },
+   "1002": {
+    "program": "Ans(Y) <- cites(A1, U) & year(U, Y) & inJournal(V, A2) & year(V, Y)",
+    "train_errors": 264,
+    "train_loss": 0.15353233810812456
+   },
+   "1003": {
+    "program": "Ans(Y) <- cites(A1, W) & inJournal(W, A2) & year(W, Y)",
+    "train_errors": 0,
+    "train_loss": 0.01805903289914823
+   },
+   "1004": {
+    "program": "Ans(Y) <- cites(A1, U) & year(U, Y) & inJournal(V, A2) & year(V, Y)",
+    "train_errors": 264,
+    "train_loss": 0.1535269396724622
+   },
+   "1005": {
+    "program": "Ans(Y) <- cites(A1, U) & year(U, Y) & inJournal(V, A2) & year(V, Y)",
+    "train_errors": 264,
+    "train_loss": 0.15352463257137236
+   },
+   "1006": {
+    "program": "Ans(Y) <- cites(A1, U) & year(U, Y) & inJournal(V, A2) & year(V, Y)",
+    "train_errors": 264,
+    "train_loss": 0.15352253888734593
+   },
+   "1007": {
+    "program": "Ans(Y) <- cites(A1, U) & year(U, Y) & inJournal(V, A2) & year(V, Y)",
+    "train_errors": 264,
+    "train_loss": 0.1535215090831315
+   },
+   "1008": {
+    "program": "Ans(Y) <- cites(A1, U) & year(U, Y) & inJournal(V, A2) & year(V, Y)",
+    "train_errors": 264,
+    "train_loss": 0.1535234227388029
+   },
+   "1009": {
+    "program": "Ans(Y) <- cites(A1, U) & year(U, Y) & inJournal(V, A2) & year(V, Y)",
+    "train_errors": 264,
+    "train_loss": 0.15352209163539923
+   }
+  },
+  "extra_inits_train_exact": 2,
+  "gold_program": "Ans(Y) <- cites(A1, W) & inJournal(W, A2) & year(W, Y)",
+  "gold_program_train_errors": 0,
+  "gold_program_train_loss": 0.017992317811617344,
+  "inits": {
+   "0": {
+    "program": "Ans(Y) <- cites(A1, W) & inJournal(W, A2) & year(W, Y)",
+    "train_errors": 0,
+    "train_loss": 0.018063793669985666
+   },
+   "1": {
+    "program": "Ans(Y) <- cites(A1, U) & year(U, Y) & inJournal(V, A2) & year(V, Y)",
+    "train_errors": 264,
+    "train_loss": 0.15353440635222643
+   },
+   "2": {
+    "program": "Ans(Y) <- cites(A1, U) & year(U, Y) & inJournal(V, A2) & year(V, Y)",
+    "train_errors": 264,
+    "train_loss": 0.15353273673938397
+   },
+   "10": {
+    "program": "Ans(Y) <- cites(A1, U) & year(U, Y) & inJournal(V, A2) & year(V, Y)",
+    "train_errors": 264,
+    "train_loss": 0.15352073502180116
+   },
+   "11": {
+    "program": "Ans(Y) <- cites(A1, U) & year(U, Y) & inJournal(V, A2) & year(V, Y)",
+    "train_errors": 264,
+    "train_loss": 0.1535195281116045
+   },
+   "12": {
+    "program": "Ans(Y) <- cites(A1, U) & year(U, Y) & inJournal(V, A2) & year(V, Y)",
+    "train_errors": 264,
+    "train_loss": 0.15352203366084027
+   },
+   "20": {
+    "program": "Ans(Y) <- cites(A1, U) & year(U, Y) & inJournal(V, A2) & year(V, Y)",
+    "train_errors": 264,
+    "train_loss": 0.15352089421068021
+   },
+   "21": {
+    "program": "Ans(Y) <- cites(A1, U) & year(U, Y) & inJournal(V, A2) & year(V, Y)",
+    "train_errors": 264,
+    "train_loss": 0.1535342906342639
+   },
+   "22": {
+    "program": "Ans(Y) <- cites(A1, U) & year(U, Y) & inJournal(V, A2) & year(V, Y)",
+    "train_errors": 264,
+    "train_loss": 0.15352483437523082
+   }
+  },
+  "selected_slots_top2": {
+   "0": [
+    [
+     [
+      0.9980737929345643,
+      "cites"
+     ],
+     [
+      0.0013921222952723066,
+      "listedUnder^-1"
+     ]
+    ],
+    [
+     [
+      0.9987407611626548,
+      "id"
+     ],
+     [
+      0.0005552778577349237,
+      "year"
+     ]
+    ],
+    [
+     [
+      0.999344205646222,
+      "inJournal^-1"
+     ],
+     [
+      0.00031479713432660335,
+      "id"
+     ]
+    ],
+    [
+     [
+      0.9987485887680708,
+      "id"
+     ],
+     [
+      0.0006048998720119432,
+      "inJournal^-1"
+     ]
+    ],
+    [
+     [
+      0.9993159039242758,
+      "year"
+     ],
+     [
+      0.0003401973940099026,
+      "id"
+     ]
+    ]
+   ],
+   "1": [
+    [
+     [
+      0.9994445842612178,
+      "cites"
+     ],
+     [
+      0.00036504706051925987,
+      "listedUnder^-1"
+     ]
+    ],
+    [
+     [
+      0.6881954956533326,
+      "year"
+     ],
+     [
+      0.31148878035007965,
+      "id"
+     ]
+    ],
+    [
+     [
+      0.9996896055312815,
+      "inJournal^-1"
+     ],
+     [
+      0.00016819008473444947,
+      "id"
+     ]
+    ],
+    [
+     [
+      0.6881215977678765,
+      "year"
+     ],
+     [
+      0.3114724449962559,
+      "id"
+     ]
+    ],
+    [
+     [
+      0.6882465996685146,
+      "id"
+     ],
+     [
+      0.3115249597071575,
+      "year"
+     ]
+    ]
+   ],
+   "2": [
+    [
+     [
+      0.9994142920834714,
+      "cites"
+     ],
+     [
+      0.00041860729220301643,
+      "listedUnder^-1"
+     ]
+    ],
+    [
+     [
+      0.6882119686033359,
+      "year"
+     ],
+     [
+      0.31148375337225886,
+      "id"
+     ]
+    ],
+    [
+     [
+      0.9996494681566009,
+      "inJournal^-1"
+     ],
+     [
+      0.00016871777349481402,
+      "id"
+     ]
+    ],
+    [
+     [
+      0.6881314613765215,
+      "year"
+     ],
+     [
+      0.3114576970590048,
+      "id"
+     ]
+    ],
+    [
+     [
+      0.6882467926528566,
+      "id"
+     ],
+     [
+      0.3115045315121868,
+      "year"
+     ]
+    ]
+   ]
+  },
+  "selected_train_errors": [
+   0,
+   264,
+   264
+  ]
+ },
+ "evt_d3": {
+  "gold_program": "Ans(Y) <- hasEvent(A1, W) & eventType(W, A2) & eventDate(W, Y)",
+  "gold_program_train_errors": 0,
+  "gold_program_train_loss": 0.01812472821819235,
+  "inits": {
+   "0": {
+    "program": "Ans(Y) <- hasEvent(A1, W) & eventType(W, A2) & eventDate(W, Y)",
+    "train_errors": 0,
+    "train_loss": 0.018184213535220057
+   },
+   "1": {
+    "program": "Ans(Y) <- hasEvent(A1, W) & eventType(W, A2) & eventDate(W, Y)",
+    "train_errors": 0,
+    "train_loss": 0.018182568613681116
+   },
+   "2": {
+    "program": "Ans(Y) <- hasEvent(A1, W) & eventType(W, A2) & eventDate(W, Y)",
+    "train_errors": 0,
+    "train_loss": 0.01818460280745592
+   },
+   "10": {
+    "program": "Ans(Y) <- hasEvent(A1, W) & eventType(W, A2) & eventDate(W, Y)",
+    "train_errors": 0,
+    "train_loss": 0.018182764448113394
+   },
+   "11": {
+    "program": "Ans(Y) <- hasEvent(A1, W) & eventType(W, A2) & eventDate(W, Y)",
+    "train_errors": 0,
+    "train_loss": 0.018183513869774747
+   },
+   "12": {
+    "program": "Ans(Y) <- hasEvent(A1, W) & eventType(W, A2) & eventDate(W, Y)",
+    "train_errors": 0,
+    "train_loss": 0.01818115176508553
+   },
+   "20": {
+    "program": "Ans(Y) <- hasEvent(A1, W) & eventType(W, A2) & eventDate(W, Y)",
+    "train_errors": 0,
+    "train_loss": 0.01818897671301822
+   },
+   "21": {
+    "program": "Ans(Y) <- hasEvent(A1, W) & eventType(W, A2) & eventDate(W, Y)",
+    "train_errors": 0,
+    "train_loss": 0.018186760712249037
+   },
+   "22": {
+    "program": "Ans(Y) <- hasEvent(A1, W) & eventType(W, A2) & eventDate(W, Y)",
+    "train_errors": 0,
+    "train_loss": 0.01818499424901099
+   }
+  },
+  "selected_slots_top2": {
+   "0": [
+    [
+     [
+      0.9993601087262936,
+      "id"
+     ],
+     [
+      0.0004996520415844067,
+      "hasEvent"
+     ]
+    ],
+    [
+     [
+      0.999161518986549,
+      "hasEvent"
+     ],
+     [
+      0.0006511514802420277,
+      "id"
+     ]
+    ],
+    [
+     [
+      0.999122816546502,
+      "id"
+     ],
+     [
+      0.0006497987633049534,
+      "eventType^-1"
+     ]
+    ],
+    [
+     [
+      0.9990479566258532,
+      "eventType^-1"
+     ],
+     [
+      0.0005507158707558932,
+      "id"
+     ]
+    ],
+    [
+     [
+      0.999330095961207,
+      "eventDate"
+     ],
+     [
+      0.0002710259956369382,
+      "id"
+     ]
+    ]
+   ],
+   "1": [
+    [
+     [
+      0.9993052729538354,
+      "id"
+     ],
+     [
+      0.0005678855035525049,
+      "hasEvent"
+     ]
+    ],
+    [
+     [
+      0.9991693416066032,
+      "hasEvent"
+     ],
+     [
+      0.0006310519193384297,
+      "id"
+     ]
+    ],
+    [
+     [
+      0.9991958063386867,
+      "id"
+     ],
+     [
+      0.0006591701572388148,
+      "eventType^-1"
+     ]
+    ],
+    [
+     [
+      0.9990482335037493,
+      "eventType^-1"
+     ],
+     [
+      0.0006485891266144973,
+      "id"
+     ]
+    ],
+    [
+     [
+      0.9994012006126693,
+      "eventDate"
+     ],
+     [
+      0.0003283553153920249,
+      "id"
+     ]
+    ]
+   ],
+   "2": [
+    [
+     [
+      0.9991995667015009,
+      "id"
+     ],
+     [
+      0.00060117206433943,
+      "hasEvent"
+     ]
+    ],
+    [
+     [
+      0.999000326955672,
+      "hasEvent"
+     ],
+     [
+      0.0006824528791170729,
+      "id"
+     ]
+    ],
+    [
+     [
+      0.9992418942664838,
+      "eventType^-1"
+     ],
+     [
+      0.0005681366504186006,
+      "id"
+     ]
+    ],
+    [
+     [
+      0.9990150985776023,
+      "id"
+     ],
+     [
+      0.0007309074148688145,
+      "eventType^-1"
+     ]
+    ],
+    [
+     [
+      0.9993910693350947,
+      "eventDate"
+     ],
+     [
+      0.0002165264100891517,
+      "id"
+     ]
+    ]
+   ]
+  },
+  "selected_train_errors": [
+   0,
+   0,
+   0
+  ]
+ }
+}

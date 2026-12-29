@@ -1,0 +1,69 @@
+{
+ "exact": 3,
+ "inits": {
+  "2000": {
+   "plain_bce": 0.15355603534727733,
+   "program": "Ans(Y) <- cites(A1, U) & year(U, Y) & inJournal(V, A2) & year(V, Y)",
+   "train_errors": 264
+  },
+  "2001": {
+   "plain_bce": 0.1535560303588577,
+   "program": "Ans(Y) <- cites(A1, U) & year(U, Y) & inJournal(V, A2) & year(V, Y)",
+   "train_errors": 264
+  },
+  "2002": {
+   "plain_bce": 0.1535574231445624,
+   "program": "Ans(Y) <- cites(A1, U) & year(U, Y) & inJournal(V, A2) & year(V, Y)",
+   "train_errors": 264
+  },
+  "2003": {
+   "plain_bce": 0.1535541664902816,
+   "program": "Ans(Y) <- cites(A1, U) & year(U, Y) & inJournal(V, A2) & year(V, Y)",
+   "train_errors": 264
+  },
+  "2004": {
+   "plain_bce": 0.018007974751922697,
+   "program": "Ans(Y) <- cites(A1, W) & inJournal(W, A2) & year(W, Y)",
+   "train_errors": 0
+  },
+  "2005": {
+   "plain_bce": 0.018007010607270404,
+   "program": "Ans(Y) <- cites(A1, W) & inJournal(W, A2) & year(W, Y)",
+   "train_errors": 0
+  },
+  "2006": {
+   "plain_bce": 0.15355475125918333,
+   "program": "Ans(Y) <- cites(A1, U) & year(U, Y) & inJournal(V, A2) & year(V, Y)",
+   "train_errors": 264
+  },
+  "2007": {
+   "plain_bce": 0.15355179945531872,
+   "program": "Ans(Y) <- cites(A1, U) & year(U, Y) & inJournal(V, A2) & year(V, Y)",
+   "train_errors": 264
+  },
+  "2008": {
+   "plain_bce": 0.15355756626031347,
+   "program": "Ans(Y) <- cites(A1, U) & year(U, Y) & inJournal(V, A2) & year(V, Y)",
+   "train_errors": 264
+  },
+  "2009": {
+   "plain_bce": 0.018007918676316525,
+   "program": "Ans(Y) <- cites(A1, W) & inJournal(W, A2) & year(W, Y)",
+   "train_errors": 0
+  },
+  "2010": {
+   "plain_bce": 0.15355638454121928,
+   "program": "Ans(Y) <- cites(A1, U) & year(U, Y) & inJournal(V, A2) & year(V, Y)",
+   "train_errors": 264
+  },
+  "2011": {
+   "plain_bce": 0.15355530834036213,
+   "program": "Ans(Y) <- cites(A1, U) & year(U, Y) & inJournal(V, A2) & year(V, Y)",
+   "train_errors": 264
+  }
+ },
+ "questions": 944,
+ "seconds": 612.1,
+ "setting": "S3",
+ "task": "bib_d3"
+}

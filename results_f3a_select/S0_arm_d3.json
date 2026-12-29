@@ -1,0 +1,69 @@
+{
+ "exact": 11,
+ "inits": {
+  "2000": {
+   "plain_bce": 0.01819890997474448,
+   "program": "Ans(Y) <- armOf(W, A1) & armName(W, A2) & receives(W, Y)",
+   "train_errors": 0
+  },
+  "2001": {
+   "plain_bce": 0.018200832131897764,
+   "program": "Ans(Y) <- armOf(W, A1) & armName(W, A2) & receives(W, Y)",
+   "train_errors": 0
+  },
+  "2002": {
+   "plain_bce": 0.01820080930597977,
+   "program": "Ans(Y) <- armOf(W, A1) & armName(W, A2) & receives(W, Y)",
+   "train_errors": 0
+  },
+  "2003": {
+   "plain_bce": 0.01820002406262074,
+   "program": "Ans(Y) <- armOf(W, A1) & armName(W, A2) & receives(W, Y)",
+   "train_errors": 0
+  },
+  "2004": {
+   "plain_bce": 0.01820157182034149,
+   "program": "Ans(Y) <- armOf(W, A1) & armName(W, A2) & receives(W, Y)",
+   "train_errors": 0
+  },
+  "2005": {
+   "plain_bce": 0.018201456124777735,
+   "program": "Ans(Y) <- armOf(W, A1) & armName(W, A2) & receives(W, Y)",
+   "train_errors": 0
+  },
+  "2006": {
+   "plain_bce": 0.01820260488620936,
+   "program": "Ans(Y) <- armOf(W, A1) & armName(W, A2) & receives(W, Y)",
+   "train_errors": 0
+  },
+  "2007": {
+   "plain_bce": 0.018201553884002165,
+   "program": "Ans(Y) <- armOf(W, A1) & armName(W, A2) & receives(W, Y)",
+   "train_errors": 0
+  },
+  "2008": {
+   "plain_bce": 0.018200949549959666,
+   "program": "Ans(Y) <- armOf(W, A1) & armName(W, A2) & receives(W, Y)",
+   "train_errors": 0
+  },
+  "2009": {
+   "plain_bce": 0.01820074181205887,
+   "program": "Ans(Y) <- armOf(W, A1) & armName(W, A2) & receives(W, Y)",
+   "train_errors": 0
+  },
+  "2010": {
+   "plain_bce": 0.10767899190572414,
+   "program": "Ans(Y) <- armOf(U, A1) & receives(U, Y) & armName(V, A2) & receives(V, Y)",
+   "train_errors": 178
+  },
+  "2011": {
+   "plain_bce": 0.01820019140316066,
+   "program": "Ans(Y) <- armOf(W, A1) & armName(W, A2) & receives(W, Y)",
+   "train_errors": 0
+  }
+ },
+ "questions": 732,
+ "seconds": 315.8,
+ "setting": "S0",
+ "task": "arm_d3"
+}

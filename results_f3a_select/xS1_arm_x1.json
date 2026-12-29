@@ -1,0 +1,69 @@
+{
+ "exact": 6,
+ "inits": {
+  "2000": {
+   "plain_bce": 0.018319810875433468,
+   "program": "Ans(Y) <- armName(A1, Y) & armName(A2, Y)",
+   "train_errors": 0
+  },
+  "2001": {
+   "plain_bce": 0.01830812097504407,
+   "program": "Ans(Y) <- armName(A1, Y) & armName(A2, Y)",
+   "train_errors": 0
+  },
+  "2002": {
+   "plain_bce": 0.26882009146023805,
+   "program": "Ans(Y) <- armOf(A1, U) & armOf(W, U) & armOf(A2, V) & armOf(W, V) & armName(W, Y)",
+   "train_errors": 298
+  },
+  "2003": {
+   "plain_bce": 0.018289924306915045,
+   "program": "Ans(Y) <- armOf(A2, V) & armOf(A1, V) & armName(A1, Y)",
+   "train_errors": 0
+  },
+  "2004": {
+   "plain_bce": 0.19447357058718884,
+   "program": "Ans(Y) <- receives(A2, V) & receives(A1, V) & armName(A1, Y)",
+   "train_errors": 65
+  },
+  "2005": {
+   "plain_bce": 0.017920234579325817,
+   "program": "Ans(Y) <- armOf(A1, U) & armOf(W, U) & armName(A2, V) & armName(W, V) & armName(W, Y)",
+   "train_errors": 0
+  },
+  "2006": {
+   "plain_bce": 0.1944726100270984,
+   "program": "Ans(Y) <- receives(A1, U) & receives(A2, U) & armName(A2, Y)",
+   "train_errors": 65
+  },
+  "2007": {
+   "plain_bce": 0.017919095074131974,
+   "program": "Ans(Y) <- armOf(A1, U) & armOf(W, U) & armName(A2, V) & armName(W, V) & armName(W, Y)",
+   "train_errors": 0
+  },
+  "2008": {
+   "plain_bce": 0.19446950301099458,
+   "program": "Ans(Y) <- receives(A2, V) & receives(A1, V) & armName(A1, Y)",
+   "train_errors": 65
+  },
+  "2009": {
+   "plain_bce": 0.1940352510865252,
+   "program": "Ans(Y) <- armName(A1, U) & armName(W, U) & receives(A2, V) & receives(W, V) & armName(W, Y)",
+   "train_errors": 65
+  },
+  "2010": {
+   "plain_bce": 0.018328389231916476,
+   "program": "Ans(Y) <- armName(A1, Y) & armName(A2, Y)",
+   "train_errors": 0
+  },
+  "2011": {
+   "plain_bce": 0.1940393725944869,
+   "program": "Ans(Y) <- armName(A1, U) & armName(W, U) & receives(A2, V) & receives(W, V) & armName(W, Y)",
+   "train_errors": 65
+  }
+ },
+ "questions": 366,
+ "seconds": 239.1,
+ "setting": "S1",
+ "task": "arm_x1"
+}

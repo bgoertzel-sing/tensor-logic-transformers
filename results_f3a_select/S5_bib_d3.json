@@ -1,0 +1,69 @@
+{
+ "exact": 7,
+ "inits": {
+  "2000": {
+   "plain_bce": 0.017992317811617344,
+   "program": "Ans(Y) <- cites(A1, W) & inJournal(W, A2) & year(W, Y)",
+   "train_errors": 0
+  },
+  "2001": {
+   "plain_bce": 0.16384878271891187,
+   "program": "Ans(Y) <- cites(A1, U) & year(U, Y) & year(A2, Y)",
+   "train_errors": 412
+  },
+  "2002": {
+   "plain_bce": 0.16289169340486426,
+   "program": "Ans(Y) <- cites(A1, U) & year(U, Y) & inJournal(V, A2) & year(V, Y)",
+   "train_errors": 264
+  },
+  "2003": {
+   "plain_bce": 0.15401004933572762,
+   "program": "Ans(Y) <- cites(A1, U) & year(U, Y) & inJournal(V, A2) & year(V, Y)",
+   "train_errors": 264
+  },
+  "2004": {
+   "plain_bce": 0.01799231781161758,
+   "program": "Ans(Y) <- cites(A1, W) & inJournal(W, A2) & year(W, Y)",
+   "train_errors": 0
+  },
+  "2005": {
+   "plain_bce": 0.017992317811617344,
+   "program": "Ans(Y) <- cites(A1, W) & inJournal(W, A2) & year(W, Y)",
+   "train_errors": 0
+  },
+  "2006": {
+   "plain_bce": 0.1535254164601982,
+   "program": "Ans(Y) <- cites(A1, U) & year(U, Y) & inJournal(V, A2) & year(V, Y)",
+   "train_errors": 264
+  },
+  "2007": {
+   "plain_bce": 0.017992317811617354,
+   "program": "Ans(Y) <- cites(A1, W) & inJournal(W, A2) & year(W, Y)",
+   "train_errors": 0
+  },
+  "2008": {
+   "plain_bce": 0.16300991572909407,
+   "program": "Ans(Y) <- cites(A1, U) & listedUnder(U, Y) & inJournal(V, A2) & year(V, Y)",
+   "train_errors": 412
+  },
+  "2009": {
+   "plain_bce": 0.017992317811617344,
+   "program": "Ans(Y) <- cites(A1, W) & inJournal(W, A2) & year(W, Y)",
+   "train_errors": 0
+  },
+  "2010": {
+   "plain_bce": 0.017992317811617344,
+   "program": "Ans(Y) <- cites(A1, W) & inJournal(W, A2) & year(W, Y)",
+   "train_errors": 0
+  },
+  "2011": {
+   "plain_bce": 0.017992317811617347,
+   "program": "Ans(Y) <- cites(A1, W) & inJournal(W, A2) & year(W, Y)",
+   "train_errors": 0
+  }
+ },
+ "questions": 944,
+ "seconds": 600.2,
+ "setting": "S5",
+ "task": "bib_d3"
+}

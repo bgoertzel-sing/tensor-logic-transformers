@@ -1,0 +1,3 @@
+# CPU is enough. Tested with python 3.10.12, torch 2.12.1+cpu, pytest 9.1.1.
+torch
+pytest

@@ -1,0 +1,69 @@
+{
+ "exact": 0,
+ "inits": {
+  "2000": {
+   "plain_bce": 0.03269495312415056,
+   "program": "Ans(Y) <- listedUnder(U, A1) & listedUnder(U, W) & listedUnder(V, A2) & listedUnder(V, W) & cites(W, Y)",
+   "train_errors": 9
+  },
+  "2001": {
+   "plain_bce": 0.03143996017010122,
+   "program": "Ans(Y) <- cites(A1, U) & cites(W, U) & listedUnder(V, A2) & listedUnder(V, W) & cites(W, Y)",
+   "train_errors": 9
+  },
+  "2002": {
+   "plain_bce": 0.033913199097597393,
+   "program": "Ans(Y) <- listedUnder(U, A1) & listedUnder(U, W) & listedUnder(V, A2) & listedUnder(V, W) & cites(W, Y)",
+   "train_errors": 9
+  },
+  "2003": {
+   "plain_bce": 0.03150734366412548,
+   "program": "Ans(Y) <- cites(A1, U) & listedUnder(U, W) & listedUnder(V, A2) & listedUnder(V, W) & cites(W, Y)",
+   "train_errors": 9
+  },
+  "2004": {
+   "plain_bce": 0.031828964078081896,
+   "program": "Ans(Y) <- listedUnder(U, A1) & listedUnder(U, W) & cites(A2, V) & listedUnder(V, W) & cites(W, Y)",
+   "train_errors": 9
+  },
+  "2005": {
+   "plain_bce": 0.03464772077534186,
+   "program": "Ans(Y) <- listedUnder(U, A1) & listedUnder(U, W) & listedUnder(V, A2) & listedUnder(V, W) & cites(W, Y)",
+   "train_errors": 9
+  },
+  "2006": {
+   "plain_bce": 0.03170631626486874,
+   "program": "Ans(Y) <- listedUnder(U, A1) & listedUnder(U, W) & cites(A2, V) & listedUnder(V, W) & cites(W, Y)",
+   "train_errors": 9
+  },
+  "2007": {
+   "plain_bce": 0.03156435040488381,
+   "program": "Ans(Y) <- cites(A1, U) & listedUnder(U, W) & listedUnder(V, A2) & listedUnder(V, W) & cites(W, Y)",
+   "train_errors": 9
+  },
+  "2008": {
+   "plain_bce": 0.031538752713482575,
+   "program": "Ans(Y) <- listedUnder(U, A1) & listedUnder(U, W) & cites(A2, V) & cites(W, V) & cites(W, Y)",
+   "train_errors": 9
+  },
+  "2009": {
+   "plain_bce": 0.03382570121563434,
+   "program": "Ans(Y) <- listedUnder(U, A1) & listedUnder(U, W) & listedUnder(V, A2) & listedUnder(V, W) & cites(W, Y)",
+   "train_errors": 9
+  },
+  "2010": {
+   "plain_bce": 0.033872727363133945,
+   "program": "Ans(Y) <- listedUnder(U, A1) & listedUnder(U, W) & listedUnder(V, A2) & listedUnder(V, W) & cites(W, Y)",
+   "train_errors": 9
+  },
+  "2011": {
+   "plain_bce": 0.03268361471241978,
+   "program": "Ans(Y) <- listedUnder(U, A1) & listedUnder(U, W) & listedUnder(V, A2) & listedUnder(V, W) & cites(W, Y)",
+   "train_errors": 9
+  }
+ },
+ "questions": 236,
+ "seconds": 491.9,
+ "setting": "S4",
+ "task": "bib_d1"
+}

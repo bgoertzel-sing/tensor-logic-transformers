@@ -1,0 +1,69 @@
+{
+ "exact": 1,
+ "inits": {
+  "2000": {
+   "plain_bce": 0.031316606999714745,
+   "program": "Ans(Y) <- listedUnder(U, A1) & listedUnder(U, W) & listedFirst(A2, V) & cites(W, V) & cites(W, Y)",
+   "train_errors": 9
+  },
+  "2001": {
+   "plain_bce": 0.01311795492678595,
+   "program": "Ans(Y) <- cites(A1, U) & cites(A2, U) & cites(A2, Y)",
+   "train_errors": 0
+  },
+  "2002": {
+   "plain_bce": 0.031508243563142385,
+   "program": "Ans(Y) <- listedUnder(U, A1) & listedUnder(U, W) & listedFirst(A2, V) & cites(W, V) & cites(W, Y)",
+   "train_errors": 9
+  },
+  "2003": {
+   "plain_bce": 0.03150823986349243,
+   "program": "Ans(Y) <- listedFirst(A1, U) & cites(W, U) & listedUnder(V, A2) & listedUnder(V, W) & cites(W, Y)",
+   "train_errors": 9
+  },
+  "2004": {
+   "plain_bce": 0.03410098726723263,
+   "program": "Ans(Y) <- listedUnder(U, A1) & listedUnder(U, W) & cites(A2, V) & cites(W, V) & cites(W, Y)",
+   "train_errors": 9
+  },
+  "2005": {
+   "plain_bce": 0.02966050995483831,
+   "program": "Ans(Y) <- listedFirst(A1, U) & cites(W, U) & listedUnder(V, A2) & listedUnder(V, W) & cites(W, Y)",
+   "train_errors": 9
+  },
+  "2006": {
+   "plain_bce": 0.029146510162792353,
+   "program": "Ans(Y) <- listedUnder(U, A1) & listedUnder(U, W) & listedFirst(A2, V) & cites(W, V) & cites(W, Y)",
+   "train_errors": 9
+  },
+  "2007": {
+   "plain_bce": 0.033802286056176134,
+   "program": "Ans(Y) <- cites(A1, U) & listedUnder(U, W) & listedUnder(V, A2) & listedUnder(V, W) & cites(W, Y)",
+   "train_errors": 9
+  },
+  "2008": {
+   "plain_bce": 0.030698421643758234,
+   "program": "Ans(Y) <- listedUnder(U, A1) & listedUnder(U, W) & cites(A2, V) & listedFirst(W, V) & cites(W, Y)",
+   "train_errors": 9
+  },
+  "2009": {
+   "plain_bce": 0.03225659431062513,
+   "program": "Ans(Y) <- listedFirst(A1, U) & listedFirst(W, U) & listedUnder(V, A2) & listedUnder(V, W) & cites(W, Y)",
+   "train_errors": 9
+  },
+  "2010": {
+   "plain_bce": 0.03394743924641987,
+   "program": "Ans(Y) <- listedUnder(U, A1) & listedUnder(U, W) & listedFirst(A2, V) & listedFirst(W, V) & cites(W, Y)",
+   "train_errors": 9
+  },
+  "2011": {
+   "plain_bce": 0.030694430271696452,
+   "program": "Ans(Y) <- listedUnder(U, A1) & listedUnder(U, W) & cites(A2, V) & cites(W, V) & cites(W, Y)",
+   "train_errors": 9
+  }
+ },
+ "questions": 236,
+ "seconds": 473.9,
+ "setting": "S5",
+ "task": "bib_d1"
+}
