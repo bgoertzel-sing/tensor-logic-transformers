@@ -101,3 +101,10 @@ fewer, otherwise the first 100. A query stays as a **real combined treatment** i
 rules on it gives the same patients two correctly matched drugs with different classes as parts of one regimen,
 together or in a planned sequence. Placebo, vehicles, alternatives ("A or B"), pooled groups and wrong matches do not
 count. An unclassed active drug does count, and is also reported separately. Unclear cases are not counted as real.
+
+### Correction to F32, made after the first count
+The text above is left as it was committed. "516 training families have a class question" is wrong. 516 is the number of
+training families with a classed drug. On the natural training side 797 families are asked a class question, and 512 of
+them are asked about a class that is present; the others are asked only about an absent class. On this panel's training
+side the three numbers are 379, 662 and 377. No definition, bar or side changes, and the bar for families (120) is met
+whichever number is used.
