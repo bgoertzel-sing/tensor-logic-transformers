@@ -95,3 +95,11 @@ queries, splits and definitions above are unchanged. Only the drug-name matching
   flourouracil" gave one drug, which would have been a missing fact.
 - In a spelling match, words shorter than 4 letters must be the same. Before, "coenzyme q" gave coenzyme A.
 - Terms about blood, serum, monitoring, intake or consumption are refused ("blood glucose" is a measurement).
+
+## Amendment 2, before any real mapping or count
+
+Made after reading the non-exact matches among the first 2,122 cached lookups. Still no real mapping file and no real
+count. Only mapping.py changed; the candidate rules, queries, splits and definitions are unchanged.
+- Terms about devices and materials are refused ("carbon fiber post", "diode laser", "cotton-wool"), and so is "body
+  water".
+- A salt, element or material name alone no longer matches part of a longer term ("dermatan sulfate" gave sulfate).

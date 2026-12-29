@@ -2,7 +2,8 @@
 
 Rule: only candidates that are an RxNorm ingredient (IN), precise ingredient (PIN) or brand (BN) are considered.
   exact   the candidate's name equals the term
-  subset  IN or PIN only: every word of the name is in the term, and the name has at least 4 letters
+  subset  IN or PIN only: every word of the name is in the term, and the name has at least 4 letters and isn't only
+          words from GENERIC
   fuzzy   IN or PIN only: spelling similarity of at least 0.88, both have at least 7 letters, and words shorter than
           4 letters are the same in both (so "coenzyme q" is not coenzyme A)
 The candidate most similar to the term wins. A tie between different ingredient sets is ambiguous (treated as unknown).
@@ -15,7 +16,11 @@ from rxnav import candidates, get
 BLOCK = set("""antagonist antagonists inhibitor inhibitors blocker blockers agonist agonists receptor receptors antibody
 antibodies deficiency deficient level levels free placebo sham dummy vehicle diet dietary meal meals food foods rich
 analogue analogues analog analogs naive resistant resistance induced concentration concentrations status
-blood serum monitor monitors monitoring intake consumption drinkers impressions""".split())
+blood serum monitor monitors monitoring intake consumption drinkers impressions
+laser diode post posts bur burs mask masks wool seton cement cements body""".split())
+# too general to identify a drug when they are only part of a longer term
+GENERIC = set("""sulfate phosphate chloride sodium potassium acetate citrate fiber cotton cellulose diamond aluminum
+barium""".split())
 PLACEBO = re.compile(r"\b(placebo|placebos|sham|dummy)\b")
 
 
@@ -59,7 +64,7 @@ def accepted(term, C):
             how = None
             if n == t:
                 how = "exact"
-            elif tty != "BN" and set(nw) <= set(tw) and len(re.sub("[^a-z]", "", n)) >= 4:
+            elif tty != "BN" and set(nw) <= set(tw) and not set(nw) <= GENERIC and len(re.sub("[^a-z]", "", n)) >= 4:
                 how = "subset"
             elif tty != "BN" and sim >= 0.88 and min(len(t), len(n)) >= 7 and short(tw) == short(nw):
                 how = "fuzzy"
