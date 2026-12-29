@@ -15,6 +15,7 @@ Rerun from the cached replies, without network: `census/reproduce.sh`
 | `prepare.py` | copies the census inputs and stores which arm is shown first |
 | `count.py` | splits, leak checks, planted case and the count |
 | `verify.py` | recomputes the class-level figures with separate set logic and compares them with `count.py` |
+| `tables.py` | mapping coverage, result tables and worked examples, from the finished outputs |
 | `power.py` | how many disagreeing families an interval needs |
 | `sample_check.py` | draws the samples for the hand check |
 | `results/` | outputs |

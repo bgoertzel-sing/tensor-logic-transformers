@@ -14,6 +14,7 @@ cd "$tmp/code"
 python3 map_all.py
 python3 count.py
 python3 verify.py
+python3 tables.py
 python3 power.py
 cd - > /dev/null
-for f in count.json examples.json power.json; do cmp "$tmp/code/results/$f" "results/$f" && echo "same: $f"; done
+for f in count.json examples.json coverage.json TABLES.md power.json; do cmp "$tmp/code/results/$f" "results/$f" && echo "same: $f"; done
