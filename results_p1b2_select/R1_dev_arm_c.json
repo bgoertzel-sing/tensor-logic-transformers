@@ -1,0 +1,719 @@
+{
+ "cfg": {
+  "id_bias": 0.0,
+  "init_std": 1.0,
+  "name": "F3a start",
+  "pos_weight": "none"
+ },
+ "exact": 9,
+ "n_starts": 32,
+ "questions": 1368,
+ "recipe": "R1",
+ "rule": "dev_arm_c",
+ "starts": {
+  "3000": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9972,
+    0.7718,
+    0.7716,
+    0.9996,
+    0.7668
+   ],
+   "plain_bce": 0.07934317060380805,
+   "plain_bce_step100": 0.11957545978596132,
+   "program": [
+    "armName^-1",
+    "receives",
+    "id",
+    "id",
+    "receives^-1"
+   ],
+   "readable": "Ans(Y) <- armName(U, A1) & receives(U, A2) & receives(Y, A2)",
+   "seconds": 41.84,
+   "train_errors": 221
+  },
+  "3001": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9997,
+    0.9988,
+    0.9994,
+    0.998,
+    0.9997
+   ],
+   "plain_bce": 0.01818161267968596,
+   "plain_bce_step100": 0.018944364172808755,
+   "program": [
+    "id",
+    "armName^-1",
+    "id",
+    "receives^-1",
+    "id"
+   ],
+   "readable": "Ans(Y) <- armName(Y, A1) & receives(Y, A2)",
+   "seconds": 40.79,
+   "train_errors": 0
+  },
+  "3002": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9993,
+    0.9989,
+    0.9998,
+    0.9988,
+    0.9991
+   ],
+   "plain_bce": 0.018179353381116977,
+   "plain_bce_step100": 0.01886376276259656,
+   "program": [
+    "armName^-1",
+    "id",
+    "id",
+    "receives^-1",
+    "id"
+   ],
+   "readable": "Ans(Y) <- armName(Y, A1) & receives(Y, A2)",
+   "seconds": 41.34,
+   "train_errors": 0
+  },
+  "3003": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.7716,
+    0.9986,
+    0.9926,
+    0.7697,
+    0.7715
+   ],
+   "plain_bce": 0.0795119828489594,
+   "plain_bce_step100": 0.0815789662445278,
+   "program": [
+    "id",
+    "id",
+    "receives^-1",
+    "armName",
+    "armName^-1"
+   ],
+   "readable": "Ans(Y) <- receives(V, A2) & armName(V, A1) & armName(Y, A1)",
+   "seconds": 40.11,
+   "train_errors": 246
+  },
+  "3004": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9996,
+    0.9991,
+    0.9987,
+    0.9991,
+    0.9985
+   ],
+   "plain_bce": 0.018185110343097007,
+   "plain_bce_step100": 0.019057966567346582,
+   "program": [
+    "id",
+    "armName^-1",
+    "receives^-1",
+    "id",
+    "id"
+   ],
+   "readable": "Ans(Y) <- armName(Y, A1) & receives(Y, A2)",
+   "seconds": 41.98,
+   "train_errors": 0
+  },
+  "3005": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9989,
+    0.9991,
+    0.9995,
+    0.9985,
+    0.9989
+   ],
+   "plain_bce": 0.018185578840250464,
+   "plain_bce_step100": 0.01908772603231963,
+   "program": [
+    "id",
+    "armName^-1",
+    "receives^-1",
+    "id",
+    "id"
+   ],
+   "readable": "Ans(Y) <- armName(Y, A1) & receives(Y, A2)",
+   "seconds": 36.93,
+   "train_errors": 0
+  },
+  "3006": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9908,
+    0.9305,
+    0.6832,
+    0.8816,
+    0.8508
+   ],
+   "plain_bce": 0.08143848618335943,
+   "plain_bce_step100": 0.08201913789310658,
+   "program": [
+    "id",
+    "id",
+    "receives^-1",
+    "armName",
+    "armName^-1"
+   ],
+   "readable": "Ans(Y) <- receives(V, A2) & armName(V, A1) & armName(Y, A1)",
+   "seconds": 41.5,
+   "train_errors": 246
+  },
+  "3007": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9996,
+    0.4959,
+    0.9995,
+    0.4998,
+    0.4819
+   ],
+   "plain_bce": 0.09866929201116477,
+   "plain_bce_step100": 0.11547409299157417,
+   "program": [
+    "armName^-1",
+    "armOf",
+    "receives^-1",
+    "armOf",
+    "armName^-1"
+   ],
+   "readable": "Ans(Y) <- armName(U, A1) & armOf(U, W) & receives(V, A2) & armOf(V, W) & armName(Y, W)",
+   "seconds": 37.2,
+   "train_errors": 359
+  },
+  "3008": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9993,
+    0.7698,
+    0.9988,
+    0.7678,
+    0.7693
+   ],
+   "plain_bce": 0.07945070242296406,
+   "plain_bce_step100": 0.08151836616438861,
+   "program": [
+    "id",
+    "id",
+    "receives^-1",
+    "armName",
+    "armName^-1"
+   ],
+   "readable": "Ans(Y) <- receives(V, A2) & armName(V, A1) & armName(Y, A1)",
+   "seconds": 41.66,
+   "train_errors": 246
+  },
+  "3009": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.999,
+    0.999,
+    0.9988,
+    0.9975,
+    0.9974
+   ],
+   "plain_bce": 0.11243768272534113,
+   "plain_bce_step100": 0.11392355032246265,
+   "program": [
+    "armName^-1",
+    "shownFirst^-1",
+    "receives^-1",
+    "shownFirst^-1",
+    "shownFirst"
+   ],
+   "readable": "Ans(Y) <- armName(U, A1) & shownFirst(W, U) & receives(V, A2) & shownFirst(W, V) & shownFirst(W, Y)",
+   "seconds": 39.65,
+   "train_errors": 184
+  },
+  "3010": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9998,
+    0.5424,
+    0.9999,
+    0.4574,
+    0.5419
+   ],
+   "plain_bce": 0.10150097592014246,
+   "plain_bce_step100": 0.10517858551061507,
+   "program": [
+    "armName^-1",
+    "shownFirst^-1",
+    "receives^-1",
+    "receives",
+    "shownFirst"
+   ],
+   "readable": "Ans(Y) <- armName(U, A1) & shownFirst(W, U) & receives(V, A2) & receives(V, W) & shownFirst(W, Y)",
+   "seconds": 39.48,
+   "train_errors": 359
+  },
+  "3011": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9995,
+    0.5423,
+    0.9998,
+    0.4575,
+    0.5419
+   ],
+   "plain_bce": 0.10152176820528927,
+   "plain_bce_step100": 0.11949751646911619,
+   "program": [
+    "armName^-1",
+    "shownFirst^-1",
+    "receives^-1",
+    "receives",
+    "shownFirst"
+   ],
+   "readable": "Ans(Y) <- armName(U, A1) & shownFirst(W, U) & receives(V, A2) & receives(V, W) & shownFirst(W, Y)",
+   "seconds": 42.42,
+   "train_errors": 359
+  },
+  "3012": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9991,
+    0.9992,
+    0.9973,
+    0.9976,
+    0.9988
+   ],
+   "plain_bce": 0.11243889990116078,
+   "plain_bce_step100": 0.11391046104973125,
+   "program": [
+    "armName^-1",
+    "shownFirst^-1",
+    "receives^-1",
+    "shownFirst^-1",
+    "shownFirst"
+   ],
+   "readable": "Ans(Y) <- armName(U, A1) & shownFirst(W, U) & receives(V, A2) & shownFirst(W, V) & shownFirst(W, Y)",
+   "seconds": 35.84,
+   "train_errors": 184
+  },
+  "3013": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9996,
+    0.5421,
+    0.9997,
+    0.4576,
+    0.5421
+   ],
+   "plain_bce": 0.10152563873585001,
+   "plain_bce_step100": 0.11942944567523127,
+   "program": [
+    "armName^-1",
+    "shownFirst^-1",
+    "receives^-1",
+    "receives",
+    "shownFirst"
+   ],
+   "readable": "Ans(Y) <- armName(U, A1) & shownFirst(W, U) & receives(V, A2) & receives(V, W) & shownFirst(W, Y)",
+   "seconds": 44.6,
+   "train_errors": 359
+  },
+  "3014": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9971,
+    0.7696,
+    0.9993,
+    0.7697,
+    0.769
+   ],
+   "plain_bce": 0.07946774079490158,
+   "plain_bce_step100": 0.08147807311518308,
+   "program": [
+    "id",
+    "id",
+    "receives^-1",
+    "armName",
+    "armName^-1"
+   ],
+   "readable": "Ans(Y) <- receives(V, A2) & armName(V, A1) & armName(Y, A1)",
+   "seconds": 40.58,
+   "train_errors": 246
+  },
+  "3015": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9991,
+    0.9991,
+    0.9992,
+    0.9995,
+    0.9989
+   ],
+   "plain_bce": 0.01817984250357263,
+   "plain_bce_step100": 0.018854438155023957,
+   "program": [
+    "id",
+    "armName^-1",
+    "id",
+    "receives^-1",
+    "id"
+   ],
+   "readable": "Ans(Y) <- armName(Y, A1) & receives(Y, A2)",
+   "seconds": 36.21,
+   "train_errors": 0
+  },
+  "3016": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9994,
+    0.9987,
+    0.9987,
+    0.9974,
+    0.9979
+   ],
+   "plain_bce": 0.11243724158619442,
+   "plain_bce_step100": 0.11373608627429845,
+   "program": [
+    "armName^-1",
+    "shownFirst^-1",
+    "receives^-1",
+    "shownFirst^-1",
+    "shownFirst"
+   ],
+   "readable": "Ans(Y) <- armName(U, A1) & shownFirst(W, U) & receives(V, A2) & shownFirst(W, V) & shownFirst(W, Y)",
+   "seconds": 38.36,
+   "train_errors": 184
+  },
+  "3017": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9997,
+    0.999,
+    0.9989,
+    0.9984,
+    0.9991
+   ],
+   "plain_bce": 0.018185074908254113,
+   "plain_bce_step100": 0.019066442300032942,
+   "program": [
+    "id",
+    "armName^-1",
+    "id",
+    "receives^-1",
+    "id"
+   ],
+   "readable": "Ans(Y) <- armName(Y, A1) & receives(Y, A2)",
+   "seconds": 37.43,
+   "train_errors": 0
+  },
+  "3018": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.998,
+    0.9986,
+    0.9993,
+    0.9982,
+    0.9959
+   ],
+   "plain_bce": 0.11244244382276213,
+   "plain_bce_step100": 0.11465729436597845,
+   "program": [
+    "armName^-1",
+    "shownFirst^-1",
+    "receives^-1",
+    "shownFirst^-1",
+    "shownFirst"
+   ],
+   "readable": "Ans(Y) <- armName(U, A1) & shownFirst(W, U) & receives(V, A2) & shownFirst(W, V) & shownFirst(W, Y)",
+   "seconds": 26.62,
+   "train_errors": 184
+  },
+  "3019": {
+   "adam_steps": 2000,
+   "max_w": [
+    1.0,
+    0.7689,
+    0.7696,
+    0.9995,
+    0.7685
+   ],
+   "plain_bce": 0.07925147765843035,
+   "plain_bce_step100": 0.11054562411775422,
+   "program": [
+    "armName^-1",
+    "receives",
+    "id",
+    "id",
+    "receives^-1"
+   ],
+   "readable": "Ans(Y) <- armName(U, A1) & receives(U, A2) & receives(Y, A2)",
+   "seconds": 39.48,
+   "train_errors": 221
+  },
+  "3020": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9989,
+    0.9986,
+    0.9988,
+    0.9994,
+    0.9996
+   ],
+   "plain_bce": 0.0181839381063118,
+   "plain_bce_step100": 0.019004801800062286,
+   "program": [
+    "armName^-1",
+    "id",
+    "receives^-1",
+    "id",
+    "id"
+   ],
+   "readable": "Ans(Y) <- armName(Y, A1) & receives(Y, A2)",
+   "seconds": 40.22,
+   "train_errors": 0
+  },
+  "3021": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.999,
+    0.7691,
+    0.77,
+    0.9987,
+    0.7689
+   ],
+   "plain_bce": 0.079238247888712,
+   "plain_bce_step100": 0.08154995960295114,
+   "program": [
+    "armName^-1",
+    "receives",
+    "id",
+    "id",
+    "receives^-1"
+   ],
+   "readable": "Ans(Y) <- armName(U, A1) & receives(U, A2) & receives(Y, A2)",
+   "seconds": 38.71,
+   "train_errors": 221
+  },
+  "3022": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9984,
+    0.9993,
+    0.998,
+    0.9991,
+    0.9997
+   ],
+   "plain_bce": 0.11243439582693553,
+   "plain_bce_step100": 0.11320032676059678,
+   "program": [
+    "armName^-1",
+    "shownFirst^-1",
+    "receives^-1",
+    "shownFirst^-1",
+    "shownFirst"
+   ],
+   "readable": "Ans(Y) <- armName(U, A1) & shownFirst(W, U) & receives(V, A2) & shownFirst(W, V) & shownFirst(W, Y)",
+   "seconds": 37.57,
+   "train_errors": 184
+  },
+  "3023": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9563,
+    0.4835,
+    0.978,
+    0.5026,
+    0.5061
+   ],
+   "plain_bce": 0.09000264828749006,
+   "plain_bce_step100": 0.09623174346046222,
+   "program": [
+    "armName^-1",
+    "armName",
+    "receives^-1",
+    "armName",
+    "armName^-1"
+   ],
+   "readable": "Ans(Y) <- armName(U, A1) & armName(U, W) & receives(V, A2) & armName(V, W) & armName(Y, W)",
+   "seconds": 39.69,
+   "train_errors": 246
+  },
+  "3024": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9964,
+    0.9643,
+    0.6339,
+    0.796,
+    0.9744
+   ],
+   "plain_bce": 0.08143939799966757,
+   "plain_bce_step100": 0.11939430632977405,
+   "program": [
+    "id",
+    "id",
+    "receives^-1",
+    "armName",
+    "armName^-1"
+   ],
+   "readable": "Ans(Y) <- receives(V, A2) & armName(V, A1) & armName(Y, A1)",
+   "seconds": 37.29,
+   "train_errors": 246
+  },
+  "3025": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9995,
+    0.9992,
+    0.9981,
+    0.9982,
+    0.9968
+   ],
+   "plain_bce": 0.11243750150275028,
+   "plain_bce_step100": 0.1135727142507553,
+   "program": [
+    "armName^-1",
+    "shownFirst^-1",
+    "receives^-1",
+    "shownFirst^-1",
+    "shownFirst"
+   ],
+   "readable": "Ans(Y) <- armName(U, A1) & shownFirst(W, U) & receives(V, A2) & shownFirst(W, V) & shownFirst(W, Y)",
+   "seconds": 41.58,
+   "train_errors": 184
+  },
+  "3026": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9987,
+    0.9991,
+    0.9987,
+    0.9993,
+    0.9994
+   ],
+   "plain_bce": 0.01818438497346051,
+   "plain_bce_step100": 0.019028494785310615,
+   "program": [
+    "id",
+    "armName^-1",
+    "id",
+    "receives^-1",
+    "id"
+   ],
+   "readable": "Ans(Y) <- armName(Y, A1) & receives(Y, A2)",
+   "seconds": 40.52,
+   "train_errors": 0
+  },
+  "3027": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9995,
+    0.7702,
+    0.77,
+    0.9995,
+    0.7673
+   ],
+   "plain_bce": 0.07926866169661735,
+   "plain_bce_step100": 0.09704563086908033,
+   "program": [
+    "armName^-1",
+    "receives",
+    "id",
+    "id",
+    "receives^-1"
+   ],
+   "readable": "Ans(Y) <- armName(U, A1) & receives(U, A2) & receives(Y, A2)",
+   "seconds": 37.18,
+   "train_errors": 221
+  },
+  "3028": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9987,
+    0.9989,
+    0.9977,
+    0.9987,
+    0.9976
+   ],
+   "plain_bce": 0.11244031105619604,
+   "plain_bce_step100": 0.11420965508675598,
+   "program": [
+    "armName^-1",
+    "shownFirst^-1",
+    "receives^-1",
+    "shownFirst^-1",
+    "shownFirst"
+   ],
+   "readable": "Ans(Y) <- armName(U, A1) & shownFirst(W, U) & receives(V, A2) & shownFirst(W, V) & shownFirst(W, Y)",
+   "seconds": 42.34,
+   "train_errors": 184
+  },
+  "3029": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9982,
+    0.7688,
+    0.7704,
+    0.9995,
+    0.7697
+   ],
+   "plain_bce": 0.07928582082682346,
+   "plain_bce_step100": 0.11940928918413492,
+   "program": [
+    "armName^-1",
+    "receives",
+    "id",
+    "id",
+    "receives^-1"
+   ],
+   "readable": "Ans(Y) <- armName(U, A1) & receives(U, A2) & receives(Y, A2)",
+   "seconds": 38.11,
+   "train_errors": 221
+  },
+  "3030": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9995,
+    0.9993,
+    0.999,
+    0.9988,
+    0.9988
+   ],
+   "plain_bce": 0.018182780881242748,
+   "plain_bce_step100": 0.01897871318542427,
+   "program": [
+    "id",
+    "armName^-1",
+    "id",
+    "receives^-1",
+    "id"
+   ],
+   "readable": "Ans(Y) <- armName(Y, A1) & receives(Y, A2)",
+   "seconds": 30.95,
+   "train_errors": 0
+  },
+  "3031": {
+   "adam_steps": 2000,
+   "max_w": [
+    0.9994,
+    0.9993,
+    0.9954,
+    0.9984,
+    0.9989
+   ],
+   "plain_bce": 0.11244247399269164,
+   "plain_bce_step100": 0.12345726610039666,
+   "program": [
+    "armName^-1",
+    "shownFirst^-1",
+    "receives^-1",
+    "shownFirst^-1",
+    "shownFirst"
+   ],
+   "readable": "Ans(Y) <- armName(U, A1) & shownFirst(W, U) & receives(V, A2) & shownFirst(W, V) & shownFirst(W, Y)",
+   "seconds": 34.8,
+   "train_errors": 184
+  }
+ }
+}

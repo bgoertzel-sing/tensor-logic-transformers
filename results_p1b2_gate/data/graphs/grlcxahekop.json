@@ -1,0 +1,372 @@
+{
+ "entities": {
+  "aoqmjsdwfp": "Regimen",
+  "dupdjztfhy": "Name",
+  "ettairfhpg": "Arm",
+  "gcbbadvffj": "Regimen",
+  "lyozbabafl": "Arm",
+  "obozzwswuw": "Arm",
+  "owrdtgtffv": "Name",
+  "pfyuhypeah": "Trial",
+  "qidoufyhqt": "Regimen",
+  "qjkgimsnep": "Arm",
+  "qkbjidbqgy": "Arm",
+  "svobnlpzrw": "Regimen",
+  "sxbefwlked": "Trial",
+  "uqbgpcvawy": "Name",
+  "uwtalikcya": "Name",
+  "vkjwntnuqx": "Regimen",
+  "vvxsqcvszr": "Arm",
+  "wdfksjnpyb": "Arm",
+  "xtyxizggxl": "Trial",
+  "ybthvfahzg": "Regimen"
+ },
+ "facts": [
+  [
+   "armOf",
+   "qkbjidbqgy",
+   "sxbefwlked"
+  ],
+  [
+   "armName",
+   "qkbjidbqgy",
+   "uqbgpcvawy"
+  ],
+  [
+   "receives",
+   "qkbjidbqgy",
+   "qidoufyhqt"
+  ],
+  [
+   "receives",
+   "qkbjidbqgy",
+   "vkjwntnuqx"
+  ],
+  [
+   "armOf",
+   "obozzwswuw",
+   "sxbefwlked"
+  ],
+  [
+   "armName",
+   "obozzwswuw",
+   "uwtalikcya"
+  ],
+  [
+   "receives",
+   "obozzwswuw",
+   "qidoufyhqt"
+  ],
+  [
+   "receives",
+   "obozzwswuw",
+   "gcbbadvffj"
+  ],
+  [
+   "shownFirst",
+   "sxbefwlked",
+   "obozzwswuw"
+  ],
+  [
+   "armOf",
+   "ettairfhpg",
+   "pfyuhypeah"
+  ],
+  [
+   "armName",
+   "ettairfhpg",
+   "dupdjztfhy"
+  ],
+  [
+   "receives",
+   "ettairfhpg",
+   "ybthvfahzg"
+  ],
+  [
+   "receives",
+   "ettairfhpg",
+   "vkjwntnuqx"
+  ],
+  [
+   "armOf",
+   "wdfksjnpyb",
+   "pfyuhypeah"
+  ],
+  [
+   "armName",
+   "wdfksjnpyb",
+   "uwtalikcya"
+  ],
+  [
+   "armOf",
+   "lyozbabafl",
+   "pfyuhypeah"
+  ],
+  [
+   "armName",
+   "lyozbabafl",
+   "owrdtgtffv"
+  ],
+  [
+   "shownFirst",
+   "pfyuhypeah",
+   "lyozbabafl"
+  ],
+  [
+   "armOf",
+   "vvxsqcvszr",
+   "xtyxizggxl"
+  ],
+  [
+   "armName",
+   "vvxsqcvszr",
+   "uwtalikcya"
+  ],
+  [
+   "receives",
+   "vvxsqcvszr",
+   "gcbbadvffj"
+  ],
+  [
+   "armOf",
+   "qjkgimsnep",
+   "xtyxizggxl"
+  ],
+  [
+   "armName",
+   "qjkgimsnep",
+   "owrdtgtffv"
+  ],
+  [
+   "receives",
+   "qjkgimsnep",
+   "qidoufyhqt"
+  ],
+  [
+   "shownFirst",
+   "xtyxizggxl",
+   "qjkgimsnep"
+  ]
+ ],
+ "graph_id": "grlcxahekop",
+ "queries": [
+  {
+   "a1": "obozzwswuw",
+   "a2": "obozzwswuw",
+   "answer_type": "Regimen",
+   "qid": "grlcxahekop:0",
+   "task": "arm_d1"
+  },
+  {
+   "a1": "qkbjidbqgy",
+   "a2": "qkbjidbqgy",
+   "answer_type": "Regimen",
+   "qid": "grlcxahekop:1",
+   "task": "arm_d1"
+  },
+  {
+   "a1": "lyozbabafl",
+   "a2": "lyozbabafl",
+   "answer_type": "Regimen",
+   "qid": "grlcxahekop:2",
+   "task": "arm_d1"
+  },
+  {
+   "a1": "ettairfhpg",
+   "a2": "ettairfhpg",
+   "answer_type": "Regimen",
+   "qid": "grlcxahekop:3",
+   "task": "arm_d1"
+  },
+  {
+   "a1": "wdfksjnpyb",
+   "a2": "wdfksjnpyb",
+   "answer_type": "Regimen",
+   "qid": "grlcxahekop:4",
+   "task": "arm_d1"
+  },
+  {
+   "a1": "qjkgimsnep",
+   "a2": "qjkgimsnep",
+   "answer_type": "Regimen",
+   "qid": "grlcxahekop:5",
+   "task": "arm_d1"
+  },
+  {
+   "a1": "vvxsqcvszr",
+   "a2": "vvxsqcvszr",
+   "answer_type": "Regimen",
+   "qid": "grlcxahekop:6",
+   "task": "arm_d1"
+  },
+  {
+   "a1": "sxbefwlked",
+   "a2": "dupdjztfhy",
+   "answer_type": "Arm",
+   "qid": "grlcxahekop:7",
+   "task": "arm_d2"
+  },
+  {
+   "a1": "sxbefwlked",
+   "a2": "dupdjztfhy",
+   "answer_type": "Regimen",
+   "qid": "grlcxahekop:8",
+   "task": "arm_d3"
+  },
+  {
+   "a1": "sxbefwlked",
+   "a2": "uwtalikcya",
+   "answer_type": "Arm",
+   "qid": "grlcxahekop:9",
+   "task": "arm_d2"
+  },
+  {
+   "a1": "sxbefwlked",
+   "a2": "uwtalikcya",
+   "answer_type": "Regimen",
+   "qid": "grlcxahekop:10",
+   "task": "arm_d3"
+  },
+  {
+   "a1": "sxbefwlked",
+   "a2": "uqbgpcvawy",
+   "answer_type": "Arm",
+   "qid": "grlcxahekop:11",
+   "task": "arm_d2"
+  },
+  {
+   "a1": "sxbefwlked",
+   "a2": "uqbgpcvawy",
+   "answer_type": "Regimen",
+   "qid": "grlcxahekop:12",
+   "task": "arm_d3"
+  },
+  {
+   "a1": "sxbefwlked",
+   "a2": "owrdtgtffv",
+   "answer_type": "Arm",
+   "qid": "grlcxahekop:13",
+   "task": "arm_d2"
+  },
+  {
+   "a1": "sxbefwlked",
+   "a2": "owrdtgtffv",
+   "answer_type": "Regimen",
+   "qid": "grlcxahekop:14",
+   "task": "arm_d3"
+  },
+  {
+   "a1": "pfyuhypeah",
+   "a2": "dupdjztfhy",
+   "answer_type": "Arm",
+   "qid": "grlcxahekop:15",
+   "task": "arm_d2"
+  },
+  {
+   "a1": "pfyuhypeah",
+   "a2": "dupdjztfhy",
+   "answer_type": "Regimen",
+   "qid": "grlcxahekop:16",
+   "task": "arm_d3"
+  },
+  {
+   "a1": "pfyuhypeah",
+   "a2": "uwtalikcya",
+   "answer_type": "Arm",
+   "qid": "grlcxahekop:17",
+   "task": "arm_d2"
+  },
+  {
+   "a1": "pfyuhypeah",
+   "a2": "uwtalikcya",
+   "answer_type": "Regimen",
+   "qid": "grlcxahekop:18",
+   "task": "arm_d3"
+  },
+  {
+   "a1": "pfyuhypeah",
+   "a2": "uqbgpcvawy",
+   "answer_type": "Arm",
+   "qid": "grlcxahekop:19",
+   "task": "arm_d2"
+  },
+  {
+   "a1": "pfyuhypeah",
+   "a2": "uqbgpcvawy",
+   "answer_type": "Regimen",
+   "qid": "grlcxahekop:20",
+   "task": "arm_d3"
+  },
+  {
+   "a1": "pfyuhypeah",
+   "a2": "owrdtgtffv",
+   "answer_type": "Arm",
+   "qid": "grlcxahekop:21",
+   "task": "arm_d2"
+  },
+  {
+   "a1": "pfyuhypeah",
+   "a2": "owrdtgtffv",
+   "answer_type": "Regimen",
+   "qid": "grlcxahekop:22",
+   "task": "arm_d3"
+  },
+  {
+   "a1": "xtyxizggxl",
+   "a2": "dupdjztfhy",
+   "answer_type": "Arm",
+   "qid": "grlcxahekop:23",
+   "task": "arm_d2"
+  },
+  {
+   "a1": "xtyxizggxl",
+   "a2": "dupdjztfhy",
+   "answer_type": "Regimen",
+   "qid": "grlcxahekop:24",
+   "task": "arm_d3"
+  },
+  {
+   "a1": "xtyxizggxl",
+   "a2": "uwtalikcya",
+   "answer_type": "Arm",
+   "qid": "grlcxahekop:25",
+   "task": "arm_d2"
+  },
+  {
+   "a1": "xtyxizggxl",
+   "a2": "uwtalikcya",
+   "answer_type": "Regimen",
+   "qid": "grlcxahekop:26",
+   "task": "arm_d3"
+  },
+  {
+   "a1": "xtyxizggxl",
+   "a2": "uqbgpcvawy",
+   "answer_type": "Arm",
+   "qid": "grlcxahekop:27",
+   "task": "arm_d2"
+  },
+  {
+   "a1": "xtyxizggxl",
+   "a2": "uqbgpcvawy",
+   "answer_type": "Regimen",
+   "qid": "grlcxahekop:28",
+   "task": "arm_d3"
+  },
+  {
+   "a1": "xtyxizggxl",
+   "a2": "owrdtgtffv",
+   "answer_type": "Arm",
+   "qid": "grlcxahekop:29",
+   "task": "arm_d2"
+  },
+  {
+   "a1": "xtyxizggxl",
+   "a2": "owrdtgtffv",
+   "answer_type": "Regimen",
+   "qid": "grlcxahekop:30",
+   "task": "arm_d3"
+  }
+ ],
+ "world": "arm"
+}

@@ -1,0 +1,257 @@
+{
+ "entities": {
+  "apursgsztv": "Date",
+  "cfwmcticyk": "Event",
+  "efgtppyhtc": "Event",
+  "espbkgxtxz": "EventType",
+  "frvzyurtlq": "Date",
+  "fzpcxtomeo": "Event",
+  "iwejorxnmz": "Event",
+  "jdylckwzdx": "Manuscript",
+  "jgdanzgwzb": "Manuscript",
+  "jgoprcgbhm": "Event",
+  "kfwvsvvfji": "Date",
+  "mmmogshbrk": "Date",
+  "pudfcogkhv": "Date",
+  "qccjlojcqq": "Event",
+  "qgirtyplkj": "Date",
+  "qororubqiw": "Event",
+  "qosntydkkl": "EventType",
+  "sukdwgfoel": "Manuscript",
+  "sydhixiwac": "Manuscript",
+  "vaujznhxlh": "Date",
+  "wfddaoetob": "Date",
+  "wtsckdxtzn": "EventType",
+  "xoytcjdhov": "Event"
+ },
+ "facts": [
+  [
+   "hasEvent",
+   "sukdwgfoel",
+   "iwejorxnmz"
+  ],
+  [
+   "eventType",
+   "iwejorxnmz",
+   "wtsckdxtzn"
+  ],
+  [
+   "eventDate",
+   "iwejorxnmz",
+   "apursgsztv"
+  ],
+  [
+   "hasEvent",
+   "sukdwgfoel",
+   "jgoprcgbhm"
+  ],
+  [
+   "eventType",
+   "jgoprcgbhm",
+   "qosntydkkl"
+  ],
+  [
+   "eventDate",
+   "jgoprcgbhm",
+   "mmmogshbrk"
+  ],
+  [
+   "firstEvent",
+   "sukdwgfoel",
+   "jgoprcgbhm"
+  ],
+  [
+   "hasEvent",
+   "jgdanzgwzb",
+   "efgtppyhtc"
+  ],
+  [
+   "eventType",
+   "efgtppyhtc",
+   "wtsckdxtzn"
+  ],
+  [
+   "eventDate",
+   "efgtppyhtc",
+   "pudfcogkhv"
+  ],
+  [
+   "hasEvent",
+   "jgdanzgwzb",
+   "cfwmcticyk"
+  ],
+  [
+   "eventType",
+   "cfwmcticyk",
+   "espbkgxtxz"
+  ],
+  [
+   "eventDate",
+   "cfwmcticyk",
+   "frvzyurtlq"
+  ],
+  [
+   "hasEvent",
+   "jgdanzgwzb",
+   "fzpcxtomeo"
+  ],
+  [
+   "eventType",
+   "fzpcxtomeo",
+   "qosntydkkl"
+  ],
+  [
+   "eventDate",
+   "fzpcxtomeo",
+   "kfwvsvvfji"
+  ],
+  [
+   "firstEvent",
+   "jgdanzgwzb",
+   "cfwmcticyk"
+  ],
+  [
+   "hasEvent",
+   "jdylckwzdx",
+   "qororubqiw"
+  ],
+  [
+   "eventType",
+   "qororubqiw",
+   "qosntydkkl"
+  ],
+  [
+   "eventDate",
+   "qororubqiw",
+   "apursgsztv"
+  ],
+  [
+   "firstEvent",
+   "jdylckwzdx",
+   "qororubqiw"
+  ],
+  [
+   "hasEvent",
+   "sydhixiwac",
+   "qccjlojcqq"
+  ],
+  [
+   "eventType",
+   "qccjlojcqq",
+   "wtsckdxtzn"
+  ],
+  [
+   "eventDate",
+   "qccjlojcqq",
+   "mmmogshbrk"
+  ],
+  [
+   "hasEvent",
+   "sydhixiwac",
+   "xoytcjdhov"
+  ],
+  [
+   "eventType",
+   "xoytcjdhov",
+   "espbkgxtxz"
+  ],
+  [
+   "eventDate",
+   "xoytcjdhov",
+   "apursgsztv"
+  ],
+  [
+   "firstEvent",
+   "sydhixiwac",
+   "qccjlojcqq"
+  ]
+ ],
+ "graph_id": "geifvnjwohw",
+ "queries": [
+  {
+   "a1": "sukdwgfoel",
+   "a2": "wtsckdxtzn",
+   "answer_type": "Date",
+   "qid": "geifvnjwohw:0",
+   "task": "evt_d3"
+  },
+  {
+   "a1": "sukdwgfoel",
+   "a2": "espbkgxtxz",
+   "answer_type": "Date",
+   "qid": "geifvnjwohw:1",
+   "task": "evt_d3"
+  },
+  {
+   "a1": "sukdwgfoel",
+   "a2": "qosntydkkl",
+   "answer_type": "Date",
+   "qid": "geifvnjwohw:2",
+   "task": "evt_d3"
+  },
+  {
+   "a1": "jgdanzgwzb",
+   "a2": "wtsckdxtzn",
+   "answer_type": "Date",
+   "qid": "geifvnjwohw:3",
+   "task": "evt_d3"
+  },
+  {
+   "a1": "jgdanzgwzb",
+   "a2": "espbkgxtxz",
+   "answer_type": "Date",
+   "qid": "geifvnjwohw:4",
+   "task": "evt_d3"
+  },
+  {
+   "a1": "jgdanzgwzb",
+   "a2": "qosntydkkl",
+   "answer_type": "Date",
+   "qid": "geifvnjwohw:5",
+   "task": "evt_d3"
+  },
+  {
+   "a1": "jdylckwzdx",
+   "a2": "wtsckdxtzn",
+   "answer_type": "Date",
+   "qid": "geifvnjwohw:6",
+   "task": "evt_d3"
+  },
+  {
+   "a1": "jdylckwzdx",
+   "a2": "espbkgxtxz",
+   "answer_type": "Date",
+   "qid": "geifvnjwohw:7",
+   "task": "evt_d3"
+  },
+  {
+   "a1": "jdylckwzdx",
+   "a2": "qosntydkkl",
+   "answer_type": "Date",
+   "qid": "geifvnjwohw:8",
+   "task": "evt_d3"
+  },
+  {
+   "a1": "sydhixiwac",
+   "a2": "wtsckdxtzn",
+   "answer_type": "Date",
+   "qid": "geifvnjwohw:9",
+   "task": "evt_d3"
+  },
+  {
+   "a1": "sydhixiwac",
+   "a2": "espbkgxtxz",
+   "answer_type": "Date",
+   "qid": "geifvnjwohw:10",
+   "task": "evt_d3"
+  },
+  {
+   "a1": "sydhixiwac",
+   "a2": "qosntydkkl",
+   "answer_type": "Date",
+   "qid": "geifvnjwohw:11",
+   "task": "evt_d3"
+  }
+ ],
+ "world": "evt"
+}

@@ -1,0 +1,146 @@
+{
+ "dev_arm_a": {
+  "correct_answers": 343,
+  "depth": 1,
+  "fewest_identity_steps": 0,
+  "gold_class": 29,
+  "questions": 171,
+  "rule": "Ans(A) <- armOf(A, T)   [a1 = a2 = T]",
+  "type_valid_programs": 74
+ },
+ "dev_arm_b": {
+  "correct_answers": 400,
+  "depth": 2,
+  "fewest_identity_steps": 3,
+  "gold_class": 4,
+  "questions": 1026,
+  "rule": "Ans(A) <- armOf(A, T) & receives(A, X)",
+  "type_valid_programs": 34
+ },
+ "dev_arm_c": {
+  "correct_answers": 400,
+  "depth": 2,
+  "fewest_identity_steps": 3,
+  "gold_class": 4,
+  "questions": 1368,
+  "rule": "Ans(A) <- armName(A, N) & receives(A, X)",
+  "type_valid_programs": 16
+ },
+ "dev_arm_d": {
+  "correct_answers": 344,
+  "depth": 2,
+  "fewest_identity_steps": 1,
+  "gold_class": 5,
+  "questions": 171,
+  "rule": "Ans(X) <- armOf(A, T) & receives(A, X)   [a1 = a2 = T]",
+  "type_valid_programs": 20
+ },
+ "dev_arm_e": {
+  "correct_answers": 397,
+  "depth": 3,
+  "fewest_identity_steps": 2,
+  "gold_class": 4,
+  "questions": 1368,
+  "rule": "Ans(T) <- armName(A, N) & receives(A, X) & armOf(A, T)",
+  "type_valid_programs": 12
+ },
+ "dev_arm_f": {
+  "correct_answers": 400,
+  "depth": 1,
+  "fewest_identity_steps": 2,
+  "gold_class": 7,
+  "questions": 342,
+  "rule": "Ans(A) <- receives(A, X)   [a1 = a2 = X]",
+  "type_valid_programs": 17
+ },
+ "dev_bib_a": {
+  "correct_answers": 415,
+  "depth": 1,
+  "fewest_identity_steps": 0,
+  "gold_class": 28,
+  "questions": 415,
+  "rule": "Ans(Y) <- year(R, Y)   [a1 = a2 = R]",
+  "type_valid_programs": 148
+ },
+ "dev_bib_b": {
+  "correct_answers": 415,
+  "depth": 1,
+  "fewest_identity_steps": 0,
+  "gold_class": 8,
+  "questions": 236,
+  "rule": "Ans(R) <- inJournal(R, J)   [a1 = a2 = J]",
+  "type_valid_programs": 36
+ },
+ "dev_bib_c": {
+  "correct_answers": 533,
+  "depth": 2,
+  "fewest_identity_steps": 3,
+  "gold_class": 4,
+  "questions": 1180,
+  "rule": "Ans(R) <- cites(P, R) & year(R, Y)",
+  "type_valid_programs": 111
+ },
+ "dev_bib_d": {
+  "correct_answers": 390,
+  "depth": 2,
+  "fewest_identity_steps": 1,
+  "gold_class": 5,
+  "questions": 236,
+  "rule": "Ans(J) <- cites(P, R) & inJournal(R, J)   [a1 = a2 = P]",
+  "type_valid_programs": 45
+ },
+ "dev_bib_e": {
+  "correct_answers": 505,
+  "depth": 3,
+  "fewest_identity_steps": 2,
+  "gold_class": 4,
+  "questions": 1180,
+  "rule": "Ans(J) <- cites(P, R) & year(R, Y) & inJournal(R, J)",
+  "type_valid_programs": 15
+ },
+ "dev_bib_f": {
+  "correct_answers": 533,
+  "depth": 1,
+  "fewest_identity_steps": 2,
+  "gold_class": 17,
+  "questions": 415,
+  "rule": "Ans(P) <- cites(P, R)   [a1 = a2 = R]",
+  "type_valid_programs": 468
+ },
+ "dev_evt_a": {
+  "correct_answers": 554,
+  "depth": 1,
+  "fewest_identity_steps": 0,
+  "gold_class": 29,
+  "questions": 232,
+  "rule": "Ans(E) <- hasEvent(M, E)   [a1 = a2 = M]",
+  "type_valid_programs": 74
+ },
+ "dev_evt_b": {
+  "correct_answers": 554,
+  "depth": 2,
+  "fewest_identity_steps": 3,
+  "gold_class": 4,
+  "questions": 1856,
+  "rule": "Ans(E) <- hasEvent(M, E) & eventDate(E, D)",
+  "type_valid_programs": 34
+ },
+ "dev_evt_c": {
+  "correct_answers": 554,
+  "depth": 2,
+  "fewest_identity_steps": 3,
+  "gold_class": 4,
+  "questions": 1392,
+  "rule": "Ans(E) <- eventType(E, K) & eventDate(E, D)",
+  "type_valid_programs": 16
+ },
+ "dev_evt_d": {
+  "correct_answers": 545,
+  "depth": 3,
+  "fewest_identity_steps": 2,
+  "gold_class": 4,
+  "questions": 1856,
+  "rule": "Ans(K) <- hasEvent(M, E) & eventDate(E, D) & eventType(E, K)",
+  "type_valid_programs": 10
+ }
+}
