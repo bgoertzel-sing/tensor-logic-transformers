@@ -1,0 +1,3739 @@
+{
+ "arms": {
+  "held out": {
+   "classed drug + placebo": {
+    "arms": 29,
+    "families": 25
+   },
+   "classed drug + unclassed drug": {
+    "arms": 58,
+    "families": 42
+   },
+   "classed drugs sharing some classes": {
+    "arms": 14,
+    "families": 9
+   },
+   "mixed": {
+    "arms": 357,
+    "families": 211
+   },
+   "not mixed": {
+    "arms": 2754,
+    "families": 1134
+   },
+   "two classed drugs sharing no class": {
+    "arms": 256,
+    "families": 156
+   },
+   "unknown": {
+    "arms": 15,
+    "families": 10
+   }
+  },
+  "train": {
+   "classed drug + placebo": {
+    "arms": 15,
+    "families": 13
+   },
+   "classed drug + unclassed drug": {
+    "arms": 32,
+    "families": 29
+   },
+   "classed drugs sharing some classes": {
+    "arms": 2,
+    "families": 2
+   },
+   "mixed": {
+    "arms": 187,
+    "families": 137
+   },
+   "not mixed": {
+    "arms": 5179,
+    "families": 2076
+   },
+   "two classed drugs sharing no class": {
+    "arms": 138,
+    "families": 99
+   },
+   "unknown": {
+    "arms": 34,
+    "families": 25
+   }
+  }
+ },
+ "bar": {
+  "families": 120,
+  "gold_empty": 120,
+  "gold_multiple": 30,
+  "gold_single": 120
+ },
+ "leaks": {
+  "natural": {
+   "L1": "pass",
+   "L2": "pass",
+   "L3": "pass",
+   "L4": "pass, 18948 ids, 30650 tokens scanned",
+   "L9": "pass",
+   "reported_only": {
+    "held-out pairs that occur with the arms swapped in training": 5
+   },
+   "roster_sha256": "2441065114637f99977b46cce9d198354c5b2d4037798c16fd7fd3fe7d47a6d8"
+  },
+  "panel": {
+   "L1": "pass",
+   "L2": "pass",
+   "L3": "pass",
+   "L4": "pass, 17467 ids, 27886 tokens scanned",
+   "L9": "pass",
+   "reported_only": {
+    "held-out pairs that occur with the arms swapped in training": 3
+   },
+   "roster_sha256": "5a39bf06130a3a8dc03ff4978cacadea30bb5e18d438e3919d01a737008d8c47"
+  }
+ },
+ "natural": {
+  "class_question": {
+   "articles": 797,
+   "families": 797,
+   "gold_empty": 797,
+   "gold_multiple": 37,
+   "gold_single": 1156,
+   "queries": 1990
+  },
+  "classed_drugs": 390,
+  "errors": {
+   "armOf^-1 ; id ; classOf^-1 ; receives^-1 ; receives": {
+    "families": 135,
+    "inexact": 474,
+    "rule": "broader",
+    "steps": 4
+   },
+   "armOf^-1 ; receives ; classOf^-1 ; id ; id": {
+    "families": 0,
+    "inexact": 0,
+    "rule": "right",
+    "steps": 3
+   },
+   "armOf^-1 ; receives ; id ; classOf^-1 ; id": {
+    "families": 0,
+    "inexact": 0,
+    "rule": "right",
+    "steps": 3
+   },
+   "id ; armOf^-1 ; classOf^-1 ; receives^-1 ; receives": {
+    "families": 135,
+    "inexact": 474,
+    "rule": "broader",
+    "steps": 4
+   }
+  },
+  "heldout": {
+   "new family": {
+    "disagree": 0,
+    "disagree_merged": 0,
+    "families": 241,
+    "families_disagree": 0,
+    "gold_empty": 241,
+    "gold_multiple": 12,
+    "gold_single": 281,
+    "queries": 534
+   },
+   "unseen class": {
+    "disagree": 0,
+    "disagree_merged": 0,
+    "families": 19,
+    "families_disagree": 0,
+    "gold_empty": 19,
+    "gold_multiple": 1,
+    "gold_single": 162,
+    "queries": 182
+   },
+   "unseen drug pair": {
+    "disagree": 0,
+    "disagree_merged": 0,
+    "families": 489,
+    "families_disagree": 0,
+    "gold_empty": 495,
+    "gold_multiple": 94,
+    "gold_single": 991,
+    "queries": 1580
+   }
+  },
+  "per_class": {
+   "A01AA": [
+    1,
+    1
+   ],
+   "A01AB": [
+    13,
+    13
+   ],
+   "A01AC": [
+    14,
+    14
+   ],
+   "A01AD": [
+    6,
+    6
+   ],
+   "A02AC": [
+    1,
+    1
+   ],
+   "A02BA": [
+    2,
+    2
+   ],
+   "A02BB": [
+    1,
+    1
+   ],
+   "A02BC": [
+    7,
+    7
+   ],
+   "A03AX": [
+    1,
+    1
+   ],
+   "A03BA": [
+    1,
+    1
+   ],
+   "A03FA": [
+    2,
+    2
+   ],
+   "A04AA": [
+    9,
+    9
+   ],
+   "A04AD": [
+    2,
+    2
+   ],
+   "A06AB": [
+    1,
+    1
+   ],
+   "A06AD": [
+    10,
+    10
+   ],
+   "A06AG": [
+    3,
+    3
+   ],
+   "A06AH": [
+    1,
+    1
+   ],
+   "A06AX": [
+    1,
+    1
+   ],
+   "A07AA": [
+    4,
+    4
+   ],
+   "A07EA": [
+    13,
+    13
+   ],
+   "A07EC": [
+    3,
+    3
+   ],
+   "A07FA": [
+    1,
+    1
+   ],
+   "A10AB": [
+    6,
+    6
+   ],
+   "A10AC": [
+    6,
+    6
+   ],
+   "A10AD": [
+    6,
+    6
+   ],
+   "A10AE": [
+    7,
+    7
+   ],
+   "A10AF": [
+    5,
+    5
+   ],
+   "A10BA": [
+    7,
+    7
+   ],
+   "A10BB": [
+    2,
+    2
+   ],
+   "A10BG": [
+    1,
+    1
+   ],
+   "A10BH": [
+    8,
+    8
+   ],
+   "A10BJ": [
+    4,
+    4
+   ],
+   "A10BK": [
+    4,
+    4
+   ],
+   "A10BX": [
+    2,
+    2
+   ],
+   "A10XX": [
+    1,
+    1
+   ],
+   "A11CC": [
+    3,
+    3
+   ],
+   "A11GA": [
+    4,
+    4
+   ],
+   "A11HA": [
+    3,
+    3
+   ],
+   "A12AA": [
+    1,
+    1
+   ],
+   "A12CB": [
+    1,
+    1
+   ],
+   "A12CC": [
+    3,
+    3
+   ],
+   "A12CD": [
+    1,
+    1
+   ],
+   "A16AA": [
+    8,
+    8
+   ],
+   "A16AB": [
+    2,
+    2
+   ],
+   "A16AX": [
+    1,
+    1
+   ],
+   "B01AA": [
+    2,
+    2
+   ],
+   "B01AB": [
+    5,
+    5
+   ],
+   "B01AC": [
+    9,
+    9
+   ],
+   "B01AD": [
+    4,
+    4
+   ],
+   "B01AF": [
+    2,
+    2
+   ],
+   "B02AA": [
+    1,
+    1
+   ],
+   "B02BC": [
+    5,
+    5
+   ],
+   "B02BD": [
+    1,
+    1
+   ],
+   "B03AB": [
+    1,
+    1
+   ],
+   "B03BA": [
+    1,
+    1
+   ],
+   "B03BB": [
+    1,
+    1
+   ],
+   "B05AA": [
+    3,
+    3
+   ],
+   "B05BC": [
+    1,
+    1
+   ],
+   "B05CA": [
+    7,
+    7
+   ],
+   "B05CB": [
+    1,
+    1
+   ],
+   "B05CX": [
+    7,
+    7
+   ],
+   "B05XA": [
+    4,
+    4
+   ],
+   "B05XB": [
+    1,
+    1
+   ],
+   "B06AA": [
+    2,
+    2
+   ],
+   "C01AA": [
+    1,
+    1
+   ],
+   "C01CA": [
+    8,
+    8
+   ],
+   "C01DA": [
+    1,
+    1
+   ],
+   "C01EB": [
+    10,
+    10
+   ],
+   "C02AC": [
+    4,
+    4
+   ],
+   "C02KX": [
+    3,
+    3
+   ],
+   "C03AA": [
+    2,
+    2
+   ],
+   "C03CA": [
+    1,
+    1
+   ],
+   "C03DA": [
+    1,
+    1
+   ],
+   "C04AD": [
+    2,
+    2
+   ],
+   "C04AE": [
+    1,
+    1
+   ],
+   "C04AF": [
+    1,
+    1
+   ],
+   "C05AA": [
+    15,
+    15
+   ],
+   "C05AE": [
+    1,
+    1
+   ],
+   "C05AX": [
+    1,
+    1
+   ],
+   "C05BA": [
+    3,
+    3
+   ],
+   "C07AA": [
+    3,
+    3
+   ],
+   "C07AB": [
+    4,
+    4
+   ],
+   "C08CA": [
+    3,
+    3
+   ],
+   "C09AA": [
+    6,
+    6
+   ],
+   "C09CA": [
+    4,
+    4
+   ],
+   "C10AA": [
+    14,
+    14
+   ],
+   "C10AB": [
+    3,
+    3
+   ],
+   "C10AX": [
+    3,
+    3
+   ],
+   "D01AE": [
+    1,
+    1
+   ],
+   "D03AX": [
+    1,
+    1
+   ],
+   "D03BA": [
+    1,
+    1
+   ],
+   "D04AA": [
+    2,
+    2
+   ],
+   "D05AX": [
+    3,
+    3
+   ],
+   "D06AX": [
+    5,
+    5
+   ],
+   "D06BX": [
+    3,
+    3
+   ],
+   "D07AA": [
+    7,
+    7
+   ],
+   "D07AB": [
+    8,
+    8
+   ],
+   "D07AC": [
+    8,
+    8
+   ],
+   "D07XA": [
+    6,
+    6
+   ],
+   "D07XB": [
+    8,
+    8
+   ],
+   "D07XC": [
+    3,
+    3
+   ],
+   "D08AC": [
+    7,
+    7
+   ],
+   "D08AG": [
+    4,
+    4
+   ],
+   "D08AJ": [
+    1,
+    1
+   ],
+   "D08AL": [
+    1,
+    1
+   ],
+   "D08AX": [
+    6,
+    6
+   ],
+   "D09AA": [
+    9,
+    9
+   ],
+   "D10AA": [
+    7,
+    7
+   ],
+   "D10AD": [
+    1,
+    1
+   ],
+   "D10AF": [
+    3,
+    3
+   ],
+   "D10AX": [
+    2,
+    2
+   ],
+   "D10BA": [
+    1,
+    1
+   ],
+   "D11AC": [
+    3,
+    3
+   ],
+   "D11AH": [
+    2,
+    2
+   ],
+   "D11AX": [
+    12,
+    12
+   ],
+   "G01AA": [
+    1,
+    1
+   ],
+   "G01AD": [
+    6,
+    6
+   ],
+   "G01AF": [
+    3,
+    3
+   ],
+   "G01AX": [
+    2,
+    2
+   ],
+   "G02AD": [
+    1,
+    1
+   ],
+   "G02CC": [
+    6,
+    6
+   ],
+   "G03AC": [
+    1,
+    1
+   ],
+   "G03CA": [
+    1,
+    1
+   ],
+   "G03CX": [
+    1,
+    1
+   ],
+   "G03DA": [
+    3,
+    3
+   ],
+   "G03GA": [
+    4,
+    4
+   ],
+   "G03XC": [
+    2,
+    2
+   ],
+   "G04BE": [
+    2,
+    2
+   ],
+   "G04CA": [
+    1,
+    1
+   ],
+   "H01AC": [
+    1,
+    1
+   ],
+   "H01CB": [
+    2,
+    2
+   ],
+   "H02AB": [
+    19,
+    19
+   ],
+   "H04AA": [
+    1,
+    1
+   ],
+   "H05BX": [
+    2,
+    2
+   ],
+   "J01AA": [
+    3,
+    3
+   ],
+   "J01CA": [
+    5,
+    5
+   ],
+   "J01CG": [
+    1,
+    1
+   ],
+   "J01DC": [
+    1,
+    1
+   ],
+   "J01DD": [
+    1,
+    1
+   ],
+   "J01DE": [
+    1,
+    1
+   ],
+   "J01FA": [
+    7,
+    7
+   ],
+   "J01GB": [
+    2,
+    2
+   ],
+   "J01MA": [
+    4,
+    4
+   ],
+   "J01XD": [
+    3,
+    3
+   ],
+   "J01XX": [
+    1,
+    1
+   ],
+   "J02AA": [
+    1,
+    1
+   ],
+   "J02AC": [
+    1,
+    1
+   ],
+   "J02AX": [
+    2,
+    2
+   ],
+   "J04AB": [
+    2,
+    2
+   ],
+   "J04BA": [
+    1,
+    1
+   ],
+   "J05AE": [
+    1,
+    1
+   ],
+   "J05AF": [
+    3,
+    3
+   ],
+   "J05AH": [
+    1,
+    1
+   ],
+   "J05AJ": [
+    2,
+    2
+   ],
+   "J05AP": [
+    1,
+    1
+   ],
+   "L01AA": [
+    8,
+    8
+   ],
+   "L01AB": [
+    1,
+    1
+   ],
+   "L01AD": [
+    2,
+    2
+   ],
+   "L01AX": [
+    1,
+    1
+   ],
+   "L01BA": [
+    4,
+    4
+   ],
+   "L01BB": [
+    2,
+    2
+   ],
+   "L01BC": [
+    13,
+    13
+   ],
+   "L01CA": [
+    2,
+    2
+   ],
+   "L01CD": [
+    6,
+    6
+   ],
+   "L01CE": [
+    4,
+    4
+   ],
+   "L01DB": [
+    5,
+    5
+   ],
+   "L01DC": [
+    2,
+    2
+   ],
+   "L01EB": [
+    1,
+    1
+   ],
+   "L01EG": [
+    2,
+    2
+   ],
+   "L01EK": [
+    1,
+    1
+   ],
+   "L01EX": [
+    4,
+    4
+   ],
+   "L01FA": [
+    1,
+    1
+   ],
+   "L01FE": [
+    3,
+    3
+   ],
+   "L01FG": [
+    6,
+    6
+   ],
+   "L01XA": [
+    7,
+    7
+   ],
+   "L01XB": [
+    1,
+    1
+   ],
+   "L01XD": [
+    1,
+    1
+   ],
+   "L01XJ": [
+    1,
+    1
+   ],
+   "L01XX": [
+    4,
+    4
+   ],
+   "L02AE": [
+    1,
+    1
+   ],
+   "L02BA": [
+    4,
+    4
+   ],
+   "L02BG": [
+    2,
+    2
+   ],
+   "L03AA": [
+    1,
+    1
+   ],
+   "L03AB": [
+    1,
+    1
+   ],
+   "L04AA": [
+    4,
+    4
+   ],
+   "L04AB": [
+    15,
+    15
+   ],
+   "L04AC": [
+    4,
+    4
+   ],
+   "L04AD": [
+    5,
+    5
+   ],
+   "L04AF": [
+    1,
+    1
+   ],
+   "L04AG": [
+    1,
+    1
+   ],
+   "L04AH": [
+    2,
+    2
+   ],
+   "L04AX": [
+    8,
+    8
+   ],
+   "M01AB": [
+    7,
+    7
+   ],
+   "M01AC": [
+    2,
+    2
+   ],
+   "M01AE": [
+    7,
+    7
+   ],
+   "M01AH": [
+    3,
+    3
+   ],
+   "M01AX": [
+    3,
+    3
+   ],
+   "M01CC": [
+    1,
+    1
+   ],
+   "M02AA": [
+    11,
+    11
+   ],
+   "M03AB": [
+    1,
+    1
+   ],
+   "M03AC": [
+    1,
+    1
+   ],
+   "M03BX": [
+    2,
+    2
+   ],
+   "M04AA": [
+    1,
+    1
+   ],
+   "M04AC": [
+    1,
+    1
+   ],
+   "M05BA": [
+    1,
+    1
+   ],
+   "M05BX": [
+    1,
+    1
+   ],
+   "M09AB": [
+    1,
+    1
+   ],
+   "N01AB": [
+    5,
+    5
+   ],
+   "N01AF": [
+    1,
+    1
+   ],
+   "N01AH": [
+    12,
+    12
+   ],
+   "N01AX": [
+    20,
+    20
+   ],
+   "N01BB": [
+    13,
+    13
+   ],
+   "N02AA": [
+    6,
+    6
+   ],
+   "N02AB": [
+    9,
+    9
+   ],
+   "N02AD": [
+    1,
+    1
+   ],
+   "N02AE": [
+    2,
+    2
+   ],
+   "N02AF": [
+    1,
+    1
+   ],
+   "N02BA": [
+    2,
+    2
+   ],
+   "N02BE": [
+    4,
+    4
+   ],
+   "N02BF": [
+    4,
+    4
+   ],
+   "N02CC": [
+    2,
+    2
+   ],
+   "N02CX": [
+    3,
+    3
+   ],
+   "N03AF": [
+    1,
+    1
+   ],
+   "N04BC": [
+    1,
+    1
+   ],
+   "N04BD": [
+    1,
+    1
+   ],
+   "N05AD": [
+    3,
+    3
+   ],
+   "N05AH": [
+    4,
+    4
+   ],
+   "N05AL": [
+    1,
+    1
+   ],
+   "N05AN": [
+    2,
+    2
+   ],
+   "N05AX": [
+    3,
+    3
+   ],
+   "N05BA": [
+    3,
+    3
+   ],
+   "N05BE": [
+    1,
+    1
+   ],
+   "N05BX": [
+    1,
+    1
+   ],
+   "N05CA": [
+    1,
+    1
+   ],
+   "N05CD": [
+    9,
+    9
+   ],
+   "N05CM": [
+    18,
+    18
+   ],
+   "N06AA": [
+    1,
+    1
+   ],
+   "N06AB": [
+    8,
+    8
+   ],
+   "N06AX": [
+    6,
+    6
+   ],
+   "N06BA": [
+    3,
+    3
+   ],
+   "N06BC": [
+    4,
+    4
+   ],
+   "N06DA": [
+    2,
+    2
+   ],
+   "N06DX": [
+    2,
+    2
+   ],
+   "N07AA": [
+    1,
+    1
+   ],
+   "N07AX": [
+    1,
+    1
+   ],
+   "N07BA": [
+    2,
+    2
+   ],
+   "N07BB": [
+    1,
+    1
+   ],
+   "N07BC": [
+    3,
+    3
+   ],
+   "N07CA": [
+    2,
+    2
+   ],
+   "P01AB": [
+    3,
+    3
+   ],
+   "P01BA": [
+    5,
+    5
+   ],
+   "P01BC": [
+    3,
+    3
+   ],
+   "P01BD": [
+    3,
+    3
+   ],
+   "P01BE": [
+    5,
+    5
+   ],
+   "P02BA": [
+    1,
+    1
+   ],
+   "P02CA": [
+    2,
+    2
+   ],
+   "R01AA": [
+    6,
+    6
+   ],
+   "R01AB": [
+    2,
+    2
+   ],
+   "R01AC": [
+    1,
+    1
+   ],
+   "R01AD": [
+    19,
+    19
+   ],
+   "R01BA": [
+    1,
+    1
+   ],
+   "R02AA": [
+    9,
+    9
+   ],
+   "R02AX": [
+    4,
+    4
+   ],
+   "R03AA": [
+    4,
+    4
+   ],
+   "R03AC": [
+    1,
+    1
+   ],
+   "R03BA": [
+    10,
+    10
+   ],
+   "R03CA": [
+    1,
+    1
+   ],
+   "R03CC": [
+    1,
+    1
+   ],
+   "R05CB": [
+    8,
+    8
+   ],
+   "R05DA": [
+    2,
+    2
+   ],
+   "R06AB": [
+    2,
+    2
+   ],
+   "R06AD": [
+    1,
+    1
+   ],
+   "R07AX": [
+    1,
+    1
+   ],
+   "S01AA": [
+    8,
+    8
+   ],
+   "S01AE": [
+    4,
+    4
+   ],
+   "S01AX": [
+    9,
+    9
+   ],
+   "S01BA": [
+    15,
+    15
+   ],
+   "S01BC": [
+    6,
+    6
+   ],
+   "S01CB": [
+    13,
+    13
+   ],
+   "S01EA": [
+    9,
+    9
+   ],
+   "S01EB": [
+    1,
+    1
+   ],
+   "S01EC": [
+    3,
+    3
+   ],
+   "S01ED": [
+    3,
+    3
+   ],
+   "S01EE": [
+    4,
+    4
+   ],
+   "S01FA": [
+    1,
+    1
+   ],
+   "S01FB": [
+    2,
+    2
+   ],
+   "S01GA": [
+    3,
+    3
+   ],
+   "S01GX": [
+    1,
+    1
+   ],
+   "S01KA": [
+    1,
+    1
+   ],
+   "S01KX": [
+    1,
+    1
+   ],
+   "S01LA": [
+    9,
+    9
+   ],
+   "S01XA": [
+    22,
+    22
+   ],
+   "S02AA": [
+    10,
+    10
+   ],
+   "S02BA": [
+    13,
+    13
+   ],
+   "S03AA": [
+    8,
+    8
+   ],
+   "S03BA": [
+    10,
+    10
+   ],
+   "V03AB": [
+    13,
+    13
+   ],
+   "V03AN": [
+    9,
+    9
+   ],
+   "V03AX": [
+    1,
+    1
+   ],
+   "V03AZ": [
+    6,
+    6
+   ],
+   "V04CA": [
+    4,
+    4
+   ],
+   "V04CC": [
+    5,
+    5
+   ],
+   "V04CX": [
+    2,
+    2
+   ],
+   "V06DC": [
+    4,
+    4
+   ]
+  },
+  "picks": [
+   {
+    "breadth": null,
+    "hard": "right",
+    "hard_margin": "training errors by 474",
+    "prior": {
+     "broader": 0.333333,
+     "right": 0.666667
+    },
+    "soft": [
+     {
+      "loss": "cross-entropy",
+      "margin": 0.621876,
+      "pick": "right",
+      "tau": 0.1,
+      "weight": {
+       "broader": 0.189062,
+       "right": 0.810938
+      }
+     },
+     {
+      "loss": "cross-entropy",
+      "margin": 0.404377,
+      "pick": "right",
+      "tau": 1.0,
+      "weight": {
+       "broader": 0.297811,
+       "right": 0.702189
+      }
+     },
+     {
+      "loss": "squared",
+      "margin": 0.553798,
+      "pick": "right",
+      "tau": 0.1,
+      "weight": {
+       "broader": 0.223101,
+       "right": 0.776899
+      }
+     },
+     {
+      "loss": "squared",
+      "margin": 0.367785,
+      "pick": "right",
+      "tau": 1.0,
+      "weight": {
+       "broader": 0.316107,
+       "right": 0.683893
+      }
+     }
+    ],
+    "weakness": "off"
+   },
+   {
+    "breadth": {
+     "broader": 452350,
+     "right": 226980,
+     "roster": 452350
+    },
+    "hard": "right",
+    "hard_margin": "training errors by 474",
+    "prior": {
+     "broader": 0.499111,
+     "right": 0.500889
+    },
+    "soft": [
+     {
+      "loss": "cross-entropy",
+      "margin": 0.513285,
+      "pick": "right",
+      "tau": 0.1,
+      "weight": {
+       "broader": 0.243358,
+       "right": 0.756642
+      }
+     },
+     {
+      "loss": "cross-entropy",
+      "margin": 0.168149,
+      "pick": "right",
+      "tau": 1.0,
+      "weight": {
+       "broader": 0.415925,
+       "right": 0.584075
+      }
+     },
+     {
+      "loss": "squared",
+      "margin": 0.372715,
+      "pick": "right",
+      "tau": 0.1,
+      "weight": {
+       "broader": 0.313643,
+       "right": 0.686357
+      }
+     },
+     {
+      "loss": "squared",
+      "margin": 0.06011,
+      "pick": "right",
+      "tau": 1.0,
+      "weight": {
+       "broader": 0.469945,
+       "right": 0.530055
+      }
+     }
+    ],
+    "weakness": "on (a), arms of up to 2 drugs"
+   },
+   {
+    "breadth": {
+     "broader": 131618881,
+     "right": 44148192,
+     "roster": 131618881
+    },
+    "hard": "right",
+    "hard_margin": "training errors by 474",
+    "prior": {
+     "broader": 0.598498,
+     "right": 0.401502
+    },
+    "soft": [
+     {
+      "loss": "cross-entropy",
+      "margin": 0.455702,
+      "pick": "right",
+      "tau": 0.1,
+      "weight": {
+       "broader": 0.272149,
+       "right": 0.727851
+      }
+     },
+     {
+      "loss": "cross-entropy",
+      "margin": 0.032706,
+      "pick": "right",
+      "tau": 1.0,
+      "weight": {
+       "broader": 0.483647,
+       "right": 0.516353
+      }
+     },
+     {
+      "loss": "squared",
+      "margin": 0.256527,
+      "pick": "right",
+      "tau": 0.1,
+      "weight": {
+       "broader": 0.371736,
+       "right": 0.628264
+      }
+     },
+     {
+      "loss": "squared",
+      "margin": -0.128747,
+      "pick": "broader",
+      "tau": 1.0,
+      "weight": {
+       "broader": 0.564373,
+       "right": 0.435627
+      }
+     }
+    ],
+    "weakness": "on (a), arms of up to 3 drugs"
+   },
+   {
+    "breadth": {
+     "broader": 22641217521,
+     "right": 5709984540,
+     "roster": 22641217521
+    },
+    "hard": "right",
+    "hard_margin": "training errors by 474",
+    "prior": {
+     "broader": 0.664722,
+     "right": 0.335278
+    },
+    "soft": [
+     {
+      "loss": "cross-entropy",
+      "margin": 0.417679,
+      "pick": "right",
+      "tau": 0.1,
+      "weight": {
+       "broader": 0.29116,
+       "right": 0.70884
+      }
+     },
+     {
+      "loss": "cross-entropy",
+      "margin": -0.062603,
+      "pick": "broader",
+      "tau": 1.0,
+      "weight": {
+       "broader": 0.531302,
+       "right": 0.468698
+      }
+     },
+     {
+      "loss": "squared",
+      "margin": 0.171144,
+      "pick": "right",
+      "tau": 0.1,
+      "weight": {
+       "broader": 0.414428,
+       "right": 0.585572
+      }
+     },
+     {
+      "loss": "squared",
+      "margin": -0.25806,
+      "pick": "broader",
+      "tau": 1.0,
+      "weight": {
+       "broader": 0.62903,
+       "right": 0.37097
+      }
+     }
+    ],
+    "weakness": "on (a), arms of up to 4 drugs"
+   },
+   {
+    "breadth": {
+     "broader": 1918,
+     "right": 1230,
+     "roster": 3634
+    },
+    "hard": "right",
+    "hard_margin": "training errors by 474",
+    "prior": {
+     "broader": 0.438028,
+     "right": 0.561972
+    },
+    "soft": [
+     {
+      "loss": "cross-entropy",
+      "margin": 0.550647,
+      "pick": "right",
+      "tau": 0.1,
+      "weight": {
+       "broader": 0.224677,
+       "right": 0.775323
+      }
+     },
+     {
+      "loss": "cross-entropy",
+      "margin": 0.251968,
+      "pick": "right",
+      "tau": 1.0,
+      "weight": {
+       "broader": 0.374016,
+       "right": 0.625984
+      }
+     },
+     {
+      "loss": "squared",
+      "margin": 0.440181,
+      "pick": "right",
+      "tau": 0.1,
+      "weight": {
+       "broader": 0.279909,
+       "right": 0.720091
+      }
+     },
+     {
+      "loss": "squared",
+      "margin": 0.174113,
+      "pick": "right",
+      "tau": 1.0,
+      "weight": {
+       "broader": 0.412943,
+       "right": 0.587057
+      }
+     }
+    ],
+    "weakness": "on (a), training questions"
+   },
+   {
+    "breadth": {
+     "broader": 2733,
+     "right": 1659,
+     "roster": 5105
+    },
+    "hard": "right",
+    "hard_margin": "training errors by 474",
+    "prior": {
+     "broader": 0.451602,
+     "right": 0.548398
+    },
+    "soft": [
+     {
+      "loss": "cross-entropy",
+      "margin": 0.542143,
+      "pick": "right",
+      "tau": 0.1,
+      "weight": {
+       "broader": 0.228929,
+       "right": 0.771071
+      }
+     },
+     {
+      "loss": "cross-entropy",
+      "margin": 0.233127,
+      "pick": "right",
+      "tau": 1.0,
+      "weight": {
+       "broader": 0.383436,
+       "right": 0.616564
+      }
+     },
+     {
+      "loss": "squared",
+      "margin": 0.425339,
+      "pick": "right",
+      "tau": 0.1,
+      "weight": {
+       "broader": 0.28733,
+       "right": 0.71267
+      }
+     },
+     {
+      "loss": "squared",
+      "margin": 0.148874,
+      "pick": "right",
+      "tau": 1.0,
+      "weight": {
+       "broader": 0.425563,
+       "right": 0.574437
+      }
+     }
+    ],
+    "weakness": "on (a), held-out questions"
+   },
+   {
+    "breadth": {
+     "broader": 226466,
+     "right": 226466,
+     "roster": 226466
+    },
+    "hard": "right",
+    "hard_margin": "training errors by 474",
+    "prior": {
+     "broader": 0.333333,
+     "right": 0.666667
+    },
+    "soft": [
+     {
+      "loss": "cross-entropy",
+      "margin": 0.621876,
+      "pick": "right",
+      "tau": 0.1,
+      "weight": {
+       "broader": 0.189062,
+       "right": 0.810938
+      }
+     },
+     {
+      "loss": "cross-entropy",
+      "margin": 0.404377,
+      "pick": "right",
+      "tau": 1.0,
+      "weight": {
+       "broader": 0.297811,
+       "right": 0.702189
+      }
+     },
+     {
+      "loss": "squared",
+      "margin": 0.553798,
+      "pick": "right",
+      "tau": 0.1,
+      "weight": {
+       "broader": 0.223101,
+       "right": 0.776899
+      }
+     },
+     {
+      "loss": "squared",
+      "margin": 0.367785,
+      "pick": "right",
+      "tau": 1.0,
+      "weight": {
+       "broader": 0.316107,
+       "right": 0.683893
+      }
+     }
+    ],
+    "weakness": "on (b), arms of up to 2 drugs"
+   },
+   {
+    "breadth": {
+     "broader": 43948643,
+     "right": 43948643,
+     "roster": 43948643
+    },
+    "hard": "right",
+    "hard_margin": "training errors by 474",
+    "prior": {
+     "broader": 0.333333,
+     "right": 0.666667
+    },
+    "soft": [
+     {
+      "loss": "cross-entropy",
+      "margin": 0.621876,
+      "pick": "right",
+      "tau": 0.1,
+      "weight": {
+       "broader": 0.189062,
+       "right": 0.810938
+      }
+     },
+     {
+      "loss": "cross-entropy",
+      "margin": 0.404377,
+      "pick": "right",
+      "tau": 1.0,
+      "weight": {
+       "broader": 0.297811,
+       "right": 0.702189
+      }
+     },
+     {
+      "loss": "squared",
+      "margin": 0.553798,
+      "pick": "right",
+      "tau": 0.1,
+      "weight": {
+       "broader": 0.223101,
+       "right": 0.776899
+      }
+     },
+     {
+      "loss": "squared",
+      "margin": 0.367785,
+      "pick": "right",
+      "tau": 1.0,
+      "weight": {
+       "broader": 0.316107,
+       "right": 0.683893
+      }
+     }
+    ],
+    "weakness": "on (b), arms of up to 3 drugs"
+   },
+   {
+    "breadth": {
+     "broader": 5671348303,
+     "right": 5671348303,
+     "roster": 5671348303
+    },
+    "hard": "right",
+    "hard_margin": "training errors by 474",
+    "prior": {
+     "broader": 0.333333,
+     "right": 0.666667
+    },
+    "soft": [
+     {
+      "loss": "cross-entropy",
+      "margin": 0.621876,
+      "pick": "right",
+      "tau": 0.1,
+      "weight": {
+       "broader": 0.189062,
+       "right": 0.810938
+      }
+     },
+     {
+      "loss": "cross-entropy",
+      "margin": 0.404377,
+      "pick": "right",
+      "tau": 1.0,
+      "weight": {
+       "broader": 0.297811,
+       "right": 0.702189
+      }
+     },
+     {
+      "loss": "squared",
+      "margin": 0.553798,
+      "pick": "right",
+      "tau": 0.1,
+      "weight": {
+       "broader": 0.223101,
+       "right": 0.776899
+      }
+     },
+     {
+      "loss": "squared",
+      "margin": 0.367785,
+      "pick": "right",
+      "tau": 1.0,
+      "weight": {
+       "broader": 0.316107,
+       "right": 0.683893
+      }
+     }
+    ],
+    "weakness": "on (b), arms of up to 4 drugs"
+   },
+   {
+    "breadth": {
+     "broader": 1193,
+     "right": 1193,
+     "roster": 1990
+    },
+    "hard": "right",
+    "hard_margin": "training errors by 474",
+    "prior": {
+     "broader": 0.333333,
+     "right": 0.666667
+    },
+    "soft": [
+     {
+      "loss": "cross-entropy",
+      "margin": 0.621876,
+      "pick": "right",
+      "tau": 0.1,
+      "weight": {
+       "broader": 0.189062,
+       "right": 0.810938
+      }
+     },
+     {
+      "loss": "cross-entropy",
+      "margin": 0.404377,
+      "pick": "right",
+      "tau": 1.0,
+      "weight": {
+       "broader": 0.297811,
+       "right": 0.702189
+      }
+     },
+     {
+      "loss": "squared",
+      "margin": 0.553798,
+      "pick": "right",
+      "tau": 0.1,
+      "weight": {
+       "broader": 0.223101,
+       "right": 0.776899
+      }
+     },
+     {
+      "loss": "squared",
+      "margin": 0.367785,
+      "pick": "right",
+      "tau": 1.0,
+      "weight": {
+       "broader": 0.316107,
+       "right": 0.683893
+      }
+     }
+    ],
+    "weakness": "on (b), training questions"
+   },
+   {
+    "breadth": {
+     "broader": 1541,
+     "right": 1541,
+     "roster": 2296
+    },
+    "hard": "right",
+    "hard_margin": "training errors by 474",
+    "prior": {
+     "broader": 0.333333,
+     "right": 0.666667
+    },
+    "soft": [
+     {
+      "loss": "cross-entropy",
+      "margin": 0.621876,
+      "pick": "right",
+      "tau": 0.1,
+      "weight": {
+       "broader": 0.189062,
+       "right": 0.810938
+      }
+     },
+     {
+      "loss": "cross-entropy",
+      "margin": 0.404377,
+      "pick": "right",
+      "tau": 1.0,
+      "weight": {
+       "broader": 0.297811,
+       "right": 0.702189
+      }
+     },
+     {
+      "loss": "squared",
+      "margin": 0.553798,
+      "pick": "right",
+      "tau": 0.1,
+      "weight": {
+       "broader": 0.223101,
+       "right": 0.776899
+      }
+     },
+     {
+      "loss": "squared",
+      "margin": 0.367785,
+      "pick": "right",
+      "tau": 1.0,
+      "weight": {
+       "broader": 0.316107,
+       "right": 0.683893
+      }
+     }
+    ],
+    "weakness": "on (b), held-out questions"
+   }
+  ],
+  "roster": 304,
+  "rules_differ": {
+   "new family": {
+    "families": 24,
+    "queries": 80
+   },
+   "unseen class": {
+    "families": 5,
+    "queries": 61
+   },
+   "unseen drug pair": {
+    "families": 179,
+    "queries": 609
+   }
+  },
+  "tie": false,
+  "too_thin": false,
+  "train_articles": 2106,
+  "train_families": 2101
+ },
+ "panel": {
+  "class_question": {
+   "articles": 662,
+   "families": 662,
+   "gold_empty": 662,
+   "gold_multiple": 19,
+   "gold_single": 687,
+   "queries": 1368
+  },
+  "classed_drugs": 287,
+  "errors": {
+   "armOf^-1 ; id ; classOf^-1 ; receives^-1 ; receives": {
+    "families": 0,
+    "inexact": 0,
+    "rule": "broader",
+    "steps": 4
+   },
+   "armOf^-1 ; receives ; classOf^-1 ; id ; id": {
+    "families": 0,
+    "inexact": 0,
+    "rule": "right",
+    "steps": 3
+   },
+   "armOf^-1 ; receives ; id ; classOf^-1 ; id": {
+    "families": 0,
+    "inexact": 0,
+    "rule": "right",
+    "steps": 3
+   },
+   "id ; armOf^-1 ; classOf^-1 ; receives^-1 ; receives": {
+    "families": 0,
+    "inexact": 0,
+    "rule": "broader",
+    "steps": 4
+   }
+  },
+  "heldout": {
+   "new family": {
+    "disagree": 80,
+    "disagree_merged": 0,
+    "families": 241,
+    "families_disagree": 24,
+    "gold_empty": 241,
+    "gold_multiple": 12,
+    "gold_single": 281,
+    "queries": 534
+   },
+   "unseen class": {
+    "disagree": 61,
+    "disagree_merged": 0,
+    "families": 19,
+    "families_disagree": 5,
+    "gold_empty": 19,
+    "gold_multiple": 1,
+    "gold_single": 162,
+    "queries": 182
+   },
+   "unseen drug pair": {
+    "disagree": 609,
+    "disagree_merged": 0,
+    "families": 489,
+    "families_disagree": 179,
+    "gold_empty": 495,
+    "gold_multiple": 94,
+    "gold_single": 991,
+    "queries": 1580
+   }
+  },
+  "per_class": {
+   "A01AA": [
+    1,
+    1
+   ],
+   "A01AB": [
+    4,
+    4
+   ],
+   "A01AC": [
+    7,
+    7
+   ],
+   "A01AD": [
+    4,
+    4
+   ],
+   "A02BA": [
+    2,
+    2
+   ],
+   "A02BC": [
+    4,
+    4
+   ],
+   "A03AX": [
+    1,
+    1
+   ],
+   "A03FA": [
+    2,
+    2
+   ],
+   "A04AA": [
+    7,
+    7
+   ],
+   "A04AD": [
+    1,
+    1
+   ],
+   "A06AD": [
+    5,
+    5
+   ],
+   "A06AG": [
+    1,
+    1
+   ],
+   "A06AH": [
+    1,
+    1
+   ],
+   "A06AX": [
+    1,
+    1
+   ],
+   "A07AA": [
+    3,
+    3
+   ],
+   "A07EA": [
+    8,
+    8
+   ],
+   "A07EC": [
+    2,
+    2
+   ],
+   "A07FA": [
+    1,
+    1
+   ],
+   "A10AB": [
+    2,
+    2
+   ],
+   "A10AC": [
+    2,
+    2
+   ],
+   "A10AD": [
+    2,
+    2
+   ],
+   "A10AE": [
+    3,
+    3
+   ],
+   "A10AF": [
+    1,
+    1
+   ],
+   "A10BA": [
+    3,
+    3
+   ],
+   "A10BB": [
+    1,
+    1
+   ],
+   "A10BH": [
+    4,
+    4
+   ],
+   "A10BJ": [
+    2,
+    2
+   ],
+   "A10BK": [
+    3,
+    3
+   ],
+   "A10BX": [
+    2,
+    2
+   ],
+   "A10XX": [
+    1,
+    1
+   ],
+   "A11CC": [
+    2,
+    2
+   ],
+   "A11GA": [
+    3,
+    3
+   ],
+   "A11HA": [
+    2,
+    2
+   ],
+   "A12CB": [
+    1,
+    1
+   ],
+   "A12CC": [
+    3,
+    3
+   ],
+   "A12CD": [
+    1,
+    1
+   ],
+   "A16AA": [
+    6,
+    6
+   ],
+   "A16AB": [
+    2,
+    2
+   ],
+   "A16AX": [
+    1,
+    1
+   ],
+   "B01AA": [
+    1,
+    1
+   ],
+   "B01AB": [
+    4,
+    4
+   ],
+   "B01AC": [
+    9,
+    9
+   ],
+   "B01AD": [
+    2,
+    2
+   ],
+   "B01AF": [
+    1,
+    1
+   ],
+   "B02AA": [
+    1,
+    1
+   ],
+   "B02BC": [
+    2,
+    2
+   ],
+   "B03AB": [
+    1,
+    1
+   ],
+   "B03BA": [
+    1,
+    1
+   ],
+   "B05AA": [
+    3,
+    3
+   ],
+   "B05BC": [
+    1,
+    1
+   ],
+   "B05CA": [
+    3,
+    3
+   ],
+   "B05CX": [
+    4,
+    4
+   ],
+   "B05XA": [
+    3,
+    3
+   ],
+   "B05XB": [
+    1,
+    1
+   ],
+   "C01AA": [
+    1,
+    1
+   ],
+   "C01CA": [
+    5,
+    5
+   ],
+   "C01EB": [
+    6,
+    6
+   ],
+   "C02AC": [
+    3,
+    3
+   ],
+   "C02KX": [
+    3,
+    3
+   ],
+   "C03CA": [
+    1,
+    1
+   ],
+   "C03DA": [
+    1,
+    1
+   ],
+   "C04AE": [
+    1,
+    1
+   ],
+   "C04AF": [
+    1,
+    1
+   ],
+   "C05AA": [
+    8,
+    8
+   ],
+   "C05AX": [
+    1,
+    1
+   ],
+   "C05BA": [
+    3,
+    3
+   ],
+   "C07AB": [
+    3,
+    3
+   ],
+   "C08CA": [
+    3,
+    3
+   ],
+   "C09AA": [
+    5,
+    5
+   ],
+   "C09CA": [
+    3,
+    3
+   ],
+   "C10AA": [
+    12,
+    12
+   ],
+   "C10AB": [
+    2,
+    2
+   ],
+   "C10AX": [
+    1,
+    1
+   ],
+   "D03BA": [
+    1,
+    1
+   ],
+   "D04AA": [
+    2,
+    2
+   ],
+   "D05AX": [
+    2,
+    2
+   ],
+   "D06AX": [
+    3,
+    3
+   ],
+   "D07AA": [
+    4,
+    4
+   ],
+   "D07AB": [
+    4,
+    4
+   ],
+   "D07AC": [
+    7,
+    7
+   ],
+   "D07XA": [
+    3,
+    3
+   ],
+   "D07XB": [
+    4,
+    4
+   ],
+   "D07XC": [
+    3,
+    3
+   ],
+   "D08AC": [
+    3,
+    3
+   ],
+   "D08AG": [
+    3,
+    3
+   ],
+   "D08AL": [
+    1,
+    1
+   ],
+   "D08AX": [
+    5,
+    5
+   ],
+   "D09AA": [
+    5,
+    5
+   ],
+   "D10AA": [
+    5,
+    5
+   ],
+   "D10AD": [
+    1,
+    1
+   ],
+   "D10AX": [
+    1,
+    1
+   ],
+   "D10BA": [
+    1,
+    1
+   ],
+   "D11AC": [
+    2,
+    2
+   ],
+   "D11AH": [
+    2,
+    2
+   ],
+   "D11AX": [
+    7,
+    7
+   ],
+   "G01AA": [
+    1,
+    1
+   ],
+   "G01AD": [
+    4,
+    4
+   ],
+   "G01AX": [
+    2,
+    2
+   ],
+   "G02CC": [
+    4,
+    4
+   ],
+   "G03AC": [
+    1,
+    1
+   ],
+   "G03CX": [
+    1,
+    1
+   ],
+   "G03DA": [
+    2,
+    2
+   ],
+   "G03GA": [
+    3,
+    3
+   ],
+   "G03XC": [
+    2,
+    2
+   ],
+   "G04BE": [
+    2,
+    2
+   ],
+   "G04CA": [
+    1,
+    1
+   ],
+   "H01AC": [
+    1,
+    1
+   ],
+   "H01CB": [
+    2,
+    2
+   ],
+   "H02AB": [
+    10,
+    10
+   ],
+   "H05BX": [
+    2,
+    2
+   ],
+   "J01CA": [
+    1,
+    1
+   ],
+   "J01DD": [
+    1,
+    1
+   ],
+   "J01FA": [
+    2,
+    2
+   ],
+   "J01GB": [
+    1,
+    1
+   ],
+   "J01MA": [
+    2,
+    2
+   ],
+   "J01XX": [
+    1,
+    1
+   ],
+   "J02AA": [
+    1,
+    1
+   ],
+   "J02AX": [
+    2,
+    2
+   ],
+   "J05AF": [
+    1,
+    1
+   ],
+   "J05AH": [
+    1,
+    1
+   ],
+   "L01AA": [
+    2,
+    2
+   ],
+   "L01AX": [
+    1,
+    1
+   ],
+   "L01BA": [
+    2,
+    2
+   ],
+   "L01BB": [
+    1,
+    1
+   ],
+   "L01BC": [
+    3,
+    3
+   ],
+   "L01CA": [
+    1,
+    1
+   ],
+   "L01CD": [
+    2,
+    2
+   ],
+   "L01CE": [
+    1,
+    1
+   ],
+   "L01DC": [
+    2,
+    2
+   ],
+   "L01EB": [
+    1,
+    1
+   ],
+   "L01EG": [
+    2,
+    2
+   ],
+   "L01EK": [
+    1,
+    1
+   ],
+   "L01EX": [
+    3,
+    3
+   ],
+   "L01FE": [
+    1,
+    1
+   ],
+   "L01FG": [
+    3,
+    3
+   ],
+   "L01XA": [
+    2,
+    2
+   ],
+   "L01XD": [
+    1,
+    1
+   ],
+   "L01XX": [
+    3,
+    3
+   ],
+   "L02AE": [
+    1,
+    1
+   ],
+   "L02BA": [
+    4,
+    4
+   ],
+   "L02BG": [
+    1,
+    1
+   ],
+   "L03AA": [
+    1,
+    1
+   ],
+   "L04AA": [
+    3,
+    3
+   ],
+   "L04AB": [
+    12,
+    12
+   ],
+   "L04AC": [
+    4,
+    4
+   ],
+   "L04AD": [
+    5,
+    5
+   ],
+   "L04AF": [
+    1,
+    1
+   ],
+   "L04AG": [
+    1,
+    1
+   ],
+   "L04AH": [
+    2,
+    2
+   ],
+   "L04AX": [
+    4,
+    4
+   ],
+   "M01AB": [
+    3,
+    3
+   ],
+   "M01AC": [
+    2,
+    2
+   ],
+   "M01AE": [
+    5,
+    5
+   ],
+   "M01AH": [
+    2,
+    2
+   ],
+   "M01AX": [
+    2,
+    2
+   ],
+   "M01CC": [
+    1,
+    1
+   ],
+   "M02AA": [
+    6,
+    6
+   ],
+   "M03AB": [
+    1,
+    1
+   ],
+   "M03AC": [
+    1,
+    1
+   ],
+   "M03BX": [
+    1,
+    1
+   ],
+   "M04AA": [
+    1,
+    1
+   ],
+   "M05BX": [
+    1,
+    1
+   ],
+   "M09AB": [
+    1,
+    1
+   ],
+   "N01AB": [
+    3,
+    3
+   ],
+   "N01AF": [
+    1,
+    1
+   ],
+   "N01AH": [
+    4,
+    4
+   ],
+   "N01AX": [
+    11,
+    11
+   ],
+   "N01BB": [
+    7,
+    7
+   ],
+   "N02AA": [
+    5,
+    5
+   ],
+   "N02AB": [
+    4,
+    4
+   ],
+   "N02AD": [
+    1,
+    1
+   ],
+   "N02AE": [
+    1,
+    1
+   ],
+   "N02AF": [
+    1,
+    1
+   ],
+   "N02BA": [
+    2,
+    2
+   ],
+   "N02BE": [
+    2,
+    2
+   ],
+   "N02BF": [
+    3,
+    3
+   ],
+   "N02CC": [
+    2,
+    2
+   ],
+   "N02CX": [
+    2,
+    2
+   ],
+   "N03AF": [
+    1,
+    1
+   ],
+   "N04BC": [
+    1,
+    1
+   ],
+   "N04BD": [
+    1,
+    1
+   ],
+   "N05AD": [
+    3,
+    3
+   ],
+   "N05AH": [
+    2,
+    2
+   ],
+   "N05AL": [
+    1,
+    1
+   ],
+   "N05AN": [
+    1,
+    1
+   ],
+   "N05AX": [
+    3,
+    3
+   ],
+   "N05BA": [
+    2,
+    2
+   ],
+   "N05BE": [
+    1,
+    1
+   ],
+   "N05BX": [
+    1,
+    1
+   ],
+   "N05CA": [
+    1,
+    1
+   ],
+   "N05CD": [
+    6,
+    6
+   ],
+   "N05CM": [
+    11,
+    11
+   ],
+   "N06AB": [
+    5,
+    5
+   ],
+   "N06AX": [
+    5,
+    5
+   ],
+   "N06BA": [
+    1,
+    1
+   ],
+   "N06BC": [
+    3,
+    3
+   ],
+   "N06DA": [
+    1,
+    1
+   ],
+   "N06DX": [
+    2,
+    2
+   ],
+   "N07AA": [
+    1,
+    1
+   ],
+   "N07AX": [
+    1,
+    1
+   ],
+   "N07BA": [
+    2,
+    2
+   ],
+   "N07BC": [
+    2,
+    2
+   ],
+   "N07CA": [
+    2,
+    2
+   ],
+   "P01BA": [
+    2,
+    2
+   ],
+   "P02BA": [
+    1,
+    1
+   ],
+   "P02CA": [
+    2,
+    2
+   ],
+   "R01AA": [
+    4,
+    4
+   ],
+   "R01AB": [
+    2,
+    2
+   ],
+   "R01AC": [
+    1,
+    1
+   ],
+   "R01AD": [
+    12,
+    12
+   ],
+   "R01BA": [
+    1,
+    1
+   ],
+   "R02AA": [
+    5,
+    5
+   ],
+   "R02AX": [
+    3,
+    3
+   ],
+   "R03AA": [
+    2,
+    2
+   ],
+   "R03AC": [
+    1,
+    1
+   ],
+   "R03BA": [
+    7,
+    7
+   ],
+   "R03CA": [
+    1,
+    1
+   ],
+   "R03CC": [
+    1,
+    1
+   ],
+   "R05CB": [
+    7,
+    7
+   ],
+   "R05DA": [
+    1,
+    1
+   ],
+   "R06AB": [
+    1,
+    1
+   ],
+   "R06AD": [
+    1,
+    1
+   ],
+   "R07AX": [
+    1,
+    1
+   ],
+   "S01AA": [
+    3,
+    3
+   ],
+   "S01AE": [
+    2,
+    2
+   ],
+   "S01AX": [
+    5,
+    5
+   ],
+   "S01BA": [
+    8,
+    8
+   ],
+   "S01BC": [
+    1,
+    1
+   ],
+   "S01CB": [
+    8,
+    8
+   ],
+   "S01EA": [
+    5,
+    5
+   ],
+   "S01EB": [
+    1,
+    1
+   ],
+   "S01EE": [
+    2,
+    2
+   ],
+   "S01FB": [
+    2,
+    2
+   ],
+   "S01GA": [
+    2,
+    2
+   ],
+   "S01GX": [
+    1,
+    1
+   ],
+   "S01KA": [
+    1,
+    1
+   ],
+   "S01KX": [
+    1,
+    1
+   ],
+   "S01LA": [
+    6,
+    6
+   ],
+   "S01XA": [
+    18,
+    18
+   ],
+   "S02AA": [
+    4,
+    4
+   ],
+   "S02BA": [
+    8,
+    8
+   ],
+   "S03AA": [
+    3,
+    3
+   ],
+   "S03BA": [
+    6,
+    6
+   ],
+   "V03AB": [
+    11,
+    11
+   ],
+   "V03AN": [
+    9,
+    9
+   ],
+   "V03AZ": [
+    5,
+    5
+   ],
+   "V04CA": [
+    2,
+    2
+   ],
+   "V04CC": [
+    4,
+    4
+   ],
+   "V04CX": [
+    1,
+    1
+   ],
+   "V06DC": [
+    2,
+    2
+   ]
+  },
+  "picks": [
+   {
+    "breadth": null,
+    "hard": "right",
+    "hard_margin": "steps by 1",
+    "prior": {
+     "broader": 0.333333,
+     "right": 0.666667
+    },
+    "soft": [
+     {
+      "loss": "cross-entropy",
+      "margin": 0.333333,
+      "pick": "right",
+      "tau": 0.1,
+      "weight": {
+       "broader": 0.333333,
+       "right": 0.666667
+      }
+     },
+     {
+      "loss": "cross-entropy",
+      "margin": 0.333333,
+      "pick": "right",
+      "tau": 1.0,
+      "weight": {
+       "broader": 0.333333,
+       "right": 0.666667
+      }
+     },
+     {
+      "loss": "squared",
+      "margin": 0.333333,
+      "pick": "right",
+      "tau": 0.1,
+      "weight": {
+       "broader": 0.333333,
+       "right": 0.666667
+      }
+     },
+     {
+      "loss": "squared",
+      "margin": 0.333333,
+      "pick": "right",
+      "tau": 1.0,
+      "weight": {
+       "broader": 0.333333,
+       "right": 0.666667
+      }
+     }
+    ],
+    "weakness": "off"
+   },
+   {
+    "breadth": {
+     "broader": 250342,
+     "right": 125706,
+     "roster": 250342
+    },
+    "hard": "right",
+    "hard_margin": "steps by 1",
+    "prior": {
+     "broader": 0.498933,
+     "right": 0.501067
+    },
+    "soft": [
+     {
+      "loss": "cross-entropy",
+      "margin": 0.002134,
+      "pick": "right",
+      "tau": 0.1,
+      "weight": {
+       "broader": 0.498933,
+       "right": 0.501067
+      }
+     },
+     {
+      "loss": "cross-entropy",
+      "margin": 0.002134,
+      "pick": "right",
+      "tau": 1.0,
+      "weight": {
+       "broader": 0.498933,
+       "right": 0.501067
+      }
+     },
+     {
+      "loss": "squared",
+      "margin": 0.002134,
+      "pick": "right",
+      "tau": 0.1,
+      "weight": {
+       "broader": 0.498933,
+       "right": 0.501067
+      }
+     },
+     {
+      "loss": "squared",
+      "margin": 0.002134,
+      "pick": "right",
+      "tau": 1.0,
+      "weight": {
+       "broader": 0.498933,
+       "right": 0.501067
+      }
+     }
+    ],
+    "weakness": "on (a), arms of up to 2 drugs"
+   },
+   {
+    "breadth": {
+     "broader": 53532826,
+     "right": 17976396,
+     "roster": 53532826
+    },
+    "hard": "right",
+    "hard_margin": "steps by 1",
+    "prior": {
+     "broader": 0.598228,
+     "right": 0.401772
+    },
+    "soft": [
+     {
+      "loss": "cross-entropy",
+      "margin": -0.196457,
+      "pick": "broader",
+      "tau": 0.1,
+      "weight": {
+       "broader": 0.598228,
+       "right": 0.401772
+      }
+     },
+     {
+      "loss": "cross-entropy",
+      "margin": -0.196457,
+      "pick": "broader",
+      "tau": 1.0,
+      "weight": {
+       "broader": 0.598228,
+       "right": 0.401772
+      }
+     },
+     {
+      "loss": "squared",
+      "margin": -0.196457,
+      "pick": "broader",
+      "tau": 0.1,
+      "weight": {
+       "broader": 0.598228,
+       "right": 0.401772
+      }
+     },
+     {
+      "loss": "squared",
+      "margin": -0.196457,
+      "pick": "broader",
+      "tau": 1.0,
+      "weight": {
+       "broader": 0.598228,
+       "right": 0.401772
+      }
+     }
+    ],
+    "weakness": "on (a), arms of up to 3 drugs"
+   },
+   {
+    "breadth": {
+     "broader": 6762064566,
+     "right": 1707841716,
+     "roster": 6762064566
+    },
+    "hard": "right",
+    "hard_margin": "steps by 1",
+    "prior": {
+     "broader": 0.664397,
+     "right": 0.335603
+    },
+    "soft": [
+     {
+      "loss": "cross-entropy",
+      "margin": -0.328794,
+      "pick": "broader",
+      "tau": 0.1,
+      "weight": {
+       "broader": 0.664397,
+       "right": 0.335603
+      }
+     },
+     {
+      "loss": "cross-entropy",
+      "margin": -0.328794,
+      "pick": "broader",
+      "tau": 1.0,
+      "weight": {
+       "broader": 0.664397,
+       "right": 0.335603
+      }
+     },
+     {
+      "loss": "squared",
+      "margin": -0.328794,
+      "pick": "broader",
+      "tau": 0.1,
+      "weight": {
+       "broader": 0.664397,
+       "right": 0.335603
+      }
+     },
+     {
+      "loss": "squared",
+      "margin": -0.328794,
+      "pick": "broader",
+      "tau": 1.0,
+      "weight": {
+       "broader": 0.664397,
+       "right": 0.335603
+      }
+     }
+    ],
+    "weakness": "on (a), arms of up to 4 drugs"
+   },
+   {
+    "breadth": {
+     "broader": 725,
+     "right": 725,
+     "roster": 1944
+    },
+    "hard": "right",
+    "hard_margin": "steps by 1",
+    "prior": {
+     "broader": 0.333333,
+     "right": 0.666667
+    },
+    "soft": [
+     {
+      "loss": "cross-entropy",
+      "margin": 0.333333,
+      "pick": "right",
+      "tau": 0.1,
+      "weight": {
+       "broader": 0.333333,
+       "right": 0.666667
+      }
+     },
+     {
+      "loss": "cross-entropy",
+      "margin": 0.333333,
+      "pick": "right",
+      "tau": 1.0,
+      "weight": {
+       "broader": 0.333333,
+       "right": 0.666667
+      }
+     },
+     {
+      "loss": "squared",
+      "margin": 0.333333,
+      "pick": "right",
+      "tau": 0.1,
+      "weight": {
+       "broader": 0.333333,
+       "right": 0.666667
+      }
+     },
+     {
+      "loss": "squared",
+      "margin": 0.333333,
+      "pick": "right",
+      "tau": 1.0,
+      "weight": {
+       "broader": 0.333333,
+       "right": 0.666667
+      }
+     }
+    ],
+    "weakness": "on (a), training questions"
+   },
+   {
+    "breadth": {
+     "broader": 2733,
+     "right": 1659,
+     "roster": 5105
+    },
+    "hard": "right",
+    "hard_margin": "steps by 1",
+    "prior": {
+     "broader": 0.451602,
+     "right": 0.548398
+    },
+    "soft": [
+     {
+      "loss": "cross-entropy",
+      "margin": 0.096796,
+      "pick": "right",
+      "tau": 0.1,
+      "weight": {
+       "broader": 0.451602,
+       "right": 0.548398
+      }
+     },
+     {
+      "loss": "cross-entropy",
+      "margin": 0.096796,
+      "pick": "right",
+      "tau": 1.0,
+      "weight": {
+       "broader": 0.451602,
+       "right": 0.548398
+      }
+     },
+     {
+      "loss": "squared",
+      "margin": 0.096796,
+      "pick": "right",
+      "tau": 0.1,
+      "weight": {
+       "broader": 0.451602,
+       "right": 0.548398
+      }
+     },
+     {
+      "loss": "squared",
+      "margin": 0.096796,
+      "pick": "right",
+      "tau": 1.0,
+      "weight": {
+       "broader": 0.451602,
+       "right": 0.548398
+      }
+     }
+    ],
+    "weakness": "on (a), held-out questions"
+   },
+   {
+    "breadth": {
+     "broader": 125390,
+     "right": 125390,
+     "roster": 125390
+    },
+    "hard": "right",
+    "hard_margin": "steps by 1",
+    "prior": {
+     "broader": 0.333333,
+     "right": 0.666667
+    },
+    "soft": [
+     {
+      "loss": "cross-entropy",
+      "margin": 0.333333,
+      "pick": "right",
+      "tau": 0.1,
+      "weight": {
+       "broader": 0.333333,
+       "right": 0.666667
+      }
+     },
+     {
+      "loss": "cross-entropy",
+      "margin": 0.333333,
+      "pick": "right",
+      "tau": 1.0,
+      "weight": {
+       "broader": 0.333333,
+       "right": 0.666667
+      }
+     },
+     {
+      "loss": "squared",
+      "margin": 0.333333,
+      "pick": "right",
+      "tau": 0.1,
+      "weight": {
+       "broader": 0.333333,
+       "right": 0.666667
+      }
+     },
+     {
+      "loss": "squared",
+      "margin": 0.333333,
+      "pick": "right",
+      "tau": 1.0,
+      "weight": {
+       "broader": 0.333333,
+       "right": 0.666667
+      }
+     }
+    ],
+    "weakness": "on (b), arms of up to 2 drugs"
+   },
+   {
+    "breadth": {
+     "broader": 17886218,
+     "right": 17886218,
+     "roster": 17886218
+    },
+    "hard": "right",
+    "hard_margin": "steps by 1",
+    "prior": {
+     "broader": 0.333333,
+     "right": 0.666667
+    },
+    "soft": [
+     {
+      "loss": "cross-entropy",
+      "margin": 0.333333,
+      "pick": "right",
+      "tau": 0.1,
+      "weight": {
+       "broader": 0.333333,
+       "right": 0.666667
+      }
+     },
+     {
+      "loss": "cross-entropy",
+      "margin": 0.333333,
+      "pick": "right",
+      "tau": 1.0,
+      "weight": {
+       "broader": 0.333333,
+       "right": 0.666667
+      }
+     },
+     {
+      "loss": "squared",
+      "margin": 0.333333,
+      "pick": "right",
+      "tau": 0.1,
+      "weight": {
+       "broader": 0.333333,
+       "right": 0.666667
+      }
+     },
+     {
+      "loss": "squared",
+      "margin": 0.333333,
+      "pick": "right",
+      "tau": 1.0,
+      "weight": {
+       "broader": 0.333333,
+       "right": 0.666667
+      }
+     }
+    ],
+    "weakness": "on (b), arms of up to 3 drugs"
+   },
+   {
+    "breadth": {
+     "broader": 1695019153,
+     "right": 1695019153,
+     "roster": 1695019153
+    },
+    "hard": "right",
+    "hard_margin": "steps by 1",
+    "prior": {
+     "broader": 0.333333,
+     "right": 0.666667
+    },
+    "soft": [
+     {
+      "loss": "cross-entropy",
+      "margin": 0.333333,
+      "pick": "right",
+      "tau": 0.1,
+      "weight": {
+       "broader": 0.333333,
+       "right": 0.666667
+      }
+     },
+     {
+      "loss": "cross-entropy",
+      "margin": 0.333333,
+      "pick": "right",
+      "tau": 1.0,
+      "weight": {
+       "broader": 0.333333,
+       "right": 0.666667
+      }
+     },
+     {
+      "loss": "squared",
+      "margin": 0.333333,
+      "pick": "right",
+      "tau": 0.1,
+      "weight": {
+       "broader": 0.333333,
+       "right": 0.666667
+      }
+     },
+     {
+      "loss": "squared",
+      "margin": 0.333333,
+      "pick": "right",
+      "tau": 1.0,
+      "weight": {
+       "broader": 0.333333,
+       "right": 0.666667
+      }
+     }
+    ],
+    "weakness": "on (b), arms of up to 4 drugs"
+   },
+   {
+    "breadth": {
+     "broader": 706,
+     "right": 706,
+     "roster": 1368
+    },
+    "hard": "right",
+    "hard_margin": "steps by 1",
+    "prior": {
+     "broader": 0.333333,
+     "right": 0.666667
+    },
+    "soft": [
+     {
+      "loss": "cross-entropy",
+      "margin": 0.333333,
+      "pick": "right",
+      "tau": 0.1,
+      "weight": {
+       "broader": 0.333333,
+       "right": 0.666667
+      }
+     },
+     {
+      "loss": "cross-entropy",
+      "margin": 0.333333,
+      "pick": "right",
+      "tau": 1.0,
+      "weight": {
+       "broader": 0.333333,
+       "right": 0.666667
+      }
+     },
+     {
+      "loss": "squared",
+      "margin": 0.333333,
+      "pick": "right",
+      "tau": 0.1,
+      "weight": {
+       "broader": 0.333333,
+       "right": 0.666667
+      }
+     },
+     {
+      "loss": "squared",
+      "margin": 0.333333,
+      "pick": "right",
+      "tau": 1.0,
+      "weight": {
+       "broader": 0.333333,
+       "right": 0.666667
+      }
+     }
+    ],
+    "weakness": "on (b), training questions"
+   },
+   {
+    "breadth": {
+     "broader": 1541,
+     "right": 1541,
+     "roster": 2296
+    },
+    "hard": "right",
+    "hard_margin": "steps by 1",
+    "prior": {
+     "broader": 0.333333,
+     "right": 0.666667
+    },
+    "soft": [
+     {
+      "loss": "cross-entropy",
+      "margin": 0.333333,
+      "pick": "right",
+      "tau": 0.1,
+      "weight": {
+       "broader": 0.333333,
+       "right": 0.666667
+      }
+     },
+     {
+      "loss": "cross-entropy",
+      "margin": 0.333333,
+      "pick": "right",
+      "tau": 1.0,
+      "weight": {
+       "broader": 0.333333,
+       "right": 0.666667
+      }
+     },
+     {
+      "loss": "squared",
+      "margin": 0.333333,
+      "pick": "right",
+      "tau": 0.1,
+      "weight": {
+       "broader": 0.333333,
+       "right": 0.666667
+      }
+     },
+     {
+      "loss": "squared",
+      "margin": 0.333333,
+      "pick": "right",
+      "tau": 1.0,
+      "weight": {
+       "broader": 0.333333,
+       "right": 0.666667
+      }
+     }
+    ],
+    "weakness": "on (b), held-out questions"
+   }
+  ],
+  "roster": 251,
+  "rules_differ": {
+   "new family": {
+    "families": 24,
+    "queries": 80
+   },
+   "unseen class": {
+    "families": 5,
+    "queries": 61
+   },
+   "unseen drug pair": {
+    "families": 179,
+    "queries": 609
+   }
+  },
+  "tie": true,
+  "too_thin": true,
+  "train_articles": 1967,
+  "train_families": 1964
+ },
+ "removed": {
+  "families": 137,
+  "sha256": "a5747aaf5eb9e6576f8b9ce356ff9ab28f88a0e69eb785f4278b5de7a2b34d3b"
+ },
+ "split": {
+  "class_held_out": "C01BB",
+  "distinct_pairs": 995,
+  "dropped_articles": {
+   "no PubMed record": 25,
+   "retracted": 8
+  },
+  "families": 3281,
+  "families_with_a_pair": 930,
+  "pairs_held_out": 496,
+  "panel_families": {
+   "new family": 668,
+   "train": 2101,
+   "unseen class": 19,
+   "unseen drug pair": 493
+  }
+ }
+}
