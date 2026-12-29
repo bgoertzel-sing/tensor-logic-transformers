@@ -114,18 +114,60 @@ def loss_fn(s, b):
     return (l * b.cand).sum() / b.cand.sum()
 
 
-def train_one(b, init_seed, steps=STEPS):
+# F3 settings. S0 is F3 as first fixed (c7e8055); S1-S6 are the F3a candidates of
+# docs/F3a_PLAN.md (committed before any of them was trained). Weights are
+# W_k = softmax(theta_k / T); the returned theta is divided by the final T, so
+# softmax(returned theta) are the final weights in every setting.
+SETTINGS = {
+    "S0": {"init_std": 0.1, "anneal": False, "entropy": 0.0, "noise": False},
+    "S1": {"init_std": 1.0, "anneal": False, "entropy": 0.0, "noise": False},
+    "S2": {"init_std": 0.1, "anneal": True, "entropy": 0.0, "noise": False},
+    "S3": {"init_std": 0.1, "anneal": False, "entropy": 0.05, "noise": False},
+    "S4": {"init_std": 0.1, "anneal": False, "entropy": 0.0, "noise": True},
+    "S5": {"init_std": 1.0, "anneal": True, "entropy": 0.0, "noise": False},
+    "S6": {"init_std": 0.1, "anneal": True, "entropy": 0.05, "noise": False},
+}
+T_FINAL = 0.1
+NOISE_UNTIL = 1500
+NOISE_SEED_OFFSET = 7919
+
+
+def temperature(cfg, t, steps):
+    if not cfg["anneal"]:
+        return 1.0
+    return T_FINAL ** (t / max(steps - 1, 1))
+
+
+def slot_entropy(logits):
+    logp = torch.log_softmax(logits, dim=1)
+    return -(logp.exp() * logp).sum(1).mean()
+
+
+def train_one(b, init_seed, steps=STEPS, setting="S0"):
+    """Returns (theta with softmax(theta) = final weights, plain BCE of the final weights)."""
+    cfg = SETTINGS[setting]
     g = torch.Generator().manual_seed(init_seed)
-    theta = (torch.randn(N_SLOTS, len(b.ops), generator=g, dtype=torch.float64) * INIT_STD).requires_grad_(True)
+    theta = (torch.randn(N_SLOTS, len(b.ops), generator=g, dtype=torch.float64) * cfg["init_std"]).requires_grad_(True)
+    gn = torch.Generator().manual_seed(init_seed + NOISE_SEED_OFFSET) if cfg["noise"] else None
     opt = torch.optim.Adam([theta], lr=LR)
-    for _ in range(steps):
+    for t in range(steps):
         opt.zero_grad()
-        l = loss_fn(scores(theta, b), b)
+        logits = theta / temperature(cfg, t, steps)
+        inp = logits
+        if gn is not None:
+            sigma = max(0.0, 1.0 - t / NOISE_UNTIL)
+            if sigma > 0:
+                u = torch.rand(theta.shape, generator=gn, dtype=torch.float64).clamp(1e-12, 1 - 1e-12)
+                inp = logits + sigma * (-torch.log(-torch.log(u)))
+        l = loss_fn(scores(inp, b), b)
+        if cfg["entropy"]:
+            l = l + cfg["entropy"] * (t / max(steps - 1, 1)) * slot_entropy(logits)
         l.backward()
         opt.step()
     with torch.no_grad():
-        final = float(loss_fn(scores(theta, b), b))
-    return theta.detach(), final
+        theta_f = theta.detach() / temperature(cfg, steps - 1, steps)
+        final = float(loss_fn(scores(theta_f, b), b))
+    return theta_f, final
 
 
 def weights_json(theta, ops):
