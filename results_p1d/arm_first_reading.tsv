@@ -1,0 +1,220 @@
+family	decision	reason	offset_arm_0	offset_arm_1	note
+17482982	keep		8056	8056	
+17644623	keep		409	409	
+17683643	keep		949	1295	
+17699008	keep		657	657	
+17700015	exclude	C3			registry lists citrate anticoagulation as the heparin arm's intervention
+18244892	exclude	C2			article: three maintenance conditions
+18556683	keep		437	437	
+18759980	keep		799	799	
+18765432	keep		5055	5055	
+19036149	keep		1095	1095	
+19238149	keep		1025	1025	
+19243603	keep		4400	4400	
+19364999	keep		518	979	
+19366978	keep		2740	2740	
+19699854	keep		4801	4801	
+19819004	keep		7573	7573	
+19922649	keep		152	152	
+20191922	keep		4416	7786	
+20200301	keep		443	443	
+20211002	keep		209	209	
+20299316	keep		9627	9627	
+20353551	keep		572	572	
+20409302	keep		484	484	article covers the vivax part; registry names chloroquine for vivax
+20427683	keep		567	567	
+20843504	keep		898	898	
+20958972	keep		392	7153	
+21122147	exclude	C1			crossover
+21149498	keep		819	819	
+21306238	keep		5661	5661	
+21310075	keep		398	398	
+21450063	keep		619	938	
+21570355	keep		174	174	
+21745374	keep		759	759	
+21914207	keep		584	584	
+21952978	exclude	C2			article reports a third randomised dose (15 mg) in the induction trials
+21970555	keep		346	346	
+21995267	keep		291	291	
+22047557	keep		5382	5382	
+22056247	keep		680	680	
+22069382	keep		993	993	
+22080588	keep		6869	6869	
+22087850	keep		1202	1100	
+22124605	exclude	C1			crossover
+22151477	keep		16237	16237	
+22210571	keep		4882	5783	
+22319592	exclude	C1			article: each participant received both, order counterbalanced
+22375970	keep		1190	1190	registry model says crossover; article: two groups randomised 2:1
+22412837	keep		7106	7106	
+22532849	keep		575	575	
+22683137	keep		10367	10367	
+22747846	exclude	C4			article does not say what the control communities received
+22879929	keep		5719	5719	
+22915624	keep		3647	3647	
+22948337	keep		562	562	
+22965294	exclude	C1			crossover
+23046818	exclude	C3			article: control arm also got the COACH programme, from physicians alone; registry says no intervention
+23056520	keep		517	517	
+23150149	exclude	C3			both interventions are isoniazid (one misspelt); names do not tell the regimens apart
+23152962	keep		737	737	
+23294908	keep		6369	6369	
+23331510	keep		6161	6161	
+23364320	exclude	C4			article reports a recruitment-incentive study across five trials, not this trial's arms
+23394404	keep		374	374	
+23398528	keep		844	844	
+23399032	keep		3105	5997	
+23412078	exclude	C1			crossover
+23430598	keep		593	593	
+23494214	keep		989	989	
+23497463	keep		586	682	
+23510513	exclude	C1			crossover
+23514036	keep		420	420	
+23537041	keep		347	347	
+23537967	exclude	C3			registry names placebo only for the arm that the article says got ticagrelor in hospital
+23564919	keep		7828	7828	
+23566419	keep		659	659	
+23594787	keep		804	804	
+23693018	keep		6964	6964	
+23705925	keep		947	947	
+23716765	keep		911	911	
+23733403	keep		608	608	
+23741991	keep		698	698	
+23769235	keep		214	214	
+23835333	keep		5252	16313	
+23835684	keep		390	390	
+23866828	keep		5028	5028	
+23883377	keep		539	539	
+23886346	exclude	C1			crossover
+23965279	keep		12391	12391	
+23967286	keep		625	625	
+24059479	keep		4985	5182	
+24066145	keep		12429	10445	
+24069230	exclude	C2			article: three dose groups and placebo
+24102055	exclude	C3			registry: fermented papaya; article: warm water
+24260122	keep		8055	8055	
+24288556	exclude	C3			registry names (Acupuncture 1, 2) do not tell the regimens apart
+24330619	keep		6110	6110	
+24368985	keep		572	572	
+24458078	keep		443	443	pooled analysis that includes this trial
+24497963	keep		16001	16001	
+24528942	keep		341	341	
+24651512	keep		4441	4441	
+24689056	keep		906	906	
+24948413	keep		583	583	
+24997559	keep		975	975	
+25030264	keep		12771	12771	
+25086646	keep		503	503	
+25193531	keep		283	283	
+25233346	keep		2780	2780	
+25267661	exclude	C1			crossover
+25290151	keep		504	504	
+25304475	keep		481	481	
+25338053	keep		527	527	
+25350981	keep		13449	13449	
+25403578	keep		6222	6222	
+25425655	keep		318	318	
+25451347	keep		358	358	
+25505693	keep		261	261	
+25536256	keep		5544	5544	
+25539637	exclude	C4			article is a recruitment survey; arms not described
+25546476	keep		132	132	
+25582305	keep		823	823	
+25583442	keep		4124	4124	
+25591391	keep		562	562	
+25600421	keep		4530	4530	
+25634565	keep		6706	6706	
+25652604	keep		400	400	
+25721187	keep		353	353	
+25768735	keep		405	405	
+25772743	keep		9504	582	
+25785441	keep		667	667	
+25793152	keep		3444	3444	placebo arm crosses to open-label etanercept after week 12 in both sources
+25809853	keep		610	610	
+25840894	exclude	C3			registry: narrow band imaging with dual focus; article: responsive insertion technology, other endoscope model
+25852206	keep		688	688	
+25883641	keep		649	649	
+25884155	keep		5605	5605	
+25937837	exclude	C1			crossover
+26014293	keep		13343	13343	
+26059205	exclude	C1			crossover
+26072017	keep		7525	7525	
+26080804	exclude	C1			crossover
+26137975	keep		463	463	
+26141305	keep		1001	1001	
+26150601	keep		928	928	
+26283629	keep		977	977	
+26297574	exclude	C1			split-body: the same patients get both
+26338825	keep		559	559	
+26435889	keep		1047	1047	
+26444729	keep		7650	7650	
+26501125	keep		14573	14573	
+26511959	keep		703	703	
+26527777	keep		294	294	
+26529126	keep		8151	8151	
+26580673	keep		6038	6038	
+26628263	keep		859	962	
+26659941	keep		5479	5479	
+26703919	keep		741	741	
+26793618	keep		9707	9845	
+26811165	keep		705	705	
+26835147	keep		8466	8466	
+26861865	keep		809	572	
+26973849	keep		6055	6055	
+26990378	keep		10362	10362	
+27051670	exclude	C3			registry arm lists B-6, Q10 and both; article: B-6 only
+27173813	keep		10404	10404	
+27193768	keep		18853	19094	
+27208316	exclude	C1			same patients in sequential periods
+27212955	keep		5169	5169	registry model says crossover; article: two randomised groups
+27215274	keep		10017	10017	
+27259970	keep		5931	5696	
+27434092	exclude	C1			crossover
+27495295	exclude	C3			registry: monthly vs bi-monthly calls, names say only control/experimental; article: weekly then biweekly vs biweekly then monthly
+27509102	exclude	C4			article reports another trial (migalastat vs enzyme replacement)
+27568011	keep		7244	7244	
+27608768	keep		663	663	
+27686943	keep		175	175	
+27812149	keep		3716	3716	
+27823977	keep		6794	6794	
+27871236	exclude	C3			both arms got dexmedetomidine and bupivacaine; only the timing differs, which the registry names do not tell apart
+27938358	keep		6510	6510	
+27995485	keep		1122	1122	
+28045953	keep		6582	6582	
+28066708	exclude	C1			crossover, within subject
+28094136	exclude	C1			crossover
+28143599	keep		4757	4757	
+28183331	keep		956	956	registry model says single group; article: two randomised groups
+28187138	keep		9602	9602	
+28198783	keep		321	321	
+28261500	keep		666	666	
+28349262	keep		881	881	
+28356431	exclude	C1			crossover
+28521773	keep		582	582	
+28549436	keep		5529	5529	
+28584187	keep		530	530	
+28743313	keep		8159	8159	
+28768528	exclude	C3			registry lists the cell product for the hyaluronan-alone arm; article: hyaluronan alone
+28939582	keep		9770	11184	
+28970956	keep		612	612	
+29094315	exclude	C1			crossover
+29171941	keep		570	570	
+29204372	exclude	C1			crossover
+29242845	keep		688	688	
+29264999	keep		255	255	
+29269199	keep		525	525	
+29284503	keep		561	561	
+29299814	keep		710	710	
+29310645	keep		564	564	
+29353339	keep		687	687	
+29367439	keep		389	389	
+29386172	keep		1026	11435	
+29388385	keep		6823	7402	
+29392234	keep		858	858	
+29410606	keep		776	776	
+29454369	keep		7419	7419	two parallel groups; each also has an untreated control side
+29486797	keep		633	633	
+29534736	keep		789	789	
+29556419	keep		8071	8071	
+29559834	exclude	C2			article: three arms
+29861800	keep		408	408	
