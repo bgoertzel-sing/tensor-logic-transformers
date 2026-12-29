@@ -1,0 +1,8 @@
+Tue Dec 29 09:52:29 AM MST 2026
+3b65fb1d5dc17d054353ca0c8de87d15023a4057d46e0c644faf5db835cb31b0 results_p1d/arm_scores.json
+PASS
+90.22user 0.23system 1:30.54elapsed 99%CPU (0avgtext+0avgdata 289804maxresident)k
+56inputs+48outputs (4major+56639minor)pagefaults 0swaps
+exit 0
+Tue Dec 29 09:53:59 AM MST 2026
+FINISHED
