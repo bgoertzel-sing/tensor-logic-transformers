@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 819,
+   "interventions": [
+    "Drug: conventional DMARD combination"
+   ],
+   "label": "A",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "ACTIVE_COMPARATOR"
+  },
+  {
+   "article_offset": 819,
+   "interventions": [
+    "Biological: MTX plus anti-TNF"
+   ],
+   "label": "B",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "ACTIVE_COMPARATOR"
+  }
+ ],
+ "article_sha256": "205d5eb0b5a1bc64f03ccf1eb54f854c2c61cc795c8427ecaae9f63b92e5eaaf",
+ "family": "21149498",
+ "last_update": "2008-12-23",
+ "layout_swapped": false,
+ "nct": "NCT00764725",
+ "pmcid": "4431324",
+ "second_reading": true
+}

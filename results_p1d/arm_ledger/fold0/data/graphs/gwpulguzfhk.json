@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 1122,
+   "interventions": [
+    "Drug: 5-fluorouracil/salicylic acid"
+   ],
+   "label": "5-fluorouracil/salicylic acid",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "EXPERIMENTAL"
+  },
+  {
+   "article_offset": 1122,
+   "interventions": [
+    "Drug: Vehicle"
+   ],
+   "label": "Vehicle",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "PLACEBO_COMPARATOR"
+  }
+ ],
+ "article_sha256": "76170ce0eadbcd14b015e268b1fb3ad6e101ec2f99da632d2ceb827cc8423adc",
+ "family": "27995485",
+ "last_update": "2016-08-05",
+ "layout_swapped": false,
+ "nct": "NCT02289768",
+ "pmcid": "5336430",
+ "second_reading": false
+}

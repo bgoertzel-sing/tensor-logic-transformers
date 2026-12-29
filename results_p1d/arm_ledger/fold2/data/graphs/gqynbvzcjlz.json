@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 977,
+   "interventions": [
+    "Dietary Supplement: Fish Oil"
+   ],
+   "label": "Fish Oil",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "EXPERIMENTAL"
+  },
+  {
+   "article_offset": 977,
+   "interventions": [
+    "Dietary Supplement: Olive Oil"
+   ],
+   "label": "Placebo",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "PLACEBO_COMPARATOR"
+  }
+ ],
+ "article_sha256": "05535868320e4cde930ad23ec3938aa43531015fa8ea58d733eb50524c9300ec",
+ "family": "26283629",
+ "last_update": "2013-12-27",
+ "layout_swapped": false,
+ "nct": "NCT02021513",
+ "pmcid": "4538741",
+ "second_reading": true
+}

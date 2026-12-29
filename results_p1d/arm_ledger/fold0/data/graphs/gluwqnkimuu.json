@@ -1,0 +1,31 @@
+{
+ "arms": [
+  {
+   "article_offset": 261,
+   "interventions": [
+    "Drug: Quetiapine fumarate XR",
+    "Drug: Lithium"
+   ],
+   "label": "1",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "ACTIVE_COMPARATOR"
+  },
+  {
+   "article_offset": 261,
+   "interventions": [
+    "Drug: Quetiapine fumarate XR",
+    "Drug: Placebo"
+   ],
+   "label": "2",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "PLACEBO_COMPARATOR"
+  }
+ ],
+ "article_sha256": "b7034f678cd3c1145e49472b9673887bd752d9f030d58c14543967ec98bb0284",
+ "family": "25505693",
+ "last_update": "2012-04-19",
+ "layout_swapped": false,
+ "nct": "NCT00931723",
+ "pmcid": "4224669",
+ "second_reading": false
+}

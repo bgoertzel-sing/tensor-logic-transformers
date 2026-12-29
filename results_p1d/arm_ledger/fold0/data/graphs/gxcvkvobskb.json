@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 584,
+   "interventions": [
+    "Behavioral: Information letter"
+   ],
+   "label": "Information letter",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "PLACEBO_COMPARATOR"
+  },
+  {
+   "article_offset": 584,
+   "interventions": [
+    "Behavioral: Invitation letter for male spouse"
+   ],
+   "label": "Invitation letter to male spouse",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "EXPERIMENTAL"
+  }
+ ],
+ "article_sha256": "75df4b9019cb2ac93d4eab7be714ec5c8617366bae0c2b8be7db99acc2814f00",
+ "family": "21914207",
+ "last_update": "2013-01-15",
+ "layout_swapped": true,
+ "nct": "NCT01144234",
+ "pmcid": "3192699",
+ "second_reading": false
+}

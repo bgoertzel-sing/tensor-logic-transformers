@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 1095,
+   "interventions": [
+    "Other: Clients receive leg ulcer care in their homes"
+   ],
+   "label": "1",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "ACTIVE_COMPARATOR"
+  },
+  {
+   "article_offset": 1095,
+   "interventions": [
+    "Other: Clients randomized to nurse-led clinic"
+   ],
+   "label": "2",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "ACTIVE_COMPARATOR"
+  }
+ ],
+ "article_sha256": "0c9b109dc1156c330c69f8a91011e09404460527ed5ca645adfba0473a18c1e2",
+ "family": "19036149",
+ "last_update": "2015-11-20",
+ "layout_swapped": false,
+ "nct": "NCT00656383",
+ "pmcid": "2630316",
+ "second_reading": false
+}

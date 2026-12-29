@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 14573,
+   "interventions": [
+    "Other: telephone consultations"
+   ],
+   "label": "telephone consultations",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "EXPERIMENTAL"
+  },
+  {
+   "article_offset": 14573,
+   "interventions": [
+    "Other: face-to-face consultations"
+   ],
+   "label": "face-to-face consultations",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "ACTIVE_COMPARATOR"
+  }
+ ],
+ "article_sha256": "626bf4847a231b91d7c8fe3aba5bec88bee4f55b69b6728399817ce46fd75bba",
+ "family": "26501125",
+ "last_update": "2018-12-04",
+ "layout_swapped": true,
+ "nct": "NCT02319798",
+ "pmcid": "4588430",
+ "second_reading": false
+}

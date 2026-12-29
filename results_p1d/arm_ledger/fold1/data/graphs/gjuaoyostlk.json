@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 649,
+   "interventions": [
+    "Other: Placebo tablet"
+   ],
+   "label": "Placebo Tablet",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "PLACEBO_COMPARATOR"
+  },
+  {
+   "article_offset": 649,
+   "interventions": [
+    "Dietary Supplement: Viviscal Extra-Strength Supplement"
+   ],
+   "label": "Viviscal Extra-Strength Supplement",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "ACTIVE_COMPARATOR"
+  }
+ ],
+ "article_sha256": "046690b341e7d2a0cb1ce489de7e4a15d80117b52628fd10c280148b2967c2db",
+ "family": "25883641",
+ "last_update": "2014-11-21",
+ "layout_swapped": true,
+ "nct": "NCT02297360",
+ "pmcid": "4389977",
+ "second_reading": true
+}

@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 6038,
+   "interventions": [
+    "Other: Conventional weaning protocol"
+   ],
+   "label": "Conventional weaning protocol",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "ACTIVE_COMPARATOR"
+  },
+  {
+   "article_offset": 6038,
+   "interventions": [
+    "Device: SmartCare"
+   ],
+   "label": "SmartCare",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "EXPERIMENTAL"
+  }
+ ],
+ "article_sha256": "3a3a5575640491227b5c91649907a4d1add55b325e549a030d9149cba8053c60",
+ "family": "26580673",
+ "last_update": "2014-04-24",
+ "layout_swapped": true,
+ "nct": "NCT02122016",
+ "pmcid": "4511442",
+ "second_reading": false
+}

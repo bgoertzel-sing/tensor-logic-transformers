@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 6582,
+   "interventions": [
+    "Drug: Cyclophosphamide (drug)"
+   ],
+   "label": "1",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "EXPERIMENTAL"
+  },
+  {
+   "article_offset": 6582,
+   "interventions": [
+    "Drug: Methylprednisolone (drug)"
+   ],
+   "label": "2",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "ACTIVE_COMPARATOR"
+  }
+ ],
+ "article_sha256": "635ce0c19cd3dd146dc851ec7a37ec01ad2280363f8588d43dfd3d55ff8d856c",
+ "family": "28045953",
+ "last_update": "2012-03-15",
+ "layout_swapped": false,
+ "nct": "NCT00241254",
+ "pmcid": "5207788",
+ "second_reading": false
+}

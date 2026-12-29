@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 504,
+   "interventions": [
+    "Drug: capsaicin patch (qutenza)"
+   ],
+   "label": "capsaicin patch",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "ACTIVE_COMPARATOR"
+  },
+  {
+   "article_offset": 504,
+   "interventions": [
+    "Drug: Placebo"
+   ],
+   "label": "placebo patch",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "PLACEBO_COMPARATOR"
+  }
+ ],
+ "article_sha256": "ebac6464b2d8a186ccbf7a4ed37e22ad0691d67c33487b1a24cae32d39884738",
+ "family": "25290151",
+ "last_update": "2014-02-26",
+ "layout_swapped": false,
+ "nct": "NCT01699854",
+ "pmcid": "4188585",
+ "second_reading": false
+}

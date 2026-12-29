@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 799,
+   "interventions": [
+    "Drug: Pentobarbital"
+   ],
+   "label": "1",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "EXPERIMENTAL"
+  },
+  {
+   "article_offset": 799,
+   "interventions": [
+    "Drug: thiopental"
+   ],
+   "label": "2",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "ACTIVE_COMPARATOR"
+  }
+ ],
+ "article_sha256": "2d16a37169aa64cfee77a67b7576bd9b7092eba5e92c011d5d423796aa8d2618",
+ "family": "18759980",
+ "last_update": "2008-02-25",
+ "layout_swapped": false,
+ "nct": "NCT00622570",
+ "pmcid": "2575601",
+ "second_reading": false
+}

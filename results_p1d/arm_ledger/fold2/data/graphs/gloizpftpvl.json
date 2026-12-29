@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 1190,
+   "interventions": [
+    "Drug: Ruxolitinib"
+   ],
+   "label": "Ruxolitinib",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "EXPERIMENTAL"
+  },
+  {
+   "article_offset": 1190,
+   "interventions": [
+    "Drug: Best Available Therapy (BAT)"
+   ],
+   "label": "Best Available Therapy (BAT)",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "ACTIVE_COMPARATOR"
+  }
+ ],
+ "article_sha256": "11d6f250e46ed16ff50d23b54307c52addf34d63517e4d2c0ce3d60ae4149847",
+ "family": "22375970",
+ "last_update": "2019-08-19",
+ "layout_swapped": false,
+ "nct": "NCT00934544",
+ "pmcid": "4570722",
+ "second_reading": false
+}

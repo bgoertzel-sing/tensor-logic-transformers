@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 663,
+   "interventions": [
+    "Other: Telemedicine consultation"
+   ],
+   "label": "Telemedicine consultation",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "EXPERIMENTAL"
+  },
+  {
+   "article_offset": 663,
+   "interventions": [
+    "Other: Standard care in orthopaedic outpatient clinic"
+   ],
+   "label": "Standard consultation",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "ACTIVE_COMPARATOR"
+  }
+ ],
+ "article_sha256": "aa1831de084f6afe366db118cf916e87138492df03a4545be80354ddcbff88e0",
+ "family": "27608768",
+ "last_update": "2015-12-17",
+ "layout_swapped": true,
+ "nct": "NCT00616837",
+ "pmcid": "5017045",
+ "second_reading": false
+}

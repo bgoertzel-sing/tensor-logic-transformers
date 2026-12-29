@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 2740,
+   "interventions": [
+    "Behavioral: low-carbohydrate diet"
+   ],
+   "label": "Low-carbohydrate diet",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "EXPERIMENTAL"
+  },
+  {
+   "article_offset": 2740,
+   "interventions": [
+    "Behavioral: low-fat diet"
+   ],
+   "label": "Low-fat diet",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "ACTIVE_COMPARATOR"
+  }
+ ],
+ "article_sha256": "b07b4a7a5e9d78798f4a63c0776ec85303b263bde7c231586c246233a574b3fc",
+ "family": "19366978",
+ "last_update": "2019-07-12",
+ "layout_swapped": false,
+ "nct": "NCT00795691",
+ "pmcid": "2699720",
+ "second_reading": true
+}

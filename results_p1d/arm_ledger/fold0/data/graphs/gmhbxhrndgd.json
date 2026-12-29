@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 291,
+   "interventions": [
+    "Device: Short-stretch Bandage (Non-elastomeric)"
+   ],
+   "label": "1",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "ACTIVE_COMPARATOR"
+  },
+  {
+   "article_offset": 291,
+   "interventions": [
+    "Device: Four-layer Bandage (Elastomeric)"
+   ],
+   "label": "2",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "ACTIVE_COMPARATOR"
+  }
+ ],
+ "article_sha256": "0b231017c87e94fb0e15b3192483c8eeeb11e8d2edbc2f35c65ec8f4b634205e",
+ "family": "21995267",
+ "last_update": "2015-11-20",
+ "layout_swapped": false,
+ "nct": "NCT00202267",
+ "pmcid": "3532083",
+ "second_reading": false
+}

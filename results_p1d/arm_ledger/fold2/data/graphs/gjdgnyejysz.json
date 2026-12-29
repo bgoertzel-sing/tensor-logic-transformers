@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 5382,
+   "interventions": [
+    "Drug: Ivacaftor"
+   ],
+   "label": "150 mg Ivacaftor q12h",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "EXPERIMENTAL"
+  },
+  {
+   "article_offset": 5382,
+   "interventions": [
+    "Drug: Placebo"
+   ],
+   "label": "Placebo",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "PLACEBO_COMPARATOR"
+  }
+ ],
+ "article_sha256": "6c2015974e4485110fb86742eb4a6659d683310523d3e7cfa27fda8a9db3573b",
+ "family": "22047557",
+ "last_update": "2013-01-18",
+ "layout_swapped": true,
+ "nct": "NCT00909532",
+ "pmcid": "4702321",
+ "second_reading": false
+}

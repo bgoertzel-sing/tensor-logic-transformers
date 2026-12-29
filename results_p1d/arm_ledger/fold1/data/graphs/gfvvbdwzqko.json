@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 844,
+   "interventions": [
+    "Other: Experimental diet"
+   ],
+   "label": "Experimental diet",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "EXPERIMENTAL"
+  },
+  {
+   "article_offset": 844,
+   "interventions": [
+    "Other: Control diet"
+   ],
+   "label": "Control diet",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "ACTIVE_COMPARATOR"
+  }
+ ],
+ "article_sha256": "7b9a721ca01aa78ff673a3ddc5039ac0f64f043f8c0ad888625fe56ecb753db0",
+ "family": "23398528",
+ "last_update": "2012-04-17",
+ "layout_swapped": false,
+ "nct": "NCT00992641",
+ "pmcid": "4207773",
+ "second_reading": true
+}

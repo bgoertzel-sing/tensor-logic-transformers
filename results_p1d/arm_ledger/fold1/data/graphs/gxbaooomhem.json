@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 938,
+   "interventions": [
+    "Other: Combined implementation strategy"
+   ],
+   "label": "Combined implementation strategy",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "EXPERIMENTAL"
+  },
+  {
+   "article_offset": 619,
+   "interventions": [
+    "Other: 3-day post-graduate course"
+   ],
+   "label": "3-day post-graduate course",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "ACTIVE_COMPARATOR"
+  }
+ ],
+ "article_sha256": "fb56031ee5136d9c2c76a23a5cbf36d154fa2c7d34e274b0ceae3c2e22c447d3",
+ "family": "21450063",
+ "last_update": "2010-05-21",
+ "layout_swapped": true,
+ "nct": "NCT01117285",
+ "pmcid": "3671244",
+ "second_reading": false
+}

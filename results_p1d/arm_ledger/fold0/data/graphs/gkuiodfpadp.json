@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 7525,
+   "interventions": [
+    "Biological: Placebo"
+   ],
+   "label": "Group B",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "PLACEBO_COMPARATOR"
+  },
+  {
+   "article_offset": 7525,
+   "interventions": [
+    "Biological: GSK's investigational vaccine 692342"
+   ],
+   "label": "Group A",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "EXPERIMENTAL"
+  }
+ ],
+ "article_sha256": "76e1cc5d1e0c4b08c60e3a6eaed5c08433c915bd55a2b382e1d7953fba0c403b",
+ "family": "26072017",
+ "last_update": "2018-08-17",
+ "layout_swapped": true,
+ "nct": "NCT00950612",
+ "pmcid": "5845829",
+ "second_reading": true
+}

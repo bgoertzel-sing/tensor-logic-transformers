@@ -1,0 +1,56 @@
+family	decision	reason	offset_arm0	offset_arm1	note
+17700015	exclude	C3			registry arm 0 (label heparin) lists citrate as its intervention; registry names do not separate the arms
+19243603	keep		4466	4924	unclear: article's registration line gives a different NCT id; registry content matches this trial, judged same trial; brochure is extra detail
+19366978	keep		2855	2893	
+20200301	keep		571	608	
+21149498	keep		5758	5604	MTX background in both arms
+21745374	keep		792	858	
+22879929	keep		903	809	3:1 allocation
+22915624	keep		493	548	OLE after month 4 not counted
+23046818	exclude	C3			registry control = no intervention; article control arm also received the COACH programme from physicians; closest reason C3, somewhat unsure
+23152962	keep		6968	7388	
+23394404	keep		4197	4349	
+23398528	keep		8711	8949	
+23399032	keep		662	732	
+23514036	keep		662	705	
+23564919	keep		7904	7928	unclear: article pools three studies; this trial is its Study 3, reported as two arms; judged not C4/C2
+23566419	keep		857	777	arm 0 is placebo, arm 1 celecoxib
+23716765	keep		4906	4943	
+23769235	keep		19095	19064	article: 2-3 N(t)RTIs, registry 2; more detail only
+23886346	exclude	C1			crossover; same people in both arms
+24059479	keep		5050	5187	
+24069230	exclude	C2			article reports three dose groups plus placebo (four groups); registry arm 0 pools the doses
+24260122	keep		8230	8311	
+24288556	exclude	C3			registry names (Acupuncture 1/2, no descriptions) do not say which arm is standardized or individualized
+24330619	keep		715	606	
+24997559	keep		1021	1188	2:1 allocation
+25267661	exclude	C1			crossover sequences; same volunteers received all regimens
+25304475	keep		671	793	sufentanil PCA is background care in both
+25338053	keep		10727	10570	
+25536256	keep		5589	5631	unclear: article is a nested gestational-age validation substudy (cluster trial); it states both regimens once; judged not C4
+25583442	keep		724	755	metformin background in both
+25600421	keep		4551	4593	article is a TECOS safety secondary report
+25883641	keep		7423	7877	
+26072017	keep		4646	4980	registry code name taken as M72/AS01E (same sponsor, NCT in article)
+26080804	exclude	C1			crossover; same patients in both diets
+26137975	keep		5028	5071	rituximab given to both before randomisation
+26283629	keep		6461	6565	
+26297574	exclude	C1			split-body design: both treatments on the same patients; article is a protocol
+26435889	keep		1044	1057	article states regimens briefly (actual vs sham device)
+26529126	keep		8120	8015	article is a cost analysis of 84 of 96 randomised; site-dependent companion drugs are detail
+26628263	keep		8730	8971	
+26659941	keep		5514	5537	3:1 allocation; subanalysis article
+26793618	keep		9707	9845	
+26861865	keep		847	779	
+28143599	exclude	C4			unclear: article is an observational cup-type analysis of the trial; placebo arm regimen stated only as placebo-controlled; unsure, excluded under closest reason
+28198783	keep		6576	6619	registry label says interval but description is continuous; matches article
+28261500	keep		667	718	
+28521773	keep		735	699	XueZhiKang taken as red yeast rice (dose matches)
+28549436	keep		5530	5600	XLHA single injection after two saline = LBSA0103 arm; HMWHA x3 = Hyruan Plus arm
+28768528	exclude	C3			registry arm 0 (HA alone) lists the MPC+HA product among its interventions; contradicts article
+28970956	keep		691	669	
+29367439	keep		555	529	
+29388385	keep		736	825	dyads; arms apply to treated partner
+29392234	keep		949	1067	lozenge arm omits topical lidocaine; detail only
+29486797	keep		633	877	Imprime PGG taken as BTH1677 (same NCT)
+29556419	keep		8160	8090	open-label adalimumab for all after week 6

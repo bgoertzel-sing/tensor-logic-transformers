@@ -1,0 +1,33 @@
+{
+ "arms": [
+  {
+   "article_offset": 4400,
+   "interventions": [
+    "Behavioral: behavioral dietary intervention",
+    "Other: counseling intervention",
+    "Other: educational intervention",
+    "Other: preventative dietary intervention",
+    "Procedure: quality-of-life assessment"
+   ],
+   "label": "Lifestyle counseling",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "ACTIVE_COMPARATOR"
+  },
+  {
+   "article_offset": 4400,
+   "interventions": [
+    "Procedure: quality-of-life assessment"
+   ],
+   "label": "Without Counseling",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "ACTIVE_COMPARATOR"
+  }
+ ],
+ "article_sha256": "ce5bcfc4f85fe74215cf567ef79f3dcbffa41a14da3411860a92bf038ee066d9",
+ "family": "19243603",
+ "last_update": "2020-07-24",
+ "layout_swapped": false,
+ "nct": "NCT00262938",
+ "pmcid": "2656477",
+ "second_reading": true
+}

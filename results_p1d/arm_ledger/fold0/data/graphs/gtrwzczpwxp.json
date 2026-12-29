@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 1026,
+   "interventions": [
+    "Other: Telepsychiatry collaborative program"
+   ],
+   "label": "Telepsychiatry collaborative program",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "EXPERIMENTAL"
+  },
+  {
+   "article_offset": 11435,
+   "interventions": [
+    "Other: Usual care"
+   ],
+   "label": "Usual care",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "ACTIVE_COMPARATOR"
+  }
+ ],
+ "article_sha256": "10b62e1a81ebece5b7ff55db0f9303c603825c86daa173cc8525e07d6d9f33f1",
+ "family": "29386172",
+ "last_update": "2016-05-17",
+ "layout_swapped": false,
+ "nct": "NCT01860443",
+ "pmcid": "5812981",
+ "second_reading": false
+}

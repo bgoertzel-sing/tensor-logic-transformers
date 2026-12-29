@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 503,
+   "interventions": [
+    "Other: High-Intensity Functional Training"
+   ],
+   "label": "High-intensity functional training",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "EXPERIMENTAL"
+  },
+  {
+   "article_offset": 503,
+   "interventions": [
+    "Other: Aerobic and Resistance Training"
+   ],
+   "label": "Aerobic and Resistance Training",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "ACTIVE_COMPARATOR"
+  }
+ ],
+ "article_sha256": "0c3bc07896b2ed1191472857fd7742ac9823d1222fb0f3355330ce43fe3b7b00",
+ "family": "25086646",
+ "last_update": "2015-03-31",
+ "layout_swapped": true,
+ "nct": "NCT02185872",
+ "pmcid": "4129110",
+ "second_reading": false
+}

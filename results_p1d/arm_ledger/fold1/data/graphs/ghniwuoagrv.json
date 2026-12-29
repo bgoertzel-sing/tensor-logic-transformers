@@ -1,0 +1,30 @@
+{
+ "arms": [
+  {
+   "article_offset": 789,
+   "interventions": [
+    "Biological: sipuleucel-T",
+    "Biological: DNA Vaccine"
+   ],
+   "label": "sipuleucel-T with DNA Vaccine",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "EXPERIMENTAL"
+  },
+  {
+   "article_offset": 789,
+   "interventions": [
+    "Biological: sipuleucel-T"
+   ],
+   "label": "sipuleucel-T",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "ACTIVE_COMPARATOR"
+  }
+ ],
+ "article_sha256": "d8db01f1be3ac2c1c6fe0951e768fe9a329441b693022ed595918130c0e121e5",
+ "family": "29534736",
+ "last_update": "2021-06-18",
+ "layout_swapped": true,
+ "nct": "NCT01706458",
+ "pmcid": "5850960",
+ "second_reading": false
+}

@@ -1,0 +1,30 @@
+{
+ "arms": [
+  {
+   "article_offset": 9770,
+   "interventions": [
+    "Behavioral: Contraceptive app instant messages",
+    "Other: Mobile phone app"
+   ],
+   "label": "Intervention",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "EXPERIMENTAL"
+  },
+  {
+   "article_offset": 11184,
+   "interventions": [
+    "Other: Mobile phone app"
+   ],
+   "label": "Control",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "PLACEBO_COMPARATOR"
+  }
+ ],
+ "article_sha256": "20245a0c90d148782aa5d770d41d73b1da17eaa87e92d2aef22f756b81c51732",
+ "family": "28939582",
+ "last_update": "2018-02-07",
+ "layout_swapped": false,
+ "nct": "NCT02905513",
+ "pmcid": "5809875",
+ "second_reading": false
+}

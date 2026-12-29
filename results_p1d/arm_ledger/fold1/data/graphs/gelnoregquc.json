@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 255,
+   "interventions": [
+    "Device: Standard angioplasty balloon"
+   ],
+   "label": "Standard angioplasty balloon",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "ACTIVE_COMPARATOR"
+  },
+  {
+   "article_offset": 255,
+   "interventions": [
+    "Device: MDT-2113 Drug-Eluting Balloon"
+   ],
+   "label": "MDT-2113 Drug-Eluting Balloon",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "EXPERIMENTAL"
+  }
+ ],
+ "article_sha256": "6518e68f2e475c48299870c4a69214cba9d96eb4152b9e32c3944705a7958219",
+ "family": "29264999",
+ "last_update": "2019-01-31",
+ "layout_swapped": true,
+ "nct": "NCT01947478",
+ "pmcid": "5774613",
+ "second_reading": false
+}

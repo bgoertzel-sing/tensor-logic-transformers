@@ -1,0 +1,31 @@
+{
+ "arms": [
+  {
+   "article_offset": 956,
+   "interventions": [
+    "Drug: Dovitinib",
+    "Drug: Fulvestrant"
+   ],
+   "label": "Fulvestrant + Dovitinib active",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "EXPERIMENTAL"
+  },
+  {
+   "article_offset": 956,
+   "interventions": [
+    "Drug: Fulvestrant",
+    "Drug: Dovitinib Placebo"
+   ],
+   "label": "Fulvestrant + Dovitinib placebo",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "PLACEBO_COMPARATOR"
+  }
+ ],
+ "article_sha256": "8d7374b5fc0e81e7a4f5e17412bf761cb60e1c3cee7f800db08460edc2557c77",
+ "family": "28183331",
+ "last_update": "2016-07-11",
+ "layout_swapped": false,
+ "nct": "NCT01528345",
+ "pmcid": "5301372",
+ "second_reading": false
+}

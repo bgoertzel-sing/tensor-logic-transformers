@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 6964,
+   "interventions": [
+    "Drug: docetaxel and epirubicin plus endostatin"
+   ],
+   "label": "chemotherapy plus endostatin",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "EXPERIMENTAL"
+  },
+  {
+   "article_offset": 6964,
+   "interventions": [
+    "Drug: docetaxel and epirubicin"
+   ],
+   "label": "chemotherapy",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "ACTIVE_COMPARATOR"
+  }
+ ],
+ "article_sha256": "1dd06b8976dd48f74b35fd208f0d71509a865a9c23c83b244207b2febb74c109",
+ "family": "23693018",
+ "last_update": "2010-01-20",
+ "layout_swapped": true,
+ "nct": "NCT00604435",
+ "pmcid": "3664086",
+ "second_reading": false
+}

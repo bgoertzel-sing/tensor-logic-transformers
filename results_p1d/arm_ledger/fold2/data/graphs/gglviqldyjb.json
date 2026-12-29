@@ -1,0 +1,31 @@
+{
+ "arms": [
+  {
+   "article_offset": 7650,
+   "interventions": [
+    "Biological: Interferon beta-1a",
+    "Drug: Daclizumab High Yield Process Placebo"
+   ],
+   "label": "IFN \u03b2-1a 30 \u00b5g IM",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "ACTIVE_COMPARATOR"
+  },
+  {
+   "article_offset": 7650,
+   "interventions": [
+    "Biological: BIIB019 (Daclizumab High Yield Process)",
+    "Drug: Interferon beta-1a Placebo"
+   ],
+   "label": "Daclizumab High Yield Process 150 mg SC",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "EXPERIMENTAL"
+  }
+ ],
+ "article_sha256": "947988cbb71e72bbc8d2ed834c7ff0e887b6cf4f57adddb47c55edc801d0113d",
+ "family": "26444729",
+ "last_update": "2016-07-11",
+ "layout_swapped": true,
+ "nct": "NCT01064401",
+ "pmcid": "5971365",
+ "second_reading": false
+}

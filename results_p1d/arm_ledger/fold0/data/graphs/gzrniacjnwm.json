@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 625,
+   "interventions": [
+    "Dietary Supplement: Placebo"
+   ],
+   "label": "Placebo",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "PLACEBO_COMPARATOR"
+  },
+  {
+   "article_offset": 625,
+   "interventions": [
+    "Dietary Supplement: Nutrasorb"
+   ],
+   "label": "Nutrasorb",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "EXPERIMENTAL"
+  }
+ ],
+ "article_sha256": "df95522a681079f3e50c6d2224ac26075736cea162bac79c40005a96f0ea0b05",
+ "family": "23967286",
+ "last_update": "2013-01-25",
+ "layout_swapped": true,
+ "nct": "NCT01775384",
+ "pmcid": "3744465",
+ "second_reading": false
+}

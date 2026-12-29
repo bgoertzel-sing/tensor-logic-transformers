@@ -1,0 +1,31 @@
+{
+ "arms": [
+  {
+   "article_offset": 5931,
+   "interventions": [
+    "Drug: Rebamipide effervescent granules",
+    "Drug: Naproxen tablet"
+   ],
+   "label": "Rebamipide & Naproxen",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "EXPERIMENTAL"
+  },
+  {
+   "article_offset": 5696,
+   "interventions": [
+    "Drug: Placebo effervescent granules",
+    "Drug: Naproxen tablet"
+   ],
+   "label": "Placebo & Naproxen",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "PLACEBO_COMPARATOR"
+  }
+ ],
+ "article_sha256": "2887e3c24441a5709fb9fc405ff034e48cc7f909323f9286023a1b780daa25d3",
+ "family": "27259970",
+ "last_update": "2017-03-20",
+ "layout_swapped": false,
+ "nct": "NCT02632812",
+ "pmcid": "4893238",
+ "second_reading": false
+}

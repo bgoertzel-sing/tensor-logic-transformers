@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 657,
+   "interventions": [
+    "Biological: human papillomavirus 16/18 L1 virus-like particle/AS04 vaccine"
+   ],
+   "label": "Cervarix Group",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "EXPERIMENTAL"
+  },
+  {
+   "article_offset": 657,
+   "interventions": [
+    "Biological: hepatitis A inactivated virus vaccine"
+   ],
+   "label": "Havrix Group",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "ACTIVE_COMPARATOR"
+  }
+ ],
+ "article_sha256": "c45251b62fb13f5ee45ffb61327f7d01a3d5f0c4356b2bec8055991306b5ec59",
+ "family": "17699008",
+ "last_update": "2019-03-08",
+ "layout_swapped": false,
+ "nct": "NCT00128661",
+ "pmcid": "3714284",
+ "second_reading": false
+}

@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 898,
+   "interventions": [
+    "Drug: doxylamine succinate 10 mg/pyridoxine hydrochloride 10 mg"
+   ],
+   "label": "Diclectin\u00ae",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "EXPERIMENTAL"
+  },
+  {
+   "article_offset": 898,
+   "interventions": [
+    "Drug: Placebo"
+   ],
+   "label": "Placebo",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "PLACEBO_COMPARATOR"
+  }
+ ],
+ "article_sha256": "ab5d4297e15851b4846445b3dbc28e7a859056ac18f9e9a737bc087b9d234b69",
+ "family": "20843504",
+ "last_update": "2021-11-23",
+ "layout_swapped": false,
+ "nct": "NCT00614445",
+ "pmcid": "5771578",
+ "second_reading": false
+}

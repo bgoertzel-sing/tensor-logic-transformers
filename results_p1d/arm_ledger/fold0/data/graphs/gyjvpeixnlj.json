@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 7106,
+   "interventions": [
+    "Drug: Prednisone"
+   ],
+   "label": "Prednisone",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "EXPERIMENTAL"
+  },
+  {
+   "article_offset": 7106,
+   "interventions": [
+    "Drug: Pioglitazone"
+   ],
+   "label": "Pioglitazone",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "EXPERIMENTAL"
+  }
+ ],
+ "article_sha256": "3d240babfb5cb109f732d535f6daa4bc01d72561d929aa8f5bd6d07e53700d4c",
+ "family": "22412837",
+ "last_update": "2019-12-02",
+ "layout_swapped": true,
+ "nct": "NCT01157975",
+ "pmcid": "3296686",
+ "second_reading": false
+}

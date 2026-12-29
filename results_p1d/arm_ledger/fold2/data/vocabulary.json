@@ -1,0 +1,25 @@
+{
+ "ops": [
+  "armOf",
+  "armOf^-1",
+  "otherArm",
+  "otherArm^-1",
+  "queried",
+  "queried^-1",
+  "receives",
+  "receives^-1",
+  "shownFirst",
+  "shownFirst^-1",
+  "shownSecond",
+  "shownSecond^-1",
+  "id"
+ ],
+ "relations": [
+  "armOf",
+  "otherArm",
+  "queried",
+  "receives",
+  "shownFirst",
+  "shownSecond"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 390,
+   "interventions": [
+    "Drug: liraglutide"
+   ],
+   "label": "liraglutide",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "ACTIVE_COMPARATOR"
+  },
+  {
+   "article_offset": 390,
+   "interventions": [
+    "Drug: Placebo"
+   ],
+   "label": "placebo",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "PLACEBO_COMPARATOR"
+  }
+ ],
+ "article_sha256": "aeb44a8d5a4c2f962dec6fce1092061d9c559ed521b5324ec8edd1f732b71bce",
+ "family": "23835684",
+ "last_update": "2017-04-21",
+ "layout_swapped": true,
+ "nct": "NCT01784965",
+ "pmcid": "3781545",
+ "second_reading": false
+}

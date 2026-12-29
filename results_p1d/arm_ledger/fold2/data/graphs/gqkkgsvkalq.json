@@ -1,0 +1,34 @@
+{
+ "arms": [
+  {
+   "article_offset": 633,
+   "interventions": [
+    "Biological: Imprime PGG\u00ae Injection",
+    "Biological: Bevacizumab",
+    "Drug: Paclitaxel",
+    "Drug: Carboplatin"
+   ],
+   "label": "1",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "EXPERIMENTAL"
+  },
+  {
+   "article_offset": 633,
+   "interventions": [
+    "Biological: Bevacizumab",
+    "Drug: Paclitaxel",
+    "Drug: Carboplatin"
+   ],
+   "label": "2",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "OTHER"
+  }
+ ],
+ "article_sha256": "cdb6aa939ceb16b864ffcf87538586076cb7c08c8c02d6d5e3836a0c5423934f",
+ "family": "29486797",
+ "last_update": "2017-03-03",
+ "layout_swapped": false,
+ "nct": "NCT00874107",
+ "pmcid": "5830087",
+ "second_reading": true
+}

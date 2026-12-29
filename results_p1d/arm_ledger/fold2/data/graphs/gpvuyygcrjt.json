@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 405,
+   "interventions": [
+    "Procedure: Interprofessional rehabilitation"
+   ],
+   "label": "Interprofessional rehabilitation",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "EXPERIMENTAL"
+  },
+  {
+   "article_offset": 405,
+   "interventions": [
+    "Procedure: Multidisciplinary rehabilitation"
+   ],
+   "label": "Multidisciplinary rehabilitation",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "ACTIVE_COMPARATOR"
+  }
+ ],
+ "article_sha256": "40e173ddff4914facd38e256f781e3d5c88c2be31473802de6a14a80229e0739",
+ "family": "25768735",
+ "last_update": "2015-09-09",
+ "layout_swapped": true,
+ "nct": "NCT02056951",
+ "pmcid": "4359119",
+ "second_reading": false
+}

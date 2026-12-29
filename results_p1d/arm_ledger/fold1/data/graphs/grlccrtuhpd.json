@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 667,
+   "interventions": [
+    "Other: rosuvastatin + placebo"
+   ],
+   "label": "rosuvastatin + placebo",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "PLACEBO_COMPARATOR"
+  },
+  {
+   "article_offset": 667,
+   "interventions": [
+    "Dietary Supplement: zinc and selenium supplementation"
+   ],
+   "label": "zinc and selenium supplementation",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "EXPERIMENTAL"
+  }
+ ],
+ "article_sha256": "2e7bf68730fa752da1321ef8158272753a368f87d9ebcb959d9817152d5413c5",
+ "family": "25785441",
+ "last_update": "2012-03-07",
+ "layout_swapped": true,
+ "nct": "NCT01547377",
+ "pmcid": "4365008",
+ "second_reading": false
+}

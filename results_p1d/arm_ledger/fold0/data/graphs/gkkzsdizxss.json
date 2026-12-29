@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 561,
+   "interventions": [
+    "Device: VivaSight-SL tube"
+   ],
+   "label": "tube mounted camera guidance",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "EXPERIMENTAL"
+  },
+  {
+   "article_offset": 561,
+   "interventions": [
+    "Device: conventional bronchoscopy"
+   ],
+   "label": "bronchoscopic guidance",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "ACTIVE_COMPARATOR"
+  }
+ ],
+ "article_sha256": "4b567a14255f96b89ebdf2a5e1c568934dc67bd1dee197b4181dd19ad96f4551",
+ "family": "29284503",
+ "last_update": "2017-03-23",
+ "layout_swapped": true,
+ "nct": "NCT02861001",
+ "pmcid": "5747130",
+ "second_reading": false
+}

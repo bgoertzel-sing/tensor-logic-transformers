@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 13343,
+   "interventions": [
+    "Biological: Talimogene laherparepvec"
+   ],
+   "label": "Talimogene Laherparepvec",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "EXPERIMENTAL"
+  },
+  {
+   "article_offset": 13343,
+   "interventions": [
+    "Biological: GM-CSF"
+   ],
+   "label": "GM-CSF",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "ACTIVE_COMPARATOR"
+  }
+ ],
+ "article_sha256": "cba7e912510c686360cb001e110be8c25e78423a753dc4fb91bf52d5e67b71cd",
+ "family": "26014293",
+ "last_update": "2016-07-13",
+ "layout_swapped": true,
+ "nct": "NCT00769704",
+ "pmcid": "5119624",
+ "second_reading": false
+}

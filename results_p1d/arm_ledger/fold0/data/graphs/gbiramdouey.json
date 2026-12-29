@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 703,
+   "interventions": [
+    "Drug: Praziquantel"
+   ],
+   "label": "Praziquantel",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "EXPERIMENTAL"
+  },
+  {
+   "article_offset": 703,
+   "interventions": [
+    "Other: Placebo"
+   ],
+   "label": "Control",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "PLACEBO_COMPARATOR"
+  }
+ ],
+ "article_sha256": "efbd61b1ff3657f75a4a875baee04aca2ba20fb0c16aaad3511ee3534094d72d",
+ "family": "26511959",
+ "last_update": "2016-01-26",
+ "layout_swapped": true,
+ "nct": "NCT00486863",
+ "pmcid": "4752899",
+ "second_reading": false
+}

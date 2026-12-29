@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 484,
+   "interventions": [
+    "Drug: artesunate-sulphadoxin/pyrimethamine, chloroquine"
+   ],
+   "label": "Standard treatment",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "ACTIVE_COMPARATOR"
+  },
+  {
+   "article_offset": 484,
+   "interventions": [
+    "Drug: Dihydroartemisinin + Piperaquine (Artekin)"
+   ],
+   "label": "Artekin",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "EXPERIMENTAL"
+  }
+ ],
+ "article_sha256": "71cf17293e8bf22a0ccadf58b12077c84b357f79df06ca66629b4c51f1738394",
+ "family": "20409302",
+ "last_update": "2018-05-09",
+ "layout_swapped": true,
+ "nct": "NCT00682578",
+ "pmcid": "2864284",
+ "second_reading": false
+}

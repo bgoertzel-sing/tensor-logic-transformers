@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 947,
+   "interventions": [
+    "Drug: cinacalcet"
+   ],
+   "label": "Cinacalcet",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "EXPERIMENTAL"
+  },
+  {
+   "article_offset": 947,
+   "interventions": [
+    "Drug: control"
+   ],
+   "label": "Control",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "ACTIVE_COMPARATOR"
+  }
+ ],
+ "article_sha256": "70f85474091aaaff1a8d474f49001ce644eee4f093086e75b8838a485d1c6bab",
+ "family": "23705925",
+ "last_update": "2012-06-08",
+ "layout_swapped": false,
+ "nct": "NCT01101113",
+ "pmcid": "3669111",
+ "second_reading": false
+}

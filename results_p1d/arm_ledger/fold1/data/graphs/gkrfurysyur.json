@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 682,
+   "interventions": [
+    "Behavioral: Control"
+   ],
+   "label": "Control",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": null
+  },
+  {
+   "article_offset": 586,
+   "interventions": [
+    "Behavioral: Intervention"
+   ],
+   "label": "Intervention",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": null
+  }
+ ],
+ "article_sha256": "c166101b0e3b7fd060978fd7e2ebe446a8b0e7b854fc167b6e26fe55d2da726e",
+ "family": "23497463",
+ "last_update": "2012-08-10",
+ "layout_swapped": true,
+ "nct": "NCT01662817",
+ "pmcid": "3602032",
+ "second_reading": false
+}

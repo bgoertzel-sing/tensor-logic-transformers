@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 443,
+   "interventions": [
+    "Drug: Iron Sucrose"
+   ],
+   "label": "Iron Sucrose",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "ACTIVE_COMPARATOR"
+  },
+  {
+   "article_offset": 443,
+   "interventions": [
+    "Drug: Ferumoxytol"
+   ],
+   "label": "Ferumoxytol",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "EXPERIMENTAL"
+  }
+ ],
+ "article_sha256": "54a746513a4e6670d3d86a23ade6d26ef0496bdb4fc5506e89e80650e4ff2b54",
+ "family": "24458078",
+ "last_update": "2023-07-25",
+ "layout_swapped": true,
+ "nct": "NCT01052779",
+ "pmcid": "4960805",
+ "second_reading": false
+}

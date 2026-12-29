@@ -1,0 +1,33 @@
+{
+ "arms": [
+  {
+   "article_offset": 347,
+   "interventions": [
+    "Drug: Exenatide",
+    "Device: Prefilled pen injector",
+    "Drug: Metformin"
+   ],
+   "label": "Exenatide",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "ACTIVE_COMPARATOR"
+  },
+  {
+   "article_offset": 347,
+   "interventions": [
+    "Drug: Lixisenatide (AVE0010)",
+    "Device: Pen auto-injector",
+    "Drug: Metformin"
+   ],
+   "label": "Lixisenatide",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "EXPERIMENTAL"
+  }
+ ],
+ "article_sha256": "7db3c2d8edd34ccd8cd915022e529291c1133dfba86b07d729b02c0d9c5194aa",
+ "family": "23537041",
+ "last_update": "2016-12-02",
+ "layout_swapped": true,
+ "nct": "NCT00707031",
+ "pmcid": "3781502",
+ "second_reading": false
+}

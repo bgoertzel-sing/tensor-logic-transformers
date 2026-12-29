@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 659,
+   "interventions": [
+    "Drug: Placebo"
+   ],
+   "label": "placebo",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "PLACEBO_COMPARATOR"
+  },
+  {
+   "article_offset": 659,
+   "interventions": [
+    "Drug: celecoxib"
+   ],
+   "label": "celecoxib",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "EXPERIMENTAL"
+  }
+ ],
+ "article_sha256": "e89602ed4f37c857a7a02d6dc80bed47c23b3ef4789245c1177593296f225ef1",
+ "family": "23566419",
+ "last_update": "2018-01-09",
+ "layout_swapped": false,
+ "nct": "NCT01695226",
+ "pmcid": "3672758",
+ "second_reading": true
+}

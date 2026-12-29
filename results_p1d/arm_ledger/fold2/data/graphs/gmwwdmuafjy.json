@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 5719,
+   "interventions": [
+    "Drug: Preemptive Therapy with Anidulafungin"
+   ],
+   "label": "1",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "EXPERIMENTAL"
+  },
+  {
+   "article_offset": 5719,
+   "interventions": [
+    "Drug: Empiric antifungal therapy based on physician discretion."
+   ],
+   "label": "2",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "ACTIVE_COMPARATOR"
+  }
+ ],
+ "article_sha256": "ac0ba13938698ca853f9e7e93293fac8e43d94b6ba63fd0751af3c20087cb767",
+ "family": "22879929",
+ "last_update": "2015-02-06",
+ "layout_swapped": true,
+ "nct": "NCT00672841",
+ "pmcid": "3412848",
+ "second_reading": true
+}

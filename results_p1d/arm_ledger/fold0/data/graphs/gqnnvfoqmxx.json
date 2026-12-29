@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 437,
+   "interventions": [
+    "Drug: anti TNFa monoclonal antibody - Infliximab"
+   ],
+   "label": "1",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "EXPERIMENTAL"
+  },
+  {
+   "article_offset": 437,
+   "interventions": [
+    "Drug: placebo"
+   ],
+   "label": "2",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "PLACEBO_COMPARATOR"
+  }
+ ],
+ "article_sha256": "645185aa523f967449ca6184a79677edfe395feb9add027cfcc9a525cdce804b",
+ "family": "18556683",
+ "last_update": "2008-01-30",
+ "layout_swapped": false,
+ "nct": "NCT00604864",
+ "pmcid": "2517154",
+ "second_reading": false
+}

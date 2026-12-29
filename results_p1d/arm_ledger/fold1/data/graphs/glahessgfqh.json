@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 688,
+   "interventions": [
+    "Drug: placebo"
+   ],
+   "label": "Placebo",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "PLACEBO_COMPARATOR"
+  },
+  {
+   "article_offset": 688,
+   "interventions": [
+    "Drug: Omega-3"
+   ],
+   "label": "Omega-3",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "EXPERIMENTAL"
+  }
+ ],
+ "article_sha256": "2756a43e6323d0d295dd5dc4006107709d7cb994577614d9d3d14d9a6ec8b822",
+ "family": "25852206",
+ "last_update": "2017-03-03",
+ "layout_swapped": true,
+ "nct": "NCT01686568",
+ "pmcid": "4477338",
+ "second_reading": false
+}

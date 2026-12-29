@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 688,
+   "interventions": [
+    "Drug: Vitamin D3"
+   ],
+   "label": "Vitamin D",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "ACTIVE_COMPARATOR"
+  },
+  {
+   "article_offset": 688,
+   "interventions": [
+    "Behavioral: Lifestyle advice"
+   ],
+   "label": "Lifestyle measures",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "ACTIVE_COMPARATOR"
+  }
+ ],
+ "article_sha256": "72f1014352fe1fd8f4f4119aea616a83196cd60a514f3e875f99d246e4cb6986",
+ "family": "29242845",
+ "last_update": "2011-08-18",
+ "layout_swapped": false,
+ "nct": "NCT01237769",
+ "pmcid": "5728078",
+ "second_reading": false
+}

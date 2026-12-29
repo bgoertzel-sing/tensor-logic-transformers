@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 389,
+   "interventions": [
+    "Drug: Arimoclomol"
+   ],
+   "label": "2",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "ACTIVE_COMPARATOR"
+  },
+  {
+   "article_offset": 389,
+   "interventions": [
+    "Drug: Placebo"
+   ],
+   "label": "1",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "PLACEBO_COMPARATOR"
+  }
+ ],
+ "article_sha256": "1fd6dd1d4c447fa788409ede6729e5e02c121f3e83ed14085ffee73caeb42aa9",
+ "family": "29367439",
+ "last_update": "2019-01-11",
+ "layout_swapped": true,
+ "nct": "NCT00706147",
+ "pmcid": "5818014",
+ "second_reading": true
+}

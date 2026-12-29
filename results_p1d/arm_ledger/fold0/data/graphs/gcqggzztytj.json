@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 16237,
+   "interventions": [
+    "Other: Liquid Placebo"
+   ],
+   "label": "Placebo Group",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "PLACEBO_COMPARATOR"
+  },
+  {
+   "article_offset": 16237,
+   "interventions": [
+    "Dietary Supplement: Multi-Vitamin/Mineral Supplement"
+   ],
+   "label": "Vitamin/Mineral Supplement Group",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "EXPERIMENTAL"
+  }
+ ],
+ "article_sha256": "bd60e9e16d43114984a5268785191c9c028af513a947fecf0a7f909cbfe1ef31",
+ "family": "22151477",
+ "last_update": "2010-10-20",
+ "layout_swapped": false,
+ "nct": "NCT01225198",
+ "pmcid": "3266205",
+ "second_reading": false
+}

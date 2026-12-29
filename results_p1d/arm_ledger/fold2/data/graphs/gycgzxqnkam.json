@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 5169,
+   "interventions": [
+    "Behavioral: Intensified anticipatory guidance"
+   ],
+   "label": "Intervention",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "EXPERIMENTAL"
+  },
+  {
+   "article_offset": 5169,
+   "interventions": [
+    "Behavioral: Routine"
+   ],
+   "label": "Control",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "PLACEBO_COMPARATOR"
+  }
+ ],
+ "article_sha256": "26a34015678c6cd132cb3e4cdf3062558bd36b5edf2e0963fb694c9127b923d2",
+ "family": "27212955",
+ "last_update": "2013-05-21",
+ "layout_swapped": true,
+ "nct": "NCT01859065",
+ "pmcid": "4860224",
+ "second_reading": false
+}

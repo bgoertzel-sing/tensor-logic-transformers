@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 539,
+   "interventions": [
+    "Drug: Riociguat (Adempas, BAY63-2521)"
+   ],
+   "label": "Riociguat (Adempas, BAY63-2521)_individual dose titration",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "EXPERIMENTAL"
+  },
+  {
+   "article_offset": 539,
+   "interventions": [
+    "Drug: Placebo"
+   ],
+   "label": "Placebo",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "PLACEBO_COMPARATOR"
+  }
+ ],
+ "article_sha256": "791b499af409c73865a9bcd48d811e99170a94b05b6806efde239a53522b7160",
+ "family": "23883377",
+ "last_update": "2023-11-21",
+ "layout_swapped": false,
+ "nct": "NCT00855465",
+ "pmcid": "5529957",
+ "second_reading": false
+}

@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 9504,
+   "interventions": [
+    "Other: Next.Step - e-therapeutic intervention program"
+   ],
+   "label": "Next.Step",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "EXPERIMENTAL"
+  },
+  {
+   "article_offset": 582,
+   "interventions": [
+    "Other: Standard treatment protocol"
+   ],
+   "label": "Standard protocol",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "ACTIVE_COMPARATOR"
+  }
+ ],
+ "article_sha256": "53cc8acf0a653bb24d8109162e6070f6cab9a100aeece84c40771c1253755318",
+ "family": "25772743",
+ "last_update": "2015-11-17",
+ "layout_swapped": false,
+ "nct": "NCT01904474",
+ "pmcid": "4784348",
+ "second_reading": false
+}

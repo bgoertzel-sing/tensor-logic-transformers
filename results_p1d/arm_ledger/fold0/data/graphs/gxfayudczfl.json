@@ -1,0 +1,29 @@
+{
+ "arms": [
+  {
+   "article_offset": 6823,
+   "interventions": [
+    "Behavioral: Weight Watchers"
+   ],
+   "label": "Intervention",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[0]",
+   "type": "EXPERIMENTAL"
+  },
+  {
+   "article_offset": 7402,
+   "interventions": [
+    "Other: Self guided handout"
+   ],
+   "label": "Self-Guided Control Group",
+   "registry_path": "protocolSection.armsInterventionsModule.armGroups[1]",
+   "type": "OTHER"
+  }
+ ],
+ "article_sha256": "75fd62a510b318c142aa32dbd63b988b5f2287349acfcaeb4fe9fc8c4628f0cb",
+ "family": "29388385",
+ "last_update": "2017-02-03",
+ "layout_swapped": false,
+ "nct": "NCT03042208",
+ "pmcid": "5838794",
+ "second_reading": true
+}
