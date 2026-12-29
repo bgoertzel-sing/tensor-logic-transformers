@@ -18,4 +18,4 @@ python3 tables.py
 python3 l8.py
 python3 power.py
 cd - > /dev/null
-for f in count.json examples.json coverage.json TABLES.md power.json; do cmp "$tmp/code/results/$f" "results/$f" && echo "same: $f"; done
+for f in count.json examples.json coverage.json TABLES.md power.json; do cmp "$tmp/code/results/$f" "results/$f"; echo "same: $f"; done

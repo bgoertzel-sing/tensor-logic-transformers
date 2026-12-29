@@ -1,0 +1,5539 @@
+{
+ "census seed 0": {
+  "disagreements": [],
+  "nearest_cases": [
+   {
+    "anchors": [
+     "S",
+     "N01BB"
+    ],
+    "arms": {
+     "levobupivacaine + normal saline": [
+      "levobupivacaine"
+     ],
+     "levobupivacaine + saline": [
+      "levobupivacaine"
+     ],
+     "nalbuphine + levobupivacaine": [
+      "levobupivacaine",
+      "nalbuphine"
+     ],
+     "nalbuphine hydrochloride": [
+      "nalbuphine"
+     ],
+     "nalbuphine hydrochloride in addition to levobupivacaine": [
+      "levobupivacaine",
+      "nalbuphine"
+     ],
+     "normal saline in addition to levobupivacaine": [
+      "levobupivacaine"
+     ]
+    },
+    "gold_answer": [
+     "levobupivacaine"
+    ],
+    "its_answer": [
+     "levobupivacaine",
+     "nalbuphine"
+    ],
+    "panel": "new family",
+    "pmcid": "5341634",
+    "pmid": "28298754",
+    "query": "Q2",
+    "rejected_rule": "id ; armOf^-1 ; classOf^-1 ; receives^-1 ; receives",
+    "train_families_against_it": 266
+   },
+   {
+    "anchors": [
+     "S",
+     "A06AH"
+    ],
+    "arms": {
+     "control": [],
+     "placebo analgesic + haloperidol": [
+      "haloperidol",
+      "placebo"
+     ],
+     "placebo analgesic + naloxone": [
+      "naloxone",
+      "placebo"
+     ],
+     "placebo analgesic alone": [
+      "placebo"
+     ]
+    },
+    "gold_answer": [
+     "naloxone"
+    ],
+    "its_answer": [
+     "naloxone",
+     "placebo"
+    ],
+    "panel": "new family",
+    "pmcid": "4658539",
+    "pmid": "26602173",
+    "query": "Q2",
+    "rejected_rule": "id ; armOf^-1 ; classOf^-1 ; receives^-1 ; receives",
+    "train_families_against_it": 266
+   },
+   {
+    "anchors": [
+     "S",
+     "R01AD"
+    ],
+    "arms": {
+     "ciclesonide + levocetirizine": [
+      "ciclesonide",
+      "levocetirizine"
+     ],
+     "levocetirizine": [
+      "levocetirizine"
+     ]
+    },
+    "gold_answer": [
+     "ciclesonide"
+    ],
+    "its_answer": [
+     "ciclesonide",
+     "levocetirizine"
+    ],
+    "panel": "new family",
+    "pmcid": "4341337",
+    "pmid": "25729623",
+    "query": "Q2",
+    "rejected_rule": "id ; armOf^-1 ; classOf^-1 ; receives^-1 ; receives",
+    "train_families_against_it": 266
+   },
+   {
+    "anchors": [
+     "S",
+     "D10AX"
+    ],
+    "arms": {
+     "artemether-lumefantrine (al)": [
+      "artemether",
+      "lumefantrine"
+     ],
+     "chlorproguanil-dapsone (cpd)": [
+      "dapsone"
+     ],
+     "sulphadoxine-pyrimethamine (sp)": [
+      "sulfadoxine",
+      "pyrimethamine"
+     ],
+     "sulphadoxine-pyrimethamine (sp) or chlorproguanil-dapsone (cpd)": [
+      "sulfadoxine",
+      "dapsone",
+      "pyrimethamine"
+     ]
+    },
+    "gold_answer": [
+     "dapsone"
+    ],
+    "its_answer": [
+     "sulfadoxine",
+     "dapsone",
+     "pyrimethamine"
+    ],
+    "panel": "new family",
+    "pmcid": "2744923",
+    "pmid": "19709418",
+    "query": "Q2",
+    "rejected_rule": "id ; armOf^-1 ; classOf^-1 ; receives^-1 ; receives",
+    "train_families_against_it": 266
+   },
+   {
+    "anchors": [
+     "S",
+     "C02AC"
+    ],
+    "arms": {
+     "ropivacaine + diluted clonidine with saline": [
+      "clonidine",
+      "ropivacaine"
+     ],
+     "ropivacaine + saline": [
+      "ropivacaine"
+     ]
+    },
+    "gold_answer": [
+     "clonidine"
+    ],
+    "its_answer": [
+     "clonidine",
+     "ropivacaine"
+    ],
+    "panel": "new family",
+    "pmcid": "4541185",
+    "pmid": "26330717",
+    "query": "Q2",
+    "rejected_rule": "id ; armOf^-1 ; classOf^-1 ; receives^-1 ; receives",
+    "train_families_against_it": 266
+   },
+   {
+    "anchors": [
+     "S",
+     "L01AA"
+    ],
+    "arms": {
+     "adjuvant dose-dense doxorubicin-cyclophosphamide (ddac)": [
+      "cyclophosphamide",
+      "doxorubicin"
+     ],
+     "docetaxel-doxorubicin-cyclophosphamide (tac)": [
+      "cyclophosphamide",
+      "doxorubicin",
+      "docetaxel"
+     ]
+    },
+    "gold_answer": [
+     "cyclophosphamide"
+    ],
+    "its_answer": [
+     "cyclophosphamide",
+     "doxorubicin",
+     "docetaxel"
+    ],
+    "panel": "new family",
+    "pmcid": "5768344",
+    "pmid": "29371927",
+    "query": "Q2",
+    "rejected_rule": "id ; armOf^-1 ; classOf^-1 ; receives^-1 ; receives",
+    "train_families_against_it": 266
+   },
+   {
+    "anchors": [
+     "S",
+     "G02CC"
+    ],
+    "arms": {
+     "combination of pregabalin, acetaminophen, and naproxen (pan) before the surgery": [
+      "acetaminophen",
+      "pregabalin",
+      "naproxen"
+     ],
+     "no pan administered before the surgery": []
+    },
+    "gold_answer": [
+     "naproxen"
+    ],
+    "its_answer": [
+     "acetaminophen",
+     "pregabalin",
+     "naproxen"
+    ],
+    "panel": "new family",
+    "pmcid": "5556332",
+    "pmid": "28824854",
+    "query": "Q2",
+    "rejected_rule": "id ; armOf^-1 ; classOf^-1 ; receives^-1 ; receives",
+    "train_families_against_it": 266
+   },
+   {
+    "anchors": [
+     "S",
+     "C07AA"
+    ],
+    "arms": {
+     "brinzolamide/timolol": [
+      "timolol",
+      "brinzolamide"
+     ],
+     "dorzolamide/timolol": [
+      "timolol",
+      "dorzolamide"
+     ]
+    },
+    "gold_answer": [
+     "timolol"
+    ],
+    "its_answer": [
+     "timolol",
+     "brinzolamide",
+     "dorzolamide"
+    ],
+    "panel": "new family",
+    "pmcid": "3578670",
+    "pmid": "23440904",
+    "query": "Q2",
+    "rejected_rule": "id ; armOf^-1 ; classOf^-1 ; receives^-1 ; receives",
+    "train_families_against_it": 266
+   },
+   {
+    "anchors": [
+     "S",
+     "A10BA"
+    ],
+    "arms": {
+     "mf (500 mg bd) + gp (2 mg bd) metfromin-glimepiride (mf-gp)": [
+      "glimepiride"
+     ],
+     "mf (500 mg bd) + vg (50 mg bd) metformin-vidagliptin": [
+      "vildagliptin",
+      "metformin"
+     ]
+    },
+    "gold_answer": [
+     "metformin"
+    ],
+    "its_answer": [
+     "vildagliptin",
+     "metformin"
+    ],
+    "panel": "new family",
+    "pmcid": "4504059",
+    "pmid": "26229753",
+    "query": "Q2",
+    "rejected_rule": "id ; armOf^-1 ; classOf^-1 ; receives^-1 ; receives",
+    "train_families_against_it": 266
+   },
+   {
+    "anchors": [
+     "S",
+     "A06AD"
+    ],
+    "arms": {
+     "high dose (baclofen, naltrexone, sorbitol)": [
+      "baclofen",
+      "naltrexone",
+      "sorbitol"
+     ],
+     "intermediate dose (baclofen, naltrexone, sorbitol)": [
+      "baclofen",
+      "naltrexone",
+      "sorbitol"
+     ],
+     "low dose (baclofen, naltrexone, sorbitol)": [
+      "baclofen",
+      "naltrexone",
+      "sorbitol"
+     ],
+     "placebo": [
+      "placebo"
+     ]
+    },
+    "gold_answer": [
+     "sorbitol"
+    ],
+    "its_answer": [
+     "baclofen",
+     "naltrexone",
+     "sorbitol"
+    ],
+    "panel": "new family",
+    "pmcid": "4311411",
+    "pmid": "25519680",
+    "query": "Q2",
+    "rejected_rule": "id ; armOf^-1 ; classOf^-1 ; receives^-1 ; receives",
+    "train_families_against_it": 266
+   },
+   {
+    "anchors": [
+     "S",
+     "levobupivacaine"
+    ],
+    "arms": {
+     "levobupivacaine + normal saline": [
+      "levobupivacaine"
+     ],
+     "levobupivacaine + saline": [
+      "levobupivacaine"
+     ],
+     "nalbuphine + levobupivacaine": [
+      "levobupivacaine",
+      "nalbuphine"
+     ],
+     "nalbuphine hydrochloride": [
+      "nalbuphine"
+     ],
+     "nalbuphine hydrochloride in addition to levobupivacaine": [
+      "levobupivacaine",
+      "nalbuphine"
+     ],
+     "normal saline in addition to levobupivacaine": [
+      "levobupivacaine"
+     ]
+    },
+    "gold_answer": [
+     "levobupivacaine + normal saline",
+     "levobupivacaine + saline",
+     "nalbuphine + levobupivacaine",
+     "nalbuphine hydrochloride in addition to levobupivacaine",
+     "normal saline in addition to levobupivacaine"
+    ],
+    "its_answer": [
+     "levobupivacaine + normal saline",
+     "levobupivacaine + saline",
+     "nalbuphine + levobupivacaine",
+     "nalbuphine hydrochloride",
+     "nalbuphine hydrochloride in addition to levobupivacaine",
+     "normal saline in addition to levobupivacaine"
+    ],
+    "panel": "new family",
+    "pmcid": "5341634",
+    "pmid": "28298754",
+    "query": "S1",
+    "rejected_rule": "armOf^-1 ; receives ; receives^-1 ; receives ; receives^-1",
+    "train_families_against_it": 176
+   },
+   {
+    "anchors": [
+     "S",
+     "haloperidol"
+    ],
+    "arms": {
+     "control": [],
+     "placebo analgesic + haloperidol": [
+      "haloperidol",
+      "placebo"
+     ],
+     "placebo analgesic + naloxone": [
+      "naloxone",
+      "placebo"
+     ],
+     "placebo analgesic alone": [
+      "placebo"
+     ]
+    },
+    "gold_answer": [
+     "placebo analgesic + haloperidol"
+    ],
+    "its_answer": [
+     "placebo analgesic + haloperidol",
+     "placebo analgesic + naloxone",
+     "placebo analgesic alone"
+    ],
+    "panel": "new family",
+    "pmcid": "4658539",
+    "pmid": "26602173",
+    "query": "S1",
+    "rejected_rule": "armOf^-1 ; receives ; receives^-1 ; receives ; receives^-1",
+    "train_families_against_it": 176
+   },
+   {
+    "anchors": [
+     "S",
+     "ciclesonide"
+    ],
+    "arms": {
+     "ciclesonide + levocetirizine": [
+      "ciclesonide",
+      "levocetirizine"
+     ],
+     "levocetirizine": [
+      "levocetirizine"
+     ]
+    },
+    "gold_answer": [
+     "ciclesonide + levocetirizine"
+    ],
+    "its_answer": [
+     "ciclesonide + levocetirizine",
+     "levocetirizine"
+    ],
+    "panel": "new family",
+    "pmcid": "4341337",
+    "pmid": "25729623",
+    "query": "S1",
+    "rejected_rule": "armOf^-1 ; receives ; receives^-1 ; receives ; receives^-1",
+    "train_families_against_it": 176
+   },
+   {
+    "anchors": [
+     "S",
+     "sulfadoxine"
+    ],
+    "arms": {
+     "artemether-lumefantrine (al)": [
+      "artemether",
+      "lumefantrine"
+     ],
+     "chlorproguanil-dapsone (cpd)": [
+      "dapsone"
+     ],
+     "sulphadoxine-pyrimethamine (sp)": [
+      "sulfadoxine",
+      "pyrimethamine"
+     ],
+     "sulphadoxine-pyrimethamine (sp) or chlorproguanil-dapsone (cpd)": [
+      "sulfadoxine",
+      "dapsone",
+      "pyrimethamine"
+     ]
+    },
+    "gold_answer": [
+     "sulphadoxine-pyrimethamine (sp)",
+     "sulphadoxine-pyrimethamine (sp) or chlorproguanil-dapsone (cpd)"
+    ],
+    "its_answer": [
+     "chlorproguanil-dapsone (cpd)",
+     "sulphadoxine-pyrimethamine (sp)",
+     "sulphadoxine-pyrimethamine (sp) or chlorproguanil-dapsone (cpd)"
+    ],
+    "panel": "new family",
+    "pmcid": "2744923",
+    "pmid": "19709418",
+    "query": "S1",
+    "rejected_rule": "armOf^-1 ; receives ; receives^-1 ; receives ; receives^-1",
+    "train_families_against_it": 176
+   },
+   {
+    "anchors": [
+     "S",
+     "clonidine"
+    ],
+    "arms": {
+     "ropivacaine + diluted clonidine with saline": [
+      "clonidine",
+      "ropivacaine"
+     ],
+     "ropivacaine + saline": [
+      "ropivacaine"
+     ]
+    },
+    "gold_answer": [
+     "ropivacaine + diluted clonidine with saline"
+    ],
+    "its_answer": [
+     "ropivacaine + diluted clonidine with saline",
+     "ropivacaine + saline"
+    ],
+    "panel": "new family",
+    "pmcid": "4541185",
+    "pmid": "26330717",
+    "query": "S1",
+    "rejected_rule": "armOf^-1 ; receives ; receives^-1 ; receives ; receives^-1",
+    "train_families_against_it": 176
+   },
+   {
+    "anchors": [
+     "S",
+     "docetaxel"
+    ],
+    "arms": {
+     "adjuvant dose-dense doxorubicin-cyclophosphamide (ddac)": [
+      "cyclophosphamide",
+      "doxorubicin"
+     ],
+     "docetaxel-doxorubicin-cyclophosphamide (tac)": [
+      "cyclophosphamide",
+      "doxorubicin",
+      "docetaxel"
+     ]
+    },
+    "gold_answer": [
+     "docetaxel-doxorubicin-cyclophosphamide (tac)"
+    ],
+    "its_answer": [
+     "adjuvant dose-dense doxorubicin-cyclophosphamide (ddac)",
+     "docetaxel-doxorubicin-cyclophosphamide (tac)"
+    ],
+    "panel": "new family",
+    "pmcid": "5768344",
+    "pmid": "29371927",
+    "query": "S1",
+    "rejected_rule": "armOf^-1 ; receives ; receives^-1 ; receives ; receives^-1",
+    "train_families_against_it": 176
+   },
+   {
+    "anchors": [
+     "S",
+     "brinzolamide"
+    ],
+    "arms": {
+     "brinzolamide/timolol": [
+      "timolol",
+      "brinzolamide"
+     ],
+     "dorzolamide/timolol": [
+      "timolol",
+      "dorzolamide"
+     ]
+    },
+    "gold_answer": [
+     "brinzolamide/timolol"
+    ],
+    "its_answer": [
+     "brinzolamide/timolol",
+     "dorzolamide/timolol"
+    ],
+    "panel": "new family",
+    "pmcid": "3578670",
+    "pmid": "23440904",
+    "query": "S1",
+    "rejected_rule": "armOf^-1 ; receives ; receives^-1 ; receives ; receives^-1",
+    "train_families_against_it": 176
+   },
+   {
+    "anchors": [
+     "S",
+     "prednisolone"
+    ],
+    "arms": {
+     "pentoxifylline alone (group 1)": [
+      "pentoxifylline"
+     ],
+     "pentoxifylline plus prednisolone (group 2)": [
+      "pentoxifylline",
+      "prednisolone"
+     ]
+    },
+    "gold_answer": [
+     "pentoxifylline plus prednisolone (group 2)"
+    ],
+    "its_answer": [
+     "pentoxifylline alone (group 1)",
+     "pentoxifylline plus prednisolone (group 2)"
+    ],
+    "panel": "new family",
+    "pmcid": "4199180",
+    "pmid": "25328799",
+    "query": "S1",
+    "rejected_rule": "armOf^-1 ; receives ; receives^-1 ; receives ; receives^-1",
+    "train_families_against_it": 176
+   },
+   {
+    "anchors": [
+     "S",
+     "cloxacillin"
+    ],
+    "arms": {
+     "telavancin": [
+      "telavancin"
+     ],
+     "vancomycin": [
+      "vancomycin"
+     ],
+     "vancomycin + cloxacillin": [
+      "vancomycin",
+      "cloxacillin"
+     ]
+    },
+    "gold_answer": [
+     "vancomycin + cloxacillin"
+    ],
+    "its_answer": [
+     "vancomycin",
+     "vancomycin + cloxacillin"
+    ],
+    "panel": "new family",
+    "pmcid": "2503659",
+    "pmid": "18728713",
+    "query": "S1",
+    "rejected_rule": "armOf^-1 ; receives ; receives^-1 ; receives ; receives^-1",
+    "train_families_against_it": 176
+   },
+   {
+    "anchors": [
+     "S",
+     "pioglitazone"
+    ],
+    "arms": {
+     "baseline": [],
+     "growth hormone (gh)": [
+      "somatropin"
+     ],
+     "placebo": [
+      "placebo"
+     ],
+     "recombinant human growth hormone (gh) , pioglitazone (pio)": [
+      "pioglitazone",
+      "somatropin"
+     ],
+     "recombinant human growth hormone (gh), pioglitazone (pio)": [
+      "pioglitazone",
+      "somatropin"
+     ]
+    },
+    "gold_answer": [
+     "recombinant human growth hormone (gh) , pioglitazone (pio)",
+     "recombinant human growth hormone (gh), pioglitazone (pio)"
+    ],
+    "its_answer": [
+     "growth hormone (gh)",
+     "recombinant human growth hormone (gh) , pioglitazone (pio)",
+     "recombinant human growth hormone (gh), pioglitazone (pio)"
+    ],
+    "panel": "new family",
+    "pmcid": "1865086",
+    "pmid": "17479164",
+    "query": "S1",
+    "rejected_rule": "armOf^-1 ; receives ; receives^-1 ; receives ; receives^-1",
+    "train_families_against_it": 176
+   },
+   {
+    "anchors": [
+     "mtwo",
+     "dec"
+    ],
+    "arms": {
+     "control": [],
+     "mtwo": [],
+     "mtwo system": [],
+     "protaper system": [],
+     "reciproc system": []
+    },
+    "gold_answer": [],
+    "its_answer": [
+     "cracks"
+    ],
+    "panel": "new family",
+    "pmcid": "4609664",
+    "pmid": "26523141",
+    "query": "Q1",
+    "rejected_rule": "intArm^-1 ; outcomeOf ; label^-1 ; outcomeOf ; id",
+    "train_families_against_it": 186
+   },
+   {
+    "anchors": [
+     "placebo analgesic + haloperidol",
+     "inc"
+    ],
+    "arms": {
+     "control": [],
+     "placebo analgesic + haloperidol": [
+      "haloperidol",
+      "placebo"
+     ],
+     "placebo analgesic + naloxone": [
+      "naloxone",
+      "placebo"
+     ],
+     "placebo analgesic alone": [
+      "placebo"
+     ]
+    },
+    "gold_answer": [],
+    "its_answer": [
+     "th-like immunoreactive cells"
+    ],
+    "panel": "new family",
+    "pmcid": "4658539",
+    "pmid": "26602173",
+    "query": "Q1",
+    "rejected_rule": "intArm^-1 ; outcomeOf ; label^-1 ; outcomeOf ; id",
+    "train_families_against_it": 186
+   },
+   {
+    "anchors": [
+     "intermediate addition multifocals",
+     "nsd"
+    ],
+    "arms": {
+     "distance single vision lenses": [],
+     "full bifocals": [],
+     "intermediate addition multifocals": [],
+     "intermediate progressive addition lenses": []
+    },
+    "gold_answer": [],
+    "its_answer": [
+     "ascent duration"
+    ],
+    "panel": "new family",
+    "pmcid": "4737269",
+    "pmid": "26307152",
+    "query": "Q1",
+    "rejected_rule": "intArm^-1 ; outcomeOf ; label^-1 ; outcomeOf ; id",
+    "train_families_against_it": 186
+   },
+   {
+    "anchors": [
+     "language enhanced attention and focus mi training condition (mi-leaf)",
+     "inc"
+    ],
+    "arms": {
+     "baseline": [],
+     "language enhanced attention and focus mi training condition (mi-leaf)": [],
+     "language enhanced attention and focus mi training condition (mi-leaf), mi training (mi-au)": [],
+     "mi training (mi-au)": []
+    },
+    "gold_answer": [],
+    "its_answer": [
+     "motivational interviewing (mi) knowledge"
+    ],
+    "panel": "new family",
+    "pmcid": "5539943",
+    "pmid": "28122270",
+    "query": "Q1",
+    "rejected_rule": "intArm^-1 ; outcomeOf ; label^-1 ; outcomeOf ; id",
+    "train_families_against_it": 186
+   },
+   {
+    "anchors": [
+     "control (did not receive ergonomic training)",
+     "dec"
+    ],
+    "arms": {
+     "baseline": [],
+     "control": [],
+     "control (did not receive ergonomic training)": [],
+     "ergonomic intervention": []
+    },
+    "gold_answer": [],
+    "its_answer": [
+     "prevalence rates of reported musculoskeletal symptoms"
+    ],
+    "panel": "new family",
+    "pmcid": "4881089",
+    "pmid": "27153076",
+    "query": "Q1",
+    "rejected_rule": "intArm^-1 ; outcomeOf ; label^-1 ; outcomeOf ; id",
+    "train_families_against_it": 186
+   },
+   {
+    "anchors": [
+     "control group",
+     "nsd"
+    ],
+    "arms": {
+     "baseline": [],
+     "control": [],
+     "control group": [],
+     "reading group": [],
+     "sonas programme": []
+    },
+    "gold_answer": [],
+    "its_answer": [
+     "holden communication scale (hcs) score"
+    ],
+    "panel": "new family",
+    "pmcid": "5425769",
+    "pmid": "28553314",
+    "query": "Q1",
+    "rejected_rule": "intArm^-1 ; outcomeOf ; label^-1 ; outcomeOf ; id",
+    "train_families_against_it": 186
+   },
+   {
+    "anchors": [
+     "high dose (baclofen, naltrexone, sorbitol)",
+     "nsd"
+    ],
+    "arms": {
+     "high dose (baclofen, naltrexone, sorbitol)": [
+      "baclofen",
+      "naltrexone",
+      "sorbitol"
+     ],
+     "intermediate dose (baclofen, naltrexone, sorbitol)": [
+      "baclofen",
+      "naltrexone",
+      "sorbitol"
+     ],
+     "low dose (baclofen, naltrexone, sorbitol)": [
+      "baclofen",
+      "naltrexone",
+      "sorbitol"
+     ],
+     "placebo": [
+      "placebo"
+     ]
+    },
+    "gold_answer": [],
+    "its_answer": [
+     "distal motor latency improvement"
+    ],
+    "panel": "new family",
+    "pmcid": "4311411",
+    "pmid": "25519680",
+    "query": "Q1",
+    "rejected_rule": "intArm^-1 ; outcomeOf ; label^-1 ; outcomeOf ; id",
+    "train_families_against_it": 186
+   },
+   {
+    "anchors": [
+     "baduanjin groups",
+     "nsd"
+    ],
+    "arms": {
+     "baduanjin group": [],
+     "baduanjin groups": [],
+     "control group": [],
+     "tai chi chuan group": []
+    },
+    "gold_answer": [],
+    "its_answer": [
+     "after 12-week interventions, the mental control subscores"
+    ],
+    "panel": "new family",
+    "pmcid": "5294576",
+    "pmid": "28169310",
+    "query": "Q1",
+    "rejected_rule": "intArm^-1 ; outcomeOf ; label^-1 ; outcomeOf ; id",
+    "train_families_against_it": 186
+   },
+   {
+    "anchors": [
+     "ornidazole",
+     "nsd"
+    ],
+    "arms": {
+     "metronidazole": [
+      "metronidazole"
+     ],
+     "ornidazole": [
+      "ornidazole"
+     ],
+     "secnidazole": [
+      "secnidazole"
+     ],
+     "tinidazole": [
+      "tinidazole"
+     ]
+    },
+    "gold_answer": [],
+    "its_answer": [
+     "cure rate"
+    ],
+    "panel": "new family",
+    "pmcid": "3326921",
+    "pmid": "22529484",
+    "query": "Q1",
+    "rejected_rule": "intArm^-1 ; outcomeOf ; label^-1 ; outcomeOf ; id",
+    "train_families_against_it": 186
+   },
+   {
+    "anchors": [
+     "naproxen sodium 550 mg (nap)",
+     "nsd"
+    ],
+    "arms": {
+     "naproxen sodium 550 mg (nap)": [
+      "naproxen"
+     ],
+     "paracetamol 1,000mg–caffeine 130mg (pcf)": [
+      "acetaminophen",
+      "caffeine"
+     ],
+     "paracetamol 1,000mg–caffeine 130mg (pcf) and naproxen sodium 550 mg (nap)": [
+      "acetaminophen",
+      "caffeine",
+      "naproxen"
+     ],
+     "placebo (pla)": [
+      "placebo"
+     ]
+    },
+    "gold_answer": [],
+    "its_answer": [
+     "assessment of tolerability"
+    ],
+    "panel": "new family",
+    "pmcid": "3452084",
+    "pmid": "18815727",
+    "query": "Q1",
+    "rejected_rule": "intArm^-1 ; outcomeOf ; label^-1 ; outcomeOf ; id",
+    "train_families_against_it": 186
+   }
+  ]
+ },
+ "census seed 1": {
+  "disagreements": [],
+  "nearest_cases": [
+   {
+    "anchors": [
+     "S",
+     "N02AB"
+    ],
+    "arms": {
+     "group i - alfentanil, group ii - fentanyl": [
+      "fentanyl",
+      "alfentanil"
+     ],
+     "group iii - sufentanil": [
+      "sufentanil"
+     ]
+    },
+    "gold_answer": [
+     "fentanyl"
+    ],
+    "its_answer": [
+     "fentanyl",
+     "alfentanil"
+    ],
+    "panel": "new family",
+    "pmcid": "3961020",
+    "pmid": "24660155",
+    "query": "Q2",
+    "rejected_rule": "id ; armOf^-1 ; classOf^-1 ; receives^-1 ; receives",
+    "train_families_against_it": 262
+   },
+   {
+    "anchors": [
+     "S",
+     "L01CD"
+    ],
+    "arms": {
+     "bth1677 arm ( intravenous [iv] bth1677, 4&amp;nbsp;mg/kg, weekly; iv bevacizumab, 15&amp;nbsp;mg/kg, once each 3-week cycle [q3w]; iv carboplatin, 6&amp;nbsp;mg/ml/min calvert formula area-under-the-curve, q3w; and iv paclitaxel, 200&amp;nbsp;mg/m2, q3w)": [
+      "bevacizumab",
+      "carboplatin",
+      "paclitaxel"
+     ],
+     "bth1677 arm ( intravenous [iv] bth1677, 4&nbsp;mg/kg, weekly; iv bevacizumab, 15&nbsp;mg/kg, once each 3-week cycle [q3w]; iv carboplatin, 6&nbsp;mg/ml/min calvert formula area-under-the-curve, q3w; and iv paclitaxel, 200&nbsp;mg/m2, q3w)": [
+      "bevacizumab",
+      "carboplatin",
+      "paclitaxel"
+     ],
+     "control arm ( bevacizumab/carboplatin/paclitaxel as above)": [
+      "bevacizumab",
+      "carboplatin",
+      "paclitaxel"
+     ]
+    },
+    "gold_answer": [
+     "paclitaxel"
+    ],
+    "its_answer": [
+     "bevacizumab",
+     "carboplatin",
+     "paclitaxel"
+    ],
+    "panel": "new family",
+    "pmcid": "5830087",
+    "pmid": "29486797",
+    "query": "Q2",
+    "rejected_rule": "id ; armOf^-1 ; classOf^-1 ; receives^-1 ; receives",
+    "train_families_against_it": 262
+   },
+   {
+    "anchors": [
+     "S",
+     "A06AH"
+    ],
+    "arms": {
+     "control": [],
+     "placebo analgesic + haloperidol": [
+      "haloperidol",
+      "placebo"
+     ],
+     "placebo analgesic + naloxone": [
+      "naloxone",
+      "placebo"
+     ],
+     "placebo analgesic alone": [
+      "placebo"
+     ]
+    },
+    "gold_answer": [
+     "naloxone"
+    ],
+    "its_answer": [
+     "naloxone",
+     "placebo"
+    ],
+    "panel": "new family",
+    "pmcid": "4658539",
+    "pmid": "26602173",
+    "query": "Q2",
+    "rejected_rule": "id ; armOf^-1 ; classOf^-1 ; receives^-1 ; receives",
+    "train_families_against_it": 262
+   },
+   {
+    "anchors": [
+     "S",
+     "G02CC"
+    ],
+    "arms": {
+     "etoricoxib 90 mg once daily": [
+      "etoricoxib"
+     ],
+     "etoricoxib 90 mg once daily, naproxen 500 mg twice daily": [
+      "etoricoxib",
+      "naproxen"
+     ],
+     "naproxen 500 mg twice daily": [
+      "naproxen"
+     ],
+     "placebo": [
+      "placebo"
+     ]
+    },
+    "gold_answer": [
+     "naproxen"
+    ],
+    "its_answer": [
+     "etoricoxib",
+     "naproxen"
+    ],
+    "panel": "new family",
+    "pmcid": "115849",
+    "pmid": "12033987",
+    "query": "Q2",
+    "rejected_rule": "id ; armOf^-1 ; classOf^-1 ; receives^-1 ; receives",
+    "train_families_against_it": 262
+   },
+   {
+    "anchors": [
+     "S",
+     "L01CD"
+    ],
+    "arms": {
+     "docetaxel, cisplatin, 5 fu (tcf)": [
+      "cisplatin",
+      "docetaxel"
+     ],
+     "epirubicin, cisplatin, 5-fu (ecf)": [
+      "cisplatin",
+      "epirubicin"
+     ]
+    },
+    "gold_answer": [
+     "docetaxel"
+    ],
+    "its_answer": [
+     "cisplatin",
+     "docetaxel"
+    ],
+    "panel": "new family",
+    "pmcid": "1693922",
+    "pmid": "17147808",
+    "query": "Q2",
+    "rejected_rule": "id ; armOf^-1 ; classOf^-1 ; receives^-1 ; receives",
+    "train_families_against_it": 262
+   },
+   {
+    "anchors": [
+     "S",
+     "C03AA"
+    ],
+    "arms": {
+     "azl-m/ctd 20/12.5 mg once daily or azl-m/ctd 40/12.5 mg once daily": [],
+     "olmesartan medoxomil (olm)-hydrochlorothiazide (hctz) 20/12.5 mg fdc once daily": [
+      "olmesartan",
+      "hydrochlorothiazide"
+     ]
+    },
+    "gold_answer": [
+     "hydrochlorothiazide"
+    ],
+    "its_answer": [
+     "olmesartan",
+     "hydrochlorothiazide"
+    ],
+    "panel": "new family",
+    "pmcid": "5862000",
+    "pmid": "29334491",
+    "query": "Q2",
+    "rejected_rule": "id ; armOf^-1 ; classOf^-1 ; receives^-1 ; receives",
+    "train_families_against_it": 262
+   },
+   {
+    "anchors": [
+     "S",
+     "J01FA"
+    ],
+    "arms": {
+     "control": [],
+     "sulphadoxine-pyrimethamine + azithromycin": [
+      "sulfadoxine",
+      "azithromycin",
+      "pyrimethamine"
+     ]
+    },
+    "gold_answer": [
+     "azithromycin"
+    ],
+    "its_answer": [
+     "sulfadoxine",
+     "azithromycin",
+     "pyrimethamine"
+    ],
+    "panel": "new family",
+    "pmcid": "4305224",
+    "pmid": "25591391",
+    "query": "Q2",
+    "rejected_rule": "id ; armOf^-1 ; classOf^-1 ; receives^-1 ; receives",
+    "train_families_against_it": 262
+   },
+   {
+    "anchors": [
+     "S",
+     "C02AC"
+    ],
+    "arms": {
+     "ropivacaine + diluted clonidine with saline": [
+      "clonidine",
+      "ropivacaine"
+     ],
+     "ropivacaine + saline": [
+      "ropivacaine"
+     ]
+    },
+    "gold_answer": [
+     "clonidine"
+    ],
+    "its_answer": [
+     "clonidine",
+     "ropivacaine"
+    ],
+    "panel": "new family",
+    "pmcid": "4541185",
+    "pmid": "26330717",
+    "query": "Q2",
+    "rejected_rule": "id ; armOf^-1 ; classOf^-1 ; receives^-1 ; receives",
+    "train_families_against_it": 262
+   },
+   {
+    "anchors": [
+     "S",
+     "A10AB"
+    ],
+    "arms": {
+     "adequately categorized breakfast with a dual-hormone (insulin and glucagon) closed-loop system (dh-cls)": [
+      "insulin, regular, human",
+      "glucagon"
+     ],
+     "overestimated breakfast with a dual-hormone (insulin and glucagon) closed-loop system (dh-cls)": [
+      "insulin, regular, human",
+      "glucagon"
+     ]
+    },
+    "gold_answer": [
+     "insulin, regular, human"
+    ],
+    "its_answer": [
+     "insulin, regular, human",
+     "glucagon"
+    ],
+    "panel": "new family",
+    "pmcid": "5805693",
+    "pmid": "29422651",
+    "query": "Q2",
+    "rejected_rule": "id ; armOf^-1 ; classOf^-1 ; receives^-1 ; receives",
+    "train_families_against_it": 262
+   },
+   {
+    "anchors": [
+     "S",
+     "G02CC"
+    ],
+    "arms": {
+     "combination of pregabalin, acetaminophen, and naproxen (pan) before the surgery": [
+      "acetaminophen",
+      "pregabalin",
+      "naproxen"
+     ],
+     "no pan administered before the surgery": []
+    },
+    "gold_answer": [
+     "naproxen"
+    ],
+    "its_answer": [
+     "acetaminophen",
+     "pregabalin",
+     "naproxen"
+    ],
+    "panel": "new family",
+    "pmcid": "5556332",
+    "pmid": "28824854",
+    "query": "Q2",
+    "rejected_rule": "id ; armOf^-1 ; classOf^-1 ; receives^-1 ; receives",
+    "train_families_against_it": 262
+   },
+   {
+    "anchors": [
+     "S",
+     "haloperidol"
+    ],
+    "arms": {
+     "control": [],
+     "placebo analgesic + haloperidol": [
+      "haloperidol",
+      "placebo"
+     ],
+     "placebo analgesic + naloxone": [
+      "naloxone",
+      "placebo"
+     ],
+     "placebo analgesic alone": [
+      "placebo"
+     ]
+    },
+    "gold_answer": [
+     "placebo analgesic + haloperidol"
+    ],
+    "its_answer": [
+     "placebo analgesic + haloperidol",
+     "placebo analgesic + naloxone",
+     "placebo analgesic alone"
+    ],
+    "panel": "new family",
+    "pmcid": "4658539",
+    "pmid": "26602173",
+    "query": "S1",
+    "rejected_rule": "armOf^-1 ; receives ; receives^-1 ; receives ; receives^-1",
+    "train_families_against_it": 176
+   },
+   {
+    "anchors": [
+     "S",
+     "etoricoxib"
+    ],
+    "arms": {
+     "etoricoxib 90 mg once daily": [
+      "etoricoxib"
+     ],
+     "etoricoxib 90 mg once daily, naproxen 500 mg twice daily": [
+      "etoricoxib",
+      "naproxen"
+     ],
+     "naproxen 500 mg twice daily": [
+      "naproxen"
+     ],
+     "placebo": [
+      "placebo"
+     ]
+    },
+    "gold_answer": [
+     "etoricoxib 90 mg once daily",
+     "etoricoxib 90 mg once daily, naproxen 500 mg twice daily"
+    ],
+    "its_answer": [
+     "etoricoxib 90 mg once daily",
+     "etoricoxib 90 mg once daily, naproxen 500 mg twice daily",
+     "naproxen 500 mg twice daily"
+    ],
+    "panel": "new family",
+    "pmcid": "115849",
+    "pmid": "12033987",
+    "query": "S1",
+    "rejected_rule": "armOf^-1 ; receives ; receives^-1 ; receives ; receives^-1",
+    "train_families_against_it": 176
+   },
+   {
+    "anchors": [
+     "S",
+     "epirubicin"
+    ],
+    "arms": {
+     "docetaxel, cisplatin, 5 fu (tcf)": [
+      "cisplatin",
+      "docetaxel"
+     ],
+     "epirubicin, cisplatin, 5-fu (ecf)": [
+      "cisplatin",
+      "epirubicin"
+     ]
+    },
+    "gold_answer": [
+     "epirubicin, cisplatin, 5-fu (ecf)"
+    ],
+    "its_answer": [
+     "docetaxel, cisplatin, 5 fu (tcf)",
+     "epirubicin, cisplatin, 5-fu (ecf)"
+    ],
+    "panel": "new family",
+    "pmcid": "1693922",
+    "pmid": "17147808",
+    "query": "S1",
+    "rejected_rule": "armOf^-1 ; receives ; receives^-1 ; receives ; receives^-1",
+    "train_families_against_it": 176
+   },
+   {
+    "anchors": [
+     "S",
+     "clonidine"
+    ],
+    "arms": {
+     "ropivacaine + diluted clonidine with saline": [
+      "clonidine",
+      "ropivacaine"
+     ],
+     "ropivacaine + saline": [
+      "ropivacaine"
+     ]
+    },
+    "gold_answer": [
+     "ropivacaine + diluted clonidine with saline"
+    ],
+    "its_answer": [
+     "ropivacaine + diluted clonidine with saline",
+     "ropivacaine + saline"
+    ],
+    "panel": "new family",
+    "pmcid": "4541185",
+    "pmid": "26330717",
+    "query": "S1",
+    "rejected_rule": "armOf^-1 ; receives ; receives^-1 ; receives ; receives^-1",
+    "train_families_against_it": 176
+   },
+   {
+    "anchors": [
+     "S",
+     "formoterol"
+    ],
+    "arms": {
+     "budesonide pressurised inhaler": [],
+     "budesonide/formoterol dry-powder inhaler": [
+      "budesonide"
+     ],
+     "hydrofluoroalkane pressurised inhaler of budesonide/formoterol": [
+      "budesonide",
+      "formoterol"
+     ]
+    },
+    "gold_answer": [
+     "hydrofluoroalkane pressurised inhaler of budesonide/formoterol"
+    ],
+    "its_answer": [
+     "budesonide/formoterol dry-powder inhaler",
+     "hydrofluoroalkane pressurised inhaler of budesonide/formoterol"
+    ],
+    "panel": "new family",
+    "pmcid": "2228375",
+    "pmid": "17887990",
+    "query": "S1",
+    "rejected_rule": "armOf^-1 ; receives ; receives^-1 ; receives ; receives^-1",
+    "train_families_against_it": 176
+   },
+   {
+    "anchors": [
+     "S",
+     "brinzolamide"
+    ],
+    "arms": {
+     "brinzolamide/timolol": [
+      "timolol",
+      "brinzolamide"
+     ],
+     "dorzolamide/timolol": [
+      "timolol",
+      "dorzolamide"
+     ]
+    },
+    "gold_answer": [
+     "brinzolamide/timolol"
+    ],
+    "its_answer": [
+     "brinzolamide/timolol",
+     "dorzolamide/timolol"
+    ],
+    "panel": "new family",
+    "pmcid": "3578670",
+    "pmid": "23440904",
+    "query": "S1",
+    "rejected_rule": "armOf^-1 ; receives ; receives^-1 ; receives ; receives^-1",
+    "train_families_against_it": 176
+   },
+   {
+    "anchors": [
+     "S",
+     "tadalafil"
+    ],
+    "arms": {
+     "tamsulosin with tadalafil (group b) + 5-mg prednisolone once daily (maximum 1 week)": [
+      "tadalafil",
+      "tamsulosin",
+      "prednisolone"
+     ],
+     "treatment with tamsulosin (group a) + 5-mg prednisolone once daily (maximum 1 week)": [
+      "tamsulosin",
+      "prednisolone"
+     ]
+    },
+    "gold_answer": [
+     "tamsulosin with tadalafil (group b) + 5-mg prednisolone once daily (maximum 1 week)"
+    ],
+    "its_answer": [
+     "tamsulosin with tadalafil (group b) + 5-mg prednisolone once daily (maximum 1 week)",
+     "treatment with tamsulosin (group a) + 5-mg prednisolone once daily (maximum 1 week)"
+    ],
+    "panel": "new family",
+    "pmcid": "3956949",
+    "pmid": "24648875",
+    "query": "S1",
+    "rejected_rule": "armOf^-1 ; receives ; receives^-1 ; receives ; receives^-1",
+    "train_families_against_it": 176
+   },
+   {
+    "anchors": [
+     "S",
+     "capecitabine"
+    ],
+    "arms": {
+     "5-fluorouracil/ epirubicin/ cyclophosphamide (fec)": [
+      "cyclophosphamide",
+      "epirubicin",
+      "fluorouracil"
+     ],
+     "xeloda/ epirubicin/ cyclophosphamide (xec)": [
+      "capecitabine",
+      "cyclophosphamide",
+      "epirubicin"
+     ]
+    },
+    "gold_answer": [
+     "xeloda/ epirubicin/ cyclophosphamide (xec)"
+    ],
+    "its_answer": [
+     "5-fluorouracil/ epirubicin/ cyclophosphamide (fec)",
+     "xeloda/ epirubicin/ cyclophosphamide (xec)"
+    ],
+    "panel": "new family",
+    "pmcid": "4907713",
+    "pmid": "27354816",
+    "query": "S1",
+    "rejected_rule": "armOf^-1 ; receives ; receives^-1 ; receives ; receives^-1",
+    "train_families_against_it": 176
+   },
+   {
+    "anchors": [
+     "S",
+     "midazolam"
+    ],
+    "arms": {
+     "1 mg of midazolam along with 2 μg/kg fentanyl": [
+      "fentanyl",
+      "midazolam"
+     ],
+     "fentanyl 5μg/kg": [
+      "fentanyl"
+     ],
+     "three lidocaine spray along with intravenous lidocaine 0.75 mg/kg": [
+      "lidocaine"
+     ]
+    },
+    "gold_answer": [
+     "1 mg of midazolam along with 2 μg/kg fentanyl"
+    ],
+    "its_answer": [
+     "1 mg of midazolam along with 2 μg/kg fentanyl",
+     "fentanyl 5μg/kg"
+    ],
+    "panel": "new family",
+    "pmcid": "5788508",
+    "pmid": "29416204",
+    "query": "S1",
+    "rejected_rule": "armOf^-1 ; receives ; receives^-1 ; receives ; receives^-1",
+    "train_families_against_it": 176
+   },
+   {
+    "anchors": [
+     "S",
+     "placebo"
+    ],
+    "arms": {
+     "baseline": [],
+     "receive lactulose (30–60 ml/day) + probiotic (200 million colony forming units of seven bacteria species/day) (gp-lpr) or probiotic alone (gp-pr)": [
+      "lactulose"
+     ],
+     "receive lactulose (30–60 ml/day) + probiotic (200 million colony forming units of seven bacteria species/day) (gp-lpr) or probiotic alone (gp-pr) or lactulose + placebo (gp-l)": [
+      "lactulose",
+      "placebo"
+     ]
+    },
+    "gold_answer": [
+     "receive lactulose (30–60 ml/day) + probiotic (200 million colony forming units of seven bacteria species/day) (gp-lpr) or probiotic alone (gp-pr) or lactulose + placebo (gp-l)"
+    ],
+    "its_answer": [
+     "receive lactulose (30–60 ml/day) + probiotic (200 million colony forming units of seven bacteria species/day) (gp-lpr) or probiotic alone (gp-pr)",
+     "receive lactulose (30–60 ml/day) + probiotic (200 million colony forming units of seven bacteria species/day) (gp-lpr) or probiotic alone (gp-pr) or lactulose + placebo (gp-l)"
+    ],
+    "panel": "new family",
+    "pmcid": "4235088",
+    "pmid": "25422653",
+    "query": "S1",
+    "rejected_rule": "armOf^-1 ; receives ; receives^-1 ; receives ; receives^-1",
+    "train_families_against_it": 176
+   },
+   {
+    "anchors": [
+     "left dorsolateral prefrontal cortex (dlpfc) anodal transcranial direct current stimulation (tdcs)",
+     "nsd"
+    ],
+    "arms": {
+     "left dorsolateral prefrontal cortex (dlpfc) anodal transcranial direct current stimulation (tdcs)": [],
+     "right dorsolateral prefrontal cortex (dlpfc) anodal transcranial direct current stimulation (tdcs)": [],
+     "sham stimulation": [
+      "placebo"
+     ]
+    },
+    "gold_answer": [],
+    "its_answer": [
+     "overall working memory (wm) performance in autism spectrum disorder (asd)"
+    ],
+    "panel": "new family",
+    "pmcid": "5534041",
+    "pmid": "28775825",
+    "query": "Q1",
+    "rejected_rule": "intArm^-1 ; outcomeOf ; label^-1 ; outcomeOf ; id",
+    "train_families_against_it": 181
+   },
+   {
+    "anchors": [
+     "placebo analgesic + haloperidol",
+     "inc"
+    ],
+    "arms": {
+     "control": [],
+     "placebo analgesic + haloperidol": [
+      "haloperidol",
+      "placebo"
+     ],
+     "placebo analgesic + naloxone": [
+      "naloxone",
+      "placebo"
+     ],
+     "placebo analgesic alone": [
+      "placebo"
+     ]
+    },
+    "gold_answer": [],
+    "its_answer": [
+     "th-like immunoreactive cells"
+    ],
+    "panel": "new family",
+    "pmcid": "4658539",
+    "pmid": "26602173",
+    "query": "Q1",
+    "rejected_rule": "intArm^-1 ; outcomeOf ; label^-1 ; outcomeOf ; id",
+    "train_families_against_it": 181
+   },
+   {
+    "anchors": [
+     "etoricoxib 90 mg once daily",
+     "inc"
+    ],
+    "arms": {
+     "etoricoxib 90 mg once daily": [
+      "etoricoxib"
+     ],
+     "etoricoxib 90 mg once daily, naproxen 500 mg twice daily": [
+      "etoricoxib",
+      "naproxen"
+     ],
+     "naproxen 500 mg twice daily": [
+      "naproxen"
+     ],
+     "placebo": [
+      "placebo"
+     ]
+    },
+    "gold_answer": [],
+    "its_answer": [
+     "patient global assessment of disease activity; investigator global assessment of disease activity; tender joint count; swollen joint count; patient global assessment of pain;health assessment questionnaire disability ; serum c-reactive protein; acr20 responder criteria; discontinuation due to lack of efficacy"
+    ],
+    "panel": "new family",
+    "pmcid": "115849",
+    "pmid": "12033987",
+    "query": "Q1",
+    "rejected_rule": "intArm^-1 ; outcomeOf ; label^-1 ; outcomeOf ; id",
+    "train_families_against_it": 181
+   },
+   {
+    "anchors": [
+     "control group (cg)",
+     "inc"
+    ],
+    "arms": {
+     "baseline": [],
+     "control group (cg)": [],
+     "neurofeedback training group (nftg)": []
+    },
+    "gold_answer": [],
+    "its_answer": [
+     "δ wave, the θ wave, the α wave, the β wave, and the sensory motor rhythm (smr)"
+    ],
+    "panel": "new family",
+    "pmcid": "5088157",
+    "pmid": "27821966",
+    "query": "Q1",
+    "rejected_rule": "intArm^-1 ; outcomeOf ; label^-1 ; outcomeOf ; id",
+    "train_families_against_it": 181
+   },
+   {
+    "anchors": [
+     "cingal",
+     "nsd"
+    ],
+    "arms": {
+     "cingal": [],
+     "monovisc": [
+      "hyaluronate"
+     ],
+     "saline": []
+    },
+    "gold_answer": [],
+    "its_answer": [
+     "pain reduction up to 3 weeks in patients with knee osteoarthritis - anteromedial subgroup"
+    ],
+    "panel": "new family",
+    "pmcid": "5560514",
+    "pmid": "28839449",
+    "query": "Q1",
+    "rejected_rule": "intArm^-1 ; outcomeOf ; label^-1 ; outcomeOf ; id",
+    "train_families_against_it": 181
+   },
+   {
+    "anchors": [
+     "bitter gourd juice at fbs range between 120 to 300mg per dl",
+     "dec"
+    ],
+    "arms": {
+     "baseline": [],
+     "bitter gourd juice at fbs range between 120 to 300mg per dl": [
+      "Momordica charantia fruit extract"
+     ],
+     "knol-khol, ash gourd juice respectively in the same range": [
+      "S-adenosylmethionine"
+     ]
+    },
+    "gold_answer": [],
+    "its_answer": [
+     "the mean blood glucose concentration"
+    ],
+    "panel": "new family",
+    "pmcid": "5634755",
+    "pmid": "29034203",
+    "query": "Q1",
+    "rejected_rule": "intArm^-1 ; outcomeOf ; label^-1 ; outcomeOf ; id",
+    "train_families_against_it": 181
+   },
+   {
+    "anchors": [
+     "0.067 (high) mg/kg/day for 260 weeks",
+     "inc"
+    ],
+    "arms": {
+     "0.067 (high) mg/kg/day for 260 weeks": [],
+     "baseline": [],
+     "gh doses of 0.033 (low) for 260 weeks": []
+    },
+    "gold_answer": [],
+    "its_answer": [
+     "the mean hdl-c level"
+    ],
+    "panel": "new family",
+    "pmcid": "5080766",
+    "pmid": "27799945",
+    "query": "Q1",
+    "rejected_rule": "intArm^-1 ; outcomeOf ; label^-1 ; outcomeOf ; id",
+    "train_families_against_it": 181
+   },
+   {
+    "anchors": [
+     "12 hours of game play (game group) for teaching optometry students elements of the core optometric curriculum",
+     "nsd"
+    ],
+    "arms": {
+     "12 hours of game play (game group) for teaching optometry students elements of the core optometric curriculum": [],
+     "12 hours of interactive didactic instruction (lecture group) for teaching optometry students elements of the core optometric curriculum": [],
+     "baseline": []
+    },
+    "gold_answer": [],
+    "its_answer": [
+     "post-intervention test scores"
+    ],
+    "panel": "new family",
+    "pmcid": "4883760",
+    "pmid": "27233041",
+    "query": "Q1",
+    "rejected_rule": "intArm^-1 ; outcomeOf ; label^-1 ; outcomeOf ; id",
+    "train_families_against_it": 181
+   },
+   {
+    "anchors": [
+     "colloid (hes group)",
+     "nsd"
+    ],
+    "arms": {
+     "colloid (hes group)": [],
+     "control (c group)": [],
+     "crystalloid (rs group)": [],
+     "crystalloid (rs group) and colloid (hes group)": [],
+     "crystalloid (rs group) and control (c group)": []
+    },
+    "gold_answer": [],
+    "its_answer": [
+     "cardiac output during spinal anesthesia"
+    ],
+    "panel": "new family",
+    "pmcid": "3597059",
+    "pmid": "23554688",
+    "query": "Q1",
+    "rejected_rule": "intArm^-1 ; outcomeOf ; label^-1 ; outcomeOf ; id",
+    "train_families_against_it": 181
+   },
+   {
+    "anchors": [
+     "mindfulness-based cognitive therapy",
+     "nsd"
+    ],
+    "arms": {
+     "control": [],
+     "mindfulness-based cognitive therapy": [],
+     "physiotherapist-guided ambulant activity feedback": []
+    },
+    "gold_answer": [],
+    "its_answer": [
+     "fatigue severity"
+    ],
+    "panel": "new family",
+    "pmcid": "5668634",
+    "pmid": "29051138",
+    "query": "Q1",
+    "rejected_rule": "intArm^-1 ; outcomeOf ; label^-1 ; outcomeOf ; id",
+    "train_families_against_it": 181
+   }
+  ]
+ },
+ "census seed 2": {
+  "disagreements": [],
+  "nearest_cases": [
+   {
+    "anchors": [
+     "S",
+     "D04AA"
+    ],
+    "arms": {
+     "1 week with clemastine and levocetirizine": [
+      "clemastine",
+      "levocetirizine"
+     ],
+     "placebo": [
+      "placebo"
+     ]
+    },
+    "gold_answer": [
+     "clemastine"
+    ],
+    "its_answer": [
+     "clemastine",
+     "levocetirizine"
+    ],
+    "panel": "new family",
+    "pmcid": "5831281",
+    "pmid": "29507561",
+    "query": "Q2",
+    "rejected_rule": "id ; armOf^-1 ; classOf^-1 ; receives^-1 ; receives",
+    "train_families_against_it": 269
+   },
+   {
+    "anchors": [
+     "S",
+     "R01AD"
+    ],
+    "arms": {
+     "ciclesonide + levocetirizine": [
+      "ciclesonide",
+      "levocetirizine"
+     ],
+     "levocetirizine": [
+      "levocetirizine"
+     ]
+    },
+    "gold_answer": [
+     "ciclesonide"
+    ],
+    "its_answer": [
+     "ciclesonide",
+     "levocetirizine"
+    ],
+    "panel": "new family",
+    "pmcid": "4341337",
+    "pmid": "25729623",
+    "query": "Q2",
+    "rejected_rule": "id ; armOf^-1 ; classOf^-1 ; receives^-1 ; receives",
+    "train_families_against_it": 269
+   },
+   {
+    "anchors": [
+     "S",
+     "D10AX"
+    ],
+    "arms": {
+     "artemether-lumefantrine (al)": [
+      "artemether",
+      "lumefantrine"
+     ],
+     "chlorproguanil-dapsone (cpd)": [
+      "dapsone"
+     ],
+     "sulphadoxine-pyrimethamine (sp)": [
+      "sulfadoxine",
+      "pyrimethamine"
+     ],
+     "sulphadoxine-pyrimethamine (sp) or chlorproguanil-dapsone (cpd)": [
+      "sulfadoxine",
+      "dapsone",
+      "pyrimethamine"
+     ]
+    },
+    "gold_answer": [
+     "dapsone"
+    ],
+    "its_answer": [
+     "sulfadoxine",
+     "dapsone",
+     "pyrimethamine"
+    ],
+    "panel": "new family",
+    "pmcid": "2744923",
+    "pmid": "19709418",
+    "query": "Q2",
+    "rejected_rule": "id ; armOf^-1 ; classOf^-1 ; receives^-1 ; receives",
+    "train_families_against_it": 269
+   },
+   {
+    "anchors": [
+     "S",
+     "A11DA"
+    ],
+    "arms": {
+     "1250 iu of vitamin a; vitamin a and 10 mg of zinc;": [
+      "zinc"
+     ],
+     "vitamin a, zinc, vitamins b1, b2, b6, b12, c, d, e, and k and copper, iodine, iron, and niacin": [
+      "thiamine",
+      "zinc",
+      "copper",
+      "iodine",
+      "niacin",
+      "iron"
+     ]
+    },
+    "gold_answer": [
+     "thiamine"
+    ],
+    "its_answer": [
+     "thiamine",
+     "zinc",
+     "copper",
+     "iodine",
+     "niacin",
+     "iron"
+    ],
+    "panel": "new family",
+    "pmcid": "1891438",
+    "pmid": "17593956",
+    "query": "Q2",
+    "rejected_rule": "id ; armOf^-1 ; classOf^-1 ; receives^-1 ; receives",
+    "train_families_against_it": 269
+   },
+   {
+    "anchors": [
+     "S",
+     "C07AA"
+    ],
+    "arms": {
+     "brinzolamide/timolol": [
+      "timolol",
+      "brinzolamide"
+     ],
+     "dorzolamide/timolol": [
+      "timolol",
+      "dorzolamide"
+     ]
+    },
+    "gold_answer": [
+     "timolol"
+    ],
+    "its_answer": [
+     "timolol",
+     "brinzolamide",
+     "dorzolamide"
+    ],
+    "panel": "new family",
+    "pmcid": "3578670",
+    "pmid": "23440904",
+    "query": "Q2",
+    "rejected_rule": "id ; armOf^-1 ; classOf^-1 ; receives^-1 ; receives",
+    "train_families_against_it": 269
+   },
+   {
+    "anchors": [
+     "S",
+     "A10BA"
+    ],
+    "arms": {
+     "mf (500 mg bd) + gp (2 mg bd) metfromin-glimepiride (mf-gp)": [
+      "glimepiride"
+     ],
+     "mf (500 mg bd) + vg (50 mg bd) metformin-vidagliptin": [
+      "vildagliptin",
+      "metformin"
+     ]
+    },
+    "gold_answer": [
+     "metformin"
+    ],
+    "its_answer": [
+     "vildagliptin",
+     "metformin"
+    ],
+    "panel": "new family",
+    "pmcid": "4504059",
+    "pmid": "26229753",
+    "query": "Q2",
+    "rejected_rule": "id ; armOf^-1 ; classOf^-1 ; receives^-1 ; receives",
+    "train_families_against_it": 269
+   },
+   {
+    "anchors": [
+     "S",
+     "J05AE"
+    ],
+    "arms": {
+     "baseline": [],
+     "efavirenz 600mg (efv group)": [
+      "efavirenz"
+     ],
+     "efavirenz 600mg (efv group), fosamprenavir/ritonavir 1400/100 mg (fpv/r group)": [
+      "efavirenz",
+      "fosamprenavir",
+      "ritonavir"
+     ],
+     "fosamprenavir/ritonavir 1400/100 mg (fpv/r group)": [
+      "fosamprenavir",
+      "ritonavir"
+     ],
+     "fosamprenavir/ritonavir 1400/100 mg (fpv/r group) , efavirenz 600mg (efv group)": [
+      "efavirenz",
+      "fosamprenavir",
+      "ritonavir"
+     ],
+     "fosamprenavir/ritonavir 1400/100 mg (fpv/r group), efavirenz 600mg (efv group)": [
+      "efavirenz",
+      "fosamprenavir",
+      "ritonavir"
+     ]
+    },
+    "gold_answer": [
+     "fosamprenavir",
+     "ritonavir"
+    ],
+    "its_answer": [
+     "efavirenz",
+     "fosamprenavir",
+     "ritonavir"
+    ],
+    "panel": "new family",
+    "pmcid": "3685599",
+    "pmid": "23741991",
+    "query": "Q2",
+    "rejected_rule": "id ; armOf^-1 ; classOf^-1 ; receives^-1 ; receives",
+    "train_families_against_it": 269
+   },
+   {
+    "anchors": [
+     "S",
+     "N01AX"
+    ],
+    "arms": {
+     "combination of propofol (pf) and dexmedetomidine (dex) (combination group)": [
+      "dexmedetomidine",
+      "propofol"
+     ],
+     "pf alone (pf group)": []
+    },
+    "gold_answer": [
+     "propofol"
+    ],
+    "its_answer": [
+     "dexmedetomidine",
+     "propofol"
+    ],
+    "panel": "new family",
+    "pmcid": "5766333",
+    "pmid": "29340293",
+    "query": "Q2",
+    "rejected_rule": "id ; armOf^-1 ; classOf^-1 ; receives^-1 ; receives",
+    "train_families_against_it": 269
+   },
+   {
+    "anchors": [
+     "S",
+     "C10AA"
+    ],
+    "arms": {
+     "10 mg rosuvastatin over 4 months": [
+      "rosuvastatin"
+     ],
+     "10 mg rosuvastatin over 4 months with selenium (150 î1⁄4g/d) supplementation.": [
+      "rosuvastatin",
+      "selenium"
+     ],
+     "10 mg rosuvastatin over 4 months with zinc (30 mg/d) and selenium (150 î1⁄4g/d) supplementation.": [
+      "zinc",
+      "rosuvastatin",
+      "selenium"
+     ],
+     "10 mg rosuvastatin over 4 months with zinc (30 mg/d) supplementation.": [
+      "zinc",
+      "rosuvastatin"
+     ]
+    },
+    "gold_answer": [
+     "rosuvastatin"
+    ],
+    "its_answer": [
+     "zinc",
+     "rosuvastatin",
+     "selenium"
+    ],
+    "panel": "new family",
+    "pmcid": "4365008",
+    "pmid": "25785441",
+    "query": "Q2",
+    "rejected_rule": "id ; armOf^-1 ; classOf^-1 ; receives^-1 ; receives",
+    "train_families_against_it": 269
+   },
+   {
+    "anchors": [
+     "S",
+     "A01AC"
+    ],
+    "arms": {
+     "pentoxifylline alone (group 1)": [
+      "pentoxifylline"
+     ],
+     "pentoxifylline plus prednisolone (group 2)": [
+      "pentoxifylline",
+      "prednisolone"
+     ]
+    },
+    "gold_answer": [
+     "prednisolone"
+    ],
+    "its_answer": [
+     "pentoxifylline",
+     "prednisolone"
+    ],
+    "panel": "new family",
+    "pmcid": "4199180",
+    "pmid": "25328799",
+    "query": "Q2",
+    "rejected_rule": "id ; armOf^-1 ; classOf^-1 ; receives^-1 ; receives",
+    "train_families_against_it": 269
+   },
+   {
+    "anchors": [
+     "S",
+     "ciclesonide"
+    ],
+    "arms": {
+     "ciclesonide + levocetirizine": [
+      "ciclesonide",
+      "levocetirizine"
+     ],
+     "levocetirizine": [
+      "levocetirizine"
+     ]
+    },
+    "gold_answer": [
+     "ciclesonide + levocetirizine"
+    ],
+    "its_answer": [
+     "ciclesonide + levocetirizine",
+     "levocetirizine"
+    ],
+    "panel": "new family",
+    "pmcid": "4341337",
+    "pmid": "25729623",
+    "query": "S1",
+    "rejected_rule": "armOf^-1 ; receives ; receives^-1 ; receives ; receives^-1",
+    "train_families_against_it": 174
+   },
+   {
+    "anchors": [
+     "S",
+     "sulfadoxine"
+    ],
+    "arms": {
+     "artemether-lumefantrine (al)": [
+      "artemether",
+      "lumefantrine"
+     ],
+     "chlorproguanil-dapsone (cpd)": [
+      "dapsone"
+     ],
+     "sulphadoxine-pyrimethamine (sp)": [
+      "sulfadoxine",
+      "pyrimethamine"
+     ],
+     "sulphadoxine-pyrimethamine (sp) or chlorproguanil-dapsone (cpd)": [
+      "sulfadoxine",
+      "dapsone",
+      "pyrimethamine"
+     ]
+    },
+    "gold_answer": [
+     "sulphadoxine-pyrimethamine (sp)",
+     "sulphadoxine-pyrimethamine (sp) or chlorproguanil-dapsone (cpd)"
+    ],
+    "its_answer": [
+     "chlorproguanil-dapsone (cpd)",
+     "sulphadoxine-pyrimethamine (sp)",
+     "sulphadoxine-pyrimethamine (sp) or chlorproguanil-dapsone (cpd)"
+    ],
+    "panel": "new family",
+    "pmcid": "2744923",
+    "pmid": "19709418",
+    "query": "S1",
+    "rejected_rule": "armOf^-1 ; receives ; receives^-1 ; receives ; receives^-1",
+    "train_families_against_it": 174
+   },
+   {
+    "anchors": [
+     "S",
+     "thiamine"
+    ],
+    "arms": {
+     "1250 iu of vitamin a; vitamin a and 10 mg of zinc;": [
+      "zinc"
+     ],
+     "vitamin a, zinc, vitamins b1, b2, b6, b12, c, d, e, and k and copper, iodine, iron, and niacin": [
+      "thiamine",
+      "zinc",
+      "copper",
+      "iodine",
+      "niacin",
+      "iron"
+     ]
+    },
+    "gold_answer": [
+     "vitamin a, zinc, vitamins b1, b2, b6, b12, c, d, e, and k and copper, iodine, iron, and niacin"
+    ],
+    "its_answer": [
+     "1250 iu of vitamin a; vitamin a and 10 mg of zinc;",
+     "vitamin a, zinc, vitamins b1, b2, b6, b12, c, d, e, and k and copper, iodine, iron, and niacin"
+    ],
+    "panel": "new family",
+    "pmcid": "1891438",
+    "pmid": "17593956",
+    "query": "S1",
+    "rejected_rule": "armOf^-1 ; receives ; receives^-1 ; receives ; receives^-1",
+    "train_families_against_it": 174
+   },
+   {
+    "anchors": [
+     "S",
+     "brinzolamide"
+    ],
+    "arms": {
+     "brinzolamide/timolol": [
+      "timolol",
+      "brinzolamide"
+     ],
+     "dorzolamide/timolol": [
+      "timolol",
+      "dorzolamide"
+     ]
+    },
+    "gold_answer": [
+     "brinzolamide/timolol"
+    ],
+    "its_answer": [
+     "brinzolamide/timolol",
+     "dorzolamide/timolol"
+    ],
+    "panel": "new family",
+    "pmcid": "3578670",
+    "pmid": "23440904",
+    "query": "S1",
+    "rejected_rule": "armOf^-1 ; receives ; receives^-1 ; receives ; receives^-1",
+    "train_families_against_it": 174
+   },
+   {
+    "anchors": [
+     "S",
+     "efavirenz"
+    ],
+    "arms": {
+     "baseline": [],
+     "efavirenz 600mg (efv group)": [
+      "efavirenz"
+     ],
+     "efavirenz 600mg (efv group), fosamprenavir/ritonavir 1400/100 mg (fpv/r group)": [
+      "efavirenz",
+      "fosamprenavir",
+      "ritonavir"
+     ],
+     "fosamprenavir/ritonavir 1400/100 mg (fpv/r group)": [
+      "fosamprenavir",
+      "ritonavir"
+     ],
+     "fosamprenavir/ritonavir 1400/100 mg (fpv/r group) , efavirenz 600mg (efv group)": [
+      "efavirenz",
+      "fosamprenavir",
+      "ritonavir"
+     ],
+     "fosamprenavir/ritonavir 1400/100 mg (fpv/r group), efavirenz 600mg (efv group)": [
+      "efavirenz",
+      "fosamprenavir",
+      "ritonavir"
+     ]
+    },
+    "gold_answer": [
+     "efavirenz 600mg (efv group)",
+     "efavirenz 600mg (efv group), fosamprenavir/ritonavir 1400/100 mg (fpv/r group)",
+     "fosamprenavir/ritonavir 1400/100 mg (fpv/r group) , efavirenz 600mg (efv group)",
+     "fosamprenavir/ritonavir 1400/100 mg (fpv/r group), efavirenz 600mg (efv group)"
+    ],
+    "its_answer": [
+     "efavirenz 600mg (efv group)",
+     "efavirenz 600mg (efv group), fosamprenavir/ritonavir 1400/100 mg (fpv/r group)",
+     "fosamprenavir/ritonavir 1400/100 mg (fpv/r group)",
+     "fosamprenavir/ritonavir 1400/100 mg (fpv/r group) , efavirenz 600mg (efv group)",
+     "fosamprenavir/ritonavir 1400/100 mg (fpv/r group), efavirenz 600mg (efv group)"
+    ],
+    "panel": "new family",
+    "pmcid": "3685599",
+    "pmid": "23741991",
+    "query": "S1",
+    "rejected_rule": "armOf^-1 ; receives ; receives^-1 ; receives ; receives^-1",
+    "train_families_against_it": 174
+   },
+   {
+    "anchors": [
+     "S",
+     "zinc"
+    ],
+    "arms": {
+     "10 mg rosuvastatin over 4 months": [
+      "rosuvastatin"
+     ],
+     "10 mg rosuvastatin over 4 months with selenium (150 î1⁄4g/d) supplementation.": [
+      "rosuvastatin",
+      "selenium"
+     ],
+     "10 mg rosuvastatin over 4 months with zinc (30 mg/d) and selenium (150 î1⁄4g/d) supplementation.": [
+      "zinc",
+      "rosuvastatin",
+      "selenium"
+     ],
+     "10 mg rosuvastatin over 4 months with zinc (30 mg/d) supplementation.": [
+      "zinc",
+      "rosuvastatin"
+     ]
+    },
+    "gold_answer": [
+     "10 mg rosuvastatin over 4 months with zinc (30 mg/d) and selenium (150 î1⁄4g/d) supplementation.",
+     "10 mg rosuvastatin over 4 months with zinc (30 mg/d) supplementation."
+    ],
+    "its_answer": [
+     "10 mg rosuvastatin over 4 months",
+     "10 mg rosuvastatin over 4 months with selenium (150 î1⁄4g/d) supplementation.",
+     "10 mg rosuvastatin over 4 months with zinc (30 mg/d) and selenium (150 î1⁄4g/d) supplementation.",
+     "10 mg rosuvastatin over 4 months with zinc (30 mg/d) supplementation."
+    ],
+    "panel": "new family",
+    "pmcid": "4365008",
+    "pmid": "25785441",
+    "query": "S1",
+    "rejected_rule": "armOf^-1 ; receives ; receives^-1 ; receives ; receives^-1",
+    "train_families_against_it": 174
+   },
+   {
+    "anchors": [
+     "S",
+     "prednisolone"
+    ],
+    "arms": {
+     "pentoxifylline alone (group 1)": [
+      "pentoxifylline"
+     ],
+     "pentoxifylline plus prednisolone (group 2)": [
+      "pentoxifylline",
+      "prednisolone"
+     ]
+    },
+    "gold_answer": [
+     "pentoxifylline plus prednisolone (group 2)"
+    ],
+    "its_answer": [
+     "pentoxifylline alone (group 1)",
+     "pentoxifylline plus prednisolone (group 2)"
+    ],
+    "panel": "new family",
+    "pmcid": "4199180",
+    "pmid": "25328799",
+    "query": "S1",
+    "rejected_rule": "armOf^-1 ; receives ; receives^-1 ; receives ; receives^-1",
+    "train_families_against_it": 174
+   },
+   {
+    "anchors": [
+     "S",
+     "water"
+    ],
+    "arms": {
+     "20-30 grams of lactulose orally or by a nasogastric tube, or 200 grams of lactulose enema by a rectal tube": [
+      "lactulose"
+     ],
+     "peg–lactulose group received the 20-30 grams of lactulose of oral or rectal lactulose, plus 280 grams of peg in 4 liters of water orally as a single dose in 30-120 minutes": [
+      "water",
+      "lactulose"
+     ]
+    },
+    "gold_answer": [
+     "peg–lactulose group received the 20-30 grams of lactulose of oral or rectal lactulose, plus 280 grams of peg in 4 liters of water orally as a single dose in 30-120 minutes"
+    ],
+    "its_answer": [
+     "20-30 grams of lactulose orally or by a nasogastric tube, or 200 grams of lactulose enema by a rectal tube",
+     "peg–lactulose group received the 20-30 grams of lactulose of oral or rectal lactulose, plus 280 grams of peg in 4 liters of water orally as a single dose in 30-120 minutes"
+    ],
+    "panel": "new family",
+    "pmcid": "5308129",
+    "pmid": "28316761",
+    "query": "S1",
+    "rejected_rule": "armOf^-1 ; receives ; receives^-1 ; receives ; receives^-1",
+    "train_families_against_it": 174
+   },
+   {
+    "anchors": [
+     "S",
+     "cloxacillin"
+    ],
+    "arms": {
+     "telavancin": [
+      "telavancin"
+     ],
+     "vancomycin": [
+      "vancomycin"
+     ],
+     "vancomycin + cloxacillin": [
+      "vancomycin",
+      "cloxacillin"
+     ]
+    },
+    "gold_answer": [
+     "vancomycin + cloxacillin"
+    ],
+    "its_answer": [
+     "vancomycin",
+     "vancomycin + cloxacillin"
+    ],
+    "panel": "new family",
+    "pmcid": "2503659",
+    "pmid": "18728713",
+    "query": "S1",
+    "rejected_rule": "armOf^-1 ; receives ; receives^-1 ; receives ; receives^-1",
+    "train_families_against_it": 174
+   },
+   {
+    "anchors": [
+     "S",
+     "omeprazole"
+    ],
+    "arms": {
+     "iv pantoprazole (40 mg every day) for up to 14 days": [
+      "pantoprazole"
+     ],
+     "treatment with omeprazole suspension 2 mg/ml (40 mg every day), pantoprazole suspension 2 mg/ml (40 mg every day)": [
+      "pantoprazole",
+      "omeprazole"
+     ]
+    },
+    "gold_answer": [
+     "treatment with omeprazole suspension 2 mg/ml (40 mg every day), pantoprazole suspension 2 mg/ml (40 mg every day)"
+    ],
+    "its_answer": [
+     "iv pantoprazole (40 mg every day) for up to 14 days",
+     "treatment with omeprazole suspension 2 mg/ml (40 mg every day), pantoprazole suspension 2 mg/ml (40 mg every day)"
+    ],
+    "panel": "new family",
+    "pmcid": "4296406",
+    "pmid": "25624646",
+    "query": "S1",
+    "rejected_rule": "armOf^-1 ; receives ; receives^-1 ; receives ; receives^-1",
+    "train_families_against_it": 174
+   },
+   {
+    "anchors": [
+     "transversus abdominis plane block (tap)",
+     "dec"
+    ],
+    "arms": {
+     "control": [],
+     "control or transversus abdominis plane block (tap)": [],
+     "ilioinguinal and iliohypogastric nerve block (ili+ihg)": [],
+     "transversus abdominis plane block (tap)": [],
+     "transversus abdominis plane block (tap) or ilioinguinal and iliohypogastric nerve block (ili+ihg)": []
+    },
+    "gold_answer": [],
+    "its_answer": [
+     "pain intensity in the pacu and morphine consumption"
+    ],
+    "panel": "new family",
+    "pmcid": "5001793",
+    "pmid": "27487311",
+    "query": "Q1",
+    "rejected_rule": "intArm^-1 ; outcomeOf ; label^-1 ; outcomeOf ; id",
+    "train_families_against_it": 182
+   },
+   {
+    "anchors": [
+     "triamcinolone acetonide",
+     "dec"
+    ],
+    "arms": {
+     "no treatment": [],
+     "propolis gel": [
+      "propolis"
+     ],
+     "triamcinolone acetonide": [
+      "triamcinolone"
+     ]
+    },
+    "gold_answer": [],
+    "its_answer": [
+     "erythema"
+    ],
+    "panel": "new family",
+    "pmcid": "5863413",
+    "pmid": "29599587",
+    "query": "Q1",
+    "rejected_rule": "intArm^-1 ; outcomeOf ; label^-1 ; outcomeOf ; id",
+    "train_families_against_it": 182
+   },
+   {
+    "anchors": [
+     "multivitamins",
+     "nsd"
+    ],
+    "arms": {
+     "multivitamins": [],
+     "placebo": [
+      "placebo"
+     ],
+     "zinc": [
+      "zinc"
+     ],
+     "zinc + multivitamin": [
+      "zinc"
+     ]
+    },
+    "gold_answer": [],
+    "its_answer": [
+     "hemoglobin after 18 months"
+    ],
+    "panel": "new family",
+    "pmcid": "5762262",
+    "pmid": "28876332",
+    "query": "Q1",
+    "rejected_rule": "intArm^-1 ; outcomeOf ; label^-1 ; outcomeOf ; id",
+    "train_families_against_it": 182
+   },
+   {
+    "anchors": [
+     "efavirenz 600mg (efv group)",
+     "nsd"
+    ],
+    "arms": {
+     "baseline": [],
+     "efavirenz 600mg (efv group)": [
+      "efavirenz"
+     ],
+     "efavirenz 600mg (efv group), fosamprenavir/ritonavir 1400/100 mg (fpv/r group)": [
+      "efavirenz",
+      "fosamprenavir",
+      "ritonavir"
+     ],
+     "fosamprenavir/ritonavir 1400/100 mg (fpv/r group)": [
+      "fosamprenavir",
+      "ritonavir"
+     ],
+     "fosamprenavir/ritonavir 1400/100 mg (fpv/r group) , efavirenz 600mg (efv group)": [
+      "efavirenz",
+      "fosamprenavir",
+      "ritonavir"
+     ],
+     "fosamprenavir/ritonavir 1400/100 mg (fpv/r group), efavirenz 600mg (efv group)": [
+      "efavirenz",
+      "fosamprenavir",
+      "ritonavir"
+     ]
+    },
+    "gold_answer": [],
+    "its_answer": [
+     "fibrinogen"
+    ],
+    "panel": "new family",
+    "pmcid": "3685599",
+    "pmid": "23741991",
+    "query": "Q1",
+    "rejected_rule": "intArm^-1 ; outcomeOf ; label^-1 ; outcomeOf ; id",
+    "train_families_against_it": 182
+   },
+   {
+    "anchors": [
+     "fulvestrant 500 mg on day 1 plus anastrozole 1 mg/day for 14 to 21 days (f + a);",
+     "dec"
+    ],
+    "arms": {
+     "fulvestrant 500 mg on day 1 plus anastrozole 1 mg/day for 14 to 21 days (f + a);": [
+      "fulvestrant",
+      "anastrozole"
+     ],
+     "fulvestrant 500 mg on day 1 plus anastrozole 1 mg/day for 14 to 21 days (f + a); fulvestrant placebo plus anastrozole (a)": [
+      "fulvestrant",
+      "placebo",
+      "anastrozole"
+     ],
+     "fulvestrant 500 mg on day 1 plus anastrozole 1 mg/day for 14 to 21 days (f + a); fulvestrant plus anastrozole placebo (f)": [
+      "fulvestrant",
+      "placebo",
+      "anastrozole"
+     ],
+     "fulvestrant placebo plus anastrozole (a)": [
+      "placebo",
+      "anastrozole"
+     ],
+     "fulvestrant plus anastrozole placebo (f)": [
+      "fulvestrant",
+      "placebo"
+     ]
+    },
+    "gold_answer": [],
+    "its_answer": [
+     "mean estrogen-receptor (er) expression"
+    ],
+    "panel": "new family",
+    "pmcid": "3672778",
+    "pmid": "23497452",
+    "query": "Q1",
+    "rejected_rule": "intArm^-1 ; outcomeOf ; label^-1 ; outcomeOf ; id",
+    "train_families_against_it": 182
+   },
+   {
+    "anchors": [
+     "dexmedetomidine",
+     "inc"
+    ],
+    "arms": {
+     "dexmedetomidine": [
+      "dexmedetomidine"
+     ],
+     "fluid resuscitation and norepinephrine infusion (sd0)": [
+      "norepinephrine"
+     ],
+     "propofol sd1": [
+      "propofol"
+     ],
+     "propofol sd1 and sd2": [
+      "propofol"
+     ],
+     "propofol sd2": [
+      "propofol"
+     ]
+    },
+    "gold_answer": [],
+    "its_answer": [
+     "pulse pressure variation (ppv) and stroke volume variation (svv)"
+    ],
+    "panel": "new family",
+    "pmcid": "4069535",
+    "pmid": "",
+    "query": "Q1",
+    "rejected_rule": "intArm^-1 ; outcomeOf ; label^-1 ; outcomeOf ; id",
+    "train_families_against_it": 182
+   },
+   {
+    "anchors": [
+     "cognitive rehabilitation protocol",
+     "nsd"
+    ],
+    "arms": {
+     "baseline": [],
+     "cognitive rehabilitation protocol": [],
+     "placebo": [
+      "placebo"
+     ]
+    },
+    "gold_answer": [],
+    "its_answer": [
+     "the neurotrophin brain-derived neurotrophic factor (bdnf)"
+    ],
+    "panel": "new family",
+    "pmcid": "4360779",
+    "pmid": "25852518",
+    "query": "Q1",
+    "rejected_rule": "intArm^-1 ; outcomeOf ; label^-1 ; outcomeOf ; id",
+    "train_families_against_it": 182
+   },
+   {
+    "anchors": [
+     "(met+nac), metformin (met),",
+     "inc"
+    ],
+    "arms": {
+     "(met+nac), metformin (met),": [
+      "metformin"
+     ],
+     "control": [],
+     "n-acetylcysteine (nac)": [
+      "acetylcysteine"
+     ]
+    },
+    "gold_answer": [],
+    "its_answer": [
+     "gdf-9 expression"
+    ],
+    "panel": "new family",
+    "pmcid": "5641458",
+    "pmid": "29043702",
+    "query": "Q1",
+    "rejected_rule": "intArm^-1 ; outcomeOf ; label^-1 ; outcomeOf ; id",
+    "train_families_against_it": 182
+   },
+   {
+    "anchors": [
+     "chlorhexidene mouthrinse",
+     "nsd"
+    ],
+    "arms": {
+     "aloe vera mouthrinse": [
+      "Aloe vera preparation"
+     ],
+     "chlorhexidene mouthrinse": [],
+     "placebo": [
+      "placebo"
+     ]
+    },
+    "gold_answer": [],
+    "its_answer": [
+     "plaque levels"
+    ],
+    "panel": "new family",
+    "pmcid": "4006208",
+    "pmid": "24795515",
+    "query": "Q1",
+    "rejected_rule": "intArm^-1 ; outcomeOf ; label^-1 ; outcomeOf ; id",
+    "train_families_against_it": 182
+   },
+   {
+    "anchors": [
+     "exercise at 1657 m of altitude plus pomegranate extract (altpomx)",
+     "nsd"
+    ],
+    "arms": {
+     "cycling time trial to exhaustion at 100%vo2max at 1657 m of altitude (alt)": [],
+     "cycling time trial to exhaustion at 100%vo2max at sea-level (sea)": [],
+     "exercise at 1657 m of altitude plus placebo (altplac)": [
+      "placebo"
+     ],
+     "exercise at 1657 m of altitude plus pomegranate extract (altpomx)": [
+      "pomegranate extract"
+     ],
+     "exercise at sea-level plus placebo (seaplac)": [
+      "placebo"
+     ],
+     "exercise at sea-level plus pomegranate extract (seapomx)": [
+      "pomegranate extract"
+     ],
+     "placebo (plac)": [
+      "placebo"
+     ],
+     "pomegranate extract (pomx)": [
+      "pomegranate extract"
+     ]
+    },
+    "gold_answer": [],
+    "its_answer": [
+     "level of vo2 max after 5 minutes into cycling time trial to exhaustion at 100%vo2max"
+    ],
+    "panel": "new family",
+    "pmcid": "5452353",
+    "pmid": "28572749",
+    "query": "Q1",
+    "rejected_rule": "intArm^-1 ; outcomeOf ; label^-1 ; outcomeOf ; id",
+    "train_families_against_it": 182
+   }
+  ]
+ },
+ "check: exact names only, protocol": {
+  "disagreements": [],
+  "nearest_cases": [
+   {
+    "anchors": [
+     "S",
+     "N02AB"
+    ],
+    "arms": {
+     "group i - alfentanil, group ii - fentanyl": [
+      "fentanyl",
+      "alfentanil"
+     ],
+     "group iii - sufentanil": [
+      "sufentanil"
+     ]
+    },
+    "gold_answer": [
+     "fentanyl"
+    ],
+    "its_answer": [
+     "fentanyl",
+     "alfentanil"
+    ],
+    "panel": "unseen drug pair",
+    "pmcid": "3961020",
+    "pmid": "24660155",
+    "query": "Q2",
+    "rejected_rule": "id ; armOf^-1 ; classOf^-1 ; receives^-1 ; receives",
+    "train_families_against_it": 105
+   },
+   {
+    "anchors": [
+     "S",
+     "N01BB"
+    ],
+    "arms": {
+     "levobupivacaine + normal saline": [
+      "levobupivacaine"
+     ],
+     "levobupivacaine + saline": [
+      "levobupivacaine"
+     ],
+     "nalbuphine + levobupivacaine": [
+      "levobupivacaine",
+      "nalbuphine"
+     ],
+     "nalbuphine hydrochloride": [
+      "nalbuphine"
+     ],
+     "nalbuphine hydrochloride in addition to levobupivacaine": [
+      "levobupivacaine",
+      "nalbuphine"
+     ],
+     "normal saline in addition to levobupivacaine": [
+      "levobupivacaine"
+     ]
+    },
+    "gold_answer": [
+     "levobupivacaine"
+    ],
+    "its_answer": [
+     "levobupivacaine",
+     "nalbuphine"
+    ],
+    "panel": "unseen drug pair",
+    "pmcid": "5341634",
+    "pmid": "28298754",
+    "query": "Q2",
+    "rejected_rule": "id ; armOf^-1 ; classOf^-1 ; receives^-1 ; receives",
+    "train_families_against_it": 105
+   },
+   {
+    "anchors": [
+     "S",
+     "L01AA"
+    ],
+    "arms": {
+     "busulfan plus cyclophosphamide": [
+      "busulfan",
+      "cyclophosphamide"
+     ],
+     "busulfan plus fludarabine": [
+      "busulfan",
+      "fludarabine"
+     ]
+    },
+    "gold_answer": [
+     "cyclophosphamide"
+    ],
+    "its_answer": [
+     "busulfan",
+     "cyclophosphamide"
+    ],
+    "panel": "unseen drug pair",
+    "pmcid": "3571894",
+    "pmid": "23394705",
+    "query": "Q2",
+    "rejected_rule": "id ; armOf^-1 ; classOf^-1 ; receives^-1 ; receives",
+    "train_families_against_it": 105
+   },
+   {
+    "anchors": [
+     "S",
+     "L01CD"
+    ],
+    "arms": {
+     "bth1677 arm ( intravenous [iv] bth1677, 4&amp;nbsp;mg/kg, weekly; iv bevacizumab, 15&amp;nbsp;mg/kg, once each 3-week cycle [q3w]; iv carboplatin, 6&amp;nbsp;mg/ml/min calvert formula area-under-the-curve, q3w; and iv paclitaxel, 200&amp;nbsp;mg/m2, q3w)": [
+      "bevacizumab",
+      "carboplatin",
+      "paclitaxel"
+     ],
+     "bth1677 arm ( intravenous [iv] bth1677, 4&nbsp;mg/kg, weekly; iv bevacizumab, 15&nbsp;mg/kg, once each 3-week cycle [q3w]; iv carboplatin, 6&nbsp;mg/ml/min calvert formula area-under-the-curve, q3w; and iv paclitaxel, 200&nbsp;mg/m2, q3w)": [
+      "bevacizumab",
+      "carboplatin",
+      "paclitaxel"
+     ],
+     "control arm ( bevacizumab/carboplatin/paclitaxel as above)": [
+      "bevacizumab",
+      "carboplatin",
+      "paclitaxel"
+     ]
+    },
+    "gold_answer": [
+     "paclitaxel"
+    ],
+    "its_answer": [
+     "bevacizumab",
+     "carboplatin",
+     "paclitaxel"
+    ],
+    "panel": "unseen drug pair",
+    "pmcid": "5830087",
+    "pmid": "29486797",
+    "query": "Q2",
+    "rejected_rule": "id ; armOf^-1 ; classOf^-1 ; receives^-1 ; receives",
+    "train_families_against_it": 105
+   },
+   {
+    "anchors": [
+     "S",
+     "A06AH"
+    ],
+    "arms": {
+     "control": [],
+     "placebo analgesic + haloperidol": [
+      "haloperidol",
+      "placebo"
+     ],
+     "placebo analgesic + naloxone": [
+      "naloxone",
+      "placebo"
+     ],
+     "placebo analgesic alone": [
+      "placebo"
+     ]
+    },
+    "gold_answer": [
+     "naloxone"
+    ],
+    "its_answer": [
+     "naloxone",
+     "placebo"
+    ],
+    "panel": "unseen drug pair",
+    "pmcid": "4658539",
+    "pmid": "26602173",
+    "query": "Q2",
+    "rejected_rule": "id ; armOf^-1 ; classOf^-1 ; receives^-1 ; receives",
+    "train_families_against_it": 105
+   },
+   {
+    "anchors": [
+     "S",
+     "N01AH"
+    ],
+    "arms": {
+     "dexmedetomidine": [
+      "dexmedetomidine"
+     ],
+     "propofol + remifentanil": [
+      "remifentanil",
+      "propofol"
+     ]
+    },
+    "gold_answer": [
+     "remifentanil"
+    ],
+    "its_answer": [
+     "remifentanil",
+     "propofol"
+    ],
+    "panel": "new family",
+    "pmcid": "5776520",
+    "pmid": "29434802",
+    "query": "Q2",
+    "rejected_rule": "id ; armOf^-1 ; classOf^-1 ; receives^-1 ; receives",
+    "train_families_against_it": 105
+   },
+   {
+    "anchors": [
+     "S",
+     "D04AA"
+    ],
+    "arms": {
+     "1 week with clemastine and levocetirizine": [
+      "clemastine",
+      "levocetirizine"
+     ],
+     "placebo": [
+      "placebo"
+     ]
+    },
+    "gold_answer": [
+     "clemastine"
+    ],
+    "its_answer": [
+     "clemastine",
+     "levocetirizine"
+    ],
+    "panel": "unseen drug pair",
+    "pmcid": "5831281",
+    "pmid": "29507561",
+    "query": "Q2",
+    "rejected_rule": "id ; armOf^-1 ; classOf^-1 ; receives^-1 ; receives",
+    "train_families_against_it": 105
+   },
+   {
+    "anchors": [
+     "S",
+     "G02CC"
+    ],
+    "arms": {
+     "etoricoxib 90 mg once daily": [
+      "etoricoxib"
+     ],
+     "etoricoxib 90 mg once daily, naproxen 500 mg twice daily": [
+      "etoricoxib",
+      "naproxen"
+     ],
+     "naproxen 500 mg twice daily": [
+      "naproxen"
+     ],
+     "placebo": [
+      "placebo"
+     ]
+    },
+    "gold_answer": [
+     "naproxen"
+    ],
+    "its_answer": [
+     "etoricoxib",
+     "naproxen"
+    ],
+    "panel": "unseen drug pair",
+    "pmcid": "115849",
+    "pmid": "12033987",
+    "query": "Q2",
+    "rejected_rule": "id ; armOf^-1 ; classOf^-1 ; receives^-1 ; receives",
+    "train_families_against_it": 105
+   },
+   {
+    "anchors": [
+     "S",
+     "R01AD"
+    ],
+    "arms": {
+     "ciclesonide + levocetirizine": [
+      "ciclesonide",
+      "levocetirizine"
+     ],
+     "levocetirizine": [
+      "levocetirizine"
+     ]
+    },
+    "gold_answer": [
+     "ciclesonide"
+    ],
+    "its_answer": [
+     "ciclesonide",
+     "levocetirizine"
+    ],
+    "panel": "unseen drug pair",
+    "pmcid": "4341337",
+    "pmid": "25729623",
+    "query": "Q2",
+    "rejected_rule": "id ; armOf^-1 ; classOf^-1 ; receives^-1 ; receives",
+    "train_families_against_it": 105
+   },
+   {
+    "anchors": [
+     "S",
+     "D10AX"
+    ],
+    "arms": {
+     "artemether-lumefantrine (al)": [
+      "artemether",
+      "lumefantrine"
+     ],
+     "chlorproguanil-dapsone (cpd)": [
+      "dapsone"
+     ],
+     "sulphadoxine-pyrimethamine (sp)": [
+      "sulfadoxine",
+      "pyrimethamine"
+     ],
+     "sulphadoxine-pyrimethamine (sp) or chlorproguanil-dapsone (cpd)": [
+      "sulfadoxine",
+      "dapsone",
+      "pyrimethamine"
+     ]
+    },
+    "gold_answer": [
+     "dapsone"
+    ],
+    "its_answer": [
+     "sulfadoxine",
+     "dapsone",
+     "pyrimethamine"
+    ],
+    "panel": "unseen drug pair",
+    "pmcid": "2744923",
+    "pmid": "19709418",
+    "query": "Q2",
+    "rejected_rule": "id ; armOf^-1 ; classOf^-1 ; receives^-1 ; receives",
+    "train_families_against_it": 105
+   },
+   {
+    "anchors": [
+     "S",
+     "levobupivacaine"
+    ],
+    "arms": {
+     "levobupivacaine + normal saline": [
+      "levobupivacaine"
+     ],
+     "levobupivacaine + saline": [
+      "levobupivacaine"
+     ],
+     "nalbuphine + levobupivacaine": [
+      "levobupivacaine",
+      "nalbuphine"
+     ],
+     "nalbuphine hydrochloride": [
+      "nalbuphine"
+     ],
+     "nalbuphine hydrochloride in addition to levobupivacaine": [
+      "levobupivacaine",
+      "nalbuphine"
+     ],
+     "normal saline in addition to levobupivacaine": [
+      "levobupivacaine"
+     ]
+    },
+    "gold_answer": [
+     "levobupivacaine + normal saline",
+     "levobupivacaine + saline",
+     "nalbuphine + levobupivacaine",
+     "nalbuphine hydrochloride in addition to levobupivacaine",
+     "normal saline in addition to levobupivacaine"
+    ],
+    "its_answer": [
+     "levobupivacaine + normal saline",
+     "levobupivacaine + saline",
+     "nalbuphine + levobupivacaine",
+     "nalbuphine hydrochloride",
+     "nalbuphine hydrochloride in addition to levobupivacaine",
+     "normal saline in addition to levobupivacaine"
+    ],
+    "panel": "unseen drug pair",
+    "pmcid": "5341634",
+    "pmid": "28298754",
+    "query": "S1",
+    "rejected_rule": "armOf^-1 ; receives ; receives^-1 ; receives ; receives^-1",
+    "train_families_against_it": 44
+   },
+   {
+    "anchors": [
+     "S",
+     "fludarabine"
+    ],
+    "arms": {
+     "busulfan plus cyclophosphamide": [
+      "busulfan",
+      "cyclophosphamide"
+     ],
+     "busulfan plus fludarabine": [
+      "busulfan",
+      "fludarabine"
+     ]
+    },
+    "gold_answer": [
+     "busulfan plus fludarabine"
+    ],
+    "its_answer": [
+     "busulfan plus cyclophosphamide",
+     "busulfan plus fludarabine"
+    ],
+    "panel": "unseen drug pair",
+    "pmcid": "3571894",
+    "pmid": "23394705",
+    "query": "S1",
+    "rejected_rule": "armOf^-1 ; receives ; receives^-1 ; receives ; receives^-1",
+    "train_families_against_it": 44
+   },
+   {
+    "anchors": [
+     "S",
+     "haloperidol"
+    ],
+    "arms": {
+     "control": [],
+     "placebo analgesic + haloperidol": [
+      "haloperidol",
+      "placebo"
+     ],
+     "placebo analgesic + naloxone": [
+      "naloxone",
+      "placebo"
+     ],
+     "placebo analgesic alone": [
+      "placebo"
+     ]
+    },
+    "gold_answer": [
+     "placebo analgesic + haloperidol"
+    ],
+    "its_answer": [
+     "placebo analgesic + haloperidol",
+     "placebo analgesic + naloxone",
+     "placebo analgesic alone"
+    ],
+    "panel": "unseen drug pair",
+    "pmcid": "4658539",
+    "pmid": "26602173",
+    "query": "S1",
+    "rejected_rule": "armOf^-1 ; receives ; receives^-1 ; receives ; receives^-1",
+    "train_families_against_it": 44
+   },
+   {
+    "anchors": [
+     "S",
+     "vitamin D"
+    ],
+    "arms": {
+     "calcium": [
+      "calcium"
+     ],
+     "placebo": [
+      "placebo"
+     ],
+     "vitamin d + calcium": [
+      "vitamin D",
+      "calcium"
+     ]
+    },
+    "gold_answer": [
+     "vitamin d + calcium"
+    ],
+    "its_answer": [
+     "calcium",
+     "vitamin d + calcium"
+    ],
+    "panel": "unseen drug pair",
+    "pmcid": "5228186",
+    "pmid": "28079136",
+    "query": "S1",
+    "rejected_rule": "armOf^-1 ; receives ; receives^-1 ; receives ; receives^-1",
+    "train_families_against_it": 44
+   },
+   {
+    "anchors": [
+     "S",
+     "etoricoxib"
+    ],
+    "arms": {
+     "etoricoxib 90 mg once daily": [
+      "etoricoxib"
+     ],
+     "etoricoxib 90 mg once daily, naproxen 500 mg twice daily": [
+      "etoricoxib",
+      "naproxen"
+     ],
+     "naproxen 500 mg twice daily": [
+      "naproxen"
+     ],
+     "placebo": [
+      "placebo"
+     ]
+    },
+    "gold_answer": [
+     "etoricoxib 90 mg once daily",
+     "etoricoxib 90 mg once daily, naproxen 500 mg twice daily"
+    ],
+    "its_answer": [
+     "etoricoxib 90 mg once daily",
+     "etoricoxib 90 mg once daily, naproxen 500 mg twice daily",
+     "naproxen 500 mg twice daily"
+    ],
+    "panel": "unseen drug pair",
+    "pmcid": "115849",
+    "pmid": "12033987",
+    "query": "S1",
+    "rejected_rule": "armOf^-1 ; receives ; receives^-1 ; receives ; receives^-1",
+    "train_families_against_it": 44
+   },
+   {
+    "anchors": [
+     "S",
+     "ciclesonide"
+    ],
+    "arms": {
+     "ciclesonide + levocetirizine": [
+      "ciclesonide",
+      "levocetirizine"
+     ],
+     "levocetirizine": [
+      "levocetirizine"
+     ]
+    },
+    "gold_answer": [
+     "ciclesonide + levocetirizine"
+    ],
+    "its_answer": [
+     "ciclesonide + levocetirizine",
+     "levocetirizine"
+    ],
+    "panel": "unseen drug pair",
+    "pmcid": "4341337",
+    "pmid": "25729623",
+    "query": "S1",
+    "rejected_rule": "armOf^-1 ; receives ; receives^-1 ; receives ; receives^-1",
+    "train_families_against_it": 44
+   },
+   {
+    "anchors": [
+     "S",
+     "sulfadoxine"
+    ],
+    "arms": {
+     "artemether-lumefantrine (al)": [
+      "artemether",
+      "lumefantrine"
+     ],
+     "chlorproguanil-dapsone (cpd)": [
+      "dapsone"
+     ],
+     "sulphadoxine-pyrimethamine (sp)": [
+      "sulfadoxine",
+      "pyrimethamine"
+     ],
+     "sulphadoxine-pyrimethamine (sp) or chlorproguanil-dapsone (cpd)": [
+      "sulfadoxine",
+      "dapsone",
+      "pyrimethamine"
+     ]
+    },
+    "gold_answer": [
+     "sulphadoxine-pyrimethamine (sp)",
+     "sulphadoxine-pyrimethamine (sp) or chlorproguanil-dapsone (cpd)"
+    ],
+    "its_answer": [
+     "chlorproguanil-dapsone (cpd)",
+     "sulphadoxine-pyrimethamine (sp)",
+     "sulphadoxine-pyrimethamine (sp) or chlorproguanil-dapsone (cpd)"
+    ],
+    "panel": "unseen drug pair",
+    "pmcid": "2744923",
+    "pmid": "19709418",
+    "query": "S1",
+    "rejected_rule": "armOf^-1 ; receives ; receives^-1 ; receives ; receives^-1",
+    "train_families_against_it": 44
+   },
+   {
+    "anchors": [
+     "S",
+     "copper"
+    ],
+    "arms": {
+     "1250 iu of vitamin a; vitamin a and 10 mg of zinc;": [
+      "zinc"
+     ],
+     "vitamin a, zinc, vitamins b1, b2, b6, b12, c, d, e, and k and copper, iodine, iron, and niacin": [
+      "zinc",
+      "copper",
+      "iodine",
+      "niacin",
+      "iron"
+     ]
+    },
+    "gold_answer": [
+     "vitamin a, zinc, vitamins b1, b2, b6, b12, c, d, e, and k and copper, iodine, iron, and niacin"
+    ],
+    "its_answer": [
+     "1250 iu of vitamin a; vitamin a and 10 mg of zinc;",
+     "vitamin a, zinc, vitamins b1, b2, b6, b12, c, d, e, and k and copper, iodine, iron, and niacin"
+    ],
+    "panel": "unseen drug pair",
+    "pmcid": "1891438",
+    "pmid": "17593956",
+    "query": "S1",
+    "rejected_rule": "armOf^-1 ; receives ; receives^-1 ; receives ; receives^-1",
+    "train_families_against_it": 44
+   },
+   {
+    "anchors": [
+     "S",
+     "docetaxel"
+    ],
+    "arms": {
+     "adjuvant dose-dense doxorubicin-cyclophosphamide (ddac)": [
+      "cyclophosphamide"
+     ],
+     "docetaxel-doxorubicin-cyclophosphamide (tac)": [
+      "cyclophosphamide",
+      "docetaxel"
+     ]
+    },
+    "gold_answer": [
+     "docetaxel-doxorubicin-cyclophosphamide (tac)"
+    ],
+    "its_answer": [
+     "adjuvant dose-dense doxorubicin-cyclophosphamide (ddac)",
+     "docetaxel-doxorubicin-cyclophosphamide (tac)"
+    ],
+    "panel": "unseen drug pair",
+    "pmcid": "5768344",
+    "pmid": "29371927",
+    "query": "S1",
+    "rejected_rule": "armOf^-1 ; receives ; receives^-1 ; receives ; receives^-1",
+    "train_families_against_it": 44
+   },
+   {
+    "anchors": [
+     "S",
+     "formoterol"
+    ],
+    "arms": {
+     "budesonide pressurised inhaler": [],
+     "budesonide/formoterol dry-powder inhaler": [
+      "budesonide"
+     ],
+     "hydrofluoroalkane pressurised inhaler of budesonide/formoterol": [
+      "budesonide",
+      "formoterol"
+     ]
+    },
+    "gold_answer": [
+     "hydrofluoroalkane pressurised inhaler of budesonide/formoterol"
+    ],
+    "its_answer": [
+     "budesonide/formoterol dry-powder inhaler",
+     "hydrofluoroalkane pressurised inhaler of budesonide/formoterol"
+    ],
+    "panel": "unseen drug pair",
+    "pmcid": "2228375",
+    "pmid": "17887990",
+    "query": "S1",
+    "rejected_rule": "armOf^-1 ; receives ; receives^-1 ; receives ; receives^-1",
+    "train_families_against_it": 44
+   },
+   {
+    "anchors": [
+     "left dorsolateral prefrontal cortex (dlpfc) anodal transcranial direct current stimulation (tdcs)",
+     "nsd"
+    ],
+    "arms": {
+     "left dorsolateral prefrontal cortex (dlpfc) anodal transcranial direct current stimulation (tdcs)": [],
+     "right dorsolateral prefrontal cortex (dlpfc) anodal transcranial direct current stimulation (tdcs)": [],
+     "sham stimulation": [
+      "placebo"
+     ]
+    },
+    "gold_answer": [],
+    "its_answer": [
+     "overall working memory (wm) performance in autism spectrum disorder (asd)"
+    ],
+    "panel": "new family",
+    "pmcid": "5534041",
+    "pmid": "28775825",
+    "query": "Q1",
+    "rejected_rule": "intArm^-1 ; outcomeOf ; label^-1 ; outcomeOf ; id",
+    "train_families_against_it": 141
+   },
+   {
+    "anchors": [
+     "placebo analgesic + haloperidol",
+     "inc"
+    ],
+    "arms": {
+     "control": [],
+     "placebo analgesic + haloperidol": [
+      "haloperidol",
+      "placebo"
+     ],
+     "placebo analgesic + naloxone": [
+      "naloxone",
+      "placebo"
+     ],
+     "placebo analgesic alone": [
+      "placebo"
+     ]
+    },
+    "gold_answer": [],
+    "its_answer": [
+     "th-like immunoreactive cells"
+    ],
+    "panel": "unseen drug pair",
+    "pmcid": "4658539",
+    "pmid": "26602173",
+    "query": "Q1",
+    "rejected_rule": "intArm^-1 ; outcomeOf ; label^-1 ; outcomeOf ; id",
+    "train_families_against_it": 141
+   },
+   {
+    "anchors": [
+     "triamcinolone acetonide",
+     "dec"
+    ],
+    "arms": {
+     "no treatment": [],
+     "propolis gel": [
+      "propolis"
+     ],
+     "triamcinolone acetonide": [
+      "triamcinolone"
+     ]
+    },
+    "gold_answer": [],
+    "its_answer": [
+     "erythema"
+    ],
+    "panel": "unseen drug pair",
+    "pmcid": "5863413",
+    "pmid": "29599587",
+    "query": "Q1",
+    "rejected_rule": "intArm^-1 ; outcomeOf ; label^-1 ; outcomeOf ; id",
+    "train_families_against_it": 141
+   },
+   {
+    "anchors": [
+     "diet intervention",
+     "nsd"
+    ],
+    "arms": {
+     "control": [],
+     "diet intervention": [],
+     "exercise intervention": []
+    },
+    "gold_answer": [],
+    "its_answer": [
+     "fasting insulin",
+     "ldl cholesterol"
+    ],
+    "panel": "new family",
+    "pmcid": "3917884",
+    "pmid": "24516621",
+    "query": "Q1",
+    "rejected_rule": "intArm^-1 ; outcomeOf ; label^-1 ; outcomeOf ; id",
+    "train_families_against_it": 141
+   },
+   {
+    "anchors": [
+     "etoricoxib 90 mg once daily",
+     "inc"
+    ],
+    "arms": {
+     "etoricoxib 90 mg once daily": [
+      "etoricoxib"
+     ],
+     "etoricoxib 90 mg once daily, naproxen 500 mg twice daily": [
+      "etoricoxib",
+      "naproxen"
+     ],
+     "naproxen 500 mg twice daily": [
+      "naproxen"
+     ],
+     "placebo": [
+      "placebo"
+     ]
+    },
+    "gold_answer": [],
+    "its_answer": [
+     "patient global assessment of disease activity; investigator global assessment of disease activity; tender joint count; swollen joint count; patient global assessment of pain;health assessment questionnaire disability ; serum c-reactive protein; acr20 responder criteria; discontinuation due to lack of efficacy"
+    ],
+    "panel": "unseen drug pair",
+    "pmcid": "115849",
+    "pmid": "12033987",
+    "query": "Q1",
+    "rejected_rule": "intArm^-1 ; outcomeOf ; label^-1 ; outcomeOf ; id",
+    "train_families_against_it": 141
+   },
+   {
+    "anchors": [
+     "ketamine group women",
+     "nsd"
+    ],
+    "arms": {
+     "ketamine group": [
+      "ketamine"
+     ],
+     "ketamine group men": [
+      "ketamine"
+     ],
+     "ketamine group women": [
+      "ketamine"
+     ],
+     "placebo group": [
+      "placebo"
+     ],
+     "placebo group men": [
+      "placebo"
+     ],
+     "placebo group women": [
+      "placebo"
+     ]
+    },
+    "gold_answer": [],
+    "its_answer": [
+     "the maximal change in the curve during the observation period (δmax)"
+    ],
+    "panel": "unseen drug pair",
+    "pmcid": "5737852",
+    "pmid": "29099972",
+    "query": "Q1",
+    "rejected_rule": "intArm^-1 ; outcomeOf ; label^-1 ; outcomeOf ; id",
+    "train_families_against_it": 141
+   },
+   {
+    "anchors": [
+     "language enhanced attention and focus mi training condition (mi-leaf)",
+     "inc"
+    ],
+    "arms": {
+     "baseline": [],
+     "language enhanced attention and focus mi training condition (mi-leaf)": [],
+     "language enhanced attention and focus mi training condition (mi-leaf), mi training (mi-au)": [],
+     "mi training (mi-au)": []
+    },
+    "gold_answer": [],
+    "its_answer": [
+     "motivational interviewing (mi) knowledge"
+    ],
+    "panel": "new family",
+    "pmcid": "5539943",
+    "pmid": "28122270",
+    "query": "Q1",
+    "rejected_rule": "intArm^-1 ; outcomeOf ; label^-1 ; outcomeOf ; id",
+    "train_families_against_it": 141
+   },
+   {
+    "anchors": [
+     "control group (cg)",
+     "inc"
+    ],
+    "arms": {
+     "baseline": [],
+     "control group (cg)": [],
+     "neurofeedback training group (nftg)": []
+    },
+    "gold_answer": [],
+    "its_answer": [
+     "δ wave, the θ wave, the α wave, the β wave, and the sensory motor rhythm (smr)"
+    ],
+    "panel": "new family",
+    "pmcid": "5088157",
+    "pmid": "27821966",
+    "query": "Q1",
+    "rejected_rule": "intArm^-1 ; outcomeOf ; label^-1 ; outcomeOf ; id",
+    "train_families_against_it": 141
+   },
+   {
+    "anchors": [
+     "bitter gourd juice at fbs range between 120 to 300mg per dl",
+     "dec"
+    ],
+    "arms": {
+     "baseline": [],
+     "bitter gourd juice at fbs range between 120 to 300mg per dl": [],
+     "knol-khol, ash gourd juice respectively in the same range": []
+    },
+    "gold_answer": [],
+    "its_answer": [
+     "the mean blood glucose concentration"
+    ],
+    "panel": "new family",
+    "pmcid": "5634755",
+    "pmid": "29034203",
+    "query": "Q1",
+    "rejected_rule": "intArm^-1 ; outcomeOf ; label^-1 ; outcomeOf ; id",
+    "train_families_against_it": 141
+   },
+   {
+    "anchors": [
+     "methylprednisolone group",
+     "nsd"
+    ],
+    "arms": {
+     "lignocaine group": [
+      "lidocaine"
+     ],
+     "methylprednisolone group": [
+      "methylprednisolone"
+     ],
+     "saline group": []
+    },
+    "gold_answer": [],
+    "its_answer": [
+     "pain"
+    ],
+    "panel": "unseen class",
+    "pmcid": "5125190",
+    "pmid": "27942060",
+    "query": "Q1",
+    "rejected_rule": "intArm^-1 ; outcomeOf ; label^-1 ; outcomeOf ; id",
+    "train_families_against_it": 141
+   }
+  ]
+ },
+ "check: placebo not in pairs, protocol": {
+  "disagreements": [],
+  "nearest_cases": [
+   {
+    "anchors": [
+     "S",
+     "N02AB"
+    ],
+    "arms": {
+     "group i - alfentanil, group ii - fentanyl": [
+      "fentanyl",
+      "alfentanil"
+     ],
+     "group iii - sufentanil": [
+      "sufentanil"
+     ]
+    },
+    "gold_answer": [
+     "fentanyl"
+    ],
+    "its_answer": [
+     "fentanyl",
+     "alfentanil"
+    ],
+    "panel": "unseen drug pair",
+    "pmcid": "3961020",
+    "pmid": "24660155",
+    "query": "Q2",
+    "rejected_rule": "id ; armOf^-1 ; classOf^-1 ; receives^-1 ; receives",
+    "train_families_against_it": 105
+   },
+   {
+    "anchors": [
+     "S",
+     "N01BB"
+    ],
+    "arms": {
+     "levobupivacaine + normal saline": [
+      "levobupivacaine"
+     ],
+     "levobupivacaine + saline": [
+      "levobupivacaine"
+     ],
+     "nalbuphine + levobupivacaine": [
+      "levobupivacaine",
+      "nalbuphine"
+     ],
+     "nalbuphine hydrochloride": [
+      "nalbuphine"
+     ],
+     "nalbuphine hydrochloride in addition to levobupivacaine": [
+      "levobupivacaine",
+      "nalbuphine"
+     ],
+     "normal saline in addition to levobupivacaine": [
+      "levobupivacaine"
+     ]
+    },
+    "gold_answer": [
+     "levobupivacaine"
+    ],
+    "its_answer": [
+     "levobupivacaine",
+     "nalbuphine"
+    ],
+    "panel": "unseen drug pair",
+    "pmcid": "5341634",
+    "pmid": "28298754",
+    "query": "Q2",
+    "rejected_rule": "id ; armOf^-1 ; classOf^-1 ; receives^-1 ; receives",
+    "train_families_against_it": 105
+   },
+   {
+    "anchors": [
+     "S",
+     "L01AA"
+    ],
+    "arms": {
+     "busulfan plus cyclophosphamide": [
+      "busulfan",
+      "cyclophosphamide"
+     ],
+     "busulfan plus fludarabine": [
+      "busulfan",
+      "fludarabine"
+     ]
+    },
+    "gold_answer": [
+     "cyclophosphamide"
+    ],
+    "its_answer": [
+     "busulfan",
+     "cyclophosphamide"
+    ],
+    "panel": "unseen drug pair",
+    "pmcid": "3571894",
+    "pmid": "23394705",
+    "query": "Q2",
+    "rejected_rule": "id ; armOf^-1 ; classOf^-1 ; receives^-1 ; receives",
+    "train_families_against_it": 105
+   },
+   {
+    "anchors": [
+     "S",
+     "L01CD"
+    ],
+    "arms": {
+     "bth1677 arm ( intravenous [iv] bth1677, 4&amp;nbsp;mg/kg, weekly; iv bevacizumab, 15&amp;nbsp;mg/kg, once each 3-week cycle [q3w]; iv carboplatin, 6&amp;nbsp;mg/ml/min calvert formula area-under-the-curve, q3w; and iv paclitaxel, 200&amp;nbsp;mg/m2, q3w)": [
+      "bevacizumab",
+      "carboplatin",
+      "paclitaxel"
+     ],
+     "bth1677 arm ( intravenous [iv] bth1677, 4&nbsp;mg/kg, weekly; iv bevacizumab, 15&nbsp;mg/kg, once each 3-week cycle [q3w]; iv carboplatin, 6&nbsp;mg/ml/min calvert formula area-under-the-curve, q3w; and iv paclitaxel, 200&nbsp;mg/m2, q3w)": [
+      "bevacizumab",
+      "carboplatin",
+      "paclitaxel"
+     ],
+     "control arm ( bevacizumab/carboplatin/paclitaxel as above)": [
+      "bevacizumab",
+      "carboplatin",
+      "paclitaxel"
+     ]
+    },
+    "gold_answer": [
+     "paclitaxel"
+    ],
+    "its_answer": [
+     "bevacizumab",
+     "carboplatin",
+     "paclitaxel"
+    ],
+    "panel": "unseen drug pair",
+    "pmcid": "5830087",
+    "pmid": "29486797",
+    "query": "Q2",
+    "rejected_rule": "id ; armOf^-1 ; classOf^-1 ; receives^-1 ; receives",
+    "train_families_against_it": 105
+   },
+   {
+    "anchors": [
+     "S",
+     "A06AH"
+    ],
+    "arms": {
+     "control": [],
+     "placebo analgesic + haloperidol": [
+      "haloperidol",
+      "placebo"
+     ],
+     "placebo analgesic + naloxone": [
+      "naloxone",
+      "placebo"
+     ],
+     "placebo analgesic alone": [
+      "placebo"
+     ]
+    },
+    "gold_answer": [
+     "naloxone"
+    ],
+    "its_answer": [
+     "naloxone",
+     "placebo"
+    ],
+    "panel": "new family",
+    "pmcid": "4658539",
+    "pmid": "26602173",
+    "query": "Q2",
+    "rejected_rule": "id ; armOf^-1 ; classOf^-1 ; receives^-1 ; receives",
+    "train_families_against_it": 105
+   },
+   {
+    "anchors": [
+     "S",
+     "N01AH"
+    ],
+    "arms": {
+     "dexmedetomidine": [
+      "dexmedetomidine"
+     ],
+     "propofol + remifentanil": [
+      "remifentanil",
+      "propofol"
+     ]
+    },
+    "gold_answer": [
+     "remifentanil"
+    ],
+    "its_answer": [
+     "remifentanil",
+     "propofol"
+    ],
+    "panel": "unseen drug pair",
+    "pmcid": "5776520",
+    "pmid": "29434802",
+    "query": "Q2",
+    "rejected_rule": "id ; armOf^-1 ; classOf^-1 ; receives^-1 ; receives",
+    "train_families_against_it": 105
+   },
+   {
+    "anchors": [
+     "S",
+     "D04AA"
+    ],
+    "arms": {
+     "1 week with clemastine and levocetirizine": [
+      "clemastine",
+      "levocetirizine"
+     ],
+     "placebo": [
+      "placebo"
+     ]
+    },
+    "gold_answer": [
+     "clemastine"
+    ],
+    "its_answer": [
+     "clemastine",
+     "levocetirizine"
+    ],
+    "panel": "new family",
+    "pmcid": "5831281",
+    "pmid": "29507561",
+    "query": "Q2",
+    "rejected_rule": "id ; armOf^-1 ; classOf^-1 ; receives^-1 ; receives",
+    "train_families_against_it": 105
+   },
+   {
+    "anchors": [
+     "S",
+     "G02CC"
+    ],
+    "arms": {
+     "etoricoxib 90 mg once daily": [
+      "etoricoxib"
+     ],
+     "etoricoxib 90 mg once daily, naproxen 500 mg twice daily": [
+      "etoricoxib",
+      "naproxen"
+     ],
+     "naproxen 500 mg twice daily": [
+      "naproxen"
+     ],
+     "placebo": [
+      "placebo"
+     ]
+    },
+    "gold_answer": [
+     "naproxen"
+    ],
+    "its_answer": [
+     "etoricoxib",
+     "naproxen"
+    ],
+    "panel": "new family",
+    "pmcid": "115849",
+    "pmid": "12033987",
+    "query": "Q2",
+    "rejected_rule": "id ; armOf^-1 ; classOf^-1 ; receives^-1 ; receives",
+    "train_families_against_it": 105
+   },
+   {
+    "anchors": [
+     "S",
+     "R01AD"
+    ],
+    "arms": {
+     "ciclesonide + levocetirizine": [
+      "ciclesonide",
+      "levocetirizine"
+     ],
+     "levocetirizine": [
+      "levocetirizine"
+     ]
+    },
+    "gold_answer": [
+     "ciclesonide"
+    ],
+    "its_answer": [
+     "ciclesonide",
+     "levocetirizine"
+    ],
+    "panel": "unseen drug pair",
+    "pmcid": "4341337",
+    "pmid": "25729623",
+    "query": "Q2",
+    "rejected_rule": "id ; armOf^-1 ; classOf^-1 ; receives^-1 ; receives",
+    "train_families_against_it": 105
+   },
+   {
+    "anchors": [
+     "S",
+     "D10AX"
+    ],
+    "arms": {
+     "artemether-lumefantrine (al)": [
+      "artemether",
+      "lumefantrine"
+     ],
+     "chlorproguanil-dapsone (cpd)": [
+      "dapsone"
+     ],
+     "sulphadoxine-pyrimethamine (sp)": [
+      "sulfadoxine",
+      "pyrimethamine"
+     ],
+     "sulphadoxine-pyrimethamine (sp) or chlorproguanil-dapsone (cpd)": [
+      "sulfadoxine",
+      "dapsone",
+      "pyrimethamine"
+     ]
+    },
+    "gold_answer": [
+     "dapsone"
+    ],
+    "its_answer": [
+     "sulfadoxine",
+     "dapsone",
+     "pyrimethamine"
+    ],
+    "panel": "unseen drug pair",
+    "pmcid": "2744923",
+    "pmid": "19709418",
+    "query": "Q2",
+    "rejected_rule": "id ; armOf^-1 ; classOf^-1 ; receives^-1 ; receives",
+    "train_families_against_it": 105
+   },
+   {
+    "anchors": [
+     "S",
+     "levobupivacaine"
+    ],
+    "arms": {
+     "levobupivacaine + normal saline": [
+      "levobupivacaine"
+     ],
+     "levobupivacaine + saline": [
+      "levobupivacaine"
+     ],
+     "nalbuphine + levobupivacaine": [
+      "levobupivacaine",
+      "nalbuphine"
+     ],
+     "nalbuphine hydrochloride": [
+      "nalbuphine"
+     ],
+     "nalbuphine hydrochloride in addition to levobupivacaine": [
+      "levobupivacaine",
+      "nalbuphine"
+     ],
+     "normal saline in addition to levobupivacaine": [
+      "levobupivacaine"
+     ]
+    },
+    "gold_answer": [
+     "levobupivacaine + normal saline",
+     "levobupivacaine + saline",
+     "nalbuphine + levobupivacaine",
+     "nalbuphine hydrochloride in addition to levobupivacaine",
+     "normal saline in addition to levobupivacaine"
+    ],
+    "its_answer": [
+     "levobupivacaine + normal saline",
+     "levobupivacaine + saline",
+     "nalbuphine + levobupivacaine",
+     "nalbuphine hydrochloride",
+     "nalbuphine hydrochloride in addition to levobupivacaine",
+     "normal saline in addition to levobupivacaine"
+    ],
+    "panel": "unseen drug pair",
+    "pmcid": "5341634",
+    "pmid": "28298754",
+    "query": "S1",
+    "rejected_rule": "armOf^-1 ; receives ; receives^-1 ; receives ; receives^-1",
+    "train_families_against_it": 40
+   },
+   {
+    "anchors": [
+     "S",
+     "fludarabine"
+    ],
+    "arms": {
+     "busulfan plus cyclophosphamide": [
+      "busulfan",
+      "cyclophosphamide"
+     ],
+     "busulfan plus fludarabine": [
+      "busulfan",
+      "fludarabine"
+     ]
+    },
+    "gold_answer": [
+     "busulfan plus fludarabine"
+    ],
+    "its_answer": [
+     "busulfan plus cyclophosphamide",
+     "busulfan plus fludarabine"
+    ],
+    "panel": "unseen drug pair",
+    "pmcid": "3571894",
+    "pmid": "23394705",
+    "query": "S1",
+    "rejected_rule": "armOf^-1 ; receives ; receives^-1 ; receives ; receives^-1",
+    "train_families_against_it": 40
+   },
+   {
+    "anchors": [
+     "S",
+     "haloperidol"
+    ],
+    "arms": {
+     "control": [],
+     "placebo analgesic + haloperidol": [
+      "haloperidol",
+      "placebo"
+     ],
+     "placebo analgesic + naloxone": [
+      "naloxone",
+      "placebo"
+     ],
+     "placebo analgesic alone": [
+      "placebo"
+     ]
+    },
+    "gold_answer": [
+     "placebo analgesic + haloperidol"
+    ],
+    "its_answer": [
+     "placebo analgesic + haloperidol",
+     "placebo analgesic + naloxone",
+     "placebo analgesic alone"
+    ],
+    "panel": "new family",
+    "pmcid": "4658539",
+    "pmid": "26602173",
+    "query": "S1",
+    "rejected_rule": "armOf^-1 ; receives ; receives^-1 ; receives ; receives^-1",
+    "train_families_against_it": 40
+   },
+   {
+    "anchors": [
+     "S",
+     "vitamin D"
+    ],
+    "arms": {
+     "calcium": [
+      "calcium"
+     ],
+     "placebo": [
+      "placebo"
+     ],
+     "vitamin d + calcium": [
+      "vitamin D",
+      "calcium"
+     ]
+    },
+    "gold_answer": [
+     "vitamin d + calcium"
+    ],
+    "its_answer": [
+     "calcium",
+     "vitamin d + calcium"
+    ],
+    "panel": "unseen drug pair",
+    "pmcid": "5228186",
+    "pmid": "28079136",
+    "query": "S1",
+    "rejected_rule": "armOf^-1 ; receives ; receives^-1 ; receives ; receives^-1",
+    "train_families_against_it": 40
+   },
+   {
+    "anchors": [
+     "S",
+     "etoricoxib"
+    ],
+    "arms": {
+     "etoricoxib 90 mg once daily": [
+      "etoricoxib"
+     ],
+     "etoricoxib 90 mg once daily, naproxen 500 mg twice daily": [
+      "etoricoxib",
+      "naproxen"
+     ],
+     "naproxen 500 mg twice daily": [
+      "naproxen"
+     ],
+     "placebo": [
+      "placebo"
+     ]
+    },
+    "gold_answer": [
+     "etoricoxib 90 mg once daily",
+     "etoricoxib 90 mg once daily, naproxen 500 mg twice daily"
+    ],
+    "its_answer": [
+     "etoricoxib 90 mg once daily",
+     "etoricoxib 90 mg once daily, naproxen 500 mg twice daily",
+     "naproxen 500 mg twice daily"
+    ],
+    "panel": "new family",
+    "pmcid": "115849",
+    "pmid": "12033987",
+    "query": "S1",
+    "rejected_rule": "armOf^-1 ; receives ; receives^-1 ; receives ; receives^-1",
+    "train_families_against_it": 40
+   },
+   {
+    "anchors": [
+     "S",
+     "ciclesonide"
+    ],
+    "arms": {
+     "ciclesonide + levocetirizine": [
+      "ciclesonide",
+      "levocetirizine"
+     ],
+     "levocetirizine": [
+      "levocetirizine"
+     ]
+    },
+    "gold_answer": [
+     "ciclesonide + levocetirizine"
+    ],
+    "its_answer": [
+     "ciclesonide + levocetirizine",
+     "levocetirizine"
+    ],
+    "panel": "unseen drug pair",
+    "pmcid": "4341337",
+    "pmid": "25729623",
+    "query": "S1",
+    "rejected_rule": "armOf^-1 ; receives ; receives^-1 ; receives ; receives^-1",
+    "train_families_against_it": 40
+   },
+   {
+    "anchors": [
+     "S",
+     "sulfadoxine"
+    ],
+    "arms": {
+     "artemether-lumefantrine (al)": [
+      "artemether",
+      "lumefantrine"
+     ],
+     "chlorproguanil-dapsone (cpd)": [
+      "dapsone"
+     ],
+     "sulphadoxine-pyrimethamine (sp)": [
+      "sulfadoxine",
+      "pyrimethamine"
+     ],
+     "sulphadoxine-pyrimethamine (sp) or chlorproguanil-dapsone (cpd)": [
+      "sulfadoxine",
+      "dapsone",
+      "pyrimethamine"
+     ]
+    },
+    "gold_answer": [
+     "sulphadoxine-pyrimethamine (sp)",
+     "sulphadoxine-pyrimethamine (sp) or chlorproguanil-dapsone (cpd)"
+    ],
+    "its_answer": [
+     "chlorproguanil-dapsone (cpd)",
+     "sulphadoxine-pyrimethamine (sp)",
+     "sulphadoxine-pyrimethamine (sp) or chlorproguanil-dapsone (cpd)"
+    ],
+    "panel": "unseen drug pair",
+    "pmcid": "2744923",
+    "pmid": "19709418",
+    "query": "S1",
+    "rejected_rule": "armOf^-1 ; receives ; receives^-1 ; receives ; receives^-1",
+    "train_families_against_it": 40
+   },
+   {
+    "anchors": [
+     "S",
+     "thiamine"
+    ],
+    "arms": {
+     "1250 iu of vitamin a; vitamin a and 10 mg of zinc;": [
+      "zinc"
+     ],
+     "vitamin a, zinc, vitamins b1, b2, b6, b12, c, d, e, and k and copper, iodine, iron, and niacin": [
+      "thiamine",
+      "zinc",
+      "copper",
+      "iodine",
+      "niacin",
+      "iron"
+     ]
+    },
+    "gold_answer": [
+     "vitamin a, zinc, vitamins b1, b2, b6, b12, c, d, e, and k and copper, iodine, iron, and niacin"
+    ],
+    "its_answer": [
+     "1250 iu of vitamin a; vitamin a and 10 mg of zinc;",
+     "vitamin a, zinc, vitamins b1, b2, b6, b12, c, d, e, and k and copper, iodine, iron, and niacin"
+    ],
+    "panel": "new family",
+    "pmcid": "1891438",
+    "pmid": "17593956",
+    "query": "S1",
+    "rejected_rule": "armOf^-1 ; receives ; receives^-1 ; receives ; receives^-1",
+    "train_families_against_it": 40
+   },
+   {
+    "anchors": [
+     "S",
+     "docetaxel"
+    ],
+    "arms": {
+     "adjuvant dose-dense doxorubicin-cyclophosphamide (ddac)": [
+      "cyclophosphamide",
+      "doxorubicin"
+     ],
+     "docetaxel-doxorubicin-cyclophosphamide (tac)": [
+      "cyclophosphamide",
+      "doxorubicin",
+      "docetaxel"
+     ]
+    },
+    "gold_answer": [
+     "docetaxel-doxorubicin-cyclophosphamide (tac)"
+    ],
+    "its_answer": [
+     "adjuvant dose-dense doxorubicin-cyclophosphamide (ddac)",
+     "docetaxel-doxorubicin-cyclophosphamide (tac)"
+    ],
+    "panel": "unseen drug pair",
+    "pmcid": "5768344",
+    "pmid": "29371927",
+    "query": "S1",
+    "rejected_rule": "armOf^-1 ; receives ; receives^-1 ; receives ; receives^-1",
+    "train_families_against_it": 40
+   },
+   {
+    "anchors": [
+     "S",
+     "celecoxib"
+    ],
+    "arms": {
+     "baseline": [],
+     "exemestane 25 mg": [
+      "exemestane"
+     ],
+     "exemestane 25 mg day−1±celecoxib 800 mg day−1": [
+      "celecoxib",
+      "exemestane"
+     ]
+    },
+    "gold_answer": [
+     "exemestane 25 mg day−1±celecoxib 800 mg day−1"
+    ],
+    "its_answer": [
+     "exemestane 25 mg",
+     "exemestane 25 mg day−1±celecoxib 800 mg day−1"
+    ],
+    "panel": "unseen drug pair",
+    "pmcid": "4090726",
+    "pmid": "24874483",
+    "query": "S1",
+    "rejected_rule": "armOf^-1 ; receives ; receives^-1 ; receives ; receives^-1",
+    "train_families_against_it": 40
+   },
+   {
+    "anchors": [
+     "left dorsolateral prefrontal cortex (dlpfc) anodal transcranial direct current stimulation (tdcs)",
+     "nsd"
+    ],
+    "arms": {
+     "left dorsolateral prefrontal cortex (dlpfc) anodal transcranial direct current stimulation (tdcs)": [],
+     "right dorsolateral prefrontal cortex (dlpfc) anodal transcranial direct current stimulation (tdcs)": [],
+     "sham stimulation": [
+      "placebo"
+     ]
+    },
+    "gold_answer": [],
+    "its_answer": [
+     "overall working memory (wm) performance in autism spectrum disorder (asd)"
+    ],
+    "panel": "new family",
+    "pmcid": "5534041",
+    "pmid": "28775825",
+    "query": "Q1",
+    "rejected_rule": "intArm^-1 ; outcomeOf ; label^-1 ; outcomeOf ; id",
+    "train_families_against_it": 138
+   },
+   {
+    "anchors": [
+     "placebo analgesic + haloperidol",
+     "inc"
+    ],
+    "arms": {
+     "control": [],
+     "placebo analgesic + haloperidol": [
+      "haloperidol",
+      "placebo"
+     ],
+     "placebo analgesic + naloxone": [
+      "naloxone",
+      "placebo"
+     ],
+     "placebo analgesic alone": [
+      "placebo"
+     ]
+    },
+    "gold_answer": [],
+    "its_answer": [
+     "th-like immunoreactive cells"
+    ],
+    "panel": "new family",
+    "pmcid": "4658539",
+    "pmid": "26602173",
+    "query": "Q1",
+    "rejected_rule": "intArm^-1 ; outcomeOf ; label^-1 ; outcomeOf ; id",
+    "train_families_against_it": 138
+   },
+   {
+    "anchors": [
+     "triamcinolone acetonide",
+     "dec"
+    ],
+    "arms": {
+     "no treatment": [],
+     "propolis gel": [
+      "propolis"
+     ],
+     "triamcinolone acetonide": [
+      "triamcinolone"
+     ]
+    },
+    "gold_answer": [],
+    "its_answer": [
+     "erythema"
+    ],
+    "panel": "unseen drug pair",
+    "pmcid": "5863413",
+    "pmid": "29599587",
+    "query": "Q1",
+    "rejected_rule": "intArm^-1 ; outcomeOf ; label^-1 ; outcomeOf ; id",
+    "train_families_against_it": 138
+   },
+   {
+    "anchors": [
+     "diet intervention",
+     "nsd"
+    ],
+    "arms": {
+     "control": [],
+     "diet intervention": [],
+     "exercise intervention": []
+    },
+    "gold_answer": [],
+    "its_answer": [
+     "fasting insulin",
+     "ldl cholesterol"
+    ],
+    "panel": "new family",
+    "pmcid": "3917884",
+    "pmid": "24516621",
+    "query": "Q1",
+    "rejected_rule": "intArm^-1 ; outcomeOf ; label^-1 ; outcomeOf ; id",
+    "train_families_against_it": 138
+   },
+   {
+    "anchors": [
+     "etoricoxib 90 mg once daily",
+     "inc"
+    ],
+    "arms": {
+     "etoricoxib 90 mg once daily": [
+      "etoricoxib"
+     ],
+     "etoricoxib 90 mg once daily, naproxen 500 mg twice daily": [
+      "etoricoxib",
+      "naproxen"
+     ],
+     "naproxen 500 mg twice daily": [
+      "naproxen"
+     ],
+     "placebo": [
+      "placebo"
+     ]
+    },
+    "gold_answer": [],
+    "its_answer": [
+     "patient global assessment of disease activity; investigator global assessment of disease activity; tender joint count; swollen joint count; patient global assessment of pain;health assessment questionnaire disability ; serum c-reactive protein; acr20 responder criteria; discontinuation due to lack of efficacy"
+    ],
+    "panel": "new family",
+    "pmcid": "115849",
+    "pmid": "12033987",
+    "query": "Q1",
+    "rejected_rule": "intArm^-1 ; outcomeOf ; label^-1 ; outcomeOf ; id",
+    "train_families_against_it": 138
+   },
+   {
+    "anchors": [
+     "ketamine group women",
+     "nsd"
+    ],
+    "arms": {
+     "ketamine group": [
+      "ketamine"
+     ],
+     "ketamine group men": [
+      "ketamine"
+     ],
+     "ketamine group women": [
+      "ketamine"
+     ],
+     "placebo group": [
+      "placebo"
+     ],
+     "placebo group men": [
+      "placebo"
+     ],
+     "placebo group women": [
+      "placebo"
+     ]
+    },
+    "gold_answer": [],
+    "its_answer": [
+     "the maximal change in the curve during the observation period (δmax)"
+    ],
+    "panel": "unseen drug pair",
+    "pmcid": "5737852",
+    "pmid": "29099972",
+    "query": "Q1",
+    "rejected_rule": "intArm^-1 ; outcomeOf ; label^-1 ; outcomeOf ; id",
+    "train_families_against_it": 138
+   },
+   {
+    "anchors": [
+     "language enhanced attention and focus mi training condition (mi-leaf)",
+     "inc"
+    ],
+    "arms": {
+     "baseline": [],
+     "language enhanced attention and focus mi training condition (mi-leaf)": [],
+     "language enhanced attention and focus mi training condition (mi-leaf), mi training (mi-au)": [],
+     "mi training (mi-au)": []
+    },
+    "gold_answer": [],
+    "its_answer": [
+     "motivational interviewing (mi) knowledge"
+    ],
+    "panel": "new family",
+    "pmcid": "5539943",
+    "pmid": "28122270",
+    "query": "Q1",
+    "rejected_rule": "intArm^-1 ; outcomeOf ; label^-1 ; outcomeOf ; id",
+    "train_families_against_it": 138
+   },
+   {
+    "anchors": [
+     "control group (cg)",
+     "inc"
+    ],
+    "arms": {
+     "baseline": [],
+     "control group (cg)": [],
+     "neurofeedback training group (nftg)": []
+    },
+    "gold_answer": [],
+    "its_answer": [
+     "δ wave, the θ wave, the α wave, the β wave, and the sensory motor rhythm (smr)"
+    ],
+    "panel": "new family",
+    "pmcid": "5088157",
+    "pmid": "27821966",
+    "query": "Q1",
+    "rejected_rule": "intArm^-1 ; outcomeOf ; label^-1 ; outcomeOf ; id",
+    "train_families_against_it": 138
+   },
+   {
+    "anchors": [
+     "bitter gourd juice at fbs range between 120 to 300mg per dl",
+     "dec"
+    ],
+    "arms": {
+     "baseline": [],
+     "bitter gourd juice at fbs range between 120 to 300mg per dl": [
+      "Momordica charantia fruit extract"
+     ],
+     "knol-khol, ash gourd juice respectively in the same range": [
+      "S-adenosylmethionine"
+     ]
+    },
+    "gold_answer": [],
+    "its_answer": [
+     "the mean blood glucose concentration"
+    ],
+    "panel": "new family",
+    "pmcid": "5634755",
+    "pmid": "29034203",
+    "query": "Q1",
+    "rejected_rule": "intArm^-1 ; outcomeOf ; label^-1 ; outcomeOf ; id",
+    "train_families_against_it": 138
+   },
+   {
+    "anchors": [
+     "methylprednisolone group",
+     "nsd"
+    ],
+    "arms": {
+     "lignocaine group": [
+      "lidocaine"
+     ],
+     "methylprednisolone group": [
+      "methylprednisolone"
+     ],
+     "saline group": []
+    },
+    "gold_answer": [],
+    "its_answer": [
+     "pain"
+    ],
+    "panel": "unseen drug pair",
+    "pmcid": "5125190",
+    "pmid": "27942060",
+    "query": "Q1",
+    "rejected_rule": "intArm^-1 ; outcomeOf ; label^-1 ; outcomeOf ; id",
+    "train_families_against_it": 138
+   }
+  ]
+ },
+ "protocol": {
+  "disagreements": [],
+  "nearest_cases": [
+   {
+    "anchors": [
+     "S",
+     "N02AB"
+    ],
+    "arms": {
+     "group i - alfentanil, group ii - fentanyl": [
+      "fentanyl",
+      "alfentanil"
+     ],
+     "group iii - sufentanil": [
+      "sufentanil"
+     ]
+    },
+    "gold_answer": [
+     "fentanyl"
+    ],
+    "its_answer": [
+     "fentanyl",
+     "alfentanil"
+    ],
+    "panel": "unseen drug pair",
+    "pmcid": "3961020",
+    "pmid": "24660155",
+    "query": "Q2",
+    "rejected_rule": "id ; armOf^-1 ; classOf^-1 ; receives^-1 ; receives",
+    "train_families_against_it": 135
+   },
+   {
+    "anchors": [
+     "S",
+     "N01BB"
+    ],
+    "arms": {
+     "levobupivacaine + normal saline": [
+      "levobupivacaine"
+     ],
+     "levobupivacaine + saline": [
+      "levobupivacaine"
+     ],
+     "nalbuphine + levobupivacaine": [
+      "levobupivacaine",
+      "nalbuphine"
+     ],
+     "nalbuphine hydrochloride": [
+      "nalbuphine"
+     ],
+     "nalbuphine hydrochloride in addition to levobupivacaine": [
+      "levobupivacaine",
+      "nalbuphine"
+     ],
+     "normal saline in addition to levobupivacaine": [
+      "levobupivacaine"
+     ]
+    },
+    "gold_answer": [
+     "levobupivacaine"
+    ],
+    "its_answer": [
+     "levobupivacaine",
+     "nalbuphine"
+    ],
+    "panel": "unseen drug pair",
+    "pmcid": "5341634",
+    "pmid": "28298754",
+    "query": "Q2",
+    "rejected_rule": "id ; armOf^-1 ; classOf^-1 ; receives^-1 ; receives",
+    "train_families_against_it": 135
+   },
+   {
+    "anchors": [
+     "S",
+     "L01CD"
+    ],
+    "arms": {
+     "bth1677 arm ( intravenous [iv] bth1677, 4&amp;nbsp;mg/kg, weekly; iv bevacizumab, 15&amp;nbsp;mg/kg, once each 3-week cycle [q3w]; iv carboplatin, 6&amp;nbsp;mg/ml/min calvert formula area-under-the-curve, q3w; and iv paclitaxel, 200&amp;nbsp;mg/m2, q3w)": [
+      "bevacizumab",
+      "carboplatin",
+      "paclitaxel"
+     ],
+     "bth1677 arm ( intravenous [iv] bth1677, 4&nbsp;mg/kg, weekly; iv bevacizumab, 15&nbsp;mg/kg, once each 3-week cycle [q3w]; iv carboplatin, 6&nbsp;mg/ml/min calvert formula area-under-the-curve, q3w; and iv paclitaxel, 200&nbsp;mg/m2, q3w)": [
+      "bevacizumab",
+      "carboplatin",
+      "paclitaxel"
+     ],
+     "control arm ( bevacizumab/carboplatin/paclitaxel as above)": [
+      "bevacizumab",
+      "carboplatin",
+      "paclitaxel"
+     ]
+    },
+    "gold_answer": [
+     "paclitaxel"
+    ],
+    "its_answer": [
+     "bevacizumab",
+     "carboplatin",
+     "paclitaxel"
+    ],
+    "panel": "unseen drug pair",
+    "pmcid": "5830087",
+    "pmid": "29486797",
+    "query": "Q2",
+    "rejected_rule": "id ; armOf^-1 ; classOf^-1 ; receives^-1 ; receives",
+    "train_families_against_it": 135
+   },
+   {
+    "anchors": [
+     "S",
+     "A06AH"
+    ],
+    "arms": {
+     "control": [],
+     "placebo analgesic + haloperidol": [
+      "haloperidol",
+      "placebo"
+     ],
+     "placebo analgesic + naloxone": [
+      "naloxone",
+      "placebo"
+     ],
+     "placebo analgesic alone": [
+      "placebo"
+     ]
+    },
+    "gold_answer": [
+     "naloxone"
+    ],
+    "its_answer": [
+     "naloxone",
+     "placebo"
+    ],
+    "panel": "unseen drug pair",
+    "pmcid": "4658539",
+    "pmid": "26602173",
+    "query": "Q2",
+    "rejected_rule": "id ; armOf^-1 ; classOf^-1 ; receives^-1 ; receives",
+    "train_families_against_it": 135
+   },
+   {
+    "anchors": [
+     "S",
+     "N01AH"
+    ],
+    "arms": {
+     "dexmedetomidine": [
+      "dexmedetomidine"
+     ],
+     "propofol + remifentanil": [
+      "remifentanil",
+      "propofol"
+     ]
+    },
+    "gold_answer": [
+     "remifentanil"
+    ],
+    "its_answer": [
+     "remifentanil",
+     "propofol"
+    ],
+    "panel": "new family",
+    "pmcid": "5776520",
+    "pmid": "29434802",
+    "query": "Q2",
+    "rejected_rule": "id ; armOf^-1 ; classOf^-1 ; receives^-1 ; receives",
+    "train_families_against_it": 135
+   },
+   {
+    "anchors": [
+     "S",
+     "D04AA"
+    ],
+    "arms": {
+     "1 week with clemastine and levocetirizine": [
+      "clemastine",
+      "levocetirizine"
+     ],
+     "placebo": [
+      "placebo"
+     ]
+    },
+    "gold_answer": [
+     "clemastine"
+    ],
+    "its_answer": [
+     "clemastine",
+     "levocetirizine"
+    ],
+    "panel": "unseen drug pair",
+    "pmcid": "5831281",
+    "pmid": "29507561",
+    "query": "Q2",
+    "rejected_rule": "id ; armOf^-1 ; classOf^-1 ; receives^-1 ; receives",
+    "train_families_against_it": 135
+   },
+   {
+    "anchors": [
+     "S",
+     "G02CC"
+    ],
+    "arms": {
+     "etoricoxib 90 mg once daily": [
+      "etoricoxib"
+     ],
+     "etoricoxib 90 mg once daily, naproxen 500 mg twice daily": [
+      "etoricoxib",
+      "naproxen"
+     ],
+     "naproxen 500 mg twice daily": [
+      "naproxen"
+     ],
+     "placebo": [
+      "placebo"
+     ]
+    },
+    "gold_answer": [
+     "naproxen"
+    ],
+    "its_answer": [
+     "etoricoxib",
+     "naproxen"
+    ],
+    "panel": "unseen drug pair",
+    "pmcid": "115849",
+    "pmid": "12033987",
+    "query": "Q2",
+    "rejected_rule": "id ; armOf^-1 ; classOf^-1 ; receives^-1 ; receives",
+    "train_families_against_it": 135
+   },
+   {
+    "anchors": [
+     "S",
+     "R01AD"
+    ],
+    "arms": {
+     "ciclesonide + levocetirizine": [
+      "ciclesonide",
+      "levocetirizine"
+     ],
+     "levocetirizine": [
+      "levocetirizine"
+     ]
+    },
+    "gold_answer": [
+     "ciclesonide"
+    ],
+    "its_answer": [
+     "ciclesonide",
+     "levocetirizine"
+    ],
+    "panel": "unseen drug pair",
+    "pmcid": "4341337",
+    "pmid": "25729623",
+    "query": "Q2",
+    "rejected_rule": "id ; armOf^-1 ; classOf^-1 ; receives^-1 ; receives",
+    "train_families_against_it": 135
+   },
+   {
+    "anchors": [
+     "S",
+     "N01AH"
+    ],
+    "arms": {
+     "fentanyl/midazolam": [
+      "fentanyl",
+      "midazolam"
+     ],
+     "remifentanil": [
+      "remifentanil"
+     ]
+    },
+    "gold_answer": [
+     "fentanyl",
+     "remifentanil"
+    ],
+    "its_answer": [
+     "fentanyl",
+     "midazolam",
+     "remifentanil"
+    ],
+    "panel": "unseen drug pair",
+    "pmcid": "4893758",
+    "pmid": "27274520",
+    "query": "Q2",
+    "rejected_rule": "id ; armOf^-1 ; classOf^-1 ; receives^-1 ; receives",
+    "train_families_against_it": 135
+   },
+   {
+    "anchors": [
+     "S",
+     "A11DA"
+    ],
+    "arms": {
+     "1250 iu of vitamin a; vitamin a and 10 mg of zinc;": [
+      "zinc"
+     ],
+     "vitamin a, zinc, vitamins b1, b2, b6, b12, c, d, e, and k and copper, iodine, iron, and niacin": [
+      "thiamine",
+      "zinc",
+      "copper",
+      "iodine",
+      "niacin",
+      "iron"
+     ]
+    },
+    "gold_answer": [
+     "thiamine"
+    ],
+    "its_answer": [
+     "thiamine",
+     "zinc",
+     "copper",
+     "iodine",
+     "niacin",
+     "iron"
+    ],
+    "panel": "new family",
+    "pmcid": "1891438",
+    "pmid": "17593956",
+    "query": "Q2",
+    "rejected_rule": "id ; armOf^-1 ; classOf^-1 ; receives^-1 ; receives",
+    "train_families_against_it": 135
+   },
+   {
+    "anchors": [
+     "S",
+     "levobupivacaine"
+    ],
+    "arms": {
+     "levobupivacaine + normal saline": [
+      "levobupivacaine"
+     ],
+     "levobupivacaine + saline": [
+      "levobupivacaine"
+     ],
+     "nalbuphine + levobupivacaine": [
+      "levobupivacaine",
+      "nalbuphine"
+     ],
+     "nalbuphine hydrochloride": [
+      "nalbuphine"
+     ],
+     "nalbuphine hydrochloride in addition to levobupivacaine": [
+      "levobupivacaine",
+      "nalbuphine"
+     ],
+     "normal saline in addition to levobupivacaine": [
+      "levobupivacaine"
+     ]
+    },
+    "gold_answer": [
+     "levobupivacaine + normal saline",
+     "levobupivacaine + saline",
+     "nalbuphine + levobupivacaine",
+     "nalbuphine hydrochloride in addition to levobupivacaine",
+     "normal saline in addition to levobupivacaine"
+    ],
+    "its_answer": [
+     "levobupivacaine + normal saline",
+     "levobupivacaine + saline",
+     "nalbuphine + levobupivacaine",
+     "nalbuphine hydrochloride",
+     "nalbuphine hydrochloride in addition to levobupivacaine",
+     "normal saline in addition to levobupivacaine"
+    ],
+    "panel": "unseen drug pair",
+    "pmcid": "5341634",
+    "pmid": "28298754",
+    "query": "S1",
+    "rejected_rule": "armOf^-1 ; receives ; receives^-1 ; receives ; receives^-1",
+    "train_families_against_it": 73
+   },
+   {
+    "anchors": [
+     "S",
+     "haloperidol"
+    ],
+    "arms": {
+     "control": [],
+     "placebo analgesic + haloperidol": [
+      "haloperidol",
+      "placebo"
+     ],
+     "placebo analgesic + naloxone": [
+      "naloxone",
+      "placebo"
+     ],
+     "placebo analgesic alone": [
+      "placebo"
+     ]
+    },
+    "gold_answer": [
+     "placebo analgesic + haloperidol"
+    ],
+    "its_answer": [
+     "placebo analgesic + haloperidol",
+     "placebo analgesic + naloxone",
+     "placebo analgesic alone"
+    ],
+    "panel": "unseen drug pair",
+    "pmcid": "4658539",
+    "pmid": "26602173",
+    "query": "S1",
+    "rejected_rule": "armOf^-1 ; receives ; receives^-1 ; receives ; receives^-1",
+    "train_families_against_it": 73
+   },
+   {
+    "anchors": [
+     "S",
+     "vitamin D"
+    ],
+    "arms": {
+     "calcium": [
+      "calcium"
+     ],
+     "placebo": [
+      "placebo"
+     ],
+     "vitamin d + calcium": [
+      "vitamin D",
+      "calcium"
+     ]
+    },
+    "gold_answer": [
+     "vitamin d + calcium"
+    ],
+    "its_answer": [
+     "calcium",
+     "vitamin d + calcium"
+    ],
+    "panel": "unseen drug pair",
+    "pmcid": "5228186",
+    "pmid": "28079136",
+    "query": "S1",
+    "rejected_rule": "armOf^-1 ; receives ; receives^-1 ; receives ; receives^-1",
+    "train_families_against_it": 73
+   },
+   {
+    "anchors": [
+     "S",
+     "etoricoxib"
+    ],
+    "arms": {
+     "etoricoxib 90 mg once daily": [
+      "etoricoxib"
+     ],
+     "etoricoxib 90 mg once daily, naproxen 500 mg twice daily": [
+      "etoricoxib",
+      "naproxen"
+     ],
+     "naproxen 500 mg twice daily": [
+      "naproxen"
+     ],
+     "placebo": [
+      "placebo"
+     ]
+    },
+    "gold_answer": [
+     "etoricoxib 90 mg once daily",
+     "etoricoxib 90 mg once daily, naproxen 500 mg twice daily"
+    ],
+    "its_answer": [
+     "etoricoxib 90 mg once daily",
+     "etoricoxib 90 mg once daily, naproxen 500 mg twice daily",
+     "naproxen 500 mg twice daily"
+    ],
+    "panel": "unseen drug pair",
+    "pmcid": "115849",
+    "pmid": "12033987",
+    "query": "S1",
+    "rejected_rule": "armOf^-1 ; receives ; receives^-1 ; receives ; receives^-1",
+    "train_families_against_it": 73
+   },
+   {
+    "anchors": [
+     "S",
+     "ciclesonide"
+    ],
+    "arms": {
+     "ciclesonide + levocetirizine": [
+      "ciclesonide",
+      "levocetirizine"
+     ],
+     "levocetirizine": [
+      "levocetirizine"
+     ]
+    },
+    "gold_answer": [
+     "ciclesonide + levocetirizine"
+    ],
+    "its_answer": [
+     "ciclesonide + levocetirizine",
+     "levocetirizine"
+    ],
+    "panel": "unseen drug pair",
+    "pmcid": "4341337",
+    "pmid": "25729623",
+    "query": "S1",
+    "rejected_rule": "armOf^-1 ; receives ; receives^-1 ; receives ; receives^-1",
+    "train_families_against_it": 73
+   },
+   {
+    "anchors": [
+     "S",
+     "thiamine"
+    ],
+    "arms": {
+     "1250 iu of vitamin a; vitamin a and 10 mg of zinc;": [
+      "zinc"
+     ],
+     "vitamin a, zinc, vitamins b1, b2, b6, b12, c, d, e, and k and copper, iodine, iron, and niacin": [
+      "thiamine",
+      "zinc",
+      "copper",
+      "iodine",
+      "niacin",
+      "iron"
+     ]
+    },
+    "gold_answer": [
+     "vitamin a, zinc, vitamins b1, b2, b6, b12, c, d, e, and k and copper, iodine, iron, and niacin"
+    ],
+    "its_answer": [
+     "1250 iu of vitamin a; vitamin a and 10 mg of zinc;",
+     "vitamin a, zinc, vitamins b1, b2, b6, b12, c, d, e, and k and copper, iodine, iron, and niacin"
+    ],
+    "panel": "new family",
+    "pmcid": "1891438",
+    "pmid": "17593956",
+    "query": "S1",
+    "rejected_rule": "armOf^-1 ; receives ; receives^-1 ; receives ; receives^-1",
+    "train_families_against_it": 73
+   },
+   {
+    "anchors": [
+     "S",
+     "docetaxel"
+    ],
+    "arms": {
+     "adjuvant dose-dense doxorubicin-cyclophosphamide (ddac)": [
+      "cyclophosphamide",
+      "doxorubicin"
+     ],
+     "docetaxel-doxorubicin-cyclophosphamide (tac)": [
+      "cyclophosphamide",
+      "doxorubicin",
+      "docetaxel"
+     ]
+    },
+    "gold_answer": [
+     "docetaxel-doxorubicin-cyclophosphamide (tac)"
+    ],
+    "its_answer": [
+     "adjuvant dose-dense doxorubicin-cyclophosphamide (ddac)",
+     "docetaxel-doxorubicin-cyclophosphamide (tac)"
+    ],
+    "panel": "unseen drug pair",
+    "pmcid": "5768344",
+    "pmid": "29371927",
+    "query": "S1",
+    "rejected_rule": "armOf^-1 ; receives ; receives^-1 ; receives ; receives^-1",
+    "train_families_against_it": 73
+   },
+   {
+    "anchors": [
+     "S",
+     "formoterol"
+    ],
+    "arms": {
+     "budesonide pressurised inhaler": [],
+     "budesonide/formoterol dry-powder inhaler": [
+      "budesonide"
+     ],
+     "hydrofluoroalkane pressurised inhaler of budesonide/formoterol": [
+      "budesonide",
+      "formoterol"
+     ]
+    },
+    "gold_answer": [
+     "hydrofluoroalkane pressurised inhaler of budesonide/formoterol"
+    ],
+    "its_answer": [
+     "budesonide/formoterol dry-powder inhaler",
+     "hydrofluoroalkane pressurised inhaler of budesonide/formoterol"
+    ],
+    "panel": "unseen drug pair",
+    "pmcid": "2228375",
+    "pmid": "17887990",
+    "query": "S1",
+    "rejected_rule": "armOf^-1 ; receives ; receives^-1 ; receives ; receives^-1",
+    "train_families_against_it": 73
+   },
+   {
+    "anchors": [
+     "S",
+     "etoricoxib"
+    ],
+    "arms": {
+     "duloxetine (d)": [
+      "duloxetine"
+     ],
+     "duloxetine 60 and etoricoxib 120mg (group d/e)": [
+      "etoricoxib",
+      "duloxetine"
+     ],
+     "e, d and d/e groups": [],
+     "etoricoxib (e)": [
+      "etoricoxib"
+     ],
+     "p group": [],
+     "placebo": [
+      "placebo"
+     ],
+     "placebo group (p)": [
+      "placebo"
+     ]
+    },
+    "gold_answer": [
+     "duloxetine 60 and etoricoxib 120mg (group d/e)",
+     "etoricoxib (e)"
+    ],
+    "its_answer": [
+     "duloxetine (d)",
+     "duloxetine 60 and etoricoxib 120mg (group d/e)",
+     "etoricoxib (e)"
+    ],
+    "panel": "unseen drug pair",
+    "pmcid": "5712123",
+    "pmid": "29197345",
+    "query": "S1",
+    "rejected_rule": "armOf^-1 ; receives ; receives^-1 ; receives ; receives^-1",
+    "train_families_against_it": 73
+   },
+   {
+    "anchors": [
+     "S",
+     "ondansetron"
+    ],
+    "arms": {
+     "midazolam 0.75 mg/kg and ondansetron 4 mg in group mo": [
+      "ondansetron",
+      "midazolam"
+     ],
+     "midazolam 0.75 mg/kg in group m": [
+      "midazolam"
+     ],
+     "midazolam 0.75 mg/kg in group m, ondansetron 4 mg in group o": [
+      "ondansetron",
+      "midazolam"
+     ],
+     "midazolam 0.75 mg/kg in group m, ondansetron 4 mg in group o, and saline 0.90% in group s": [
+      "ondansetron",
+      "midazolam"
+     ],
+     "midazolam 0.75 mg/kg in group m, ondansetron 4 mg in group o, midazolam 0.75 mg/kg and ondansetron 4 mg in group mo": [
+      "ondansetron",
+      "midazolam"
+     ],
+     "ondansetron 4 mg in group o": [
+      "ondansetron"
+     ],
+     "saline 0.90% in group s": []
+    },
+    "gold_answer": [
+     "midazolam 0.75 mg/kg and ondansetron 4 mg in group mo",
+     "midazolam 0.75 mg/kg in group m, ondansetron 4 mg in group o",
+     "midazolam 0.75 mg/kg in group m, ondansetron 4 mg in group o, and saline 0.90% in group s",
+     "midazolam 0.75 mg/kg in group m, ondansetron 4 mg in group o, midazolam 0.75 mg/kg and ondansetron 4 mg in group mo",
+     "ondansetron 4 mg in group o"
+    ],
+    "its_answer": [
+     "midazolam 0.75 mg/kg and ondansetron 4 mg in group mo",
+     "midazolam 0.75 mg/kg in group m",
+     "midazolam 0.75 mg/kg in group m, ondansetron 4 mg in group o",
+     "midazolam 0.75 mg/kg in group m, ondansetron 4 mg in group o, and saline 0.90% in group s",
+     "midazolam 0.75 mg/kg in group m, ondansetron 4 mg in group o, midazolam 0.75 mg/kg and ondansetron 4 mg in group mo",
+     "ondansetron 4 mg in group o"
+    ],
+    "panel": "new family",
+    "pmcid": "4776542",
+    "pmid": "26985431",
+    "query": "S1",
+    "rejected_rule": "armOf^-1 ; receives ; receives^-1 ; receives ; receives^-1",
+    "train_families_against_it": 73
+   },
+   {
+    "anchors": [
+     "left dorsolateral prefrontal cortex (dlpfc) anodal transcranial direct current stimulation (tdcs)",
+     "nsd"
+    ],
+    "arms": {
+     "left dorsolateral prefrontal cortex (dlpfc) anodal transcranial direct current stimulation (tdcs)": [],
+     "right dorsolateral prefrontal cortex (dlpfc) anodal transcranial direct current stimulation (tdcs)": [],
+     "sham stimulation": [
+      "placebo"
+     ]
+    },
+    "gold_answer": [],
+    "its_answer": [
+     "overall working memory (wm) performance in autism spectrum disorder (asd)"
+    ],
+    "panel": "new family",
+    "pmcid": "5534041",
+    "pmid": "28775825",
+    "query": "Q1",
+    "rejected_rule": "intArm^-1 ; outcomeOf ; label^-1 ; outcomeOf ; id",
+    "train_families_against_it": 142
+   },
+   {
+    "anchors": [
+     "placebo analgesic + haloperidol",
+     "inc"
+    ],
+    "arms": {
+     "control": [],
+     "placebo analgesic + haloperidol": [
+      "haloperidol",
+      "placebo"
+     ],
+     "placebo analgesic + naloxone": [
+      "naloxone",
+      "placebo"
+     ],
+     "placebo analgesic alone": [
+      "placebo"
+     ]
+    },
+    "gold_answer": [],
+    "its_answer": [
+     "th-like immunoreactive cells"
+    ],
+    "panel": "unseen drug pair",
+    "pmcid": "4658539",
+    "pmid": "26602173",
+    "query": "Q1",
+    "rejected_rule": "intArm^-1 ; outcomeOf ; label^-1 ; outcomeOf ; id",
+    "train_families_against_it": 142
+   },
+   {
+    "anchors": [
+     "triamcinolone acetonide",
+     "dec"
+    ],
+    "arms": {
+     "no treatment": [],
+     "propolis gel": [
+      "propolis"
+     ],
+     "triamcinolone acetonide": [
+      "triamcinolone"
+     ]
+    },
+    "gold_answer": [],
+    "its_answer": [
+     "erythema"
+    ],
+    "panel": "unseen drug pair",
+    "pmcid": "5863413",
+    "pmid": "29599587",
+    "query": "Q1",
+    "rejected_rule": "intArm^-1 ; outcomeOf ; label^-1 ; outcomeOf ; id",
+    "train_families_against_it": 142
+   },
+   {
+    "anchors": [
+     "diet intervention",
+     "nsd"
+    ],
+    "arms": {
+     "control": [],
+     "diet intervention": [],
+     "exercise intervention": []
+    },
+    "gold_answer": [],
+    "its_answer": [
+     "fasting insulin",
+     "ldl cholesterol"
+    ],
+    "panel": "new family",
+    "pmcid": "3917884",
+    "pmid": "24516621",
+    "query": "Q1",
+    "rejected_rule": "intArm^-1 ; outcomeOf ; label^-1 ; outcomeOf ; id",
+    "train_families_against_it": 142
+   },
+   {
+    "anchors": [
+     "etoricoxib 90 mg once daily",
+     "inc"
+    ],
+    "arms": {
+     "etoricoxib 90 mg once daily": [
+      "etoricoxib"
+     ],
+     "etoricoxib 90 mg once daily, naproxen 500 mg twice daily": [
+      "etoricoxib",
+      "naproxen"
+     ],
+     "naproxen 500 mg twice daily": [
+      "naproxen"
+     ],
+     "placebo": [
+      "placebo"
+     ]
+    },
+    "gold_answer": [],
+    "its_answer": [
+     "patient global assessment of disease activity; investigator global assessment of disease activity; tender joint count; swollen joint count; patient global assessment of pain;health assessment questionnaire disability ; serum c-reactive protein; acr20 responder criteria; discontinuation due to lack of efficacy"
+    ],
+    "panel": "unseen drug pair",
+    "pmcid": "115849",
+    "pmid": "12033987",
+    "query": "Q1",
+    "rejected_rule": "intArm^-1 ; outcomeOf ; label^-1 ; outcomeOf ; id",
+    "train_families_against_it": 142
+   },
+   {
+    "anchors": [
+     "ketamine group women",
+     "nsd"
+    ],
+    "arms": {
+     "ketamine group": [
+      "ketamine"
+     ],
+     "ketamine group men": [
+      "ketamine"
+     ],
+     "ketamine group women": [
+      "ketamine"
+     ],
+     "placebo group": [
+      "placebo"
+     ],
+     "placebo group men": [
+      "placebo"
+     ],
+     "placebo group women": [
+      "placebo"
+     ]
+    },
+    "gold_answer": [],
+    "its_answer": [
+     "the maximal change in the curve during the observation period (δmax)"
+    ],
+    "panel": "unseen drug pair",
+    "pmcid": "5737852",
+    "pmid": "29099972",
+    "query": "Q1",
+    "rejected_rule": "intArm^-1 ; outcomeOf ; label^-1 ; outcomeOf ; id",
+    "train_families_against_it": 142
+   },
+   {
+    "anchors": [
+     "language enhanced attention and focus mi training condition (mi-leaf)",
+     "inc"
+    ],
+    "arms": {
+     "baseline": [],
+     "language enhanced attention and focus mi training condition (mi-leaf)": [],
+     "language enhanced attention and focus mi training condition (mi-leaf), mi training (mi-au)": [],
+     "mi training (mi-au)": []
+    },
+    "gold_answer": [],
+    "its_answer": [
+     "motivational interviewing (mi) knowledge"
+    ],
+    "panel": "new family",
+    "pmcid": "5539943",
+    "pmid": "28122270",
+    "query": "Q1",
+    "rejected_rule": "intArm^-1 ; outcomeOf ; label^-1 ; outcomeOf ; id",
+    "train_families_against_it": 142
+   },
+   {
+    "anchors": [
+     "control group (cg)",
+     "inc"
+    ],
+    "arms": {
+     "baseline": [],
+     "control group (cg)": [],
+     "neurofeedback training group (nftg)": []
+    },
+    "gold_answer": [],
+    "its_answer": [
+     "δ wave, the θ wave, the α wave, the β wave, and the sensory motor rhythm (smr)"
+    ],
+    "panel": "new family",
+    "pmcid": "5088157",
+    "pmid": "27821966",
+    "query": "Q1",
+    "rejected_rule": "intArm^-1 ; outcomeOf ; label^-1 ; outcomeOf ; id",
+    "train_families_against_it": 142
+   },
+   {
+    "anchors": [
+     "bitter gourd juice at fbs range between 120 to 300mg per dl",
+     "dec"
+    ],
+    "arms": {
+     "baseline": [],
+     "bitter gourd juice at fbs range between 120 to 300mg per dl": [
+      "Momordica charantia fruit extract"
+     ],
+     "knol-khol, ash gourd juice respectively in the same range": [
+      "S-adenosylmethionine"
+     ]
+    },
+    "gold_answer": [],
+    "its_answer": [
+     "the mean blood glucose concentration"
+    ],
+    "panel": "new family",
+    "pmcid": "5634755",
+    "pmid": "29034203",
+    "query": "Q1",
+    "rejected_rule": "intArm^-1 ; outcomeOf ; label^-1 ; outcomeOf ; id",
+    "train_families_against_it": 142
+   },
+   {
+    "anchors": [
+     "methylprednisolone group",
+     "nsd"
+    ],
+    "arms": {
+     "lignocaine group": [
+      "lidocaine"
+     ],
+     "methylprednisolone group": [
+      "methylprednisolone"
+     ],
+     "saline group": []
+    },
+    "gold_answer": [],
+    "its_answer": [
+     "pain"
+    ],
+    "panel": "unseen class",
+    "pmcid": "5125190",
+    "pmid": "27942060",
+    "query": "Q1",
+    "rejected_rule": "intArm^-1 ; outcomeOf ; label^-1 ; outcomeOf ; id",
+    "train_families_against_it": 142
+   }
+  ]
+ }
+}
