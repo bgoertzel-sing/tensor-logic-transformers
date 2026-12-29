@@ -64,7 +64,7 @@ def accepted(term, C):
         if c["rxcui"] not in C:
             continue
         name, tty = C[c["rxcui"]]
-        for nm in {name, c.get("name") or name}:
+        for nm in sorted({name, c.get("name") or name}):  # sorted: same recorded spelling on every run
             nw = words(nm)
             n = " ".join(nw)
             if not n:
