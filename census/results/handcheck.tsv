@@ -1,0 +1,101 @@
+sample	row	string	mapping	verdict	reason
+matched	0	fulvestrant placebo plus anastrozole (a)	anastrozole => anastrozole ['L02BG'] (matched, exact); placebo => placebo [] (matched, exact)	correct	
+matched	1	methotrexate	methotrexate => methotrexate ['L01BA', 'L04AX'] (matched, exact)	correct	
+matched	2	elosulfase alfa 2.0mg/kg/week (weekly)	elosulfase alfa => elosulfase alfa ['A16AB'] (matched, exact)	correct	
+matched	3	propofol 1 mg/kg or dexmedetomidine 0.3 ug/kg-1	propofol => propofol ['N01AX'] (matched, exact); dexmedetomidine => dexmedetomidine ['N05CM'] (matched, exact)	correct	
+matched	4	endotoxin intravenously (2 ng/kg escherichia coli o113)	escherichia coli o113 => Escherichia coli ['A07FA'] (matched, subset)	wrong drug	endotoxin from E. coli, not the bacterium given as a drug
+matched	5	tetrahydrocannabinol + cannabidiol	tetrahydrocannabinol => dronabinol ['A04AD'] (matched, exact); cannabidiol => cannabidiol ['N03AX'] (matched, exact)	correct	
+matched	6	casein phosphopeptide amorphous calcium phosphate	casein phosphopeptide amorphous calcium phosphate => caseins []+casein allergenic extract [] (ambiguous, subset); phosphopeptide amorphous calcium phosphate => calcium phosphate ['A12AA'] (matched, subset)	ambiguous	CPP-ACP: the string is ambiguous, so its study is left out of Q2 and S1
+matched	7	3.2 ml 4% articaine with epinephrine 1:200000 and 0.4 ml 50 mg/ml ketamine hydrochloride (a-ketamine group)	articaine => articaine ['N01BB'] (matched, exact); epinephrine => epinephrine ['A01AD', 'B02BC', 'C01CA', 'R01AA', 'R03AA', 'S01EA'] (matched, exact); ketamine hydrochloride => ketamine ['N01AX'] (matched, exact)	correct	
+matched	8	sham trigger point dry needling	placebo => placebo [] (matched, exact)	correct	
+matched	9	recombinant human fsh plus recombinant human lh (follitropin alfa plus lutropin alfa; r-hfsh/r-hlh)	recombinant human lh => lutropin alfa ['G03GA'] (matched, subset); follitropin alfa => follitropin alfa ['G03GA'] (matched, exact); lutropin alfa => lutropin alfa ['G03GA'] (matched, exact)	correct	
+matched	10	double paclitaxel-coated balloons (diameter 6–7 mm) plus a high pressure balloon (diameter 12–14 mm)	paclitaxel => paclitaxel ['L01CD'] (matched, exact)	correct	
+matched	11	tiapride (tia)	tiapride => tiapride ['N05AL'] (matched, exact)	correct	
+matched	12	abacavir/lamivudine (abc/3tc)	abacavir => abacavir ['J05AF'] (matched, exact); lamivudine => lamivudine ['J05AF'] (matched, exact)	correct	
+matched	13	anifrolumab 1000 mg	anifrolumab => anifrolumab ['L04AG'] (matched, exact)	correct	
+matched	14	wr 279,396 (15% paromomycin + 0.5% gentamicin) for 20 days	paromomycin => paromomycin ['A07AA'] (matched, exact); gentamicin => gentamicin ['D06AX', 'J01GB', 'S01AA', 'S02AA', 'S03AA'] (matched, exact)	correct	
+matched	15	mivacurium 250 μg/kg	mivacurium => mivacurium [] (matched, exact)	missing class	RxClass gives no ATC class for mivacurium itself
+matched	16	pravastatin 40 mg daily	pravastatin => pravastatin ['C10AA'] (matched, exact)	correct	
+matched	17	duloxetine	duloxetine => duloxetine ['N06AX'] (matched, exact)	correct	
+matched	18	naproxen sodium	naproxen sodium => naproxen ['G02CC', 'M01AE', 'M02AA'] (matched, exact)	correct	
+matched	19	pentoxifylline alone (group 1)	pentoxifylline => pentoxifylline ['C04AD'] (matched, exact)	correct	
+matched	20	ingested nitrate-rich (140 ml; ~800 mg nitrate/day; br) for six subsequent days	nitrate => nitrate ion [] (matched, exact)	correct	
+matched	21	soft gelatin capsule	soft gelatin => gelatin [] (matched, subset)	wrong drug	gelatin is the capsule shell
+matched	22	the placebo group receiving an equivalent number of identical placebo capsules, which were continued daily for a period of 16 weeks	placebo => placebo [] (matched, exact)	correct	
+matched	23	atracurium 50% dose	atracurium => atracurium ['M03AC'] (matched, exact)	correct	
+matched	24	an anticoagulant [enoxaparin (1 mg/kg twice a day)] alone	anticoagulant enoxaparin => enoxaparin ['B01AB'] (matched, subset)	correct	
+matched	25	mantle radiotherapy followed by 6 courses of adjuvant chemotherapy with mustine, vinblastine, prednisolone and procarbazine- mvpp	mustine => mechlorethamine ['L01AA'] (matched, exact); vinblastine => vinblastine ['L01CA'] (matched, exact); prednisolone => prednisolone ['A01AC', 'A07EA', 'C05AA', 'D07AA', 'D07XA', 'H02AB', 'R01AD', 'S01BA', 'S01CB', 'S02BA', 'S03BA'] (matched, exact); procarbazine mvpp => procarbazine ['L01XB'] (matched, subset)	correct	
+matched	26	warfarin	warfarin => warfarin ['B01AA'] (matched, exact)	correct	
+matched	27	placebo via turbuhaler®	placebo => placebo [] (matched, exact)	correct	
+matched	28	ondansetron (4mg; group a), ondansetron (8 mg; group b)	ondansetron => ondansetron ['A04AA'] (matched, exact)	correct	
+matched	29	sham exposure of electromagnetic fields (emf)	placebo => placebo [] (matched, exact)	correct	
+matched	30	placebo group (simulated treatment with disconnected ultrasound)	placebo => placebo [] (matched, exact)	correct	
+matched	31	alvimopan	alvimopan => alvimopan ['A06AH'] (matched, exact)	correct	
+matched	32	tacrolimus	tacrolimus => tacrolimus ['D11AH', 'L04AD'] (matched, exact)	correct	
+matched	33	placebo needles	placebo => placebo [] (matched, exact)	correct	
+matched	34	an experimental diet supplemented with curcuminoids extract, hydrolyzed collagen and green tea extract (ccot)	hydrolyzed collagen => collagen, hydrolyzed [] (matched, subset); green tea extract => green tea extract [] (matched, exact)	missing drug	curcuminoids not found
+matched	35	etoricoxib 90 mg once daily, naproxen 500 mg twice daily	etoricoxib => etoricoxib ['M01AH'] (matched, exact); naproxen => naproxen ['G02CC', 'M01AE', 'M02AA'] (matched, exact)	correct	
+matched	36	vildagliptin/metformin spc (single-pill combination) 50/500 mg bid	vildagliptin => vildagliptin ['A10BH'] (matched, exact); metformin spc => metformin ['A10BA'] (matched, subset)	correct	
+matched	37	hydromorphone	hydromorphone => hydromorphone ['N02AA'] (matched, exact)	correct	
+matched	38	bupropion or nicotine replacement therapy (nrt)	bupropion => bupropion ['N06AX'] (matched, exact); nicotine replacement => nicotine ['N07BA'] (matched, subset)	correct	
+matched	39	sitagliptin, 23 (0.3%)	sitagliptin => sitagliptin ['A10BH'] (matched, exact)	correct	
+matched	40	nicotine patch	nicotine => nicotine ['N07BA'] (matched, exact)	correct	
+matched	41	macitentan doses of 0.2, 1, 5, 25, 100, 300 and 600 mg	macitentan => macitentan ['C02KX'] (matched, exact)	correct	
+matched	42	treatment with drotrecogin alfa (activated) (drotaa) in severe deficiency, protein c levels ≤ 40% of normal protein c activity (n = 615, 39% of patients); deficient, protein c levels 41–80% of normal protein c activity (n = 764, 48.5% of patients);	drotrecogin alfa => drotrecogin alfa ['B01AD'] (matched, exact); normal protein c activity => protein C ['B01AD'] (matched, subset)	wrong drug	drotrecogin alfa is right, but protein C is a lab level, not a treatment
+matched	43	rifaximin followed by the probiotic vsl#3	rifaximin => rifaximin ['A07AA', 'D06AX'] (matched, exact)	missing drug	probiotic VSL#3 not found
+matched	44	sumatriptan for 2 months	sumatriptan => sumatriptan ['N02CC'] (matched, exact)	correct	
+matched	45	vancomycin + cloxacillin	vancomycin => vancomycin ['A07AA', 'J01XA', 'S01AA'] (matched, exact); cloxacillin => cloxacillin ['J01CF'] (matched, exact)	correct	
+matched	46	intravenous dose of 0.035 mg/kg of midazolam	midazolam => midazolam ['N05CD'] (matched, exact)	correct	
+matched	47	control (warfarin)	warfarin => warfarin ['B01AA'] (matched, exact)	correct	
+matched	48	nalbuphine + levobupivacaine	nalbuphine => nalbuphine ['N02AF'] (matched, exact); levobupivacaine => levobupivacaine ['N01BB'] (matched, exact)	correct	
+matched	49	oral trametinib (2 mg once daily)	trametinib => trametinib ['L01EE'] (matched, exact)	correct	
+unmatched	0	group p2,5 - 2.5 mg/kg;		no drug named	
+unmatched	1	nothing (waiting list group) or two sessions of 1.5 hours each of psychoeducation		no drug named	
+unmatched	2	fast eating		no drug named	
+unmatched	3	standard implant protocol treatment		no drug named	
+unmatched	4	fiber enriched flour		no drug named	
+unmatched	5	control condition (sedentary behavior-sed) or continuous exercise condition ((ex) 1-h exercise)		no drug named	
+unmatched	6	< 75 group panss		no drug named	
+unmatched	7	ultra fast-track extubation (ufe)		no drug named	
+unmatched	8	task-oriented training program with wbv, which was performed for 15 minutes, five times per week, for four weeks and control		no drug named	
+unmatched	9	exercise + cranial electrotherapy stimulation		no drug named	
+unmatched	10	antidepressant users (adm)		no drug named	
+unmatched	11	bilayer membrane		no drug named	
+unmatched	12	oral liarozole (75 mg)		missed drug	liarozole
+unmatched	13	sleep with earplugs and eye masks		no drug named	
+unmatched	14	exercises with whole-body vibration (groups ii and iii)		no drug named	
+unmatched	15	parenting matters intervention		no drug named	
+unmatched	16	receive no supplement during rt (cg - control group)		no drug named	
+unmatched	17	laser-assisted icsi		no drug named	
+unmatched	18	video e-learning		no drug named	
+unmatched	19	capsule was left open		no drug named	
+unmatched	20	best supportive care		no drug named	
+unmatched	21	non-dominant hand		no drug named	
+unmatched	22	self-collected vaginal specimens		no drug named	
+unmatched	23	physiotherapist-prescribed exercise programme		no drug named	
+unmatched	24	two type e-cigarettes		no drug named	
+unmatched	25	roux-en-y gastric bypass (rygb) procedure		no drug named	
+unmatched	26	baseline communities that received standard government services		no drug named	
+unmatched	27	xenogeneic bone substitute material (bio-oss®, bo)		no drug named	
+unmatched	28	saddle		no drug named	
+unmatched	29	bihevioral variables		no drug named	
+unmatched	30	functional task practice (ftp )		no drug named	
+unmatched	31	involvement of significant others		no drug named	
+unmatched	32	compare standard (control) messages		no drug named	
+unmatched	33	uva radiation		no drug named	
+unmatched	34	patients who came late		no drug named	
+unmatched	35	no warning		no drug named	
+unmatched	36	the mini-open anterior approach focal cleaning combined with posterior internal fixation in period i - group a		no drug named	
+unmatched	37	without orthodontic treatment		no drug named	
+unmatched	38	low-maintenance demand		no drug named	
+unmatched	39	dc161‐dp0293		unclear	dc161-dp0293: a product code I could not identify
+unmatched	40	panty liner wear groups a (always® deodorant)		no drug named	
+unmatched	41	preeclamptics without vitamin supplements (group a)		no drug named	
+unmatched	42	group 4 (extract and srp) and group 5 (powder and srp)		no drug named	
+unmatched	43	interactive short message service (sms)		no drug named	
+unmatched	44	chest radiograph		no drug named	
+unmatched	45	il-2 injections		missed drug	il-2 (aldesleukin)
+unmatched	46	coq10		missed drug	coq10 (ubidecarenone)
+unmatched	47	group 2: self-adjusting file (saf; redent-nova, ra'anana, israel) (1.5 mm) group 3: protaper next x1 and x2 (ptn; dentsply tulsa dental, tulsa, ok) (25/06)		no drug named	
+unmatched	48	control (group 3)		no drug named	
+unmatched	49	(3) late group (1-month after stroke) with swallowing therapy		no drug named	
