@@ -117,3 +117,7 @@ sumatriptan, adjunct = naproxen (8/64 each) and adjunct is an NSAID (40/64).
   outside the paper's open set was returned. Rule from here on: development-trial lookups go by fixed identifier
   to the open trials only, are logged in exposures.tsv, and never use a term query; everything else goes through
   the blinded script.
+- D2 (written before the fetch). Smith and Brandes 2 h pain-freedom counts are not in their abstracts. They are taken
+  from the Cochrane review of sumatriptan plus naproxen (CD008541, by DOI), which also reports trials outside the
+  open set. `dev_rows.py` fetches it, keeps in memory only, and prints or saves only table rows whose first cell names
+  Brandes 2007 or Smith 2005, plus the header rows of those tables; the full text is never saved or shown.
