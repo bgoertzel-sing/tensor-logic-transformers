@@ -1,4 +1,8 @@
 {
+ "development_pair_trials": [
+  "NCT01090050 (naproxen + sumatriptan, unclear)",
+  "NCT01300546 (naproxen + sumatriptan, unclear)"
+ ],
  "main": {
   "D": {
    "ceiling_all_candidates": {
@@ -13,37 +17,38 @@
      "N06B",
      "R06A"
     ],
-    "change_class": 8,
-    "class_change_unknown": 1,
-    "contrasts": 12,
+    "change_class": 6,
+    "class_change_unknown": 2,
+    "contrasts": 11,
     "effective_n_by_rho": {
-     "0": 12.0,
-     "0.5": 10.0,
+     "0": 11.0,
+     "0.5": 9.67,
      "1": 9.0
     },
     "pairs": 9,
-    "trials": 12
+    "trials": 11
    },
    "eligible": 3,
    "high": {
     "adjunct_classes": [
      "A04A",
+     "M01A",
      "N01B",
      "N02C",
      "N03A",
      "N06B",
      "R06A"
     ],
-    "change_class": 6,
-    "class_change_unknown": 0,
-    "contrasts": 6,
+    "change_class": 4,
+    "class_change_unknown": 1,
+    "contrasts": 5,
     "effective_n_by_rho": {
-     "0": 6.0,
-     "0.5": 5.33,
+     "0": 5.0,
+     "0.5": 5.0,
      "1": 5.0
     },
     "pairs": 5,
-    "trials": 6
+    "trials": 5
    },
    "low": {
     "adjunct_classes": [
@@ -107,28 +112,6 @@
      "pair": "promethazine + sumatriptan",
      "status": "unclear",
      "trial": "NCT01814189"
-    },
-    {
-     "adjunct_classes": [
-      "N02C"
-     ],
-     "class_change": true,
-     "disagree": true,
-     "disagree_any": true,
-     "pair": "naproxen + sumatriptan",
-     "status": "unclear",
-     "trial": "NCT01090050"
-    },
-    {
-     "adjunct_classes": [
-      "N02C"
-     ],
-     "class_change": true,
-     "disagree": true,
-     "disagree_any": true,
-     "pair": "naproxen + sumatriptan",
-     "status": "unclear",
-     "trial": "NCT01300546"
     },
     {
      "adjunct_classes": [
@@ -217,9 +200,21 @@
      "pair": "acetaminophen + telcagepant",
      "status": "unclear",
      "trial": "NCT00758836"
+    },
+    {
+     "adjunct_classes": [
+      "M01A",
+      "N02C"
+     ],
+     "class_change": null,
+     "disagree": false,
+     "disagree_any": true,
+     "pair": "aceclofenac + almotriptan",
+     "status": "unclear",
+     "trial": "PMID 18644036"
     }
    ],
-   "unclear": 11
+   "unclear": 10
   },
   "I": {
    "ceiling_all_candidates": {
@@ -320,25 +315,26 @@
      "M01A",
      "N01B",
      "N02B",
+     "N02C",
      "N03A",
      "N06B",
      "R06A"
     ],
     "change_class": 6,
-    "class_change_unknown": 1,
-    "contrasts": 8,
+    "class_change_unknown": 2,
+    "contrasts": 9,
     "effective_n_by_rho": {
-     "0": 8.0,
-     "0.5": 7.33,
-     "1": 7.0
+     "0": 9.0,
+     "0.5": 8.33,
+     "1": 8.0
     },
-    "pairs": 7,
+    "pairs": 8,
     "ties": [
      {
       "example_sources": [
+       "aceclofenac+almotriptan",
        "cannabidiol+dronabinol",
        "metoclopramide+ketorolac",
-       "naproxen+sumatriptan",
        "rizatriptan+acetaminophen",
        "rizatriptan+meloxicam",
        "rizatriptan+naproxen",
@@ -346,8 +342,8 @@
        "rizatriptan+tolfenamic acid",
        "sumatriptan+naproxen"
       ],
-      "source_sets": 48,
-      "source_sets_with_a_tie": 44,
+      "source_sets": 72,
+      "source_sets_with_a_tie": 66,
       "target": "rizatriptan + caffeine",
       "ties": [
        {
@@ -387,8 +383,8 @@
      },
      {
       "example_sources": [
+       "aceclofenac+almotriptan",
        "cannabidiol+dronabinol",
-       "naproxen+sumatriptan",
        "rizatriptan+acetaminophen",
        "rizatriptan+caffeine",
        "rizatriptan+meloxicam",
@@ -396,8 +392,8 @@
        "rizatriptan+tolfenamic acid",
        "sumatriptan+naproxen"
       ],
-      "source_sets": 48,
-      "source_sets_with_a_tie": 32,
+      "source_sets": 72,
+      "source_sets_with_a_tie": 56,
       "target": "metoclopramide + ketorolac",
       "ties": [
        {
@@ -419,6 +415,7 @@
      },
      {
       "example_sources": [
+       "almotriptan+aceclofenac",
        "metoclopramide+ketorolac",
        "rizatriptan+acetaminophen",
        "rizatriptan+caffeine",
@@ -428,12 +425,31 @@
        "rizatriptan+tolfenamic acid",
        "sumatriptan+naproxen"
       ],
-      "source_sets": 24,
-      "source_sets_with_a_tie": 12,
+      "source_sets": 36,
+      "source_sets_with_a_tie": 24,
       "target": "dronabinol + cannabidiol",
       "ties": [
        {
         "fires_on": [
+         "rizatriptan+acetaminophen",
+         "rizatriptan+caffeine",
+         "rizatriptan+meloxicam",
+         "rizatriptan+naproxen",
+         "rizatriptan+rofecoxib",
+         "rizatriptan+tolfenamic acid",
+         "sumatriptan+naproxen"
+        ],
+        "off": [
+         "base in N02C and adjunct != aceclofenac"
+        ],
+        "on": [
+         "adjunct != aceclofenac and adjunct != ketorolac"
+        ],
+        "unknown": []
+       },
+       {
+        "fires_on": [
+         "almotriptan+aceclofenac",
          "rizatriptan+caffeine",
          "rizatriptan+meloxicam",
          "rizatriptan+naproxen",
@@ -451,6 +467,7 @@
        },
        {
         "fires_on": [
+         "almotriptan+aceclofenac",
          "rizatriptan+acetaminophen",
          "rizatriptan+meloxicam",
          "rizatriptan+naproxen",
@@ -468,6 +485,7 @@
        },
        {
         "fires_on": [
+         "almotriptan+aceclofenac",
          "rizatriptan+acetaminophen",
          "rizatriptan+caffeine",
          "rizatriptan+naproxen",
@@ -485,6 +503,7 @@
        },
        {
         "fires_on": [
+         "almotriptan+aceclofenac",
          "rizatriptan+acetaminophen",
          "rizatriptan+caffeine",
          "rizatriptan+meloxicam",
@@ -492,8 +511,7 @@
          "rizatriptan+tolfenamic acid"
         ],
         "off": [
-         "base in N02C and adjunct != naproxen",
-         "base = rizatriptan and adjunct != naproxen"
+         "base in N02C and adjunct != naproxen"
         ],
         "on": [
          "adjunct != ketorolac and adjunct != naproxen"
@@ -502,6 +520,7 @@
        },
        {
         "fires_on": [
+         "almotriptan+aceclofenac",
          "rizatriptan+acetaminophen",
          "rizatriptan+caffeine",
          "rizatriptan+meloxicam",
@@ -519,6 +538,7 @@
        },
        {
         "fires_on": [
+         "almotriptan+aceclofenac",
          "rizatriptan+acetaminophen",
          "rizatriptan+caffeine",
          "rizatriptan+meloxicam",
@@ -536,6 +556,7 @@
        },
        {
         "fires_on": [
+         "almotriptan+aceclofenac",
          "rizatriptan+acetaminophen",
          "rizatriptan+caffeine",
          "rizatriptan+meloxicam",
@@ -557,6 +578,7 @@
      },
      {
       "example_sources": [
+       "almotriptan+aceclofenac",
        "metoclopramide+ketorolac",
        "rizatriptan+acetaminophen",
        "rizatriptan+caffeine",
@@ -566,12 +588,31 @@
        "rizatriptan+tolfenamic acid",
        "sumatriptan+naproxen"
       ],
-      "source_sets": 24,
-      "source_sets_with_a_tie": 12,
+      "source_sets": 36,
+      "source_sets_with_a_tie": 24,
       "target": "cannabidiol + dronabinol",
       "ties": [
        {
         "fires_on": [
+         "rizatriptan+acetaminophen",
+         "rizatriptan+caffeine",
+         "rizatriptan+meloxicam",
+         "rizatriptan+naproxen",
+         "rizatriptan+rofecoxib",
+         "rizatriptan+tolfenamic acid",
+         "sumatriptan+naproxen"
+        ],
+        "off": [
+         "base in N02C and adjunct != aceclofenac"
+        ],
+        "on": [
+         "adjunct != aceclofenac and adjunct != ketorolac"
+        ],
+        "unknown": []
+       },
+       {
+        "fires_on": [
+         "almotriptan+aceclofenac",
          "rizatriptan+caffeine",
          "rizatriptan+meloxicam",
          "rizatriptan+naproxen",
@@ -589,6 +630,7 @@
        },
        {
         "fires_on": [
+         "almotriptan+aceclofenac",
          "rizatriptan+acetaminophen",
          "rizatriptan+meloxicam",
          "rizatriptan+naproxen",
@@ -606,6 +648,7 @@
        },
        {
         "fires_on": [
+         "almotriptan+aceclofenac",
          "rizatriptan+acetaminophen",
          "rizatriptan+caffeine",
          "rizatriptan+naproxen",
@@ -623,6 +666,7 @@
        },
        {
         "fires_on": [
+         "almotriptan+aceclofenac",
          "rizatriptan+acetaminophen",
          "rizatriptan+caffeine",
          "rizatriptan+meloxicam",
@@ -630,8 +674,7 @@
          "rizatriptan+tolfenamic acid"
         ],
         "off": [
-         "base in N02C and adjunct != naproxen",
-         "base = rizatriptan and adjunct != naproxen"
+         "base in N02C and adjunct != naproxen"
         ],
         "on": [
          "adjunct != ketorolac and adjunct != naproxen"
@@ -640,6 +683,7 @@
        },
        {
         "fires_on": [
+         "almotriptan+aceclofenac",
          "rizatriptan+acetaminophen",
          "rizatriptan+caffeine",
          "rizatriptan+meloxicam",
@@ -657,6 +701,7 @@
        },
        {
         "fires_on": [
+         "almotriptan+aceclofenac",
          "rizatriptan+acetaminophen",
          "rizatriptan+caffeine",
          "rizatriptan+meloxicam",
@@ -674,6 +719,7 @@
        },
        {
         "fires_on": [
+         "almotriptan+aceclofenac",
          "rizatriptan+acetaminophen",
          "rizatriptan+caffeine",
          "rizatriptan+meloxicam",
@@ -695,9 +741,9 @@
      },
      {
       "example_sources": [
+       "aceclofenac+almotriptan",
        "cannabidiol+dronabinol",
        "metoclopramide+ketorolac",
-       "naproxen+sumatriptan",
        "rizatriptan+acetaminophen",
        "rizatriptan+caffeine",
        "rizatriptan+meloxicam",
@@ -706,8 +752,8 @@
        "rizatriptan+tolfenamic acid",
        "sumatriptan+naproxen"
       ],
-      "source_sets": 24,
-      "source_sets_with_a_tie": 24,
+      "source_sets": 36,
+      "source_sets_with_a_tie": 30,
       "target": "sumatriptan + promethazine",
       "ties": [
        {
@@ -731,9 +777,9 @@
      },
      {
       "example_sources": [
+       "aceclofenac+almotriptan",
        "cannabidiol+dronabinol",
        "metoclopramide+ketorolac",
-       "naproxen+sumatriptan",
        "rizatriptan+acetaminophen",
        "rizatriptan+caffeine",
        "rizatriptan+meloxicam",
@@ -741,8 +787,8 @@
        "rizatriptan+tolfenamic acid",
        "sumatriptan+naproxen"
       ],
-      "source_sets": 24,
-      "source_sets_with_a_tie": 12,
+      "source_sets": 36,
+      "source_sets_with_a_tie": 18,
       "target": "rizatriptan + naproxen",
       "ties": [
        {
@@ -762,8 +808,8 @@
      },
      {
       "example_sources": [
+       "aceclofenac+almotriptan",
        "cannabidiol+dronabinol",
-       "naproxen+sumatriptan",
        "rizatriptan+acetaminophen",
        "rizatriptan+caffeine",
        "rizatriptan+meloxicam",
@@ -771,8 +817,8 @@
        "rizatriptan+tolfenamic acid",
        "sumatriptan+naproxen"
       ],
-      "source_sets": 48,
-      "source_sets_with_a_tie": 32,
+      "source_sets": 72,
+      "source_sets_with_a_tie": 56,
       "target": "metoclopramide + ketorolac",
       "ties": [
        {
@@ -794,9 +840,9 @@
      },
      {
       "example_sources": [
+       "aceclofenac+almotriptan",
        "cannabidiol+dronabinol",
        "metoclopramide+ketorolac",
-       "naproxen+sumatriptan",
        "rizatriptan+acetaminophen",
        "rizatriptan+caffeine",
        "rizatriptan+meloxicam",
@@ -805,8 +851,8 @@
        "rizatriptan+tolfenamic acid",
        "sumatriptan+naproxen"
       ],
-      "source_sets": 48,
-      "source_sets_with_a_tie": 48,
+      "source_sets": 72,
+      "source_sets_with_a_tie": 72,
       "target": "unknown + bupivacaine",
       "ties": [
        {
@@ -822,20 +868,6 @@
         "unknown": [
          "base in N02C and adjunct != naproxen",
          "base = rizatriptan and adjunct != naproxen"
-        ]
-       },
-       {
-        "fires_on": [
-         "naproxen+sumatriptan"
-        ],
-        "off": [
-         "adjunct in N02C",
-         "adjunct = sumatriptan"
-        ],
-        "on": [],
-        "unknown": [
-         "base in M01A",
-         "base = naproxen"
         ]
        },
        {
@@ -864,15 +896,29 @@
          "base in N03A",
          "base = cannabidiol"
         ]
+       },
+       {
+        "fires_on": [
+         "aceclofenac+almotriptan"
+        ],
+        "off": [
+         "adjunct in N02C",
+         "adjunct = almotriptan"
+        ],
+        "on": [],
+        "unknown": [
+         "base in M01A",
+         "base = aceclofenac"
+        ]
        }
       ],
       "trial": "PMID 41100185"
      },
      {
       "example_sources": [
+       "aceclofenac+almotriptan",
        "cannabidiol+dronabinol",
        "metoclopramide+ketorolac",
-       "naproxen+sumatriptan",
        "rizatriptan+acetaminophen",
        "rizatriptan+caffeine",
        "rizatriptan+meloxicam",
@@ -881,8 +927,8 @@
        "rizatriptan+tolfenamic acid",
        "sumatriptan+naproxen"
       ],
-      "source_sets": 48,
-      "source_sets_with_a_tie": 48,
+      "source_sets": 72,
+      "source_sets_with_a_tie": 72,
       "target": "telcagepant + ibuprofen",
       "ties": [
        {
@@ -919,20 +965,6 @@
        },
        {
         "fires_on": [
-         "naproxen+sumatriptan"
-        ],
-        "off": [
-         "adjunct in N02C",
-         "adjunct = sumatriptan",
-         "base = naproxen"
-        ],
-        "on": [],
-        "unknown": [
-         "base in M01A"
-        ]
-       },
-       {
-        "fires_on": [
          "metoclopramide+ketorolac"
         ],
         "off": [
@@ -957,15 +989,29 @@
         "unknown": [
          "base in N03A"
         ]
+       },
+       {
+        "fires_on": [
+         "aceclofenac+almotriptan"
+        ],
+        "off": [
+         "adjunct in N02C",
+         "adjunct = almotriptan",
+         "base = aceclofenac"
+        ],
+        "on": [],
+        "unknown": [
+         "base in M01A"
+        ]
        }
       ],
       "trial": "NCT00758836"
      },
      {
       "example_sources": [
+       "aceclofenac+almotriptan",
        "cannabidiol+dronabinol",
        "metoclopramide+ketorolac",
-       "naproxen+sumatriptan",
        "rizatriptan+acetaminophen",
        "rizatriptan+caffeine",
        "rizatriptan+meloxicam",
@@ -974,8 +1020,8 @@
        "rizatriptan+tolfenamic acid",
        "sumatriptan+naproxen"
       ],
-      "source_sets": 48,
-      "source_sets_with_a_tie": 48,
+      "source_sets": 72,
+      "source_sets_with_a_tie": 72,
       "target": "telcagepant + acetaminophen",
       "ties": [
        {
@@ -996,20 +1042,6 @@
        },
        {
         "fires_on": [
-         "naproxen+sumatriptan"
-        ],
-        "off": [
-         "adjunct in N02C",
-         "adjunct = sumatriptan",
-         "base = naproxen"
-        ],
-        "on": [],
-        "unknown": [
-         "base in M01A"
-        ]
-       },
-       {
-        "fires_on": [
          "metoclopramide+ketorolac"
         ],
         "off": [
@@ -1034,12 +1066,61 @@
         "unknown": [
          "base in N03A"
         ]
+       },
+       {
+        "fires_on": [
+         "aceclofenac+almotriptan"
+        ],
+        "off": [
+         "adjunct in N02C",
+         "adjunct = almotriptan",
+         "base = aceclofenac"
+        ],
+        "on": [],
+        "unknown": [
+         "base in M01A"
+        ]
        }
       ],
       "trial": "NCT00758836"
+     },
+     {
+      "example_sources": [
+       "cannabidiol+dronabinol",
+       "metoclopramide+ketorolac",
+       "rizatriptan+acetaminophen",
+       "rizatriptan+caffeine",
+       "rizatriptan+meloxicam",
+       "rizatriptan+naproxen",
+       "rizatriptan+rofecoxib",
+       "rizatriptan+tolfenamic acid",
+       "sumatriptan+naproxen"
+      ],
+      "source_sets": 24,
+      "source_sets_with_a_tie": 6,
+      "target": "almotriptan + aceclofenac",
+      "ties": [
+       {
+        "fires_on": [
+         "rizatriptan+acetaminophen",
+         "rizatriptan+caffeine",
+         "rizatriptan+meloxicam",
+         "rizatriptan+rofecoxib",
+         "rizatriptan+tolfenamic acid"
+        ],
+        "off": [
+         "base = rizatriptan and adjunct != naproxen"
+        ],
+        "on": [
+         "base in N02C and adjunct != naproxen"
+        ],
+        "unknown": []
+       }
+      ],
+      "trial": "PMID 18644036"
      }
     ],
-    "trials": 8
+    "trials": 9
    },
    "low": {
     "adjunct_classes": [

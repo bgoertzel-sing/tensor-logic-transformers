@@ -8,6 +8,7 @@ import classes, dev_data as DD, gates as G
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DEV = [DD.SN, DD.MO, DD.FR]
+DEV_KEYS = {tuple(sorted(p)) for p in DEV}   # a new trial of a development pair is not a new case (paper 7.2, note 6; review 1 F2)
 NEED = 71
 R_FR = (-1.0, 1.0)       # direct residual of rizatriptan + acetaminophen is unknown; valid range is r <= 1.386 (D4)
 
@@ -19,8 +20,9 @@ def load():
             continue
         for c in filter(None, r["contrasts"].split(";")):
             kind, o = c.split(":")
-            out.append({"trial": r["id"], "status": r["status"], "kind": kind,
-                        "orient": [tuple(x.split(">")) for x in o.split("|")]})
+            orient = [tuple(x.split(">")) for x in o.split("|")]
+            out.append({"trial": r["id"], "status": r["status"], "kind": kind, "orient": orient,
+                        "dev_pair": key(orient[0]) in DEV_KEYS})
     return out
 
 
@@ -65,7 +67,7 @@ def source_sets(target, pair, pool, subsets):
     for t in choice:
         cs = [c for c in use if c["status"] == "eligible" or c["trial"] in t]
         for o in product(*(c["orient"] for c in cs)):
-            out.add(tuple(sorted(set(DEV) | set(o))))
+            out.add(tuple(sorted({d for d in DEV if key(d) != key(pair)} | set(o))))   # note 7: not the target pair's trials
     return sorted(out)
 
 
@@ -105,8 +107,11 @@ def summary(rows):
 
 
 def main():
-    C, S = load(), tied_dev()
-    res = {"tied_gates": {k: [repr(g) for g in v] for k, v in S.items()}, "need": NEED, "main": {}, "upper": {}}
+    ALL, S = load(), tied_dev()
+    C = [c for c in ALL if not c["dev_pair"]]
+    devrows = [c for c in ALL if c["dev_pair"]]
+    res = {"tied_gates": {k: [repr(g) for g in v] for k, v in S.items()}, "need": NEED, "main": {}, "upper": {},
+           "development_pair_trials": sorted({f"{c['trial']} ({' + '.join(key(c['orient'][0]))}, {c['status']})" for c in devrows})}
     for kind in "ID":
         rows = []
         for c in (x for x in C if x["kind"] == kind):
@@ -145,6 +150,8 @@ def main():
         for r in res["main"][kind]["rows"]:
             L.append(f"| {kind} | {r['trial']} | {r['status']} | {r['pair']} | {'yes' if r['disagree'] else ('one orientation' if r['disagree_any'] else 'no')} | "
                      f"{ {True: 'yes', False: 'no', None: 'unknown or orientation-dependent'}[r['class_change']]} |")
+    L += ["", "Trials of a development pair (same unordered drug pair as a development trial): not new cases, never counted "
+          "(paper 7.2; design note 6): " + ("; ".join(res["development_pair_trials"]) or "none")]
     for sec, title in (("main", "Main count: gates from the five development trials only"),
                        ("upper", "Upper bound: new trials may also be sources; possible ties, never added to the main count")):
         L += ["", "## " + title, "", "| type | range end | contrasts | trials | drug pairs | change class | class change unknown | adjunct classes | effective n at rho 0 / 0.5 / 1 | needed |", "|---|---|---|---|---|---|---|---|---|---|"]

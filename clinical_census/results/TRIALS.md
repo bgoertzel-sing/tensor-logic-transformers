@@ -8,7 +8,7 @@
 | NCT01596166 | - | metoclopramide; ketorolac | ketorolac: M01A; metoclopramide: A03F | add-on | total 56 | yes | yes | ClinicalTrials.gov | randomised; metoclopramide + ketorolac vs metoclopramide + placebo; pain freedom 2 h and sustained pain-free 25 h registered |
 | NCT04360044 | PMID 41469488 | dronabinol (THC); cannabidiol (CBD) | cannabidiol: N03A; dronabinol: A04A | four-arm, crossover | total 92 (attacks per arm not in design fields) | yes | yes | ClinicalTrials.gov | randomised crossover; THC, THC + CBD, CBD, sham; pain freedom 2 h and sustained pain freedom 24 h registered; neither drug is in N02C, so both orientations |
 
-## unclear (9 rows)
+## unclear (10 rows)
 
 | identifier | linked | drugs | classes | design | arm sizes | 2 h pain freedom | 2-24 h sustained | source | reason or note |
 |---|---|---|---|---|---|---|---|---|---|
@@ -21,6 +21,7 @@
 | PMID 35670115 | - | metoclopramide; ketorolac | ketorolac: M01A; metoclopramide: A03F | add-on | not readable | unclear | unclear | PubMed | randomised; children in two EDs; metoclopramide + ketorolac vs metoclopramide + placebo; primary VAS change, 24 h follow-up; 2 h pain freedom and sustained pain freedom not named |
 | PMID 41100185 | - | standard ED treatment; bupivacaine (assumed) | bupivacaine: N01B | add-on | not readable | unclear | unclear | PubMed | adjunctive occipital nerve block in the ED, randomised controlled per title; no design text survives the filter; base regimen, block drug and endpoints not readable (block drug taken as bupivacaine for the gate check: ours) |
 | NCT00758836 | PMID 21457238 | telcagepant; ibuprofen; acetaminophen | acetaminophen: N02B; ibuprofen: C01E/M01A; telcagepant: none | add-on (two adjuncts, shared control) | 171/171/170/171 | yes | unclear | ClinicalTrials.gov; PubMed | randomised; telcagepant + ibuprofen, telcagepant + acetaminophen, telcagepant, placebo; 2 h pain freedom registered, sustained endpoint not registered and not named in the readable design text (D9: was excluded) |
+| PMID 18644036 | - | almotriptan; aceclofenac | aceclofenac: M01A; almotriptan: N02C | not readable | not readable | unclear | unclear | PubMed metadata (D10) | publication types Randomized Controlled Trial and Multicenter Study, MeSH Drug Therapy, Combination, chemicals almotriptan and aceclofenac; title withheld by the cue filter and no design text before a result cue: control arm, randomised contrast and endpoints not readable; control unknown, so both orientations (section 5); interaction not listed, nothing indicates adjunct-alone and placebo arms |
 
 ## open (8 rows)
 
@@ -35,7 +36,7 @@
 | NCT03061734 | NCT06245902 (same ANODYNE-1 trial) | naltrexone; acetaminophen | - | four-arm | - | - | - | paper (open) | naltrexone + acetaminophen, used by the paper (two further trials) |
 | GSK A2290316 | - | acetaminophen; domperidone | - | add-on | - | - | - | paper (open) | acetaminophen + domperidone, used by the paper (two further trials); not returned by the searches |
 
-## excluded (27 rows)
+## excluded (30 rows)
 
 | identifier | linked | drugs | classes | design | arm sizes | 2 h pain freedom | 2-24 h sustained | source | reason or note |
 |---|---|---|---|---|---|---|---|---|---|
@@ -66,3 +67,6 @@
 | NCT07022496 | - | triptans, NSAIDs or acetaminophen; caffeine | - | add-on | 120 (estimated) | no | no | ClinicalTrials.gov | caffeine added to mixed standard treatment; severity only (found in D9) |
 | NCT06243692; NCT06248931; NCT05748483; NCT05759845; NCT07655700; NCT07956260; NCT00910689; NCT02643719 | - | various | - | - | - | - | - | ClinicalTrials.gov | prevention or behavioural study, not an acute add-on (screen hits of D9) |
 | NCT05427630; NCT01248468; NCT03885154; NCT00385008 | - | various | - | - | - | - | - | ClinicalTrials.gov | false screen hits: no arm combines a base drug with an adjunct tested against the same base |
+| PMID 12921494; 15701219; 15836571; 1653141; 8164015; 21227540; 21383045; 25355310; 31340760; 31744319 | - | various | - | - | - | - | - | PubMed metadata (D10) | one drug against placebo, or doses or formulations of one drug (metadata chemicals include classes, excipients or background drugs): no combination-vs-base contrast |
+| PMID 15482357; 15697326; 17156263; 17914062; 20937606; 25941016; 28497569 | - | various | - | - | - | - | - | PubMed metadata (D10) | drug against drug (with or without placebo), no combination arm: no combination-vs-base contrast |
+| PMID 19418289; 42812259 | - | various | - | - | - | - | - | PubMed metadata (D10) | not a trial report: cost analysis; network meta-analysis |

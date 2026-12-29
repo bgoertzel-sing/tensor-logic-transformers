@@ -164,3 +164,14 @@ sumatriptan, adjunct = naproxen (8/64 each) and adjunct is an NSAID (40/64).
   trial of sumatriptan + promethazine, on which the gates disagree for I and D. One status was inconsistent: a trial
   that registers 2 h pain freedom but no sustained endpoint is unclear, so NCT00758836 moves from excluded to unclear.
   No eligibility rule was changed.
+- D10 (2026-12-29 18:15, after review 1, finding 1): the PubMed screen had no saved disposition for records whose
+  title and design text the cue filter withheld, so PMID 18644036 (a randomised almotriptan + aceclofenac trial) was
+  never listed. pubmeta.py now saves publication types, MeSH headings and chemicals (no title, no abstract) of all 82
+  records to cache/pubmeta.json, and `pubmeta.py check` (run by rerun.sh and test_census.py) requires a design-table
+  row for every trial record with MeSH "Drug Therapy, Combination" or two or more chemicals. That found 20 records
+  without a row: 18644036 is now unclear (design not readable; control unknown, so both orientations as in section 5),
+  the other 19 are excluded with reasons (one drug, drug against drug, or not a trial report).
+- D11 (2026-12-29 18:15, after review 1, finding 2): new trials of a development pair (same unordered drug pair,
+  here NCT01090050 and NCT01300546, sumatriptan + naproxen) are listed apart and never counted, as section 5 already
+  does for the open trials and section 6 makes the pair the unit (paper 7.2). source_sets no longer adds the
+  development trials of the target pair as sources (section 7). Neither changes the low end of any count.
