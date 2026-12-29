@@ -1,0 +1,27 @@
+{
+ "matched": {
+  "n": 50,
+  "wrong drug": 3,
+  "ambiguous": 1,
+  "missing drug": 2,
+  "missing class": 1,
+  "wrong_drug_rate_wilson95": [
+   0.021,
+   0.162
+  ],
+  "any_problem": 7,
+  "any_problem_wilson95": [
+   0.07,
+   0.262
+  ]
+ },
+ "unmatched": {
+  "n": 50,
+  "missed drug": 3,
+  "unclear": 1,
+  "missed_drug_rate_wilson95": [
+   0.021,
+   0.162
+  ]
+ }
+}

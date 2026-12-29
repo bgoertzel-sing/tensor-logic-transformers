@@ -1,0 +1,34 @@
+{
+ "Comparator": {
+  "distinct_strings": 3026,
+  "prompts": {
+   "ambiguous": 39,
+   "matched: drug": 2465,
+   "matched: placebo only": 2087,
+   "unmatched": 8274
+  },
+  "strings": {
+   "ambiguous": 20,
+   "matched: drug": 866,
+   "matched: placebo only": 139,
+   "unmatched": 2001
+  },
+  "strings_with_a_class": 730
+ },
+ "Intervention": {
+  "distinct_strings": 4488,
+  "prompts": {
+   "ambiguous": 110,
+   "matched: drug": 4935,
+   "matched: placebo only": 52,
+   "unmatched": 7768
+  },
+  "strings": {
+   "ambiguous": 35,
+   "matched: drug": 1655,
+   "matched: placebo only": 18,
+   "unmatched": 2780
+  },
+  "strings_with_a_class": 1347
+ }
+}

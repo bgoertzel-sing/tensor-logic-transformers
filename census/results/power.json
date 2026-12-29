@@ -1,0 +1,10 @@
+{
+ "families_needed_for_80pct_power": {
+  "1.0": 4,
+  "0.9": 11,
+  "0.8": 22,
+  "0.7": 51,
+  "0.6": 203
+ },
+ "minimum_if_all_agree": 4
+}
