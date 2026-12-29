@@ -1,0 +1,128 @@
+{
+ "arm_reasons": {
+  "no: laboratory solutions, no patients": 3,
+  "no: messages to health workers, not a treatment": 1,
+  "no: one drug matched under two names": 4,
+  "no: placebo is the second drug": 9,
+  "no: separate groups or alternatives": 12,
+  "no: wrong match or not a drug treatment": 5,
+  "real: fixed combination; chloroquine may be a separate group": 1,
+  "real: given together": 100,
+  "real: naproxen is a separate group": 1,
+  "real: one of the listed groups gets both": 4,
+  "real: planned sequence": 2,
+  "real: rosuvastatin is the alternative": 1,
+  "real: the third match is wrong (the word \"same\")": 1,
+  "real: two groups with the same drugs": 1,
+  "real: two groups, each a combination": 5,
+  "unclear: list without \"plus\": together or separate groups": 5,
+  "unclear: may be two periods of a crossover": 1,
+  "unclear: one mixture, but possibly an animal study": 1,
+  "unclear: other questions of this study test single drugs": 1,
+  "unclear: slash may mean together or either": 1,
+  "unclear: the matched drugs may belong to different groups": 1
+ },
+ "arms": {
+  "no": 34,
+  "real": 116,
+  "unclear": 10
+ },
+ "by_shift": {
+  "all": {
+   "checked": {
+    "families": 100,
+    "queries": 323
+   },
+   "not real": {
+    "families": 26,
+    "queries": 56
+   },
+   "real": {
+    "families": 69,
+    "queries": 244
+   },
+   "real, both drugs classed": {
+    "families": 59,
+    "queries": 227
+   },
+   "real, only through an unclassed active drug": {
+    "families": 10,
+    "queries": 17
+   },
+   "unclear": {
+    "families": 9,
+    "queries": 23
+   }
+  },
+  "new family": {
+   "checked": {
+    "families": 10,
+    "queries": 29
+   },
+   "not real": {
+    "families": 3,
+    "queries": 3
+   },
+   "real": {
+    "families": 8,
+    "queries": 26
+   },
+   "real, both drugs classed": {
+    "families": 8,
+    "queries": 26
+   }
+  },
+  "unseen class": {
+   "checked": {
+    "families": 2,
+    "queries": 22
+   },
+   "not real": {
+    "families": 1,
+    "queries": 9
+   },
+   "real": {
+    "families": 1,
+    "queries": 13
+   },
+   "real, both drugs classed": {
+    "families": 1,
+    "queries": 13
+   }
+  },
+  "unseen drug pair": {
+   "checked": {
+    "families": 88,
+    "queries": 272
+   },
+   "not real": {
+    "families": 22,
+    "queries": 44
+   },
+   "real": {
+    "families": 60,
+    "queries": 205
+   },
+   "real, both drugs classed": {
+    "families": 50,
+    "queries": 188
+   },
+   "real, only through an unclassed active drug": {
+    "families": 10,
+    "queries": 17
+   },
+   "unclear": {
+    "families": 9,
+    "queries": 23
+   }
+  }
+ },
+ "families_kept_share": {
+  "checked": 100,
+  "kept": 69,
+  "wilson95": [
+   0.594,
+   0.772
+  ]
+ }
+}
