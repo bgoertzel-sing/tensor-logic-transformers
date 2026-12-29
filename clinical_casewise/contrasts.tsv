@@ -1,0 +1,14 @@
+contrast	trial	type	base	adjunct	comb_arm	base_arm	adjunct_arm	placebo_arm	shares_control_with
+caffeine-D	NCT00471952	D	rizatriptan	caffeine	rizatriptan + caffeine	rizatriptan + placebo			
+ketorolac-D	NCT01596166	D	metoclopramide	ketorolac	metoclopramide + ketorolac	metoclopramide + placebo			
+thc-cbd-I1	NCT04360044	I	dronabinol	cannabidiol	THC + CBD	THC	CBD	sham	thc-cbd-I2 (same number, other orientation)
+thc-cbd-I2	NCT04360044	I	cannabidiol	dronabinol	THC + CBD	CBD	THC	sham	thc-cbd-I1 (same number, other orientation)
+thc-cbd-D1	NCT04360044	D	dronabinol	cannabidiol	THC + CBD	THC			thc-cbd-D2 (same combination arm)
+thc-cbd-D2	NCT04360044	D	cannabidiol	dronabinol	THC + CBD	CBD			thc-cbd-D1 (same combination arm)
+promethazine-D	NCT01814189	D	sumatriptan	promethazine	sumatriptan + promethazine	sumatriptan + placebo			
+naproxen-I	NCT04384367	I	rizatriptan	naproxen	rizatriptan + naproxen	rizatriptan	naproxen	placebo	naproxen-D (same arms)
+naproxen-D	NCT04384367	D	rizatriptan	naproxen	rizatriptan + naproxen	rizatriptan			naproxen-I (same arms)
+rofecoxib-D	PMID 15222892	D	rizatriptan	rofecoxib	rizatriptan + rofecoxib	rizatriptan			tolfenamic-D
+tolfenamic-D	PMID 15222892	D	rizatriptan	tolfenamic acid	rizatriptan + tolfenamic acid	rizatriptan			rofecoxib-D
+ibuprofen-D	NCT00758836	D	telcagepant	ibuprofen	telcagepant + ibuprofen	telcagepant			acetaminophen-D
+acetaminophen-D	NCT00758836	D	telcagepant	acetaminophen	telcagepant + acetaminophen	telcagepant			ibuprofen-D

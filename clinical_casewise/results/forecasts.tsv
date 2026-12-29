@@ -1,0 +1,66 @@
+contrast	trial	type	separates	status	reader	early	method	forecast	round_lo	round_hi	wide_lo	wide_hi
+caffeine-D	NCT00471952	D	yes	not published	-		weakness					
+caffeine-D	NCT00471952	D	yes	not published	-		neutral					
+caffeine-D	NCT00471952	D	yes	not published	-		unconditional					
+caffeine-D	NCT00471952	D	yes	not published	-		class_pooling					
+caffeine-D	NCT00471952	D	yes	not published	-		mechanism					
+ketorolac-D	NCT01596166	D	no	not published	-		weakness					
+ketorolac-D	NCT01596166	D	no	not published	-		neutral					
+ketorolac-D	NCT01596166	D	no	not published	-		unconditional					
+ketorolac-D	NCT01596166	D	no	not published	-		class_pooling					
+ketorolac-D	NCT01596166	D	no	not published	-		mechanism					
+thc-cbd-I1	NCT04360044	I	yes	agree	both	-2.237	weakness	2.203	2.200	2.205	-1.624	9.761
+thc-cbd-I1	NCT04360044	I	yes	agree	both	-2.237	neutral	0.289	0.288	0.291	-1.624	9.761
+thc-cbd-I1	NCT04360044	I	yes	agree	both	-2.237	unconditional	0.536	0.532	0.540	-1.624	7.031
+thc-cbd-I1	NCT04360044	I	yes	agree	both	-2.237	class_pooling	0.536	0.532	0.540	-1.624	7.031
+thc-cbd-I1	NCT04360044	I	yes	agree	both	-2.237	mechanism	-1.624	-1.624	-1.624	-1.624	-1.624
+thc-cbd-I2	NCT04360044	I	yes	agree	both	-2.237	weakness	2.203	2.200	2.205	-1.624	9.761
+thc-cbd-I2	NCT04360044	I	yes	agree	both	-2.237	neutral	0.289	0.288	0.291	-1.624	9.761
+thc-cbd-I2	NCT04360044	I	yes	agree	both	-2.237	unconditional	0.536	0.532	0.540	-1.624	7.031
+thc-cbd-I2	NCT04360044	I	yes	agree	both	-2.237	class_pooling	0.536	0.532	0.540	-1.624	7.031
+thc-cbd-I2	NCT04360044	I	yes	agree	both	-2.237	mechanism	-1.624	-1.624	-1.624	-1.624	-1.624
+thc-cbd-D1	NCT04360044	D	yes	agree	both	5.368	weakness	6.982	6.982	6.982	3.898	12.489
+thc-cbd-D1	NCT04360044	D	yes	agree	both	5.368	neutral	5.440	5.440	5.440	3.898	12.489
+thc-cbd-D1	NCT04360044	D	yes	agree	both	5.368	unconditional	5.568	5.563	5.573	3.898	10.670
+thc-cbd-D1	NCT04360044	D	yes	agree	both	5.368	class_pooling	5.568	5.563	5.573	3.898	10.670
+thc-cbd-D1	NCT04360044	D	yes	agree	both	5.368	mechanism	3.898	3.898	3.898	3.898	3.898
+thc-cbd-D2	NCT04360044	D	yes	agree	both	11.120	weakness	11.159	11.159	11.159	8.076	16.666
+thc-cbd-D2	NCT04360044	D	yes	agree	both	11.120	neutral	9.617	9.617	9.618	8.076	16.666
+thc-cbd-D2	NCT04360044	D	yes	agree	both	11.120	unconditional	9.746	9.741	9.751	8.076	14.848
+thc-cbd-D2	NCT04360044	D	yes	agree	both	11.120	class_pooling	9.746	9.741	9.751	8.076	14.848
+thc-cbd-D2	NCT04360044	D	yes	agree	both	11.120	mechanism	8.076	8.076	8.076	8.076	8.076
+promethazine-D	NCT01814189	D	yes	agree	both	13.300	weakness	12.742	12.742	12.742	9.659	18.249
+promethazine-D	NCT01814189	D	yes	agree	both	13.300	neutral	11.200	11.200	11.201	9.659	18.249
+promethazine-D	NCT01814189	D	yes	agree	both	13.300	unconditional	11.329	11.324	11.334	9.659	16.431
+promethazine-D	NCT01814189	D	yes	agree	both	13.300	class_pooling	11.329	11.324	11.334	9.659	16.431
+promethazine-D	NCT01814189	D	yes	agree	both	13.300	mechanism	9.659	9.659	9.659	9.659	9.659
+naproxen-I	NCT04384367	I	no	not published	-		weakness					
+naproxen-I	NCT04384367	I	no	not published	-		neutral					
+naproxen-I	NCT04384367	I	no	not published	-		unconditional					
+naproxen-I	NCT04384367	I	no	not published	-		class_pooling					
+naproxen-I	NCT04384367	I	no	not published	-		mechanism					
+naproxen-D	NCT04384367	D	no	not published	-		weakness					
+naproxen-D	NCT04384367	D	no	not published	-		neutral					
+naproxen-D	NCT04384367	D	no	not published	-		unconditional					
+naproxen-D	NCT04384367	D	no	not published	-		class_pooling					
+naproxen-D	NCT04384367	D	no	not published	-		mechanism					
+rofecoxib-D	PMID 15222892	D	no	agree	both	24.972	weakness	21.219	21.219	21.219	18.135	26.726
+rofecoxib-D	PMID 15222892	D	no	agree	both	24.972	neutral	21.219	21.219	21.219	18.135	26.726
+rofecoxib-D	PMID 15222892	D	no	agree	both	24.972	unconditional	19.805	19.800	19.810	18.135	24.907
+rofecoxib-D	PMID 15222892	D	no	agree	both	24.972	class_pooling	21.219	21.219	21.219	19.936	22.502
+rofecoxib-D	PMID 15222892	D	no	agree	both	24.972	mechanism	21.219	21.219	21.219	19.936	22.502
+tolfenamic-D	PMID 15222892	D	no	agree	both	2.694	weakness	5.040	5.040	5.040	1.956	10.547
+tolfenamic-D	PMID 15222892	D	no	agree	both	2.694	neutral	5.040	5.040	5.040	1.956	10.547
+tolfenamic-D	PMID 15222892	D	no	agree	both	2.694	unconditional	3.626	3.621	3.632	1.956	8.728
+tolfenamic-D	PMID 15222892	D	no	agree	both	2.694	class_pooling	5.040	5.040	5.040	3.757	6.323
+tolfenamic-D	PMID 15222892	D	no	agree	both	2.694	mechanism	5.040	5.040	5.040	3.757	6.323
+ibuprofen-D	NCT00758836	D	no	agree	both	4.000	weakness	5.988	5.988	5.988	2.905	11.495
+ibuprofen-D	NCT00758836	D	no	agree	both	4.000	neutral	5.988	5.988	5.988	2.905	11.495
+ibuprofen-D	NCT00758836	D	no	agree	both	4.000	unconditional	4.575	4.570	4.580	2.905	9.677
+ibuprofen-D	NCT00758836	D	no	agree	both	4.000	class_pooling	5.988	5.988	5.988	4.706	7.271
+ibuprofen-D	NCT00758836	D	no	agree	both	4.000	mechanism	5.988	5.988	5.988	4.706	7.271
+acetaminophen-D	NCT00758836	D	no	agree	both	7.100	weakness	5.156	5.156	5.156	5.156	16.739
+acetaminophen-D	NCT00758836	D	no	agree	both	7.100	neutral	5.156	5.156	5.156	5.156	16.739
+acetaminophen-D	NCT00758836	D	no	agree	both	7.100	unconditional	6.826	6.821	6.831	5.156	11.928
+acetaminophen-D	NCT00758836	D	no	agree	both	7.100	class_pooling	5.156	5.156	5.156	5.156	16.739
+acetaminophen-D	NCT00758836	D	no	agree	both	7.100	mechanism	5.156	5.156	5.156	5.156	5.156

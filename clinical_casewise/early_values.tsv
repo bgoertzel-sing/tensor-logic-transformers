@@ -1,0 +1,41 @@
+trial	arm	reader	percent	events	n	analysis_set	note
+NCT00471952	rizatriptan + caffeine	R1					blank: no value found, no publication found
+NCT00471952	rizatriptan + caffeine	R2					blank: no value found, no publication found
+NCT00471952	rizatriptan + placebo	R1					blank: no value found, no publication found
+NCT00471952	rizatriptan + placebo	R2					blank: no value found, no publication found
+NCT01596166	metoclopramide + ketorolac	R1					blank: article closed, no per-arm value in the abstract
+NCT01596166	metoclopramide + ketorolac	R2					blank: article closed, no per-arm value in the abstract
+NCT01596166	metoclopramide + placebo	R1					blank: article closed, no per-arm value in the abstract
+NCT01596166	metoclopramide + placebo	R2					blank: article closed, no per-arm value in the abstract
+NCT04360044	THC + CBD	R1	33	20	61	ITT treated attacks, missing = failure	mITT 20/58
+NCT04360044	THC + CBD	R2	33	20	61	ITT treated attacks, missing = failure	mITT 20/58
+NCT04360044	THC	R1	27	17	62	ITT treated attacks, missing = failure	mITT 17/61
+NCT04360044	THC	R2	27	17	62	ITT treated attacks, missing = failure	mITT 17/61
+NCT04360044	CBD	R1	22	13	60	ITT treated attacks, missing = failure	mITT 13/57
+NCT04360044	CBD	R2	22	13	60	ITT treated attacks, missing = failure	mITT 13/57
+NCT04360044	sham	R1	14	9	64	ITT treated attacks, missing = failure	mITT 9/58
+NCT04360044	sham	R2	14	9	64	ITT treated attacks, missing = failure	mITT 9/58
+NCT01814189	sumatriptan + promethazine	R1	39.6			ITT	arm n not printed: 216 of 242 analysed, 121 randomized per arm
+NCT01814189	sumatriptan + promethazine	R2	39.6			ITT	arm n not printed: 216 of 242 analysed, 121 randomized per arm
+NCT01814189	sumatriptan + placebo	R1	26.3			ITT	arm n not printed: 216 of 242 analysed, 121 randomized per arm
+NCT01814189	sumatriptan + placebo	R2	26.3			ITT	arm n not printed: 216 of 242 analysed, 121 randomized per arm
+NCT04384367	rizatriptan + naproxen	R1					blank: no value found, no publication found
+NCT04384367	rizatriptan + naproxen	R2					blank: no value found, no publication found
+NCT04384367	rizatriptan	R1					blank: no value found, no publication found
+NCT04384367	rizatriptan	R2					blank: no value found, no publication found
+NCT04384367	naproxen	R1					blank: no value found, no publication found
+NCT04384367	naproxen	R2					blank: no value found, no publication found
+NCT04384367	placebo	R1					blank: no value found, no publication found
+NCT04384367	placebo	R2					blank: no value found, no publication found
+PMID 15222892	rizatriptan + rofecoxib	R1	62.9	39	62	treated attacks	handling of missing 2 h data not found
+PMID 15222892	rizatriptan + rofecoxib	R2	62.9	39	62	treated attacks	handling of missing 2 h data not found
+PMID 15222892	rizatriptan	R1	37.9	22	58	treated attacks	handling of missing 2 h data not found
+PMID 15222892	rizatriptan	R2	37.9	22	58	treated attacks	handling of missing 2 h data not found
+PMID 15222892	rizatriptan + tolfenamic acid	R1	40.6	26	64	treated attacks	handling of missing 2 h data not found
+PMID 15222892	rizatriptan + tolfenamic acid	R2	40.6	26	64	treated attacks	handling of missing 2 h data not found
+NCT00758836	telcagepant + ibuprofen	R1	35.2		145	Full Analysis Set, LOCF	events not printed; missing not counted as failure
+NCT00758836	telcagepant + ibuprofen	R2	35.2		145	Full Analysis Set, LOCF	events not printed; missing not counted as failure
+NCT00758836	telcagepant	R1	31.2		138	Full Analysis Set, LOCF	events not printed; missing not counted as failure
+NCT00758836	telcagepant	R2	31.2		138	Full Analysis Set, LOCF	events not printed; missing not counted as failure
+NCT00758836	telcagepant + acetaminophen	R1	38.3		133	Full Analysis Set, LOCF	events not printed; missing not counted as failure
+NCT00758836	telcagepant + acetaminophen	R2	38.3		133	Full Analysis Set, LOCF	events not printed; missing not counted as failure
