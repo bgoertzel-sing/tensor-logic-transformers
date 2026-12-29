@@ -1,0 +1,24 @@
+{
+ "gated": [
+  "length",
+  "invariance"
+ ],
+ "implementation_failure_above": 0.01,
+ "min_agreement": 0.99,
+ "predicted": {
+  "invariance": {
+   "P_J": 0.8,
+   "mean_log_loss": 0.1116
+  },
+  "length": {
+   "P_J": 0.5,
+   "mean_log_loss": 0.3466
+  },
+  "wrong_symmetry": {
+   "P_J": 0.2,
+   "mean_log_loss": 0.8047
+  }
+ },
+ "source": "protocol B2.5, B2.7",
+ "tolerance": 0.0005
+}
