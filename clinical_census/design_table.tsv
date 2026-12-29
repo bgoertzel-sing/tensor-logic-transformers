@@ -1,0 +1,42 @@
+id	linked	source	status	reason	drugs	design	arm_sizes	pf2h	spf	contrasts
+NCT00471952		ClinicalTrials.gov	eligible	randomised crossover; rizatriptan + caffeine vs rizatriptan + placebo (and placebo); 2 h pain free and 24 h pain free without re-treatment registered	rizatriptan; caffeine	add-on (plus placebo arm), crossover	total 50 (attacks per arm not in design fields)	yes	yes	D:rizatriptan>caffeine
+NCT01596166		ClinicalTrials.gov	eligible	randomised; metoclopramide + ketorolac vs metoclopramide + placebo; pain freedom 2 h and sustained pain-free 25 h registered	metoclopramide; ketorolac	add-on	total 56	yes	yes	D:metoclopramide>ketorolac
+NCT04360044	PMID 41469488	ClinicalTrials.gov	eligible	randomised crossover; THC, THC + CBD, CBD, sham; pain freedom 2 h and sustained pain freedom 24 h registered; neither drug is in N02C, so both orientations	dronabinol (THC); cannabidiol (CBD)	four-arm, crossover	total 92 (attacks per arm not in design fields)	yes	yes	I:dronabinol>cannabidiol|cannabidiol>dronabinol;D:dronabinol>cannabidiol|cannabidiol>dronabinol
+NCT01814189		ClinicalTrials.gov	unclear	randomised; sumatriptan + promethazine vs sumatriptan + placebo; complete headache relief at 2 h registered, but sustained outcomes cover 2-48 h (recurrence, second dose, rescue): 2-24 h sustained pain freedom not named	sumatriptan; promethazine	add-on	total 350	yes	unclear	D:sumatriptan>promethazine
+NCT01090050	PMID 24020994	ClinicalTrials.gov; PubMed	unclear	randomised; sumatriptan/naproxen vs naproxen in chronic migraine, one month daily use then two months acute use; three registered outcome titles withheld by the filter, endpoints not readable	naproxen; sumatriptan	add-on	total 56	unclear	unclear	D:naproxen>sumatriptan
+NCT01300546		ClinicalTrials.gov	unclear	randomised; sumatriptan/naproxen vs naproxen (same sponsor design as NCT01090050, different enrolment); outcome titles partly withheld, endpoints not readable	naproxen; sumatriptan	add-on	total 40	unclear	unclear	D:naproxen>sumatriptan
+NCT04384367		ClinicalTrials.gov	unclear	randomised four-arm rizatriptan + naproxen; only 2 h pain free and most bothersome symptom registered (no secondary outcomes listed), sustained endpoint not readable	rizatriptan; naproxen	four-arm	total 2068	yes	unclear	I:rizatriptan>naproxen;D:rizatriptan>naproxen
+PMID 15222892	PMC open access	PubMed; PMC methods	unclear	randomised crossover; rizatriptan alone, + rofecoxib, + tolfenamic acid; pain free at 2 h and 24 h recurrence after 2 h pain freedom measured: sustained pain freedom derivable but not named	rizatriptan; rofecoxib; tolfenamic acid	add-on (two adjuncts, shared control), crossover	total 45	yes	unclear	D:rizatriptan>rofecoxib;D:rizatriptan>tolfenamic acid
+PMID 12100094		PubMed	unclear	rizatriptan + rofecoxib vs rizatriptan, open-label pilot; abstract has no design text before a result cue, randomisation and endpoints not readable	rizatriptan; rofecoxib	add-on	not readable	unclear	unclear	D:rizatriptan>rofecoxib
+PMID 35670115		PubMed	unclear	randomised; children in two EDs; metoclopramide + ketorolac vs metoclopramide + placebo; primary VAS change, 24 h follow-up; 2 h pain freedom and sustained pain freedom not named	metoclopramide; ketorolac	add-on	not readable	unclear	unclear	D:metoclopramide>ketorolac
+PMID 41100185		PubMed	unclear	adjunctive occipital nerve block in the ED, randomised controlled per title; no design text survives the filter; base regimen, block drug and endpoints not readable (block drug taken as bupivacaine for the gate check: ours)	standard ED treatment; bupivacaine (assumed)	add-on	not readable	unclear	unclear	D:unknown>bupivacaine
+NCT00433732; NCT00434083	PMID 17405970; 21179523	paper (open)	open	Brandes studies 1 and 2, development trials	sumatriptan; naproxen	four-arm				
+PMID 16109111		paper (open)	open	Smith, development trial	sumatriptan; naproxen	four-arm				
+NCT03896009		paper (open)	open	MOMENTUM, development trial	rizatriptan; meloxicam	four-arm				
+NCT00300924	PMID 18572432	paper (open)	open	Merck protocol 075 rizatriptan + acetaminophen coadministration, taken to be Freitag (development trial); linked report	rizatriptan; acetaminophen	four-arm				
+PMID 24363238	PMID 25053749; 26017535; 24867846 (subanalyses)	paper (open)	open	Tullo, external test of 7.3; subanalyses are linked reports	frovatriptan; dexketoprofen	add-on				
+PMID 19031496		paper (open)	open	Bigal, external test of 7.3	rizatriptan; dexamethasone	three regimens, crossover				
+NCT03061734	NCT06245902 (same ANODYNE-1 trial)	paper (open)	open	naltrexone + acetaminophen, used by the paper (two further trials)	naltrexone; acetaminophen	four-arm				
+GSK A2290316		paper (open)	open	acetaminophen + domperidone, used by the paper (two further trials); not returned by the searches	acetaminophen; domperidone	add-on				
+NCT00758836	PMID 21457238	ClinicalTrials.gov; PubMed	excluded	sustained pain freedom not measured: registry lists primary and secondary outcomes (2 h pain freedom, pain relief, adverse events), no sustained endpoint	telcagepant; ibuprofen; acetaminophen	add-on (two adjuncts, shared control)	171/171/170/171	yes	no	
+NCT01390324		ClinicalTrials.gov	excluded	enrolment 0: never ran	naratriptan; naproxen	three-arm	0			
+NCT01726920		ClinicalTrials.gov	excluded	enrolment 0: never ran	naratriptan; naproxen	three-arm	0			
+NCT05685225		ClinicalTrials.gov	excluded	enrolment 0: never ran	naltrexone; acetaminophen	four-arm	0			
+NCT00557544		ClinicalTrials.gov	excluded	enrolment 0: never ran	ketoprofen; metoclopramide	three-arm	0			
+NCT01426971		ClinicalTrials.gov	excluded	enrolment 0: never ran	ibuprofen; caffeine	add-on	0			
+NCT00792636	PMID 22142350	ClinicalTrials.gov	excluded	6-month blood pressure safety study; no 2 h or sustained pain-freedom outcome	sumatriptan; naproxen	three-arm	407	no	no	
+NCT03076970		ClinicalTrials.gov	excluded	pharmacodynamic study (vital signs); no pain endpoint	lasmiditan; sumatriptan	three-period crossover	42	no	no	
+NCT00701389		ClinicalTrials.gov	excluded	blood pressure study; no pain endpoint	telcagepant; sumatriptan	crossover	24	no	no	
+NCT04252521		ClinicalTrials.gov	excluded	pain intensity change at 15 and 30 min only	metoclopramide; dexketoprofen	three-arm	150	no	no	
+NCT01825941		ClinicalTrials.gov	excluded	sustained headache relief only; no pain-freedom endpoint	metoclopramide; diphenhydramine	add-on	208	no	no	
+NCT01756209		ClinicalTrials.gov	excluded	pain relief only	acetaminophen; ibuprofen; magnesium	add-on	160	no	no	
+NCT02582996		ClinicalTrials.gov	excluded	pain relief endpoints only	acetaminophen; caffeine; dihydroergotamine; metoclopramide	add-on	336	no	no	
+NCT04726592		ClinicalTrials.gov	excluded	pain relief only	ketoprofen; metoclopramide; clorazepate	add-on	323	no	no	
+NCT02183688		ClinicalTrials.gov	excluded	pain intensity and headache duration only (registry lists full outcome set)	aspirin; acetaminophen; caffeine	factorial	1889	no	no	
+NCT01172405		ClinicalTrials.gov	excluded	condition headache, not migraine; outcomes not pain freedom	ibuprofen; caffeine	add-on	144 (estimated)	no	no	
+NCT06182098		ClinicalTrials.gov	excluded	pain change at 1 and 2 h, resolution of pain; no 2 h pain freedom or sustained endpoint	ketorolac; diphenhydramine; prochlorperazine; IV fluid bolus	add-on	134 (estimated)	no	no	
+NCT03526874		ClinicalTrials.gov	excluded	adjunct is the same ingredient as the base (lidocaine injection added to topical lidocaine): ours	lidocaine	add-on	63	yes	yes	
+NCT00210496; NCT00236561; NCT00772031; NCT01060111; NCT06347497; NCT06361446; NCT07743255; NCT04404439		ClinicalTrials.gov	excluded	prevention, not acute treatment	topiramate; propranolol; others					
+NCT00382993; NCT00383162; NCT00387881; NCT00240617; NCT01016678; NCT00329355; NCT00893594; NCT00843024; NCT04163185	PMID 22585767; 19546766; 19486178; 18606965	ClinicalTrials.gov; PubMed	excluded	combination against placebo only: no arm with the base drug alone	sumatriptan/naproxen or rizatriptan/meloxicam					
+NCT01450995; NCT00573170; NCT00875784; NCT03185143; NCT00662818	PMID 22103635	ClinicalTrials.gov; PubMed	excluded	combination against another drug or sequence: no arm with the same base drug alone	various					
+PMID 17627707; 12940804; 23054063; 16618262; 9482363; 11844897; 17355546; 34447267		PubMed	excluded	combination against a different drug, or single drug against placebo: no combination-vs-base contrast	various					

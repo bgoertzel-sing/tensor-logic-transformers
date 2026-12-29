@@ -143,3 +143,9 @@ sumatriptan, adjunct = naproxen (8/64 each) and adjunct is an NSAID (40/64).
   first such sentence; registry outcome descriptions are not kept; PMC tables and figures are not read. The filtered
   PubMed and PMC text is saved outside the repository, since the order bars article text in it; the offline rerun uses
   the design table, as the order asks.
+- D7 (17:49 UTC, eligibility fixed here, before any count was run). Screening: `screen.py` and `contrasts.py` list
+  candidate records from the filtered extracts; eligibility was then decided by hand on design fields and written to
+  `design_table.tsv`. Limits: 61 registry records have no arm groups and were read through their drug lists; a record
+  whose registry entry names no pain-freedom outcome was excluded on the registry entry alone, without looking for a
+  publication; drug names outside the ingredient list of `contrasts.py` were only caught by `screen.py`. The sustained
+  endpoint of NCT01596166 is registered at 25 h and is accepted as 2 to 24 h (ours).

@@ -1,0 +1,22 @@
+{
+ "start": "2026-12-29T17:43:19Z",
+ "ct_query": {
+  "query.cond": "migraine",
+  "filter.advanced": "AREA[StudyType]INTERVENTIONAL AND AREA[DesignAllocation]RANDOMIZED",
+  "fields": "IdentificationModule,ConditionsModule,DesignModule,ArmsInterventionsModule,OutcomesModule,ReferencesModule,StartDateStruct,CompletionDateStruct",
+  "pageSize": "100"
+ },
+ "pubmed_query": "(\"migraine disorders\"[MeSH Terms] OR migraine[tiab]) AND (randomized controlled trial[pt] OR randomized[tiab] OR randomised[tiab]) AND (combination[tiab] OR combined[tiab] OR coadministration[tiab] OR co-administration[tiab] OR coadministered[tiab] OR co-administered[tiab] OR plus[tiab] OR adjunct*[tiab] OR add-on[tiab] OR \"fixed-dose\"[tiab] OR \"fixed dose\"[tiab]) AND (\"pain free\"[tiab] OR pain-free[tiab] OR \"pain freedom\"[tiab])",
+ "ct_total": 1136,
+ "pubmed_total": 82,
+ "ctgov_sha256": "8d9ad5eb2732e996f0b682313e8f0f55d86aba3b668011ba117b07901453851d",
+ "pubmed_sha256": "838039d75fc046e1cc0dfb4f6ab3e11ab32cc9a7c2d8d3acf2b476b6ceaf8fe6",
+ "pmc_sha256": "cbc5fd29885075e666b644e429f48638a44b63f4bdd93d8c56b2720a8a76d1ea",
+ "saved": {
+  "ctgov": 1136,
+  "pubmed": 82,
+  "pmc": 35
+ },
+ "flags": 34,
+ "end": "2026-12-29T17:43:57Z"
+}
