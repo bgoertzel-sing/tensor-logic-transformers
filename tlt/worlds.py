@@ -199,9 +199,10 @@ def gen_evt(rng, draw, values):
 GENERATORS = {"bib": gen_bib, "arm": gen_arm, "evt": gen_evt}
 
 
-def generate_pool(n_per_world=GRAPHS_PER_WORLD, seed=GEN_SEED):
-    """Return a list of (graph, value_map). Deterministic in (seed, n_per_world)."""
-    used = set()
+def generate_pool(n_per_world=GRAPHS_PER_WORLD, seed=GEN_SEED, used=None):
+    """Return a list of (graph, value_map). Deterministic in (seed, n_per_world, used).
+    `used`: ids that must not be drawn (another pool's ids, so the pools share none)."""
+    used = set() if used is None else set(used)
     pool = []
     for world in ("bib", "arm", "evt"):
         for i in range(n_per_world):

@@ -120,7 +120,7 @@ class Store:
 
     def load(self, gid):
         side = self.split[gid]
-        if side == "heldout" and not self.ledger.done("open_heldout"):
+        if side != "train" and not self.ledger.done("open_heldout"):
             raise LeakError("A4/L6: held-out graph %s read during step %r, before the threshold was frozen"
                             % (gid, self.ledger.current))
         rel = self.path(gid)
