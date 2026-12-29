@@ -85,3 +85,13 @@ The number of held-out families with a real disagreement is the most that can sh
 the same held-out families, so they do not add any. I will compute how many such families a family-clustered bootstrap
 (2,000 resamples, protocol A7) needs before its 95% interval can exclude 0, first if every one of them favours the
 same side, then for weaker effects.
+
+## Amendment 1, before any real mapping or count
+
+Made after reading a sample of the first 1,745 cached name lookups. No real mapping file existed, and the counting
+script had only been run on made-up drugs and classes, so no count could guide these changes. The candidate rules,
+queries, splits and definitions above are unchanged. Only the drug-name matching changed (mapping.py):
+- After a match, the unused words of the term are looked up again. Before, "cyclophosphamide methotrexate
+  flourouracil" gave one drug, which would have been a missing fact.
+- In a spelling match, words shorter than 4 letters must be the same. Before, "coenzyme q" gave coenzyme A.
+- Terms about blood, serum, monitoring, intake or consumption are refused ("blood glucose" is a measurement).
