@@ -107,4 +107,13 @@ for D, coverages 40/64 and 56/64, and in the meloxicam fold (I, positive grammar
 sumatriptan, adjunct = naproxen (8/64 each) and adjunct is an NSAID (40/64).
 
 ## Deviations
-(none yet)
+- D1 (2026-12-29 17:34-17:35 UTC, after the note's commit ed151dd, before the census search). Section 4 says the
+  search script is the only thing that touches the services, and section 3 that hasResults is never requested.
+  Both were broken by ad hoc lookups made to find arm data of the five open development trials: PubMed id searches
+  for Brandes, Smith and Freitag; full abstracts of PMID 17405970 and 18572432; full registry records of
+  NCT00434083, NCT00433732 and NCT03896009; and two ClinicalTrials.gov term queries ("AXS-07 MOMENTUM",
+  "rizatriptan AND acetaminophen AND Merck") that requested HasResults. The queries returned only NCT03896009 and
+  NCT00300924 (a rizatriptan + acetaminophen study, taken to be Freitag; to be confirmed). No result of a trial
+  outside the paper's open set was returned. Rule from here on: development-trial lookups go by fixed identifier
+  to the open trials only, are logged in exposures.tsv, and never use a term query; everything else goes through
+  the blinded script.

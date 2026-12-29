@@ -1,0 +1,6 @@
+time_utc	trial	source	kind	new_trial
+2026-12-29T17:34	Brandes 1 and 2	PubMed 17405970, full abstract	results of an open development trial read	no
+2026-12-29T17:34	Freitag	PubMed 18572432, full abstract	abstract of an open development trial read	no
+2026-12-29T17:34	Brandes 1 and 2	ClinicalTrials.gov NCT00434083, NCT00433732, full record	full record of an open development trial fetched; no posted outcome measures	no
+2026-12-29T17:35	MOMENTUM	ClinicalTrials.gov NCT03896009, full record	full record of an open development trial fetched, results section included; titles printed	no
+2026-12-29T17:35	MOMENTUM; NCT00300924	ClinicalTrials.gov term queries	HasResults flag shown, no outcome value; NCT00300924 taken to be Freitag, to be confirmed	no (to be confirmed)
