@@ -25,7 +25,8 @@ PLACEBO = re.compile(r"\b(placebo|placebos|sham|dummy)\b")
 
 
 def words(s):
-    return re.findall(r"[a-z0-9]+", s.lower())
+    """Letters and digits are separate words, so "q10" and "Q 10" are the same."""
+    return re.findall(r"[a-z]+|[0-9]+", s.lower())
 
 
 def short(ws):

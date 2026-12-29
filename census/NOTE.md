@@ -103,3 +103,14 @@ count. Only mapping.py changed; the candidate rules, queries, splits and definit
 - Terms about devices and materials are refused ("carbon fiber post", "diode laser", "cotton-wool"), and so is "body
   water".
 - A salt, element or material name alone no longer matches part of a longer term ("dermatan sulfate" gave sulfate).
+
+## Amendment 3, before any real mapping or count
+
+Made after reading frequent strings that got no drug in the first 2,000 or so cached lookups. Still no real mapping file
+and no real count. Only segment.py and mapping.py changed; the candidate rules, queries, splits and definitions are
+unchanged.
+- A number joined to a name is kept ("coenzyme q10", "vitamin b12", "alfa-2b"). Before, it was cut off as a dose, which
+  lost the drug or made it less specific. A dose glued to a long word ("simvastatin40 mg") is still removed.
+- Letters and digits are compared as separate words, so "q10" equals "Q 10".
+- No synonym list is added: a drug that approximate match doesn't find (for example "normal saline") stays unmatched, as
+  protocol F17 says, and shows up in the hand check of unmatched strings.

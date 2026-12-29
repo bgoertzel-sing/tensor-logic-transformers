@@ -10,7 +10,10 @@ SPLIT = re.compile(r"[+;,&:|]|(?<!\d)/|/(?!\d)|\b(?:plus|and|with|or|followed by
                    r"given|containing|based)\b")
 UNIT = (r"(?:mg|mcg|µg|μg|ug|g|kg|ml|l|dl|iu|u|units?|mmol|µmol|nmol|mol|meq|m2|m²|gy|cm|mm|h|hr|hrs|hours?|min|"
         r"minutes?|s|sec|days?|d|weeks?|wks?|wk|months?|years?|yrs?|times?|doses?|x|ppm|bid|tid|qd|kcal|mj)")
-DOSE = re.compile(r"[<>≤≥~=]?\s*\d[\d.,·\-–]*\s*(?:%|" + UNIT + r"\b)?(?:\s*/\s*(?:" + UNIT + r")\b)*")
+# a number joined to a letter, directly or by a hyphen, is part of a name (q10, b12, interleukin-2, alfa-2b)
+DOSE = re.compile(r"(?<![a-z\d.,·])(?<![a-z]-)[<>≤≥~=]?\s*(?<![a-z\d.,·])(?<![a-z]-)\d[\d.,·\-–]*\s*(?:%|" + UNIT + r"\b)?(?:\s*/\s*(?:" + UNIT + r")\b)*")
+# a dose glued to a long word ("simvastatin40 mg") is separated first
+GLUED = re.compile(r"([a-z]{6,})(\d[\d.,]*\s*(?:mg|mcg|µg|μg|ug|g|ml|iu|%))(?![a-z])")
 STOP = set("""a an the group groups arm arms treatment treatments treated therapy therapies regimen dose doses dosage low
 high higher lower medium standard conventional single multiple double daily twice once weekly monthly every day days week
 weeks month months year years hour hours minute minutes oral orally intravenous intravenously iv im sc po subcutaneous
@@ -33,6 +36,7 @@ def terms(raw):
     out = []
     for k, part in enumerate([outer] + inner):
         for x in SPLIT.split(NEG.sub(" , ", part)):
+            x = GLUED.sub(r"\1 \2", x)
             x = DOSE.sub(" ", x)
             x = re.sub(r"\b([a-z]{5,})-([a-z]{5,})\b", r"\1|\2", x)
             for y in x.split("|"):
