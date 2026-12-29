@@ -114,3 +114,15 @@ unchanged.
 - Letters and digits are compared as separate words, so "q10" equals "Q 10".
 - No synonym list is added: a drug that approximate match doesn't find (for example "normal saline") stays unmatched, as
   protocol F17 says, and shows up in the hand check of unmatched strings.
+
+## Amendment 4, before any real mapping or count
+
+Made after reading the spelling, brand, short and partial matches among the first 2,909 cached lookups. Still no real
+mapping file and no real count. Only segment.py and mapping.py changed; the candidate rules, queries, splits and
+definitions are unchanged. This is the last change to the matching: errors found later are reported as the error rate
+of the hand check and by checking each disagreeing query, not fixed by changing the rule.
+- In a spelling match, every word must be close to a word of the name. Before, "elaeagnus angustifolia flower extract"
+  gave lavender.
+- HTML codes in the source text are decoded. Before, "&amp;nbsp;" gave the drug AMP.
+- More measurement and procedure words are refused (such as "exhaled", "lowering", "surgery"), and "lead" and
+  "ethylene" alone no longer match part of a longer term.

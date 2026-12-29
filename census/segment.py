@@ -2,7 +2,7 @@
 
 Negated parts ("without X", "no X") are dropped, combinations are split, doses, routes and trial words are removed.
 """
-import re, unicodedata
+import html, re, unicodedata
 
 NEG = re.compile(r"\b(?:no|not|without|never|non|instead of|rather than|prior to|before|after)\b[^,;+()]*")
 SPLIT = re.compile(r"[+;,&:|]|(?<!\d)/|/(?!\d)|\b(?:plus|and|with|or|followed by|then|versus|vs|combined|combination|"
@@ -25,7 +25,7 @@ pmdi dpi mdi nbsp first previously following release extended sustained modified
 
 
 def clean(s):
-    s = unicodedata.normalize("NFKC", s).lower()
+    s = unicodedata.normalize("NFKC", html.unescape(html.unescape(s))).lower()  # "&amp;nbsp;" is escaped twice
     return re.sub(r"\s+", " ", re.sub(r"[®™]|\((?:r|tm)\)", " ", s)).strip()
 
 

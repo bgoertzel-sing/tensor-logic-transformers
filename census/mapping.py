@@ -5,7 +5,8 @@ Rule: only candidates that are an RxNorm ingredient (IN), precise ingredient (PI
   subset  IN or PIN only: every word of the name is in the term, and the name has at least 4 letters and isn't only
           words from GENERIC
   fuzzy   IN or PIN only: spelling similarity of at least 0.88, both have at least 7 letters, and words shorter than
-          4 letters are the same in both (so "coenzyme q" is not coenzyme A)
+          4 letters are the same in both (so "coenzyme q" is not coenzyme A), and every word of the term is close to
+          a word of the name (so Elaeagnus angustifolia is not Lavandula angustifolia)
 The candidate most similar to the term wins. A tie between different ingredient sets is ambiguous (treated as unknown).
 After a match, the words of the term it did not use are looked up again, so "cyclophosphamide methotrexate" gives both.
 A term with a word from BLOCK names a class, a target or a measurement, not a drug, and is refused.
@@ -17,10 +18,11 @@ BLOCK = set("""antagonist antagonists inhibitor inhibitors blocker blockers agon
 antibodies deficiency deficient level levels free placebo sham dummy vehicle diet dietary meal meals food foods rich
 analogue analogues analog analogs naive resistant resistance induced concentration concentrations status
 blood serum monitor monitors monitoring intake consumption drinkers impressions
-laser diode post posts bur burs mask masks wool seton cement cements body""".split())
+laser diode post posts bur burs mask masks wool seton cement cements body
+surgery exhaled algorithm regulation lowering creatinine lipopolysaccharide""".split())
 # too general to identify a drug when they are only part of a longer term
 GENERIC = set("""sulfate phosphate chloride sodium potassium acetate citrate fiber cotton cellulose diamond aluminum
-barium""".split())
+barium lead ethylene""".split())
 PLACEBO = re.compile(r"\b(placebo|placebos|sham|dummy)\b")
 
 
@@ -31,6 +33,12 @@ def words(s):
 
 def short(ws):
     return {w for w in ws if len(w) < 4}
+
+
+def alike(tw, nw):
+    """Every word of the term is close to a word of the name, or the two differ only in spacing."""
+    return "".join(tw) == "".join(nw) or all(
+        max(difflib.SequenceMatcher(None, a, b).ratio() for b in nw) >= 0.8 for a in tw)
 
 
 def concepts():
@@ -67,7 +75,7 @@ def accepted(term, C):
                 how = "exact"
             elif tty != "BN" and set(nw) <= set(tw) and not set(nw) <= GENERIC and len(re.sub("[^a-z]", "", n)) >= 4:
                 how = "subset"
-            elif tty != "BN" and sim >= 0.88 and min(len(t), len(n)) >= 7 and short(tw) == short(nw):
+            elif tty != "BN" and sim >= 0.88 and min(len(t), len(n)) >= 7 and short(tw) == short(nw) and alike(tw, nw):
                 how = "fuzzy"
             if how and (c["rxcui"] not in out or sim > out[c["rxcui"]][0]):
                 out[c["rxcui"]] = (sim, how, c["rxcui"], nm)
