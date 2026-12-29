@@ -1,0 +1,82 @@
+"""Accept or refuse RxNorm approximate matches for the segmented terms. Reads no labels, splits or outcomes.
+
+Rule: only candidates that are an RxNorm ingredient (IN), precise ingredient (PIN) or brand (BN) are considered.
+  exact   the candidate's name equals the term
+  subset  IN or PIN only: every word of the name is in the term, and the name has at least 4 letters
+  fuzzy   IN or PIN only: spelling similarity of at least 0.88, and both have at least 7 letters
+The candidate most similar to the term wins. A tie between different ingredient sets is ambiguous (treated as unknown).
+A term with a word from BLOCK names a class, a target or a measurement, not a drug, and is refused.
+"""
+import difflib, re
+from rxnav import candidates, get
+
+BLOCK = set("""antagonist antagonists inhibitor inhibitors blocker blockers agonist agonists receptor receptors antibody
+antibodies deficiency deficient level levels free placebo sham dummy vehicle diet dietary meal meals food foods rich
+analogue analogues analog analogs naive resistant resistance induced concentration concentrations status""".split())
+PLACEBO = re.compile(r"\b(placebo|placebos|sham|dummy)\b")
+
+
+def words(s):
+    return re.findall(r"[a-z0-9]+", s.lower())
+
+
+def concepts():
+    r = get("allconcepts.json", "minConceptGroup", tty="IN PIN BN")
+    return {c["rxcui"]: (c["name"], c["tty"]) for c in r["minConceptGroup"]["minConcept"]}
+
+
+def ingredients(rxcui, tty):
+    if tty == "IN":
+        return (rxcui,)
+    r = get(f"rxcui/{rxcui}/related.json", "relatedGroup", tty="IN")
+    return tuple(sorted(p["rxcui"] for g in r["relatedGroup"].get("conceptGroup") or []
+                        for p in g.get("conceptProperties") or []))
+
+
+def accepted(term, C):
+    """[(similarity, how, rxcui, matched name)], best first. No network beyond the cached approximate match."""
+    tw = words(term)
+    if not tw or set(tw) & BLOCK:
+        return []
+    t, out = " ".join(tw), {}
+    for c in candidates(term):
+        if c["rxcui"] not in C:
+            continue
+        name, tty = C[c["rxcui"]]
+        for nm in {name, c.get("name") or name}:
+            nw = words(nm)
+            n = " ".join(nw)
+            if not n:
+                continue
+            sim = difflib.SequenceMatcher(None, t, n).ratio()
+            how = None
+            if n == t:
+                how = "exact"
+            elif tty != "BN" and set(nw) <= set(tw) and len(re.sub("[^a-z]", "", n)) >= 4:
+                how = "subset"
+            elif tty != "BN" and sim >= 0.88 and min(len(t), len(n)) >= 7:
+                how = "fuzzy"
+            if how and (c["rxcui"] not in out or sim > out[c["rxcui"]][0]):
+                out[c["rxcui"]] = (sim, how, c["rxcui"], nm)
+    return sorted(out.values(), key=lambda x: (-x[0], x[2]))
+
+
+def map_term(term, C):
+    """('matched', ingredient rxcuis, how, name) | ('ambiguous', ...) | ('unmatched', (), '', '')"""
+    a = accepted(term, C)
+    if not a:
+        return ("unmatched", (), "", "")
+    top = [x for x in a if x[0] >= a[0][0] - 1e-9]
+    ing = {ingredients(x[2], C[x[2]][1]) for x in top} - {()}
+    if not ing:
+        return ("unmatched", (), "", "")
+    if len(ing) > 1:
+        return ("ambiguous", tuple(sorted({i for s in ing for i in s})), a[0][1], a[0][3])
+    return ("matched", ing.pop(), a[0][1], a[0][3])
+
+
+def atc4(rxcui):
+    r = get("rxclass/class/byRxcui.json", None, rxcui=rxcui, relaSource="ATC")
+    return sorted({(d["rxclassMinConceptItem"]["classId"], d["rxclassMinConceptItem"]["className"])
+                   for d in (r.get("rxclassDrugInfoList") or {}).get("rxclassDrugInfo") or []
+                   if d["minConcept"]["rxcui"] == rxcui and len(d["rxclassMinConceptItem"]["classId"]) == 5})
