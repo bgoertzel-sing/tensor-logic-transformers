@@ -22,8 +22,10 @@ called a *designed challenge panel*. Its numbers are never a natural frequency, 
 disagreeing families on the protocol split) is shown beside it every time.
 
 **Known when this was written.** P1e's published count for the protocol split: 516 training families have a class
-question, and 135 of them (474 queries) rule the broader rule out. No arm had been classified as mixed-class and no
-count on this panel had been run.
+question, and 135 of them (474 queries) rule the broader rule out. P1e's report also
+said that the two rules differ on 750 held-out queries in 208 families of the protocol split, and it suggested keeping
+mixed-class arms out of training. So the approximate size of the disagreement was known before the definition below was
+written. No arm had been classified under that definition, and no count on this panel had been run.
 
 **The two rules** (Q2: study and class -> drugs of that class in the study; `census/rules.py`):
 - right: `armOf^-1 ; receives ; classOf^-1`, the drugs that have the class. 3 non-identity steps.
