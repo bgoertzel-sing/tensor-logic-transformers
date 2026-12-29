@@ -3,7 +3,24 @@
  "best_candidate": "S1",
  "best_score": 32,
  "chosen": "S1",
- "extra_tasks": {},
+ "extra_tasks": {
+  "S0": {
+   "arm_x1": 6,
+   "arm_x3": 11,
+   "bib_x1": 12,
+   "bib_x2": 0,
+   "evt_x2": 0,
+   "evt_x3": 11
+  },
+  "S1": {
+   "arm_x1": 6,
+   "arm_x3": 8,
+   "bib_x1": 11,
+   "bib_x2": 1,
+   "evt_x2": 1,
+   "evt_x3": 10
+  }
+ },
  "per_task": {
   "S0": {
    "arm_d1": {

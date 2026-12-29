@@ -1,0 +1,69 @@
+{
+ "exact": 1,
+ "inits": {
+  "2000": {
+   "plain_bce": 0.1413973707255671,
+   "program": "Ans(Y) <- year(U, A1) & listedFirst(W, U) & inJournal(V, A2) & listedFirst(W, V) & listedFirst(W, Y)",
+   "train_errors": 268
+  },
+  "2001": {
+   "plain_bce": 0.018182664348877272,
+   "program": "Ans(Y) <- year(Y, A1) & inJournal(Y, A2)",
+   "train_errors": 0
+  },
+  "2002": {
+   "plain_bce": 0.14139733488758263,
+   "program": "Ans(Y) <- year(U, A1) & listedFirst(W, U) & inJournal(V, A2) & listedFirst(W, V) & listedFirst(W, Y)",
+   "train_errors": 268
+  },
+  "2003": {
+   "plain_bce": 0.09167283123842106,
+   "program": "Ans(Y) <- inJournal(V, A2) & year(V, A1) & year(Y, A1)",
+   "train_errors": 261
+  },
+  "2004": {
+   "plain_bce": 0.1413973727258771,
+   "program": "Ans(Y) <- year(U, A1) & listedFirst(W, U) & inJournal(V, A2) & listedFirst(W, V) & listedFirst(W, Y)",
+   "train_errors": 268
+  },
+  "2005": {
+   "plain_bce": 0.1413973783869542,
+   "program": "Ans(Y) <- year(U, A1) & listedFirst(W, U) & inJournal(V, A2) & listedFirst(W, V) & listedFirst(W, Y)",
+   "train_errors": 268
+  },
+  "2006": {
+   "plain_bce": 0.14139735939585443,
+   "program": "Ans(Y) <- year(U, A1) & listedFirst(W, U) & inJournal(V, A2) & listedFirst(W, V) & listedFirst(W, Y)",
+   "train_errors": 268
+  },
+  "2007": {
+   "plain_bce": 0.14139736061660832,
+   "program": "Ans(Y) <- year(U, A1) & listedFirst(W, U) & inJournal(V, A2) & listedFirst(W, V) & listedFirst(W, Y)",
+   "train_errors": 268
+  },
+  "2008": {
+   "plain_bce": 0.14139737581736936,
+   "program": "Ans(Y) <- year(U, A1) & listedFirst(W, U) & inJournal(V, A2) & listedFirst(W, V) & listedFirst(W, Y)",
+   "train_errors": 268
+  },
+  "2009": {
+   "plain_bce": 0.09870322769961079,
+   "program": "Ans(Y) <- year(U, A1) & inJournal(U, A2) & inJournal(Y, A2)",
+   "train_errors": 308
+  },
+  "2010": {
+   "plain_bce": 0.11230978801121688,
+   "program": "Ans(Y) <- year(U, A1) & inJournal(U, W) & inJournal(V, A2) & year(V, W) & inJournal(Y, W)",
+   "train_errors": 387
+  },
+  "2011": {
+   "plain_bce": 0.14139726305746916,
+   "program": "Ans(Y) <- year(U, A1) & listedFirst(W, U) & inJournal(V, A2) & listedFirst(W, V) & listedFirst(W, Y)",
+   "train_errors": 268
+  }
+ },
+ "questions": 1180,
+ "seconds": 375.8,
+ "setting": "S1",
+ "task": "bib_x2"
+}

@@ -72,6 +72,26 @@ tables). Depth-1 questions give the same entity as both anchors, because Eq. 12 
   in training and held-out graphs, and the redrawn graphs are written to `data/graphs_layout_randomized/`.
 - L7-L10 concern real dates and trials and do not apply here. Training uses native questions only (no edits).
 
+## F3a: the one amendment of F3, and the rerun on new held-out graphs
+
+The run above (`results/`, commit c7e8055) failed Gate 1 because the optimizer of F3 stops in worse optima. Answer 1
+to the P1b question allowed one amendment of F3, chosen on training data only. The plan was committed before any
+trial (`docs/F3a_PLAN.md`, 3e757e5); the chosen setting is recorded as row F3a in `PROTOCOL_AMENDMENTS.md`.
+
+```
+./reproduce_f3a.sh        # after ./reproduce.sh results
+```
+
+| path | what |
+|---|---|
+| `select_f3a.py` | trains settings S0-S6 on the training graphs (inits 2000-2011); exact-on-training per init; `--extra` for the six extra tasks |
+| `tlt/extra_tasks.py` | six extra constructed training tasks (depth 1-3, not among the seven) |
+| `summarize_f3a.py` | applies the plan's selection rule; `results_f3a_select/selection.md` |
+| `run_all.py --setting S1 --heldout-seed tlt-p1b-heldout-F3a-2026-12-29` | final run: same training panel, new held-out graphs; the original held-out graphs are evaluated too and reported as already seen |
+| `f3a_before_after.py` | per task, inits reaching the right program before and after (`results_f3a/before_after.md`) |
+| `analyze_arm_d2.py` | expands a split-slot head into its crisp programs (`results_f3a_select/arm_d2_split_slots.txt`) |
+| `results_f3a/`, `results_f3a_select/` | the committed F3a runs, with `SHA256SUMS` |
+
 ### Credit
 
 Code written for this task. Eq. 4 and Eq. 12 and the task shapes follow the ILP-heads paper (Sections 2.3 and 5.1),

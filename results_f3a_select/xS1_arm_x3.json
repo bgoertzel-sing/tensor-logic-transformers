@@ -1,0 +1,69 @@
+{
+ "exact": 8,
+ "inits": {
+  "2000": {
+   "plain_bce": 0.13589088164295074,
+   "program": "Ans(Y) <- armOf(U, A1) & armName(U, Y) & receives(V, A2) & armName(V, Y)",
+   "train_errors": 299
+  },
+  "2001": {
+   "plain_bce": 0.018208577596644435,
+   "program": "Ans(Y) <- armOf(W, A1) & receives(W, A2) & armName(W, Y)",
+   "train_errors": 0
+  },
+  "2002": {
+   "plain_bce": 0.018207167482128143,
+   "program": "Ans(Y) <- armOf(W, A1) & receives(W, A2) & armName(W, Y)",
+   "train_errors": 0
+  },
+  "2003": {
+   "plain_bce": 0.018211642489606838,
+   "program": "Ans(Y) <- armOf(W, A1) & receives(W, A2) & armName(W, Y)",
+   "train_errors": 0
+  },
+  "2004": {
+   "plain_bce": 0.018205140601134727,
+   "program": "Ans(Y) <- armOf(W, A1) & receives(W, A2) & armName(W, Y)",
+   "train_errors": 0
+  },
+  "2005": {
+   "plain_bce": 0.01820924412813672,
+   "program": "Ans(Y) <- armOf(W, A1) & receives(W, A2) & armName(W, Y)",
+   "train_errors": 0
+  },
+  "2006": {
+   "plain_bce": 0.018212405365331866,
+   "program": "Ans(Y) <- armOf(W, A1) & receives(W, A2) & armName(W, Y)",
+   "train_errors": 0
+  },
+  "2007": {
+   "plain_bce": 0.1322086628060512,
+   "program": "Ans(Y) <- armOf(U, A1) & armName(U, Y) & receives(V, A2) & armName(V, Y)",
+   "train_errors": 299
+  },
+  "2008": {
+   "plain_bce": 0.01819945448536237,
+   "program": "Ans(Y) <- armOf(W, A1) & receives(W, A2) & armName(W, Y)",
+   "train_errors": 0
+  },
+  "2009": {
+   "plain_bce": 0.1321392015934974,
+   "program": "Ans(Y) <- armOf(U, A1) & armName(U, Y) & receives(V, A2) & armName(V, Y)",
+   "train_errors": 299
+  },
+  "2010": {
+   "plain_bce": 0.1358926822436643,
+   "program": "Ans(Y) <- armOf(U, A1) & armName(U, Y) & receives(V, A2) & armName(V, Y)",
+   "train_errors": 299
+  },
+  "2011": {
+   "plain_bce": 0.018203595443960722,
+   "program": "Ans(Y) <- armOf(W, A1) & receives(W, A2) & armName(W, Y)",
+   "train_errors": 0
+  }
+ },
+ "questions": 1098,
+ "seconds": 248.8,
+ "setting": "S1",
+ "task": "arm_x3"
+}

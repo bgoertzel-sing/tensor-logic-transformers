@@ -1,0 +1,337 @@
+{
+ "entities": {
+  "azkpyoqrqi": "Event",
+  "bhgfnyurra": "Date",
+  "cggnavralv": "EventType",
+  "cylcqjuurw": "EventType",
+  "dsvfeebjiy": "Event",
+  "espbjlswcm": "Manuscript",
+  "fpwgheagrw": "Date",
+  "gyzwleuqwn": "Event",
+  "hqmrbyaztc": "Manuscript",
+  "iqaxevhiux": "Date",
+  "iqgpkdyxci": "Manuscript",
+  "iraawlukij": "Event",
+  "jqddgqmutc": "Date",
+  "mdhgravwyw": "Date",
+  "moabxsvnsj": "Event",
+  "nbdkdbaniy": "Date",
+  "nnsxwiecpq": "Event",
+  "pgypugzgtl": "Event",
+  "qihbjctmtr": "Manuscript",
+  "rogxdnptpu": "Event",
+  "rtwhnhhqot": "Date",
+  "xcqwyjofhv": "Date",
+  "xicvtnjepp": "Event",
+  "xtdkqrajjd": "Event",
+  "xvdefqvdlm": "Event",
+  "ybkxermhzl": "Event",
+  "yolveteafn": "Event",
+  "zsxisfbwcg": "EventType"
+ },
+ "facts": [
+  [
+   "hasEvent",
+   "iqgpkdyxci",
+   "azkpyoqrqi"
+  ],
+  [
+   "eventType",
+   "azkpyoqrqi",
+   "cylcqjuurw"
+  ],
+  [
+   "eventDate",
+   "azkpyoqrqi",
+   "xcqwyjofhv"
+  ],
+  [
+   "hasEvent",
+   "iqgpkdyxci",
+   "nnsxwiecpq"
+  ],
+  [
+   "eventType",
+   "nnsxwiecpq",
+   "zsxisfbwcg"
+  ],
+  [
+   "eventDate",
+   "nnsxwiecpq",
+   "xcqwyjofhv"
+  ],
+  [
+   "hasEvent",
+   "iqgpkdyxci",
+   "iraawlukij"
+  ],
+  [
+   "eventType",
+   "iraawlukij",
+   "cggnavralv"
+  ],
+  [
+   "eventDate",
+   "iraawlukij",
+   "mdhgravwyw"
+  ],
+  [
+   "firstEvent",
+   "iqgpkdyxci",
+   "nnsxwiecpq"
+  ],
+  [
+   "hasEvent",
+   "hqmrbyaztc",
+   "xvdefqvdlm"
+  ],
+  [
+   "eventType",
+   "xvdefqvdlm",
+   "cylcqjuurw"
+  ],
+  [
+   "eventDate",
+   "xvdefqvdlm",
+   "nbdkdbaniy"
+  ],
+  [
+   "hasEvent",
+   "hqmrbyaztc",
+   "xicvtnjepp"
+  ],
+  [
+   "eventType",
+   "xicvtnjepp",
+   "zsxisfbwcg"
+  ],
+  [
+   "eventDate",
+   "xicvtnjepp",
+   "bhgfnyurra"
+  ],
+  [
+   "hasEvent",
+   "hqmrbyaztc",
+   "ybkxermhzl"
+  ],
+  [
+   "eventType",
+   "ybkxermhzl",
+   "cggnavralv"
+  ],
+  [
+   "eventDate",
+   "ybkxermhzl",
+   "xcqwyjofhv"
+  ],
+  [
+   "firstEvent",
+   "hqmrbyaztc",
+   "ybkxermhzl"
+  ],
+  [
+   "hasEvent",
+   "qihbjctmtr",
+   "rogxdnptpu"
+  ],
+  [
+   "eventType",
+   "rogxdnptpu",
+   "cylcqjuurw"
+  ],
+  [
+   "eventDate",
+   "rogxdnptpu",
+   "bhgfnyurra"
+  ],
+  [
+   "hasEvent",
+   "qihbjctmtr",
+   "xtdkqrajjd"
+  ],
+  [
+   "eventType",
+   "xtdkqrajjd",
+   "zsxisfbwcg"
+  ],
+  [
+   "eventDate",
+   "xtdkqrajjd",
+   "xcqwyjofhv"
+  ],
+  [
+   "hasEvent",
+   "qihbjctmtr",
+   "gyzwleuqwn"
+  ],
+  [
+   "eventType",
+   "gyzwleuqwn",
+   "cggnavralv"
+  ],
+  [
+   "eventDate",
+   "gyzwleuqwn",
+   "rtwhnhhqot"
+  ],
+  [
+   "firstEvent",
+   "qihbjctmtr",
+   "xtdkqrajjd"
+  ],
+  [
+   "hasEvent",
+   "espbjlswcm",
+   "dsvfeebjiy"
+  ],
+  [
+   "eventType",
+   "dsvfeebjiy",
+   "cylcqjuurw"
+  ],
+  [
+   "eventDate",
+   "dsvfeebjiy",
+   "nbdkdbaniy"
+  ],
+  [
+   "hasEvent",
+   "espbjlswcm",
+   "moabxsvnsj"
+  ],
+  [
+   "eventType",
+   "moabxsvnsj",
+   "zsxisfbwcg"
+  ],
+  [
+   "eventDate",
+   "moabxsvnsj",
+   "rtwhnhhqot"
+  ],
+  [
+   "hasEvent",
+   "espbjlswcm",
+   "pgypugzgtl"
+  ],
+  [
+   "eventType",
+   "pgypugzgtl",
+   "zsxisfbwcg"
+  ],
+  [
+   "eventDate",
+   "pgypugzgtl",
+   "iqaxevhiux"
+  ],
+  [
+   "hasEvent",
+   "espbjlswcm",
+   "yolveteafn"
+  ],
+  [
+   "eventType",
+   "yolveteafn",
+   "cggnavralv"
+  ],
+  [
+   "eventDate",
+   "yolveteafn",
+   "xcqwyjofhv"
+  ],
+  [
+   "firstEvent",
+   "espbjlswcm",
+   "dsvfeebjiy"
+  ]
+ ],
+ "graph_id": "glkglenphuq",
+ "queries": [
+  {
+   "a1": "iqgpkdyxci",
+   "a2": "cylcqjuurw",
+   "answer_type": "Date",
+   "qid": "glkglenphuq:0",
+   "task": "evt_d3"
+  },
+  {
+   "a1": "iqgpkdyxci",
+   "a2": "zsxisfbwcg",
+   "answer_type": "Date",
+   "qid": "glkglenphuq:1",
+   "task": "evt_d3"
+  },
+  {
+   "a1": "iqgpkdyxci",
+   "a2": "cggnavralv",
+   "answer_type": "Date",
+   "qid": "glkglenphuq:2",
+   "task": "evt_d3"
+  },
+  {
+   "a1": "hqmrbyaztc",
+   "a2": "cylcqjuurw",
+   "answer_type": "Date",
+   "qid": "glkglenphuq:3",
+   "task": "evt_d3"
+  },
+  {
+   "a1": "hqmrbyaztc",
+   "a2": "zsxisfbwcg",
+   "answer_type": "Date",
+   "qid": "glkglenphuq:4",
+   "task": "evt_d3"
+  },
+  {
+   "a1": "hqmrbyaztc",
+   "a2": "cggnavralv",
+   "answer_type": "Date",
+   "qid": "glkglenphuq:5",
+   "task": "evt_d3"
+  },
+  {
+   "a1": "qihbjctmtr",
+   "a2": "cylcqjuurw",
+   "answer_type": "Date",
+   "qid": "glkglenphuq:6",
+   "task": "evt_d3"
+  },
+  {
+   "a1": "qihbjctmtr",
+   "a2": "zsxisfbwcg",
+   "answer_type": "Date",
+   "qid": "glkglenphuq:7",
+   "task": "evt_d3"
+  },
+  {
+   "a1": "qihbjctmtr",
+   "a2": "cggnavralv",
+   "answer_type": "Date",
+   "qid": "glkglenphuq:8",
+   "task": "evt_d3"
+  },
+  {
+   "a1": "espbjlswcm",
+   "a2": "cylcqjuurw",
+   "answer_type": "Date",
+   "qid": "glkglenphuq:9",
+   "task": "evt_d3"
+  },
+  {
+   "a1": "espbjlswcm",
+   "a2": "zsxisfbwcg",
+   "answer_type": "Date",
+   "qid": "glkglenphuq:10",
+   "task": "evt_d3"
+  },
+  {
+   "a1": "espbjlswcm",
+   "a2": "cggnavralv",
+   "answer_type": "Date",
+   "qid": "glkglenphuq:11",
+   "task": "evt_d3"
+  }
+ ],
+ "world": "evt"
+}

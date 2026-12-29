@@ -1,0 +1,114 @@
+{
+ "arm_d1": {
+  "final_inits_after": 4,
+  "final_inits_before": 0,
+  "selected_after": [
+   true,
+   true,
+   true
+  ],
+  "selected_before": [
+   false,
+   false,
+   false
+  ],
+  "selection_after": 5,
+  "selection_before": 0
+ },
+ "arm_d2": {
+  "final_inits_after": 3,
+  "final_inits_before": 0,
+  "selected_after": [
+   true,
+   true,
+   false
+  ],
+  "selected_before": [
+   false,
+   false,
+   false
+  ],
+  "selection_after": 1,
+  "selection_before": 0
+ },
+ "arm_d3": {
+  "final_inits_after": 5,
+  "final_inits_before": 7,
+  "selected_after": [
+   true,
+   true,
+   true
+  ],
+  "selected_before": [
+   true,
+   true,
+   true
+  ],
+  "selection_after": 9,
+  "selection_before": 11
+ },
+ "bib_d1": {
+  "final_inits_after": 0,
+  "final_inits_before": 0,
+  "selected_after": [
+   false,
+   false,
+   false
+  ],
+  "selected_before": [
+   false,
+   false,
+   false
+  ],
+  "selection_after": 1,
+  "selection_before": 0
+ },
+ "bib_d2": {
+  "final_inits_after": 0,
+  "final_inits_before": 0,
+  "selected_after": [
+   false,
+   false,
+   false
+  ],
+  "selected_before": [
+   false,
+   false,
+   false
+  ],
+  "selection_after": 0,
+  "selection_before": 0
+ },
+ "bib_d3": {
+  "final_inits_after": 6,
+  "final_inits_before": 1,
+  "selected_after": [
+   true,
+   true,
+   true
+  ],
+  "selected_before": [
+   true,
+   false,
+   false
+  ],
+  "selection_after": 7,
+  "selection_before": 3
+ },
+ "evt_d3": {
+  "final_inits_after": 6,
+  "final_inits_before": 9,
+  "selected_after": [
+   true,
+   true,
+   true
+  ],
+  "selected_before": [
+   true,
+   true,
+   true
+  ],
+  "selection_after": 9,
+  "selection_before": 9
+ }
+}

@@ -1,0 +1,10 @@
+arm_d2 seed 2: slots (ops with weight >= 0.01):
+  slot 1: armOf^-1 0.999
+  slot 2: armName 0.437, armOf 0.339, shownFirst^-1 0.223
+  slot 3: armName^-1 1.000
+  slot 4: armOf 0.562, armName 0.437
+  slot 5: armOf^-1 0.556, armName^-1 0.437
+type-consistent crisp programs in the expansion: 3, total weight 0.2591
+  weight 0.1060  exact 230/360  Ans(Y) <- armOf(U, A1) & armOf(U, W) & armName(V, A2) & armOf(V, W) & armOf(Y, W)
+  weight 0.0836  exact 242/360  Ans(Y) <- armOf(U, A1) & armName(U, W) & armName(V, A2) & armName(V, W) & armName(Y, W)
+  weight 0.0695  exact 230/360  Ans(Y) <- armOf(U, A1) & shownFirst(W, U) & armName(V, A2) & armOf(V, W) & armOf(Y, W)
