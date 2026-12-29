@@ -44,10 +44,12 @@ class Gate:
         val = 1
         for kind, role, v in self.lits:
             drug = pair[0] if role == "base" else pair[1]
-            if kind == "id":
+            if drug in (None, "unknown"):      # drug not identified: no literal about it can be evaluated
+                t = None
+            elif kind == "id":
                 t = drug == v
             elif kind == "nid":
-                t = drug is not None and drug != v
+                t = drug != v
             else:
                 c = cls(drug)
                 if not c:

@@ -1,5 +1,6 @@
 """Acceptance 2: the gate code reproduces paper 7.2 and 7.3. Writes results/reproduce.txt; exit 1 on any failure."""
 import os, sys
+os.chdir(os.path.dirname(os.path.abspath(__file__)))
 import gates as G, dev_data as DD
 
 SN, MO, FR = DD.SN, DD.MO, DD.FR

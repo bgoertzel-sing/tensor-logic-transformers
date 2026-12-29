@@ -7,6 +7,7 @@ with CENSUS_OFFLINE=1 makes no request.
   python3 classes.py canary          known answers: naproxen M01A, acetaminophen N02B, dexamethasone H02A
   python3 classes.py <drug> ...      print the level-3 classes
 """
+from functools import lru_cache
 import gzip, hashlib, json, os, sys, time, urllib.parse, urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -56,6 +57,7 @@ def atc4(drug):
     return out
 
 
+@lru_cache(maxsize=None)
 def classes(drug):
     """ATC level-3 classes (4 characters), the class literal values of the design note."""
     return frozenset(c[:4] for c in atc4(drug))

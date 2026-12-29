@@ -149,3 +149,18 @@ sumatriptan, adjunct = naproxen (8/64 each) and adjunct is an NSAID (40/64).
   whose registry entry names no pain-freedom outcome was excluded on the registry entry alone, without looking for a
   publication; drug names outside the ingredient list of `contrasts.py` were only caught by `screen.py`. The sustained
   endpoint of NCT01596166 is registered at 25 h and is accepted as 2 to 24 h (ours).
+- D8 (17:52 UTC, AFTER the first count had been seen). The first run gave an upper bound for direct gains that fell from
+  3 to 2 contrasts when the unclear trials were added as sources: extra sources can break ties, so using all of them
+  is not an upper end. Which unclear trials qualify is unknown, so the high end now counts a target if any subset of
+  the unclear trials as sources leaves a splitting tie; the low end keeps the eligible trials only and must hold in
+  every orientation. Contrasts of one trial that share a control are now counted once in the code, as section 6 says.
+  Gates, roster, eligibility and the main count's rule are unchanged. The first-run main count was I 1 to 1 and D 2 to 6.
+  Also in D8: at the high end a tie whose value is unknown (unidentified base drug, PMID 41100185) counts as a possible
+  disagreement, and the output adds a ceiling, all eligible and unclear trials whether or not the gates disagree.
+- D9 (17:55 UTC, AFTER the count had been seen). A completeness check found that `contrasts.py` read arm names and
+  labels only and lacked some ingredients. Reading arm descriptions and synonyms too, with a longer ingredient list,
+  gave four more combination trials, all excluded under the section 5 rules: NCT03877718, NCT00203294, NCT02568644,
+  NCT07022496. NCT03877718 fails only the same-base-dose rule (ours); without that rule it would be one more unclear
+  trial of sumatriptan + promethazine, on which the gates disagree for I and D. One status was inconsistent: a trial
+  that registers 2 h pain freedom but no sustained endpoint is unclear, so NCT00758836 moves from excluded to unclear.
+  No eligibility rule was changed.

@@ -7,3 +7,4 @@ time_utc	trial	source	kind	new_trial
 2026-12-29T17:36	MOMENTUM	FDA clinical review NDA 215431, pages with the four-arm tables	results of an open development trial read; pages naming another study were withheld	no
 2026-12-29T17:36	Smith	PubMed 16109111, full abstract	results of an open development trial read	no
 2026-12-29T17:42	(one registry record, id not shown)	ClinicalTrials.gov, ad hoc field check	part of one outcome-measure definition shown; no result requested or returned	not checked
+2026-12-29T17:43	(all new trials)	search.py output	34 registry records flagged; all matches are percentages, in drug names, arm labels and one time frame; no outcome value found	none

@@ -18,7 +18,7 @@ PMID 24363238	PMID 25053749; 26017535; 24867846 (subanalyses)	paper (open)	open	
 PMID 19031496		paper (open)	open	Bigal, external test of 7.3	rizatriptan; dexamethasone	three regimens, crossover				
 NCT03061734	NCT06245902 (same ANODYNE-1 trial)	paper (open)	open	naltrexone + acetaminophen, used by the paper (two further trials)	naltrexone; acetaminophen	four-arm				
 GSK A2290316		paper (open)	open	acetaminophen + domperidone, used by the paper (two further trials); not returned by the searches	acetaminophen; domperidone	add-on				
-NCT00758836	PMID 21457238	ClinicalTrials.gov; PubMed	excluded	sustained pain freedom not measured: registry lists primary and secondary outcomes (2 h pain freedom, pain relief, adverse events), no sustained endpoint	telcagepant; ibuprofen; acetaminophen	add-on (two adjuncts, shared control)	171/171/170/171	yes	no	
+NCT00758836	PMID 21457238	ClinicalTrials.gov; PubMed	unclear	randomised; telcagepant + ibuprofen, telcagepant + acetaminophen, telcagepant, placebo; 2 h pain freedom registered, sustained endpoint not registered and not named in the readable design text (D9: was excluded)	telcagepant; ibuprofen; acetaminophen	add-on (two adjuncts, shared control)	171/171/170/171	yes	unclear	D:telcagepant>ibuprofen;D:telcagepant>acetaminophen
 NCT01390324		ClinicalTrials.gov	excluded	enrolment 0: never ran	naratriptan; naproxen	three-arm	0			
 NCT01726920		ClinicalTrials.gov	excluded	enrolment 0: never ran	naratriptan; naproxen	three-arm	0			
 NCT05685225		ClinicalTrials.gov	excluded	enrolment 0: never ran	naltrexone; acetaminophen	four-arm	0			
@@ -40,3 +40,9 @@ NCT00210496; NCT00236561; NCT00772031; NCT01060111; NCT06347497; NCT06361446; NC
 NCT00382993; NCT00383162; NCT00387881; NCT00240617; NCT01016678; NCT00329355; NCT00893594; NCT00843024; NCT04163185	PMID 22585767; 19546766; 19486178; 18606965	ClinicalTrials.gov; PubMed	excluded	combination against placebo only: no arm with the base drug alone	sumatriptan/naproxen or rizatriptan/meloxicam					
 NCT01450995; NCT00573170; NCT00875784; NCT03185143; NCT00662818	PMID 22103635	ClinicalTrials.gov; PubMed	excluded	combination against another drug or sequence: no arm with the same base drug alone	various					
 PMID 17627707; 12940804; 23054063; 16618262; 9482363; 11844897; 17355546; 34447267		PubMed	excluded	combination against a different drug, or single drug against placebo: no combination-vs-base contrast	various					
+NCT03877718		ClinicalTrials.gov	excluded	base dose differs: sumatriptan 90 mg in the combination (CL-H1T, + promethazine 18.75 or 37.5 mg) against sumatriptan 100 mg alone, and section 5 requires the same base dose; six-arm factorial; 2 h pain freedom registered, sustained endpoint not registered (found in D9)	sumatriptan; promethazine	factorial with placebo	total 475	yes	unclear	
+NCT00203294		ClinicalTrials.gov	excluded	nerve block with triamcinolone added; pain measured at 20 minutes only (found in D9)	lidocaine + bupivacaine; triamcinolone	add-on	total 45	no	no	
+NCT02568644		ClinicalTrials.gov	excluded	ginger added to ketoprofen; headache severity change only (found in D9)	ketoprofen; ginger	add-on	total 60	no	no	
+NCT07022496		ClinicalTrials.gov	excluded	caffeine added to mixed standard treatment; severity only (found in D9)	triptans, NSAIDs or acetaminophen; caffeine	add-on	120 (estimated)	no	no	
+NCT06243692; NCT06248931; NCT05748483; NCT05759845; NCT07655700; NCT07956260; NCT00910689; NCT02643719		ClinicalTrials.gov	excluded	prevention or behavioural study, not an acute add-on (screen hits of D9)	various					
+NCT05427630; NCT01248468; NCT03885154; NCT00385008		ClinicalTrials.gov	excluded	false screen hits: no arm combines a base drug with an adjunct tested against the same base	various					

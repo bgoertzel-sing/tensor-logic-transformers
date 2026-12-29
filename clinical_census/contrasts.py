@@ -21,11 +21,17 @@ ING = {k: re.compile(v, re.I) for k, v in {
  "gabapentin": r"gabapen", "trimebutine": r"trimebut", "riboflavin": r"riboflav", "melatonin": r"melaton",
  "ginger": r"ginger", "isometheptene": r"isomethep", "tramadol": r"tramad", "clorazepate": r"cloraz",
  "mk-3207": r"mk-?3207", "propranolol": r"propranol", "topiramate": r"topiram", "montelukast": r"montelu",
- "simvastatin": r"simvast", "vitamin D": r"vitamin d|cholecalc"}.items()}
+ "simvastatin": r"simvast", "vitamin D": r"vitamin d|cholecalc",
+ # added in D9
+ "triamcinolone": r"triamcin|kenalog", "butalbital": r"butalb|fioric", "hydroxyzine": r"hydroxyz", "CoQ10": r"q10",
+ "opioid": r"codein|hydrocod|oxycod|morphin|hydromorph|meperid|butorph|nalbuph", "amitriptyline": r"amitrip",
+ "feverfew": r"feverfew|partheni", "flunarizine": r"flunariz", "benzodiazepine": r"azepam|midazol",
+ "other NSAID": r"flurbip|mefenam|nimesul|piroxic|etoricox|lornox"}.items()}
 PLC = re.compile(r"placebo|sham|vehicle|matching|dummy", re.I)
 
 
-def sets(a):
+def sets(a, other):
+    """(ingredients by intervention names, by label, by label + description + names + synonyms) of one arm."""
     parts = [x.split(": ", 1)[-1] for x in a["ints"]]
     s = set()
     for x in parts:
@@ -33,20 +39,24 @@ def sets(a):
             continue
         s |= {k for k, r in ING.items() if r.search(x)}
     lab = {k for k, r in ING.items() if r.search(a["label"] or "") and not PLC.search(a["label"] or "")}
-    return s, lab
+    full = " ; ".join([a["label"] or "", a["desc"]] + [x + " " + other.get(x, "") for x in parts])
+    full = re.sub(r"[^;.,|]*\b(placebo|matching|dummy|rescue|sham)\b[^;.,|]*", " ", full, flags=re.I)
+    return s, lab, {k for k, r in ING.items() if r.search(full)}
 
 
 def main(ext, out):
     rows, blank = [], []
     for l in open(ext + "/ctgov.jsonl"):
         r = json.loads(l)
-        S = []
+        S, W = [], []
+        other = {i["name"]: " ".join(i["other"]) for i in r["ints"]}
         for a in r["arms"]:
-            s, lab = sets(a)
+            s, lab, wide = sets(a, other)
+            W.append(wide)
             S.append((lab or s) if len(lab) >= len(s) or (lab and lab < s and len(r["arms"]) > 1) else s)
         if len(r["arms"]) >= 2 and not any(S):
             blank.append(r["id"])
-        pairs = sorted({(tuple(sorted(b)), tuple(sorted(a - b))) for a in S for b in S if b and b < a})
+        pairs = sorted({(tuple(sorted(b)), tuple(sorted(a - b))) for X in (S, W) for a in X for b in X if b and b < a})
         if pairs:
             m = [o["m"] + " @" + o["t"] for o in r["outcomes"]]
             pf = [x for x in m if re.search(r"pain[- ]?free|pain freedom|headache[- ]?free|no (headache |migraine )?pain|absence of (headache |migraine )?pain", x, re.I)]
