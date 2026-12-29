@@ -3,6 +3,21 @@
 Task t-2026-12-29-tlt-p1e-drug-class-disagreement. A count on public data: no training, no language model calls.
 The rules were fixed in `NOTE.md` before counting; its amendments are dated by the commit history.
 
+## Result (measured)
+
+No. On all four splits, equally supported rules never disagree on a held-out query.
+
+| Split | Q1: arm, polarity -> outcomes | Q2: study, class -> drugs |
+|---|---|---|
+| census seed 0 | 0 of 3,273 queries, 0 of 804 families | 0 of 1,005 queries, 0 of 375 families |
+| census seed 1 | 0 of 3,393 queries, 0 of 826 families | 0 of 1,093 queries, 0 of 397 families |
+| census seed 2 | 0 of 3,420 queries, 0 of 818 families | 0 of 1,054 queries, 0 of 387 families |
+| protocol | 0 of 5,019 queries, 0 of 1,180 families | 0 of 2,296 queries, 0 of 749 families |
+
+No Q1 rule can use a class within five slots. For Q2 there are only two distinct rules, and training families with
+combination arms rule one of them out (135 families on the protocol split). All tables and worked examples are in
+`results/TABLES.md`; the hand check is in `results/handcheck.tsv`.
+
 Rerun from the cached replies, without network: `census/reproduce.sh`
 
 | File | What it does |
