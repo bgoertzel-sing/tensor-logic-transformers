@@ -6,23 +6,25 @@ text, more than fits in one context.
 
 | packets | content | per full packet | zip, each | time per full packet (estimate) |
 |---|---|---|---|---|
-| EI-A-01 to 26 | pass A, 3,331 articles | about 130 articles, 500 prompts | 1.0 to 1.4 MB (26: 0.4 MB) | 20 to 40 min |
-| EI-B-01 to 06 | pass B, 660 sample articles | about 130 articles, 500 prompts | 1.1 to 1.3 MB (06: 2 articles, 0.03 MB) | 20 to 40 min |
-| LP-A-01 to 04 | later panel, curator A | 25 trials, up to 125 prompts | 0.6 to 0.7 MB | 10 to 20 min |
-| LP-R-A-01, 02 | reserve, 25 and 5 trials | only if a trial is replaced | 0.7 and 0.1 MB | about 1 min per trial |
-| LP-B-01 to 04 | later panel, curator B | made from A's finished prompt texts | about as LP-A | 10 to 20 min |
+| EI-A-01 to 26 | pass A, 3,331 articles | about 130 articles, 500 prompts | 1.0 to 1.4 MB (26: 0.4 MB) | 10 to 20 min |
+| EI-B-01 to 06 | pass B, 660 sample articles | about 130 articles, 500 prompts | 1.1 to 1.3 MB (06: 2 articles, 0.03 MB) | 10 to 20 min |
+| LP-A-01 to 04 | later panel, curator A | 25 trials, up to 125 prompts | 0.6 to 0.7 MB | 4 to 8 min |
+| LP-R-A-01, 02 | reserve, 25 and 5 trials | only if a trial is replaced | 0.7 and 0.1 MB | under 1 min per trial |
+| LP-B-01 to 04 | later panel, curator B | made from A's finished prompt texts | about as LP-A | 4 to 8 min |
 
-**Basis of the times.** They are for an AI agent at protocosmo2's pace. In P1d it read 198 families (1.6 MB of excerpts, two
-pointers each) in 9 minutes. Scaled by text, a full EI packet takes about 19 minutes. Its sheets need about five times as many
-pointers per packet as P1d did; writing them and the searches for them adds roughly 10 minutes. The range is set around that sum. No packet has been timed, and other agents' pace is unknown. Time the first packet.
+**Basis of the times.** They are estimates for an AI agent at protocosmo2's pace, not for a person. A full EI packet needs
+about 56,000 characters of sheet entries, roughly 22,000 tokens. At about 7.25 s per 1,000 tokens that is under 3 minutes;
+lookups and working notes are taken as two to three times that. Reading 3.4 MB of text in 30 to 60 steps is taken as 5 to 10
+minutes more. For comparison, P1d's first pass covered 198 families (1.6 MB of excerpts, two pointers each) in 9 minutes.
+No packet has been timed, and other agents' pace is unknown. Time the first packet.
 
 ## Proposal: four readers
 | reader | reads | time (estimate) |
 |---|---|---|
-| 1. protocosmo2 (pop-os) | EI-A-01 to 13 | 4.5 to 8.5 h |
-| 2. protocosmopopos (pop-os) | EI-A-14 to 26 | 4 to 8 h |
-| 3. an agent on vm2 | EI-B-01 to 06, then LP-B-01 to 04 | 2.5 to 5 h |
-| 4. an agent on vm3 | LP-A-01 to 04, and reserve trials if needed | 40 to 80 min |
+| 1. protocosmo2 (pop-os) | EI-A-01 to 13 | 2 to 4.5 h |
+| 2. protocosmopopos (pop-os) | EI-A-14 to 26 | 2 to 4 h |
+| 3. an agent on vm2 | EI-B-01 to 06, then LP-B-01 to 04 | 1 to 2.5 h |
+| 4. an agent on vm3 | LP-A-01 to 04, and reserve trials if needed | 15 to 35 min |
 
 - Nobody reads an item twice: reader 3 gets no EI-A and no LP-A packet, readers 1, 2 and 4 get no B packet.
 - Reader 3 must not have access to the evidence folder or to pass A's sheets. On vm2 it gets only its zips.
