@@ -1,7 +1,7 @@
 """Trial-fact files (protocol B3.1) and the 32 entity slots.
 
   <data>/train.jsonl, <data>/heldout/<panel>.jsonl, one study per line:
-    study, family, panel, passage
+    study, family, panel, passage     panel of a held-out file = its file name; the new-family panel is new_family
     entities   [[id, type, name], ...]                    in file order
     facts      [[relation, subject, object, "true" | "false" | "unknown"], ...]
     questions  [{qid, task, a1, a2, answers: [entity id, ...]}, ...]

@@ -523,6 +523,32 @@ def test_time_limit_and_total(tmp_path, cfg):
     timing.allow_runs(work, {**c, "limit_gpu_hours": {"total": 43}})
 
 
+def test_a_timing_limit_stop_continues_after_raising_the_limit(tmp_path):
+    """Review 1, finding 1: the GPU-hour limits are out of the config checksum, so a stop at the timing limit is
+    continued by raising the limit, and runs finished before the change stay valid."""
+    data, work = str(tmp_path / "data"), str(tmp_path / "work")
+    madeup.write(data, 8, 2)
+    low = small_config(tmp_path / "low.json", limit_gpu_hours={"timing": 1e-6, "total": 5})
+    high = small_config(tmp_path / "high.json", limit_gpu_hours={"timing": 1000, "total": 5})
+    assert load_config(low)["sha"] == load_config(high)["sha"]
+    assert load_config(low)["sha"] != load_config(small_config(tmp_path / "other.json", rank=3))["sha"]
+    for _ in range(2):  # the stop repeats while the limit stays where it is
+        code, out = run(work, data, "time", "--base", "pythia", "--source", "verified", config=low)
+        assert code == 3 and "above the limit" in out
+    code, out = run(work, data, "time", "--base", "pythia", "--source", "verified", config=high)
+    assert code == 0, out
+    assert run(work, data, "drop-cache", config=high)[0] == 0  # as in the runbook's step 2
+    code, out = run(work, data, "time", "--base", "pythia", "--source", "predicted", config=low)
+    assert code == 3 and "above the limit" in out  # cumulative: the verified hours count against the limit
+    code, out = run(work, data, "time", "--base", "pythia", "--source", "predicted", config=high)
+    assert code == 0, out
+    assert run(work, data, "drop-cache", config=high)[0] == 0
+    code, out = run(work, data, "run", "--base", "pythia", "--source", "verified", config=high)
+    assert code == 0 and "time again" not in out, out
+    code, out = run(work, data, "check", "--base", "pythia", config=high)
+    assert "another config" not in out, out
+
+
 def test_one_cache_at_a_time_and_under_the_cap(cfg, tmp_path):
     ss, w = studies(3), str(tmp_path)
     b, other = (Base(n, cfg["bases"][n], cfg["layer"]) for n in ("pythia", "biogpt"))

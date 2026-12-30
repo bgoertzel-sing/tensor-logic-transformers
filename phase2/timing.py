@@ -2,7 +2,9 @@
 
 The timed runs are the seed-0 runs themselves, so nothing is thrown away. Answering is timed on training questions and
 scaled to the expected number of held-out questions. Above limit_gpu_hours.timing the command stops where it is (finished
-stages are kept); a total above limit_gpu_hours.total is printed and the other runs refuse to start.
+stages are kept); a total above limit_gpu_hours.total is printed and the other runs refuse to start. The timing hours
+add up over all bases and both fact sources (spent_s). After a stop, raise limit_gpu_hours.timing and repeat the command:
+it continues, and finished runs stay valid because the limits are not part of the config checksum.
 """
 import json
 import os

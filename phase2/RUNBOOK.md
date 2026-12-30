@@ -5,12 +5,14 @@ or `pythia`. Every command can be repeated: finished parts are skipped and a sto
 
 **0. Install and test on the pod, no GPU used**
 ```
-pip install torch transformers==5.26.0 sacremoses numpy pytest
+pip install torch transformers==5.26.0 sacremoses numpy pytest   # needs Python 3.11 or later; on 3.10 use 5.20.2
 python3 -m pytest -q tests/test_phase2.py          # all pass
 phase2/dry_run.sh /tmp/p2c-dry                     # ends with "dry run finished"
 python3 -m phase2 plan                             # parameters, disk (13.8 and 13.2 GB, cap 20), memory
 ```
-**1. Files.** `D/train.jsonl` and `D/heldout/<panel>.jsonl` in the format at the top of `phase2/data.py`. Whoever puts them
+**1. Files.** `D/train.jsonl` and `D/heldout/<panel>.jsonl` in the format at the top of `phase2/data.py`. The
+new-family panel must be named exactly `new_family` (file `D/heldout/new_family.jsonl`, panel field `new_family`); pass
+mark (b)3 and the weakness comparison read only that panel. Whoever puts them
 there runs `python3 phase2/manifest.py D` once. Nobody opens `D/heldout` by hand after that.
 
 **2. Time one run of each kind, then stop and read the total**
@@ -20,8 +22,11 @@ python3 -m phase2 time $O --source verified   &&  python3 -m phase2 drop-cache -
 python3 -m phase2 time $O --source predicted
 ```
 Prints minutes per kind and "recomputed total for all 200 runs: ... within the limit". A base that isn't timed yet counts
-as the slowest timed one. Limits are in `config.json` (`limit_gpu_hours`: 8 for timing, 80 in total). Above the first it
-stops with exit code 3. Above the second, `run` refuses to start. **Post the total before going on.**
+as the slowest timed one. Limits are in `config.json` (`limit_gpu_hours`: 8 for timing, 80 in total). The 8 timing hours count
+cumulatively over both bases and both fact sources. Above them `time` stops with exit code 3; to go on, raise
+`limit_gpu_hours.timing` in `config.json` and repeat the same `time` command: it continues where it stopped, and runs
+already finished stay valid (the GPU-hour limits are not part of the config checksum). Above the total, `run` refuses to
+start. **Post the total before going on.**
 
 **3. The other seeds** (the cache from step 2 is still there)
 ```

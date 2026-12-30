@@ -24,7 +24,10 @@ def load_config(path):
     with open(path) as f:
         raw = f.read()
     cfg = json.loads(raw)
-    cfg["sha"] = hashlib.sha256(json.dumps(cfg, sort_keys=True).encode()).hexdigest()
+    # The GPU-hour limits decide no result, so they stay out of the checksum: raising one after a limit stop lets
+    # `time` continue and keeps finished runs valid (review 1, finding 1).
+    decides = {k: v for k, v in cfg.items() if k != "limit_gpu_hours"}
+    cfg["sha"] = hashlib.sha256(json.dumps(decides, sort_keys=True).encode()).hexdigest()
     h = hashlib.sha256()
     for n in sorted(x for x in os.listdir(HERE) if x.endswith(".py")):
         with open(os.path.join(HERE, n), "rb") as f:

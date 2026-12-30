@@ -13,7 +13,7 @@ from phase2.schema import same_meaning
 from phase2.train import run_dir
 
 AGREE, MARGIN, DRAWS = 0.99, 0.02, 10000
-NOTE = ("A pass says nothing about weakness: this mark can be met with no effect of weakness. The weakness comparison below is "
+NOTE = ("A pass says nothing about weakness: this mark can be met with no effect of weakness. The weakness comparison above is "
         "a result, not a condition.")
 
 
