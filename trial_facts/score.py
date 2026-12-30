@@ -12,12 +12,13 @@ formula also works where agreement is not plain equality (receives, evidenceSpan
 If Pe is 1 (both readers gave one and the same value everywhere) kappa is undefined, and the relation does not pass.
 
 Units: arm identity is scored on pairs of strings of one article (same / different / overlap / none / unknown),
-because arm numbers carry no meaning. receives: one string. All others: one prompt.
+because a reader's arm numbers carry no meaning. In `later` the numbers are the registry's, so each string's arm is
+compared directly. receives: one string. All others: one prompt.
 """
 import argparse, collections, csv, glob, itertools, json, re
 
 LIMIT = 0.8
-REL = ["arm", "receives", "contrast", "endpoint", "time", "polarity", "evidence"]
+REL = ["arm", "receives", "contrast", "endpoint", "time", "polarity", "evidence"]  # later adds registry_outcome
 TRI = {"true", "false", "unknown"}
 POL = {"increased", "decreased", "no difference", "unknown"}
 UNIT = {"min": ("min", 1), "h": ("min", 60), "d": ("min", 1440), "wk": ("min", 10080), "mo": ("mo", 1), "y": ("mo", 12)}
@@ -92,6 +93,9 @@ def read(folder):
         assert files, f"no {kind} sheet in {folder}"
         for fp in files:
             for r in csv.DictReader(open(fp, newline="", encoding="utf-8"), delimiter="\t", quoting=csv.QUOTE_NONE):
+                if not r[{"arms": "string", "prompts": "outcome"}[kind]]:  # unused row of a later-period sheet
+                    assert not any(v for c, v in r.items() if c not in ("pmcid", key)), f"{fp}: half-filled row {r}"
+                    continue
                 k = (r["pmcid"], r[key])
                 assert k not in out[kind], f"{k} is in two sheets"
                 try:
@@ -128,6 +132,8 @@ def check(kind, r):
     assert r["polarity"] in POL, f"polarity {r['polarity']!r}"
     if r["contrast"] != "true" and not r.get("from_ei"):
         assert r["polarity"] == "unknown", "polarity needs a true contrast"
+    if "registry_outcome" in r:
+        assert re.fullmatch(r"O[1-9]\d*|none|unknown", r["registry_outcome"]), f"registry_outcome {r['registry_outcome']!r}"
     if r["polarity"] == "unknown":
         assert not r["evidence"], "evidence without polarity"
     elif not (r.get("from_ei") and not r["evidence"]):
@@ -135,19 +141,24 @@ def check(kind, r):
         spans(r["evidence"])
 
 
-def values(P):
+def values(P, registry_arms=False):
     """{relation: {item: value}}"""
     V = {k: {} for k in REL}
     by = collections.defaultdict(list)
     for (p, s), r in P["arms"].items():
         by[p].append((s, r["arm"]))
         V["receives"][p, s] = receives_value(r["receives"])
+    if registry_arms:
+        V["arm"] = {(p, s): "+".join(sorted(x.split("+"))) for p, xs in by.items() for s, x in xs}
+        by = {}
     for p, xs in by.items():
         for (s, x), (t, y) in itertools.combinations(sorted(xs), 2):
             V["arm"][p, s, t] = pair_value(x, y)
     for k, r in P["prompts"].items():
         V["contrast"][k], V["endpoint"][k], V["polarity"][k] = r["contrast"], r["endpoint"], r["polarity"]
         V["time"][k] = time_value(r["time"])
+        if registry_arms:
+            V.setdefault("registry_outcome", {})[k] = r["registry_outcome"]
         V["evidence"][k] = (k[0], tuple(spans(r["evidence"])) if r["evidence"] else None)
     return V
 
@@ -165,10 +176,10 @@ def kappa(a, b, agree=lambda x, y: x == y):
     return n, po, hits / n**2, None if hits == n * n else (po - hits / n**2) / (1 - hits / n**2)
 
 
-def score(A, B, sample=None):
+def score(A, B, sample=None, registry_arms=False):
     """sample: set of PMCIDs both read (ei), or None if both read everything (later). Returns (report, gold)."""
-    a, b, rep, gold = values(A), values(B), {}, {}
-    for r in REL:
+    a, b, rep, gold = values(A, registry_arms), values(B, registry_arms), {}, {}
+    for r in a:
         want = {k for k in a[r] if sample is None or k[0] in sample}
         assert want == set(b[r]), f"{r}: the readers have different items, e.g. {sorted(want ^ set(b[r]))[:3]}"
         ks, eq = sorted(want), AGREE.get(r, lambda x, y: x == y)
@@ -194,13 +205,13 @@ def main():
     if p.scope == "ei":
         s = {r["pmcid"] for r in csv.DictReader(open(p.families), delimiter="\t")
              if r["in_sample"] == "1" and r["status"] == "read"}
-    rep, gold = score(read(p.a), read(p.b), s)
+    rep, gold = score(read(p.a), read(p.b), s, p.scope == "later")
     plain = lambda v: sorted(map(str, v)) if isinstance(v, frozenset) else v
     json.dump({"report": rep, "gold": {r: {"|".join(k): plain(v) for k, v in g.items()} for r, g in gold.items()}},
               open(p.out, "w"), indent=1, sort_keys=True)
     for r, x in rep.items():
         k = "undefined" if x["kappa"] is None else f"{x['kappa']:.3f}"
-        print(f"{r:9} items {x['items']:5} agreement {x['agreement']:.3f} kappa {k} "
+        print(f"{r:16} items {x['items']:5} agreement {x['agreement']:.3f} kappa {k} "
               f"{'usable' if x['usable'] else 'NOT USED: all unknown'}  gold known {x['gold_known']}")
 
 

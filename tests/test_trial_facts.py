@@ -125,8 +125,10 @@ def test_bad_rows_are_refused(tmp_path, change):
 def test_command(tmp_path):
     a, p = made_up()
     write(tmp_path / "a", a, p), write(tmp_path / "b", a, p)
-    r = subprocess.run([sys.executable, HERE + "/score.py", "later", "--a", tmp_path / "a", "--b", tmp_path / "b",
-                        "--out", tmp_path / "g.json"], capture_output=True, text=True)
+    fam = tmp_path / "articles.tsv"
+    fam.write_text("pmcid\tin_sample\tstatus\n" + "".join(f"{9000 + i}\t1\tread\n" for i in range(40)))
+    r = subprocess.run([sys.executable, HERE + "/score.py", "ei", "--a", tmp_path / "a", "--b", tmp_path / "b",
+                        "--families", fam, "--out", tmp_path / "g.json"], capture_output=True, text=True)
     assert r.returncode == 0 and r.stdout.count("usable") == 7, r.stderr
 
 
@@ -158,3 +160,29 @@ def test_book_records_are_dated(monkeypatch):
     assert sl.pubmed(["7"])["7"]["first"] == "2024-03-26"
     with pytest.raises(AssertionError, match="left out"):
         sl.pubmed(["7", "8"])
+
+
+def test_later_sheets(tmp_path):
+    """Registry arm numbers are compared directly, blank rows are skipped, and B's rows carry none of A's values."""
+    import build_later_packets as lp
+    global PROMPTS
+    a, p = made_up()
+    p = [dict(r, registry_outcome=f"O{i % 3 + 1}") for i, r in enumerate(p)]
+    old, PROMPTS = PROMPTS, lp.LATER
+    try:
+        blank = {c: "" for c in lp.LATER}
+        A = write(tmp_path / "a", a, p + [dict(blank, pmcid="9000", prompt="unused")])
+        swap = {"A1": "A2", "A2": "A1", "A3": "A3"}
+        B = write(tmp_path / "b", [dict(r, arm=swap[r["arm"]]) for r in a], p)
+        with pytest.raises(AssertionError, match="half-filled"):
+            write(tmp_path / "c", a, p + [dict(blank, pmcid="9000", prompt="unused", time="none")])
+    finally:
+        PROMPTS = old
+    assert ("9000", "unused") not in A["prompts"]
+    rep, _ = s.score(A, B, registry_arms=True)
+    assert not rep["arm"]["usable"] and rep["registry_outcome"]["usable"]
+    ba, bp = lp.blind([r for r in a if r["pmcid"] == "9000"], [dict(r, note="secret") for r in p if r["pmcid"] == "9000"])
+    assert {k for r in ba for k in r} == {"pmcid", "string_id", "string"}
+    assert {k for r in bp for k in r} == {"pmcid", "prompt", "outcome", "int", "cmp"}
+    name = {r["string_id"]: r["string"] for r in ba}
+    assert all(name[r["int"]] == "made-up 0" and name[r["cmp"]] == "made-up 1" for r in bp)

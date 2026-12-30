@@ -12,6 +12,9 @@ rule doesn't settle a case, write `unknown` and say why in `note`. Never invent 
 Some columns hold a value instead (an arm, a list, a time). A filled value means true for that value and false for the
 other values of the same item. `unknown` means unknown for all of them.
 
+**Read before you search.** Read the abstract, methods and results of each article in full, tables included. A word search
+alone misses statements that use other words.
+
 **Pointers.** Each value needs `start-end`: character offsets in the packet's text file, counted from 0, end not
 included. Point at the shortest passage that settles the value, at most 3 passages joined by `;`. `view.py` prints
 offsets and checks them. No pointer, no value: write `unknown`.
@@ -95,11 +98,32 @@ The outcome in the intervention arm relative to the comparator arm: `increased`,
 *Example 2.* "Mortality was numerically lower with X (p = 0.21)": `no difference`.
 
 ## 7. evidenceSpan (sheet `prompts`, column `evidence`)
-The offsets of the passage that settles the polarity: one sentence or one table row, results before abstract, abstract
-before discussion. With polarity `unknown` it stays empty.
+The offsets of the passages that state the result behind the polarity, each one sentence or one table row. Give every
+place that states it, at most 3, in this order: results text, table row, abstract. Use the discussion only if none of
+these states it. With polarity `unknown` it stays empty.
 - Tables may be run together on one line: point from the row's name to its last number. A full stop in "vs." doesn't
   end a sentence.
-- Two readers agree if their spans share at least one character. Copy offsets from `view.py`, never by counting.
+- Two readers agree if any of their passages share at least one character. Copy offsets from `view.py`, never by counting.
 
-*Example 1.* The result is in the abstract and in the results section: point at the results section.
+*Example 1.* The result is in the abstract and in the results section: give both, the results section first.
 *Example 2.* Only a table gives the numbers and p: point at the table row.
+
+## 8. Later-period packets (`LP-...`) only
+The texts are XML files: use `view.py`, whose offsets point into the XML file. `registry.tsv` lists each trial's
+registered arms (A1, A2, ...) and outcomes (O1, O2, ...). It holds no results.
+- **Arms:** use the registry's arm numbers, not your own. An arm the article reports but the registry doesn't list: `none`.
+- **`registry_outcome`:** the O number that names the same measure as the outcome string, whatever its time. No match:
+  `none`. Two equally good matches: `unknown`. The column `time` still comes from the article.
+- **Curator A writes the prompts**, at most 5 per article: first the primary outcomes, then the others in the order the
+  results section reports them. Each prompt has one outcome, one intervention and one comparator, and the article must
+  report a comparison for it. With several arms, take the comparisons in the article's order.
+- Word the outcome as the measured quantity, with its time if the article reports several. No result, direction,
+  number or p value in any string. Write each arm string once in `arms.tsv` and use its S number in `prompts.tsv`.
+- Leave unused rows blank. No comparison in the whole article: leave all rows blank and say so in your report. The trial
+  is then replaced from the reserve list.
+- **Curator B** gets the finished prompt texts and fills in everything else. B doesn't change, add or drop a prompt.
+
+*Example 1.* "Drug X lowered HbA1c more than placebo at week 24 (p = 0.01)": outcome `HbA1c at week 24`, intervention
+`drug X`, comparator `placebo`. Not `reduction in HbA1c`.
+*Example 2.* Registry outcome O1 "Change in HbA1c, week 26"; the article reports HbA1c at week 24: `O1`, time
+`24 wk after start`.
