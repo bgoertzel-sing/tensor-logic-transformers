@@ -15,6 +15,7 @@ other values of the same item. `unknown` means unknown for all of them.
 **Pointers.** Each value needs `start-end`: character offsets in the packet's text file, counted from 0, end not
 included. Point at the shortest passage that settles the value, at most 3 passages joined by `;`. `view.py` prints
 offsets and checks them. No pointer, no value: write `unknown`.
+Only `none` and `unknown` have no pointer.
 
 ## 1. Arm identity (sheet `arms`, column `arm`)
 An arm is a group of participants the article compares: a randomized group, a crossover condition, or an observed group.
