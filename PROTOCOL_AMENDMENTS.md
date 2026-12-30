@@ -108,3 +108,9 @@ training families with a classed drug. On the natural training side 797 families
 them are asked about a class that is present; the others are asked only about an absent class. On this panel's training
 side the three numbers are 379, 662 and 377. No definition, bar or side changes, and the bar for families (120) is met
 whichever number is used.
+
+## F33. Gate 2 proposal accepted (P2b)
+
+| row | what | why | date | plan commit | selection evidence |
+|---|---|---|---|---|---|
+| F33 | The Gate 2 proposal (`gate2/PROPOSAL.md` at 79e40f2, SHA-256 1840148474bde9d163996fa7362e10200f829efaab79eb9e3a0ad4b56b5c4beb) is accepted by an operator (andy). Its parts (a) to (h) are fixed as written there. | Phase 2 runs for the question whether a rule head inside a language model reads trial facts well enough and exports the right rule. It says nothing about weakness. | 2026-12-30 | 79e40f2 | none: nothing has been trained for Phase 2 yet, and the trial facts of part (g) are still missing |
