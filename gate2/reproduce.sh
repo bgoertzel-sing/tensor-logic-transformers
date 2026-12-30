@@ -26,7 +26,10 @@ if [ "$mode" = quick ]; then
   export P2A_EVIDENCE="$tmp/ev"
 else
   export P2A_EVIDENCE="$tmp/ev"
+  # the solver's last digits depend on the thread count: the stored main fit used 2 threads, the resampled ones 1
+  export OMP_NUM_THREADS=2
   run grounder.py
+  export OMP_NUM_THREADS=1
   for i in 0 1 2 3 4 5 6 7 8 9; do run grounder.py boot $i; done
 fi
 (cd "$tmp/ev" && sha256sum --quiet -c "$here/results/pred.SHA256SUMS") && echo "grounder probabilities: same as the stored ones"

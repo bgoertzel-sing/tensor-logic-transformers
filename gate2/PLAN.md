@@ -112,3 +112,9 @@ language-model calls; Phase 2 training.
 - 2026-12-30, after the first count. `margin.py` is added as a diagnostic: which rule the hard head picks and its lead in
   training errors, for the main grounder and the ten resampled ones. The reason is a thin lead on the long bank's outcome
   questions with predicted facts (3,810 errors against 3,814). It replaces no planned count.
+- 2026-12-30, after the first count. The grounder's probabilities depend on the thread count. The main fit used 2 threads,
+  and a second fit with 2 threads is byte-identical. A fit with 1 thread changes 350 of 49,736 arm-role values and 6 of
+  37,302 label values between true, false and unknown. `reproduce.sh` therefore pins 2 threads for the main fit and 1 for
+  the resampled ones. Sensitivity, count repeated on the 1-thread fit: the hard head's count stays 0 everywhere and no
+  count on the long bank changes. On the short bank the soft head's counts change by at most 245 questions (outcomes)
+  and 17 (classes), and the top rule changes in 1 of 60 soft settings.
