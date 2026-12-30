@@ -1,0 +1,334 @@
+{
+ "accuracy": {
+  "classOf": {
+   "new family": {
+    "confusion": {
+     "FF": 789365,
+     "FT": 0,
+     "FU": 15949,
+     "TF": 83,
+     "TT": 2438,
+     "TU": 530
+    },
+    "correct": 0.979511730468291,
+    "facts": 808365,
+    "majority baseline": 0.996225714868902,
+    "precision of true": 1.0,
+    "true facts": 3051,
+    "true facts found": 0.7990822681088168,
+    "true facts never offered": 334,
+    "unknown": 0.020385593141711972,
+    "wrong": 0.00010267638999709289
+   },
+   "train": {
+    "confusion": {
+     "FF": 2629723,
+     "FT": 0,
+     "FU": 104601,
+     "TF": 412,
+     "TT": 8254,
+     "TU": 1719
+    },
+    "correct": 0.9611135460990582,
+    "facts": 2744709,
+    "majority baseline": 0.9962163566337998,
+    "precision of true": 1.0,
+    "true facts": 10385,
+    "true facts found": 0.7948001925854598,
+    "true facts never offered": 845,
+    "unknown": 0.03873634691327933,
+    "wrong": 0.00015010698766244437
+   },
+   "unseen class": {
+    "confusion": {
+     "FF": 42976,
+     "FT": 0,
+     "FU": 872,
+     "TF": 3,
+     "TT": 224,
+     "TU": 126
+    },
+    "correct": 0.977353453541775,
+    "facts": 44201,
+    "majority baseline": 0.9920137553449017,
+    "precision of true": 1.0,
+    "true facts": 353,
+    "true facts found": 0.6345609065155807,
+    "true facts never offered": 121,
+    "unknown": 0.022578674690617858,
+    "wrong": 6.787176760706771e-05
+   },
+   "unseen drug pair": {
+    "confusion": {
+     "FF": 1160077,
+     "FT": 0,
+     "FU": 23442,
+     "TF": 188,
+     "TT": 3612,
+     "TU": 928
+    },
+    "correct": 0.9793325798424065,
+    "facts": 1188247,
+    "majority baseline": 0.9960210292977807,
+    "precision of true": 1.0,
+    "true facts": 4728,
+    "true facts found": 0.7639593908629442,
+    "true facts never offered": 519,
+    "unknown": 0.020509203894476486,
+    "wrong": 0.00015821626311701188
+   }
+  },
+  "intArm/cmpArm": {
+   "new family": {
+    "confusion": {
+     "FF": 1945,
+     "FT": 126,
+     "FU": 383,
+     "TF": 132,
+     "TT": 1904,
+     "TU": 418
+    },
+    "correct": 0.7842298288508558,
+    "facts": 4908,
+    "majority baseline": 0.5,
+    "precision of true": 0.9379310344827586,
+    "true facts": 2454,
+    "true facts found": 0.7758761206193969,
+    "true facts never offered": 0,
+    "unknown": 0.16320293398533006,
+    "wrong": 0.05256723716381418
+   },
+   "train": {
+    "confusion": {
+     "FF": 5826,
+     "FT": 502,
+     "FU": 1513,
+     "TF": 721,
+     "TT": 5659,
+     "TU": 1461
+    },
+    "correct": 0.7323683203673,
+    "facts": 15682,
+    "majority baseline": 0.5,
+    "precision of true": 0.9185197208245415,
+    "true facts": 7841,
+    "true facts found": 0.721719168473409,
+    "true facts never offered": 0,
+    "unknown": 0.1896441780385155,
+    "wrong": 0.07798750159418441
+   },
+   "unseen class": {
+    "confusion": {
+     "FF": 39,
+     "FT": 8,
+     "FU": 15,
+     "TF": 11,
+     "TT": 38,
+     "TU": 13
+    },
+    "correct": 0.6209677419354839,
+    "facts": 124,
+    "majority baseline": 0.5,
+    "precision of true": 0.8260869565217391,
+    "true facts": 62,
+    "true facts found": 0.6129032258064516,
+    "true facts never offered": 0,
+    "unknown": 0.22580645161290322,
+    "wrong": 0.1532258064516129
+   },
+   "unseen drug pair": {
+    "confusion": {
+     "FF": 1542,
+     "FT": 169,
+     "FU": 366,
+     "TF": 247,
+     "TT": 1479,
+     "TU": 351
+    },
+    "correct": 0.7272508425613866,
+    "facts": 4154,
+    "majority baseline": 0.5,
+    "precision of true": 0.8974514563106796,
+    "true facts": 2077,
+    "true facts found": 0.7120847376023111,
+    "true facts never offered": 0,
+    "unknown": 0.17260471834376503,
+    "wrong": 0.10014443909484834
+   }
+  },
+  "label": {
+   "new family": {
+    "confusion": {
+     "FF": 3782,
+     "FT": 333,
+     "FU": 793,
+     "TF": 670,
+     "TT": 1089,
+     "TU": 695
+    },
+    "correct": 0.6616408584623743,
+    "facts": 7362,
+    "majority baseline": 0.6666666666666666,
+    "precision of true": 0.7658227848101266,
+    "true facts": 2454,
+    "true facts found": 0.44376528117359415,
+    "true facts never offered": 0,
+    "unknown": 0.20211898940505296,
+    "wrong": 0.13624015213257268
+   },
+   "train": {
+    "confusion": {
+     "FF": 11790,
+     "FT": 1044,
+     "FU": 2848,
+     "TF": 2263,
+     "TT": 3191,
+     "TU": 2387
+    },
+    "correct": 0.6368660459975344,
+    "facts": 23523,
+    "majority baseline": 0.6666666666666666,
+    "precision of true": 0.753482880755608,
+    "true facts": 7841,
+    "true facts found": 0.4069633975258258,
+    "true facts never offered": 0,
+    "unknown": 0.22254814436934064,
+    "wrong": 0.14058580963312503
+   },
+   "unseen class": {
+    "confusion": {
+     "FF": 104,
+     "FT": 5,
+     "FU": 15,
+     "TF": 14,
+     "TT": 40,
+     "TU": 8
+    },
+    "correct": 0.7741935483870968,
+    "facts": 186,
+    "majority baseline": 0.6666666666666666,
+    "precision of true": 0.8888888888888888,
+    "true facts": 62,
+    "true facts found": 0.6451612903225806,
+    "true facts never offered": 0,
+    "unknown": 0.12365591397849462,
+    "wrong": 0.10215053763440861
+   },
+   "unseen drug pair": {
+    "confusion": {
+     "FF": 3140,
+     "FT": 277,
+     "FU": 737,
+     "TF": 577,
+     "TT": 880,
+     "TU": 620
+    },
+    "correct": 0.6451612903225806,
+    "facts": 6231,
+    "majority baseline": 0.6666666666666666,
+    "precision of true": 0.7605877268798618,
+    "true facts": 2077,
+    "true facts found": 0.4236880115551276,
+    "true facts never offered": 0,
+    "unknown": 0.21778205745466217,
+    "wrong": 0.13705665222275717
+   }
+  },
+  "receives": {
+   "new family": {
+    "confusion": {
+     "FF": 6120,
+     "FT": 30,
+     "FU": 8,
+     "TF": 15,
+     "TT": 384,
+     "TU": 45
+    },
+    "correct": 0.9851560133292941,
+    "facts": 6602,
+    "majority baseline": 0.932747652226598,
+    "precision of true": 0.927536231884058,
+    "true facts": 444,
+    "true facts found": 0.8648648648648649,
+    "true facts never offered": 39,
+    "unknown": 0.008027870342320508,
+    "wrong": 0.006816116328385338
+   },
+   "train": {
+    "confusion": {
+     "FF": 21439,
+     "FT": 132,
+     "FU": 9,
+     "TF": 59,
+     "TT": 1360,
+     "TU": 161
+    },
+    "correct": 0.984412780656304,
+    "facts": 23160,
+    "majority baseline": 0.9317789291882557,
+    "precision of true": 0.9115281501340483,
+    "true facts": 1580,
+    "true facts found": 0.8607594936708861,
+    "true facts never offered": 151,
+    "unknown": 0.007340241796200345,
+    "wrong": 0.008246977547495682
+   },
+   "unseen class": {
+    "confusion": {
+     "FF": 288,
+     "FT": 0,
+     "FU": 0,
+     "TF": 0,
+     "TT": 42,
+     "TU": 6
+    },
+    "correct": 0.9821428571428571,
+    "facts": 336,
+    "majority baseline": 0.8571428571428571,
+    "precision of true": 1.0,
+    "true facts": 48,
+    "true facts found": 0.875,
+    "true facts never offered": 6,
+    "unknown": 0.017857142857142856,
+    "wrong": 0.0
+   },
+   "unseen drug pair": {
+    "confusion": {
+     "FF": 9848,
+     "FT": 59,
+     "FU": 1,
+     "TF": 28,
+     "TT": 1559,
+     "TU": 145
+    },
+    "correct": 0.9799828178694158,
+    "facts": 11640,
+    "majority baseline": 0.8512027491408934,
+    "precision of true": 0.9635352286773795,
+    "true facts": 1732,
+    "true facts found": 0.9001154734411085,
+    "true facts never offered": 129,
+    "unknown": 0.012542955326460482,
+    "wrong": 0.007474226804123712
+   }
+  }
+ },
+ "held-out fit": {
+  "classOf": {
+   "fit families": 1686,
+   "same as the training families with items": true
+  },
+  "intArm": {
+   "fit families": 2101,
+   "same as the training families with items": true
+  },
+  "label": {
+   "fit families": 2101,
+   "same as the training families with items": true
+  },
+  "receives": {
+   "fit families": 1686,
+   "same as the training families with items": true
+  }
+ }
+}
