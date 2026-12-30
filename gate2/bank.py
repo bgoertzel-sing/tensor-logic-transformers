@@ -43,9 +43,12 @@ class Facts(dict):
         return self.default
 
 
-def verified(s):
+def verified(s, drugs=(), classes=None):
+    """drugs, classes: the candidate drugs and the mapping's classes. A drug that is only named in the text has its classes
+    too; without them classOf alone would pass for the right rule (found by the planted case, before any count)."""
+    cls = {(d, k): 1 for d, ks in s["classes"].items() for k in ks} | {(d, k): 1 for d in drugs for k in classes[d]}
     return {"rec": Facts({(a, d): 1 for a, ds in s["drugs"].items() for d in ds}, -1),
-            "cls": Facts({(d, k): 1 for d, ks in s["classes"].items() for k in ks}, -1),
+            "cls": Facts(cls, -1),
             "role": Facts({(x[0], x[1]): 1 for x in s["contrasts"]}, -1),
             "lab": Facts({(x[0], x[4]): 1 for x in s["contrasts"]}, -1)}
 
@@ -132,12 +135,16 @@ def main():
     r2, b2 = ([n for n, _, _ in BANK["Q2"]].index(x) for x in (RIGHT["Q2"], CHAINS[0]))
     r1 = [n for n, _, _ in BANK["Q1"]].index(RIGHT["Q1"])
     G1 = c.QUERIES["Q1"][3]
-    n = {"Q2": 0, "Q1": 0, "right and same-arm differ": 0, "candidate drugs": 0}
+    classes = {d: [k for k, _ in v["atc4"]] for d, v in M["drugs"].items()}
+    alone = [n for n, _, _ in BANK["Q2"]].index("classOf")
+    n = {"Q2": 0, "Q1": 0, "right and same-arm differ": 0, "candidate drugs": 0,
+         "classOf alone is wrong": 0}
     for p in sorted(split):
         s, fx = S[p], verified(S[p])
         q2 = c.queries("Q2", p, s, roster)
         if q2:
             lay = layout(s, F.text(p), L)
+            fx = verified(s, lay["drugs"], classes)
             X = fires(q2_table(s, fx, lay, [k for _, k in q2]), BANK["Q2"]).reshape(len(q2), len(lay["drugs"]), -1)
             for x, q in zip(X, q2):
                 got = [frozenset(d for d, v in zip(lay["drugs"], x[:, i]) if v) for i in (r2, b2)]
@@ -145,6 +152,7 @@ def main():
                 n["Q2"] += 1
                 n["right and same-arm differ"] += got[0] != got[1] and split[p][1] != "train"
                 n["candidate drugs"] += len(lay["drugs"])
+                n["classOf alone is wrong"] += frozenset(d for d, v in zip(lay["drugs"], x[:, alone]) if v) != got[0]
         q1 = c.queries("Q1", p, s, roster)
         X, os_ = project(fires(q1_table(s, fx, q1), BANK["Q1"]), s, len(q1))
         for x, q in zip(X.reshape(len(q1), len(os_), -1), q1):
