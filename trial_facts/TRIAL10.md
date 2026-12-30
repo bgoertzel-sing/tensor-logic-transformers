@@ -7,8 +7,8 @@ on the item and did not read every article from start to end. The values are in 
 
 | PMCID | what the draft left open | rule now |
 |---|---|---|
-| 3775615 | the two strings are two parts of one combined treatment | both strings get that arm; contrast is false; endpoint, time and polarity are unknown |
-| 4710520 | crossover: the strings describe the order of all treatments | the arms are the treatment conditions; an order string is `none`, and the rest of the row is unknown |
+| 3775615 | the two strings are two parts of one combined treatment | both strings get that arm; contrast is false; endpoint and time are unknown; polarity has its own rule |
+| 4710520 | crossover: the strings describe the order of all treatments | the arms are the treatment conditions; an order string is `none`; contrast, endpoint and time are unknown; polarity has its own rule |
 | 4713062 | continuous recording; I also took the polarity for unknown, which was a reading error (see below) | a recording is a window; read abstract, methods and results in full before searching |
 | 4199615 | the strings name one factor of a 2 x 2 design; "no difference among the four trials" | a factor level is all cells with it; "no groups differed" covers every pair |
 | 5749033 | changes inside each arm are reported beside the comparison of arms | a before-to-after change is not a comparison of arms |
