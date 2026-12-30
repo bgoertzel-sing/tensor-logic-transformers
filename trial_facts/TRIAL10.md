@@ -26,4 +26,8 @@ Made after the first fix of the rules, on these ten items only. It led to two mo
 - Evidence: of the 7 with the same polarity, 3 passages overlap, 3 don't, and 1 has no annotator offsets. The same
   result stands in several places, and the annotators often pointed at the abstract. Hence the rule to give up to 3 places.
 
+- The two polarity differences that came from the rules would have lowered kappa for a reason that has nothing to do with
+  reading: the annotators answered every prompt, the rules forbade it when an arm was unclear. So polarity no longer
+  depends on arm and contrast. A fact is used in a question only if its contrast is gold too.
+
 The rules were changed after the trial, so the trial does not show that two readers agree under the final text.

@@ -130,8 +130,6 @@ def check(kind, r):
     if r["contrast"] == "false":
         assert r["endpoint"] == r["time"] == "unknown", "contrast is false, so endpoint and time must be unknown"
     assert r["polarity"] in POL, f"polarity {r['polarity']!r}"
-    if r["contrast"] != "true" and not r.get("from_ei"):
-        assert r["polarity"] == "unknown", "polarity needs a true contrast"
     if "registry_outcome" in r:
         assert re.fullmatch(r"O[1-9]\d*|none|unknown", r["registry_outcome"]), f"registry_outcome {r['registry_outcome']!r}"
     if r["polarity"] == "unknown":

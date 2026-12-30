@@ -53,9 +53,8 @@ Does the article compare the intervention string's arm with the comparator strin
   results for each arm without any comparison.
 - A statement that no groups differed covers every pair: true. An overall test that is significant covers no pair.
 - A change from before to after inside one arm is not a comparison of arms.
-- If an arm is `none` or `unknown`: contrast, endpoint, time and polarity are all `unknown`. If contrast is false:
-  endpoint, time and polarity are `unknown`. If contrast is unknown but both arms are known: fill endpoint and time,
-  polarity is `unknown`.
+- If an arm is `none` or `unknown`: contrast, endpoint and time are `unknown`. If contrast is false: endpoint and time
+  are `unknown`. If contrast is unknown but both arms are known: fill endpoint and time. Polarity has its own rule (6).
 
 *Example 1.* "Pain was lower with X than with placebo (p = 0.01)", prompt X against placebo: true.
 *Example 2.* Three arms, only a significant overall test reported: `unknown` for each pair.
@@ -87,6 +86,8 @@ When was the outcome measured for this contrast? Write `<number> <unit> after <e
 ## 6. polarity (sheet `prompts`, column `polarity`)
 The outcome in the intervention arm relative to the comparator arm: `increased`, `decreased`, `no difference`,
 `unknown`. It is about the measured quantity, not about benefit.
+- Fill it whatever you wrote for arm and contrast. If the strings don't name two separate arms, answer for the comparison
+  the article reports between the groups the strings are taken from. If it reports none: `unknown`.
 - `increased` or `decreased` needs the article to call the difference significant, or p < 0.05, or an interval that
   excludes no effect. If the article names its own threshold, that one counts.
 - The direction follows the outcome string as worded. String "improvement in score" or "decrease in score": more
