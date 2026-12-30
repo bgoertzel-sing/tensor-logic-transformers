@@ -144,3 +144,17 @@ def test_viewer_offsets_point_into_the_file(tmp_path, capsys):
     view.main([f])
     out = capsys.readouterr().out.splitlines()
     assert len(out) == 2 and out[1] == f"[{x.index('Übel')}] Übel & more"
+
+
+def test_book_records_are_dated(monkeypatch):
+    import screen_later as sl
+    book = ("<PubmedArticleSet><PubmedBookArticle><BookDocument><PMID>7</PMID><Book><PubDate><Year>2006</Year></PubDate></Book>"
+            "{}</BookDocument><PubmedBookData><History><PubMedPubDate PubStatus='entrez'><Year>2025</Year><Month>1</Month>"
+            "<Day>14</Day></PubMedPubDate></History></PubmedBookData></PubmedBookArticle></PubmedArticleSet>")
+    monkeypatch.setattr(sl, "fetch", lambda *a: book.format("").encode())
+    assert sl.pubmed(["7"])["7"]["first"] == "2006-01-01"
+    own = "<ContributionDate><Year>2024</Year><Month>Mar</Month><Day>26</Day></ContributionDate>"
+    monkeypatch.setattr(sl, "fetch", lambda *a: book.format(own).encode())
+    assert sl.pubmed(["7"])["7"]["first"] == "2024-03-26"
+    with pytest.raises(AssertionError, match="left out"):
+        sl.pubmed(["7", "8"])

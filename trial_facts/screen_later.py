@@ -94,6 +94,16 @@ def pubmed(pmids):
             out[pa.findtext("MedlineCitation/PMID")] = {
                 "bank": sorted(set(bank)), "nct": sorted({n for b in bank for n in NCT.findall(b)} | set(NCT.findall(abst.upper()))),
                 "first": min(days), "retracted": "Retracted Publication" in types, "doi": (ids.get("doi") or "").lower()}
+        for pa in ET.fromstring(x).findall("PubmedBookArticle"):  # reports and chapters filed as books; E4 covers them too
+            doc = pa.find("BookDocument")
+            own = doc.find("ContributionDate")  # a chapter's own date; the book's date if there is none
+            days = [iso(own if own is not None else doc.find("Book/PubDate"))]
+            days += [iso(d) for d in pa.iter("PubMedPubDate") if d.get("PubStatus") in ("entrez", "pubmed")]
+            days = [d for d in days if d]
+            assert days, "no date"
+            abst = " ".join("".join(a.itertext()) for a in doc.iter("AbstractText"))
+            out[doc.findtext("PMID")] = {"bank": [], "nct": sorted(set(NCT.findall(abst.upper()))), "first": min(days),
+                                         "retracted": False, "doi": ""}
     assert set(out) == set(pmids), f"PubMed left out {sorted(set(pmids) - set(out))[:5]}"
     return out
 
