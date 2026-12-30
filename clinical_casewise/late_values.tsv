@@ -7,18 +7,18 @@ NCT01596166	metoclopramide + ketorolac	R1
 NCT01596166	metoclopramide + ketorolac	R2						
 NCT01596166	metoclopramide + placebo	R1						
 NCT01596166	metoclopramide + placebo	R2						
-NCT04360044	THC + CBD	R1						
-NCT04360044	THC + CBD	R2						
-NCT04360044	THC	R1						
-NCT04360044	THC	R2						
-NCT04360044	CBD	R1						
-NCT04360044	CBD	R2						
-NCT04360044	sham	R1						
-NCT04360044	sham	R2						
-NCT01814189	sumatriptan + promethazine	R1						
-NCT01814189	sumatriptan + promethazine	R2						
-NCT01814189	sumatriptan + placebo	R1						
-NCT01814189	sumatriptan + placebo	R2						
+NCT04360044	THC + CBD	R1	28	14	49	L1	mITT, attacks with 24 h data (not ITT)	journal text; Fig 3C prints 14 (28%). CONFLICT: 14/49 is 28.6%; preprint prints 14 (28.0%), no n
+NCT04360044	THC + CBD	R2	28	14	49	L1	attacks with data, not the ITT set used at 2 h	PMID 41469488 Results text and Fig 3; rescue excluded, further study medication not mentioned in the definition, but at least 7 days between study doses (Methods); CONFLICT: preprint PMC10889030 prints 28.0%, but 14/49 is 28.6%
+NCT04360044	THC	R1	20	11		L1	mITT, attacks with 24 h data (not ITT)	journal Fig 3B; n not printed. Preprint: 11 (19.6%)
+NCT04360044	THC	R2	20	11		L1	attacks with data, not the ITT set used at 2 h	PMID 41469488 Fig 3 printed label; n not printed for this arm; rescue excluded, further study medication not mentioned in the definition, but at least 7 days between study doses (Methods); CONFLICT: preprint PMC10889030 Fig 3 prints 11 (19.6%), article 20%
+NCT04360044	CBD	R1	16	8		L1	mITT, attacks with 24 h data (not ITT)	journal Fig 3A; n not printed. Preprint: 8 (16.0%)
+NCT04360044	CBD	R2	16	8		L1	attacks with data, not the ITT set used at 2 h	PMID 41469488 Fig 3 printed label; n not printed for this arm; rescue excluded, further study medication not mentioned in the definition, but at least 7 days between study doses (Methods); also in preprint PMC10889030 Fig 3, 8 (16.0%), agrees
+NCT04360044	sham	R1	11	6	54	L1	mITT, attacks with 24 h data (not ITT)	journal text; Fig 3A-C print 6 (11%). CONFLICT: 6/54 is 11.1%; preprint prints 6 (10.7%), no n
+NCT04360044	sham	R2	11	6	54	L1	attacks with data, not the ITT set used at 2 h	PMID 41469488 Results text and Fig 3; rescue excluded, further study medication not mentioned in the definition, but at least 7 days between study doses (Methods); CONFLICT: preprint PMC10889030 prints 10.7%, but 6/54 is 11.1%; the article calls this arm placebo
+NCT01814189	sumatriptan + promethazine	R1						blank: no 24 h outcome in article or registry; only 0.5, 1, 2, 4 h and 48 h
+NCT01814189	sumatriptan + promethazine	R2						blank: PMID 24182419 reports recurrence only within 48 h (Methods p 4, Results p 5, Table 2 p 8 of the PDF) and pain-free rates only to 4 h; no 24 h outcome; 48 h not substituted
+NCT01814189	sumatriptan + placebo	R1						blank: no 24 h outcome in article or registry; only 0.5, 1, 2, 4 h and 48 h
+NCT01814189	sumatriptan + placebo	R2						blank: PMID 24182419 reports recurrence only within 48 h (Methods p 4, Results p 5, Table 2 p 8 of the PDF) and pain-free rates only to 4 h; no 24 h outcome; 48 h not substituted
 NCT04384367	rizatriptan + naproxen	R1						
 NCT04384367	rizatriptan + naproxen	R2						
 NCT04384367	rizatriptan	R1						
@@ -27,15 +27,15 @@ NCT04384367	naproxen	R1
 NCT04384367	naproxen	R2						
 NCT04384367	placebo	R1						
 NCT04384367	placebo	R2						
-PMID 15222892	rizatriptan + rofecoxib	R1						
-PMID 15222892	rizatriptan + rofecoxib	R2						
-PMID 15222892	rizatriptan	R1						
-PMID 15222892	rizatriptan	R2						
-PMID 15222892	rizatriptan + tolfenamic acid	R1						
-PMID 15222892	rizatriptan + tolfenamic acid	R2						
-NCT00758836	telcagepant + ibuprofen	R1						
-NCT00758836	telcagepant + ibuprofen	R2						
-NCT00758836	telcagepant	R1						
-NCT00758836	telcagepant	R2						
-NCT00758836	telcagepant + acetaminophen	R1						
-NCT00758836	telcagepant + acetaminophen	R2						
+PMID 15222892	rizatriptan + rofecoxib	R1	53.2	33	62	L3	treated attacks	39 pain free at 2 h minus 6 with recurrence; percent and events calculated, not printed
+PMID 15222892	rizatriptan + rofecoxib	R2	53.2	33	62	L3	treated attacks	PMC449711 Table 2 (2 h pain free 39/62) minus Table 5 (recurrence at 24 h 6/39); events and percent computed, not printed; rescue rule not stated
+PMID 15222892	rizatriptan	R1	19.0	11	58	L3	treated attacks	22 pain free at 2 h minus 11 with recurrence; percent and events calculated, not printed
+PMID 15222892	rizatriptan	R2	19.0	11	58	L3	treated attacks	PMC449711 Table 2 (2 h pain free 22/58) minus Table 5 (recurrence at 24 h 11/22); events and percent computed, not printed; rescue rule not stated
+PMID 15222892	rizatriptan + tolfenamic acid	R1	37.5	24	64	L3	treated attacks	26 pain free at 2 h minus 2 with recurrence; percent and events calculated, not printed
+PMID 15222892	rizatriptan + tolfenamic acid	R2	37.5	24	64	L3	treated attacks	PMC449711 Table 2 (2 h pain free 26/64) minus Table 5 (recurrence at 24 h 2/26); events and percent computed, not printed; rescue rule not stated
+NCT00758836	telcagepant + ibuprofen	R1						blank: no 24 h value in the public sources reached; full article not supplied
+NCT00758836	telcagepant + ibuprofen	R2						blank: no 24 h outcome in the posted registry results or the abstract of PMID 21457238; full paper is closed access; the Merck study page linked in the registry record returned HTTP 403, so not checked
+NCT00758836	telcagepant	R1						blank: no 24 h value in the public sources reached; full article not supplied
+NCT00758836	telcagepant	R2						blank: no 24 h outcome in the posted registry results or the abstract of PMID 21457238; full paper is closed access; the Merck study page linked in the registry record returned HTTP 403, so not checked
+NCT00758836	telcagepant + acetaminophen	R1						blank: no 24 h value in the public sources reached; full article not supplied
+NCT00758836	telcagepant + acetaminophen	R2						blank: no 24 h outcome in the posted registry results or the abstract of PMID 21457238; full paper is closed access; the Merck study page linked in the registry record returned HTTP 403, so not checked
