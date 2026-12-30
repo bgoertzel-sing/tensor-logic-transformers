@@ -93,14 +93,39 @@ def _job(args):
     p = "gcn_models/%s/%s/%s_seed%d.pt" % (cond, task, agg, s)
     os.makedirs(os.path.dirname(os.path.join(root, p)), exist_ok=True)
     torch.save(model.state_dict(), os.path.join(root, p))
-    return job, [p], {"final_bce": fl, "seconds": round(time.time() - t0, 1), "threads": JOB_THREADS}
+    info = {"final_bce": fl, "seconds": round(time.time() - t0, 1), "threads": JOB_THREADS}
+    write_json(root, p[:-3] + ".info.json", info)   # per-job record, so an interrupted run can resume
+    return job, [p, p[:-3] + ".info.json"], info
+
+
+def _gcn_done(root, job):
+    """Resume: a GCN job whose weights file already exists is not retrained (each job is seeded on its own).
+    Its info comes from the .info.json written beside it (or recovered from the first run's log)."""
+    if job[0] != "gcn":
+        return None
+    p = "gcn_models/%s/%s/%s_seed%d.pt" % (job[1], job[2], job[4], job[3])
+    if not os.path.exists(os.path.join(root, p)):
+        return None
+    ip = p[:-3] + ".info.json"
+    if os.path.exists(os.path.join(root, ip)):
+        return job, [p, ip], dict(read_json(root, ip), resumed=True)
+    return job, [p], {"resumed": True, "info_missing": True}
 
 
 def _run_jobs(root, jobs, n):
     import multiprocessing as mp
-    out = []
+    out, todo = [], []
+    for j in jobs:
+        d = _gcn_done(root, j)
+        if d:
+            log("resume: kept", *j)
+            out.append(d)
+        else:
+            todo.append(j)
+    if not todo:
+        return sorted(out, key=lambda x: [str(v) for v in x[0]])
     with mp.get_context("spawn").Pool(n) as pool:
-        for job, written, info in pool.imap_unordered(_job, [(root, j) for j in jobs]):
+        for job, written, info in pool.imap_unordered(_job, [(root, j) for j in todo]):
             log(*job, json.dumps(info))
             out.append((job, written, info))
     return sorted(out, key=lambda x: [str(v) for v in x[0]])
@@ -113,14 +138,27 @@ def phase_train(a, root):
     ops = H.library(vocab["relations"])
     meta = read_json(root, "data/meta_train.json")
 
-    L.begin("labels_train")
-    graphs = {gid: store.load("data/train/%s.json.gz" % gid) for gid in sorted(meta)}
-    labels = labels_of(graphs)
-    write_json(root, "data/labels_train.json", labels)
-    cnt = collections.Counter((meta[gid]["kind"], q["task"], card(labels[q["qid"]])) for gid, g in graphs.items() for q in g["queries"])
-    L.end("labels_train", ["data/labels_train.json"], {"counts": {"|".join(k): v for k, v in sorted(cnt.items())}})
+    # Resume: steps already in the ledger (checksums verified on load) are not redone.
+    if L.done("labels_train"):
+        graphs = {gid: read_json(root, "data/train/%s.json.gz" % gid) for gid in sorted(meta)}
+        labels = read_json(root, "data/labels_train.json")
+        log("resume: labels_train already recorded")
+    else:
+        L.begin("labels_train")
+        graphs = {gid: store.load("data/train/%s.json.gz" % gid) for gid in sorted(meta)}
+        labels = labels_of(graphs)
+        write_json(root, "data/labels_train.json", labels)
+        cnt = collections.Counter((meta[gid]["kind"], q["task"], card(labels[q["qid"]])) for gid, g in graphs.items() for q in g["queries"])
+        L.end("labels_train", ["data/labels_train.json"], {"counts": {"|".join(k): v for k, v in sorted(cnt.items())}})
     lab = {k: set(v) for k, v in labels.items()}
+    if not L.done("train"):
+        _phase_heads(a, root, L, meta, ops)
+    else:
+        log("resume: train and select already recorded")
+    _phase_rest(a, root, L, meta, ops, vocab, graphs, lab)
 
+
+def _phase_heads(a, root, L, meta, ops):
     L.begin("train")
     for gid in sorted(meta):
         L.note_read("data/train/%s.json.gz" % gid)
@@ -142,6 +180,8 @@ def phase_train(a, root):
     write_json(root, "selection.json", sel)
     L.end("select", ["selection.json"], {"rule": "F3b: lowest final plain training BCE among the 4 continued starts"})
 
+
+def _phase_rest(a, root, L, meta, ops, vocab, graphs, lab):
     L.begin("train_controls")
     for gid in sorted(meta):
         L.note_read("data/train/%s.json.gz" % gid)
