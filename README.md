@@ -2,6 +2,20 @@
 
 ILP heads inside transformer layers: two-branch slot head, exported rules, the matched in-layer experiment (verified vs predicted facts, weakness on vs off), reports
 
+## Gate 1: passed with an exception, by an operator's decision (2026-12-30)
+
+The fixed criterion was not met on every test. An operator decided to record the gate as passed with an exception and to
+go on to Gate 2. The facts behind the exception:
+
+- **Arm binding (P1d): passed.** 120 real two-arm trials, all three folds (`results_p1d/`).
+- **Bibliography (P1c): missed the fixed criterion.** The criterion asks for every held-out answer set to be exact. All six
+  runs (three seeds, two training conditions) were exact on 1,407 of 1,425 questions, with export agreement 1.000. The
+  result files keep their verdict, FAIL (`results_p1c/tables.md`).
+- **Cause: a layout shortcut.** For the three-premise question the head learned "printed under this paper" instead of
+  "cites". The training panels never separated the two rules, so no training loss could prefer the right one. All 18
+  misses are references shared by two papers and printed under only one.
+- **Trial facts (protocol B3): not yet tested with the head.** Only rule counts exist (`census/`, `gate2/`).
+
 ## P1b: the two-branch ILP head, its set readout and the Boolean exporter on constructed graphs
 
 This step asks whether the two-branch head of the paper (Eq. 12, slots as Eq. 4 mixtures) learns the right rule
