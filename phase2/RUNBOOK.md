@@ -43,7 +43,8 @@ for e in W/eval/B/rule_hard-*.export.json.gz; do python3 -m phase2.replay $e ${e
 Then steps 2 to 5 for the other base, and `python3 -m phase2 passmark --work W` (PASS or FAIL per base).
 On the CPU at any time: `python3 -m phase2 f3b --data D --work W` (F3b head against the hard order; slow, reported only).
 
-**To stop:** Ctrl-C or `kill`. What was done since the last save is lost: one pass over the data, or 50 of the write-back's short passes. To free the disk: `drop-cache`.
+**To stop:** Ctrl-C or `kill`. What was done since the last save is lost: one pass over the data, or 50 of the
+write-back's short passes. To free the disk: `drop-cache`.
 
 **Not tested until the pod**
 - the real weights and tokenizers. The code refuses to start if " yes" and " no" are not one token each;

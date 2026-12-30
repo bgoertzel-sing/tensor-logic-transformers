@@ -456,7 +456,14 @@ def test_shortcut_stops_the_command(tmp_path, cfg):
     bud = nets.budget(b.spec, c["layer"], c["rank"])
     os.makedirs(work)
     T.train_run(work, b, "rule_hard", "verified", 0, load_train(data, c["tasks"]), c, None, bud, T.Clock())
+    d = T.run_dir(work, "pythia", "rule_hard", "verified", 0)
+    assert not any("write-back" in s for s in check(work, "pythia", data, c)["stops"])
+    with open(d + "/rules.json") as f:
+        info = json.load(f)
+    info["write_back"][0]["faithful"] = False
+    T.write_json(d + "/rules.json", info)
     g = check(work, "pythia", data, c)
+    assert any("does not repeat what the rule returned" in s for s in g["stops"])
     assert g["status"] == "stop" and any(s.startswith("1: outcome") and "polarity^-1 ; endpointOf ; id" in s for s in g["stops"])
     assert run(work, data, "evaluate", "--base", "pythia", "--source", "verified", config=conf)[0] == 3
 

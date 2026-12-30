@@ -5,6 +5,7 @@ Writes <work>/gate-<base>.json with status "pass" or "stop". guard.unlock() open
      (on predicted facts, rules within 1% of the training questions are listed and reported)
   2  the exported rule uses a display relation -> stop; errors of the best display rule beside the right rule's
   3  display relations reordered in copies of the training facts: an answer changes -> stop
+Also a stop, for technical reasons: a missing or changed run, another config, or a write-back that does not repeat its rule.
 """
 import json
 import os
@@ -79,10 +80,13 @@ def check(work, base, data, cfg):
                 files[f"{rel}/{f}"] = sha
                 if guard.sha_file(f"{d}/{f}") != sha:
                     stops.append(f"{rel}/{f} changed after training")
+            with open(f"{d}/rules.json") as f:
+                info = json.load(f)
+            if not all(x["faithful"] for x in info.get("write_back", [])):
+                stops.append(f"{system}, {source}, seed {seed}: the write-back does not repeat what the rule returned")
             if system not in ("rule_hard", "output_only"):
                 continue
-            with open(f"{d}/rules.json") as f:
-                rules = json.load(f)["rules"]
+            rules = info["rules"]
             facts = [s.facts for s in studies]
             if source == "predicted":
                 facts = unpack(studies, np.load(f"{d}/facts_train.npz")["v"])
