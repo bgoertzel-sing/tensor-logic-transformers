@@ -20,6 +20,21 @@ def top(w):
     return t / t.sum()
 
 
+def by_side(y, w, w0):
+    """Per shift: questions and families whose answers differ, and which side is exactly right there."""
+    a, r, _ = A.score(y, w)
+    a0, r0, _ = A.score(y, w0)
+    d, pan, fam = y.any_(a != a0), np.array(y.panel), np.array(y.fam)
+    out = {}
+    for s in sorted(set(y.panel)) + ["all"]:
+        m = np.ones(len(pan), bool) if s == "all" else pan == s
+        e = d & m
+        out[s] = {"questions": int(m.sum()), "families": len(set(fam[m])), "differ": int(e.sum()),
+                  "families differ": len(set(fam[e])), "on right": int((e & r).sum()), "off right": int((e & r0).sum()),
+                  "both wrong": int((e & ~r & ~r0).sum())}
+    return out
+
+
 def main():
     A.planted()
     _, tr, he, fx, classes = A.setup()
@@ -37,9 +52,10 @@ def main():
                     w0 = H.soft(rows, H.prior(length), tau, loss)
                     for name, (cov, U) in A.readings(kind, q, x, y, classes).items():
                         w = H.soft(rows, H.prior(length, cov, U), tau, loss)
-                        d = [int(y.any_(A.score(y, a)[0] != A.score(y, b)[0]).sum()) for a, b in ((w, w0), (top(w), top(w0)))]
+                        side = {"soft answers": by_side(y, w, w0), "top rule": by_side(y, top(w), top(w0))}
+                        d = [side[k]["all"]["differ"] for k in ("soft answers", "top rule")]
                         out.append({"bank": kind, "query": q, "facts": cond, "loss": loss, "tau": tau, "reading": name,
-                                    "questions": len(y.sizes), "right weight off": float(w0[right].sum()),
+                                    "questions": len(y.sizes), "side": side, "right weight off": float(w0[right].sum()),
                                     "right weight on": float(w[right].sum()), "top off": names[int(w0.argmax())],
                                     "top on": names[int(w.argmax())], "top right off": bool(right[w0.argmax()]),
                                     "top right on": bool(right[w.argmax()]), "differ, soft answers": d[0],
