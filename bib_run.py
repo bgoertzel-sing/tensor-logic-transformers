@@ -92,10 +92,20 @@ def _job(args):
     model, fl = BG.train(qb, 2 + len(types), len(rels), agg, s, epochs=3 if SMOKE else BG.EPOCHS)
     p = "gcn_models/%s/%s/%s_seed%d.pt" % (cond, task, agg, s)
     os.makedirs(os.path.dirname(os.path.join(root, p)), exist_ok=True)
-    torch.save(model.state_dict(), os.path.join(root, p))
+    torch.save(model.state_dict(), os.path.join(root, p) + ".part")
+    os.replace(os.path.join(root, p) + ".part", os.path.join(root, p))   # a stopped run leaves no half-written .pt
     info = {"final_bce": fl, "seconds": round(time.time() - t0, 1), "threads": JOB_THREADS}
+    info.update(machine())   # the 2026-12-30 move to the pod: record where each control was trained
     write_json(root, p[:-3] + ".info.json", info)   # per-job record, so an interrupted run can resume
     return job, [p, p[:-3] + ".info.json"], info
+
+
+def machine():
+    """Host and library versions of the process that trained a job."""
+    import platform, socket
+    import numpy
+    return {"host": socket.gethostname(), "python": platform.python_version(), "torch": torch.__version__,
+            "numpy": numpy.__version__}
 
 
 def _gcn_done(root, job):
