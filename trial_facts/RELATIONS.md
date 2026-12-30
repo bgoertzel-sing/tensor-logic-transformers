@@ -20,7 +20,7 @@ P1d and P1e values are not used as pass A. They were made for other units and wi
 
 ## Which relations may not be reliable enough
 1. **evidenceSpan will probably fail the 0.8 rule on EI.** Where two EI annotators gave the same label, their passages
-   overlap in 5,795 of 8,417 pairs (0.69, outside the sample). Chance agreement is near 0, so kappa would be near 0.69. The rules now ask
+   overlap in 5,795 of 8,412 pairs (0.69, outside the sample). Chance agreement is near 0, so kappa would be near 0.69. The rules now ask
    pass B for up to 3 places, which should help, but this is not measured. If it fails: every evidence pointer is
    unknown, and "a source pointer for every gold fact" (Gate 2 proposal, part g) can't be met for polarity. Q1 can still be
    asked, because polarity is scored separately.
