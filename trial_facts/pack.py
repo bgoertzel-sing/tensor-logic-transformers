@@ -18,8 +18,8 @@ def check(d):
     """The article ids of one packet, after the checks."""
     name = os.path.basename(d)
     later = name.startswith("LP")
-    assert set(os.listdir(d)) == {"RULES.md", "view.py", "arms.tsv", "prompts.tsv", "texts"} | ({"registry.tsv"} if later else set()), d
-    for f in ("RULES.md", "view.py"):
+    assert set(os.listdir(d)) == {"RULES.md", "view.py", "trial_score.py", "arms.tsv", "prompts.tsv", "texts"} | ({"registry.tsv"} if later else set()), d
+    for f in ("RULES.md", "view.py", "trial_score.py"):
         assert open(f"{d}/{f}", "rb").read() == open(f"{sample.HERE}/{f}", "rb").read(), f"{name}: old {f}"
     a, p = rows(d + "/arms.tsv"), rows(d + "/prompts.tsv")
     want = PROMPTS if name.startswith("EI-B") else [c for c in PROMPTS if c not in ("polarity", "evidence")]

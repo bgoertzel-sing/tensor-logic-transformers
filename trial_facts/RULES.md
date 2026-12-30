@@ -17,7 +17,7 @@ alone misses statements that use other words.
 
 **Pointers.** Each value needs `start-end`: character offsets in the packet's text file, counted from 0, end not
 included. Point at the shortest passage that settles the value, at most 3 passages joined by `;`. `view.py` prints
-offsets and checks them. No pointer, no value: write `unknown`.
+offsets. When a sheet is finished, `python3 trial_score.py check .` finds missing values and wrong formats. No pointer, no value: write `unknown`.
 Only `none` and `unknown` have no pointer.
 
 ## 1. Arm identity (sheet `arms`, column `arm`)
@@ -41,6 +41,8 @@ article's words without dose. Placebo, sham and usual care are listed as such.
 - Background care given to all arms alike is not listed, unless the string names it.
 - Planned sequence or combination: list all parts. "A or B": write `A or B` as one entry.
 - An intervention the article says the arm did not get is false. One it doesn't mention is unknown.
+- Arm `none`, or an observed group without any treatment of its own: `none`. Arm `unknown`: `unknown`. Several arms
+  (`A1+A2`): only what all of them got.
 
 *Example 1.* "Both groups took metformin; one also took drug X, the other a matching placebo." A1: `drug X`. A2:
 `placebo`. Metformin is not listed.

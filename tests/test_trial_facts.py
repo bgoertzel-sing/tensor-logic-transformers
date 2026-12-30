@@ -4,7 +4,7 @@ import pytest
 
 HERE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "trial_facts")
 sys.path.insert(0, HERE)
-import score as s  # noqa: E402
+import trial_score as s  # noqa: E402
 
 ARMS = ["pmcid", "string_id", "string", "arm", "arm_at", "receives", "receives_at", "note"]
 PROMPTS = ["pmcid", "prompt", "outcome", "int", "cmp", "contrast", "contrast_at", "endpoint", "endpoint_at", "time",
@@ -127,7 +127,7 @@ def test_command(tmp_path):
     write(tmp_path / "a", a, p), write(tmp_path / "b", a, p)
     fam = tmp_path / "articles.tsv"
     fam.write_text("pmcid\tin_sample\tstatus\n" + "".join(f"{9000 + i}\t1\tread\n" for i in range(40)))
-    r = subprocess.run([sys.executable, HERE + "/score.py", "ei", "--a", tmp_path / "a", "--b", tmp_path / "b",
+    r = subprocess.run([sys.executable, HERE + "/trial_score.py", "ei", "--a", tmp_path / "a", "--b", tmp_path / "b",
                         "--families", fam, "--out", tmp_path / "g.json"], capture_output=True, text=True)
     assert r.returncode == 0 and r.stdout.count("usable") == 7, r.stderr
 
@@ -186,3 +186,16 @@ def test_later_sheets(tmp_path):
     assert {k for r in bp for k in r} == {"pmcid", "prompt", "outcome", "int", "cmp"}
     name = {r["string_id"]: r["string"] for r in ba}
     assert all(name[r["int"]] == "made-up 0" and name[r["cmp"]] == "made-up 1" for r in bp)
+
+
+def test_reader_format_check(tmp_path, capsys):
+    a, p = made_up(4)
+    write(tmp_path / "a", a, p)
+    (tmp_path / "a" / "texts").mkdir()
+    for i in range(4):
+        (tmp_path / "a" / "texts" / f"PMC{9000 + i}.txt").write_text("x" * 150)
+    s.check_folder(str(tmp_path / "a"))
+    assert "12 strings and 8 prompts" in capsys.readouterr().out
+    (tmp_path / "a" / "texts" / "PMC9000.txt").write_text("x" * 149)
+    with pytest.raises(AssertionError, match="outside the text"):
+        s.check_folder(str(tmp_path / "a"))

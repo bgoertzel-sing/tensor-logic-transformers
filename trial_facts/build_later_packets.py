@@ -8,7 +8,7 @@ strings, renumbered in seeded hash order, and none of A's values, notes or order
 (LP-A-nn). A run with --b stops if a trial has no prompt: it is then replaced from the reserve by hand and logged.
 """
 import csv, hashlib, os, shutil, sys
-import score, screen_later as s
+import trial_score as score, screen_later as s
 from build_ei_packets import ARMS, PROMPTS, write
 
 PER, MAXP, MAXS = 25, 5, 10
@@ -34,7 +34,7 @@ def packet(d, rs, arms, prompts):
     os.makedirs(d + "/texts")
     for r in rs:
         shutil.copyfile(f"{s.EV}/later/xml/{r['file']}", f"{d}/texts/{r['pmcid']}.xml")
-    for f in ("RULES.md", "view.py"):
+    for f in ("RULES.md", "view.py", "trial_score.py"):
         shutil.copyfile(f"{s.HERE}/{f}", f"{d}/{f}")
     write(d + "/registry.tsv", ["pmcid", "id", "name", "time_frame", "detail"], [x for r in rs for x in registry(r)])
     write(d + "/arms.tsv", ARMS, arms)

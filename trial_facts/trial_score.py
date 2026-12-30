@@ -1,7 +1,8 @@
 """Agreement, kappa, the 0.8 rule and gold for the trial facts (protocol B3.2, B3.7). Standard library only.
 
-  python3 score.py ei    --a DIR --b DIR --families ei/articles.tsv --out gold.json
-  python3 score.py later --a DIR --b DIR --out gold.json
+  python3 trial_score.py ei    --a DIR --b DIR --families ei/articles.tsv --out gold.json
+  python3 trial_score.py later --a DIR --b DIR --out gold.json
+  python3 trial_score.py check DIR      for readers: is this filled packet complete and in the fixed form? Compares nothing.
 
 A DIR holds one reader pass: arms*.tsv and prompts*.tsv. In `ei`, pass A covers everything and pass B the sample. In
 `later`, both cover everything. Items must match exactly, otherwise the script stops.
@@ -15,7 +16,7 @@ Units: arm identity is scored on pairs of strings of one article (same / differe
 because a reader's arm numbers carry no meaning. In `later` the numbers are the registry's, so each string's arm is
 compared directly. receives: one string. All others: one prompt.
 """
-import argparse, collections, csv, glob, itertools, json, re
+import argparse, collections, csv, glob, itertools, json, re, sys
 
 LIMIT = 0.8
 REL = ["arm", "receives", "contrast", "endpoint", "time", "polarity", "evidence"]  # later adds registry_outcome
@@ -129,6 +130,8 @@ def check(kind, r):
         pointer(c, c + "_at")
     if r["contrast"] == "false":
         assert r["endpoint"] == r["time"] == "unknown", "contrast is false, so endpoint and time must be unknown"
+    if "polarity" not in r:  # pass A of Evidence Inference: added later from the EI annotators
+        return
     assert r["polarity"] in POL, f"polarity {r['polarity']!r}"
     if "registry_outcome" in r:
         assert re.fullmatch(r"O[1-9]\d*|none|unknown", r["registry_outcome"]), f"registry_outcome {r['registry_outcome']!r}"
@@ -192,7 +195,23 @@ def score(A, B, sample=None, registry_arms=False):
     return rep, gold
 
 
+def check_folder(d):
+    """Every row in the fixed form, and every pointer inside its text."""
+    P, size = read(d), {}
+    for kind, cols in (("arms", ("arm_at", "receives_at")), ("prompts", ("contrast_at", "endpoint_at", "time_at", "evidence"))):
+        for (p, i), r in P[kind].items():
+            if p not in size:
+                fp = glob.glob(f"{d}/texts/PMC{p}.*")
+                assert len(fp) == 1, f"no text for PMC{p}"
+                size[p] = len(open(fp[0], encoding="utf-8", newline="").read())
+            for c in cols:
+                assert all(e <= size[p] for _, e in spans(r.get(c) or "")), f"PMC{p} {i}: {c} points outside the text"
+    print(len(P["arms"]), "strings and", len(P["prompts"]), "prompts are complete and in the fixed form")
+
+
 def main():
+    if sys.argv[1:2] == ["check"]:
+        return check_folder(sys.argv[2])
     p = argparse.ArgumentParser()
     p.add_argument("scope", choices=["ei", "later"])
     for x in ("--a", "--b", "--out"):

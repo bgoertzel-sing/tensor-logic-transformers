@@ -30,4 +30,8 @@ Made after the first fix of the rules, on these ten items only. It led to two mo
   reading: the annotators answered every prompt, the rules forbade it when an arm was unclear. So polarity no longer
   depends on arm and contrast. A fact is used in a question only if its contrast is gold too.
 
+## Found later, while writing the format check
+`receives` had no rule for a string that is no group, for an observed group, or for several arms together. Added before
+any packet was used. The packets also got a format check, so a reader sees a missing value or pointer at once.
+
 The rules were changed after the trial, so the trial does not show that two readers agree under the final text.

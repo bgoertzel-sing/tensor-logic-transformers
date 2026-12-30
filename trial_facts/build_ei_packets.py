@@ -2,7 +2,7 @@
 
   python3 build_ei_packets.py            writes <evidence>/packets/EI-A-nn and EI-B-nn, and ei/packets.tsv (counts, no text)
 
-A packet: RULES.md, view.py, arms.tsv, prompts.tsv (blank) and texts/. Only article ids, prompt texts and article texts
+A packet: RULES.md, view.py, trial_score.py (format check), arms.tsv, prompts.tsv (blank) and texts/. Only article ids, prompt texts and article texts
 go in. Evidence Inference labels, evidence offsets, P1d and P1e values are never opened here. Articles are put in
 order by a seeded hash with a different salt per pass, so neither order nor packet number says anything about pass A,
 and pass A packets don't say which articles are in the sample.
@@ -68,7 +68,7 @@ def main():
                 shutil.copyfile(sample.text_path(k), f"{d}/texts/PMC{k}.txt")
             write(d + "/arms.tsv", ARMS, A)
             write(d + "/prompts.tsv", cols, P)
-            for f in ("RULES.md", "view.py"):
+            for f in ("RULES.md", "view.py", "trial_score.py"):
                 shutil.copyfile(f"{sample.HERE}/{f}", f"{d}/{f}")
             seen[pas, "articles"] += len(pk)
             seen[pas, "prompts"] += len(P)
