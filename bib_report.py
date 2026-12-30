@@ -192,7 +192,7 @@ def main(argv=None):
     for kd, t in sorted({(k, t) for k, t, c in cnt}):
         e, s1, m = cnt[(kd, t, "empty")], cnt[(kd, t, "single")], cnt[(kd, t, "multiple")]
         w("| %s | %s | %d | %d | %d | %d |" % (kd, t, e, s1, m, e + s1 + m))
-    w("| **all** | | %d | %d | %d | %d |" % tuple(sum(1 for r in r0 if r["card"] == c) for c in ("empty", "single", "multiple")) + (len(r0),))
+    w("| **all** | | %d | %d | %d | %d |" % (tuple(sum(1 for r in r0 if r["card"] == c) for c in ("empty", "single", "multiple")) + (len(r0),)))
     na = {k: v for k, v in bh["edits"].items() if k.endswith("not applicable")}
     w("\nEdits not applicable (no second arm of the trial with a different regimen): %s.\n" % (na or "none"))
     # ---------------- A2 leaks
