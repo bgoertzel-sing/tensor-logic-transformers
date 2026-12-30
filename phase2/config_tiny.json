@@ -1,0 +1,29 @@
+{
+  "bases": {
+    "biogpt": {"family": "biogpt", "random": true, "init": 0.3, "weights_bytes": 0,
+               "config": {"width": 64, "layers": 4, "heads": 4, "vocab": 2000, "context": 1024}},
+    "pythia": {"family": "neox", "random": true, "init": 0.3, "weights_bytes": 0,
+               "config": {"width": 64, "layers": 4, "heads": 4, "vocab": 2000, "context": 1024}}
+  },
+  "device": "cpu",
+  "layer": 3,
+  "seeds": [0, 1],
+  "tasks": ["outcome", "class", "arm"],
+  "limits": {"passage": 256, "roster": 384, "question": 64},
+  "rank": {"verified": 32, "predicted": 64},
+  "fact_cut": 0.6666666666666666,
+  "folds": 2,
+  "grounder": {"epochs": 40, "batch": 2, "lr": 0.01},
+  "write_back": {"epochs": 150, "save_every": 50, "lr": 0.003},
+  "dense": {"epochs": 1, "batch": 256, "lr": 0.003},
+  "ordinary": {"epochs": 1, "batch": 32, "lr": 0.001},
+  "soft": {"loss": "cross-entropy", "tau": 0.1},
+  "check": {"near": 0.01},
+  "reorder_sample": 4,
+  "cache_batch": 16,
+  "disk_cap_gb": 1,
+  "source_bytes": 0,
+  "output_bytes": 0,
+  "expected": {"studies": 24, "train_questions": 300, "heldout_questions": 100},
+  "limit_gpu_hours": {"timing": 0.5, "total": 5}
+}
