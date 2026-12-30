@@ -1,0 +1,585 @@
+{
+ "gcn_controls": {
+  "display_feedback|arm_d3|mean|0": {
+   "evidence": "gcn_models.json host stamp written by bib_run.machine() on the pod",
+   "host": "jupyter-asuarez--protohive-nsdt-fv---4b208764",
+   "numpy": "2.2.6",
+   "python": "3.12.16",
+   "seconds": 2396.2,
+   "torch": "2.12.1+cpu"
+  },
+  "display_feedback|arm_d3|mean|1": {
+   "evidence": "gcn_models.json host stamp written by bib_run.machine() on the pod",
+   "host": "jupyter-asuarez--protohive-nsdt-fv---4b208764",
+   "numpy": "2.2.6",
+   "python": "3.12.16",
+   "seconds": 2411.8,
+   "torch": "2.12.1+cpu"
+  },
+  "display_feedback|arm_d3|mean|2": {
+   "evidence": "gcn_models.json host stamp written by bib_run.machine() on the pod",
+   "host": "jupyter-asuarez--protohive-nsdt-fv---4b208764",
+   "numpy": "2.2.6",
+   "python": "3.12.16",
+   "seconds": 2409.5,
+   "torch": "2.12.1+cpu"
+  },
+  "display_feedback|arm_d3|sum|0": {
+   "evidence": "gcn_models.json host stamp written by bib_run.machine() on the pod",
+   "host": "jupyter-asuarez--protohive-nsdt-fv---4b208764",
+   "numpy": "2.2.6",
+   "python": "3.12.16",
+   "seconds": 2363.5,
+   "torch": "2.12.1+cpu"
+  },
+  "display_feedback|arm_d3|sum|1": {
+   "evidence": "train_log_run1.txt (finished on pop-os) and train_log_run2.txt (kept at the pop-os resume)",
+   "finished_utc": "2026-12-30T00:36:28Z",
+   "host": "pop-os",
+   "numpy": "2.2.6",
+   "python": "3.10.12",
+   "seconds": 8419.0,
+   "torch": "2.12.1+cpu"
+  },
+  "display_feedback|arm_d3|sum|2": {
+   "evidence": "gcn_models.json host stamp written by bib_run.machine() on the pod",
+   "host": "jupyter-asuarez--protohive-nsdt-fv---4b208764",
+   "numpy": "2.2.6",
+   "python": "3.12.16",
+   "seconds": 2355.6,
+   "torch": "2.12.1+cpu"
+  },
+  "display_feedback|bib_d3|mean|0": {
+   "evidence": "gcn_models.json host stamp written by bib_run.machine() on the pod",
+   "host": "jupyter-asuarez--protohive-nsdt-fv---4b208764",
+   "numpy": "2.2.6",
+   "python": "3.12.16",
+   "seconds": 1890.5,
+   "torch": "2.12.1+cpu"
+  },
+  "display_feedback|bib_d3|mean|1": {
+   "evidence": "gcn_models.json host stamp written by bib_run.machine() on the pod",
+   "host": "jupyter-asuarez--protohive-nsdt-fv---4b208764",
+   "numpy": "2.2.6",
+   "python": "3.12.16",
+   "seconds": 1880.4,
+   "torch": "2.12.1+cpu"
+  },
+  "display_feedback|bib_d3|mean|2": {
+   "evidence": "gcn_models.json host stamp written by bib_run.machine() on the pod",
+   "host": "jupyter-asuarez--protohive-nsdt-fv---4b208764",
+   "numpy": "2.2.6",
+   "python": "3.12.16",
+   "seconds": 1871.3,
+   "torch": "2.12.1+cpu"
+  },
+  "display_feedback|bib_d3|sum|0": {
+   "evidence": "gcn_models.json host stamp written by bib_run.machine() on the pod",
+   "host": "jupyter-asuarez--protohive-nsdt-fv---4b208764",
+   "numpy": "2.2.6",
+   "python": "3.12.16",
+   "seconds": 1916.8,
+   "torch": "2.12.1+cpu"
+  },
+  "display_feedback|bib_d3|sum|1": {
+   "evidence": "gcn_models.json host stamp written by bib_run.machine() on the pod",
+   "host": "jupyter-asuarez--protohive-nsdt-fv---4b208764",
+   "numpy": "2.2.6",
+   "python": "3.12.16",
+   "seconds": 1890.8,
+   "torch": "2.12.1+cpu"
+  },
+  "display_feedback|bib_d3|sum|2": {
+   "evidence": "gcn_models.json host stamp written by bib_run.machine() on the pod",
+   "host": "jupyter-asuarez--protohive-nsdt-fv---4b208764",
+   "numpy": "2.2.6",
+   "python": "3.12.16",
+   "seconds": 1889.4,
+   "torch": "2.12.1+cpu"
+  },
+  "display_feedback|evt_d3|mean|0": {
+   "evidence": "gcn_models.json host stamp written by bib_run.machine() on the pod",
+   "host": "jupyter-asuarez--protohive-nsdt-fv---4b208764",
+   "numpy": "2.2.6",
+   "python": "3.12.16",
+   "seconds": 2381.6,
+   "torch": "2.12.1+cpu"
+  },
+  "display_feedback|evt_d3|mean|1": {
+   "evidence": "gcn_models.json host stamp written by bib_run.machine() on the pod",
+   "host": "jupyter-asuarez--protohive-nsdt-fv---4b208764",
+   "numpy": "2.2.6",
+   "python": "3.12.16",
+   "seconds": 1939.4,
+   "torch": "2.12.1+cpu"
+  },
+  "display_feedback|evt_d3|mean|2": {
+   "evidence": "gcn_models.json host stamp written by bib_run.machine() on the pod",
+   "host": "jupyter-asuarez--protohive-nsdt-fv---4b208764",
+   "numpy": "2.2.6",
+   "python": "3.12.16",
+   "seconds": 1925.4,
+   "torch": "2.12.1+cpu"
+  },
+  "display_feedback|evt_d3|sum|0": {
+   "evidence": "gcn_models.json host stamp written by bib_run.machine() on the pod",
+   "host": "jupyter-asuarez--protohive-nsdt-fv---4b208764",
+   "numpy": "2.2.6",
+   "python": "3.12.16",
+   "seconds": 2322.2,
+   "torch": "2.12.1+cpu"
+  },
+  "display_feedback|evt_d3|sum|1": {
+   "evidence": "gcn_models.json host stamp written by bib_run.machine() on the pod",
+   "host": "jupyter-asuarez--protohive-nsdt-fv---4b208764",
+   "numpy": "2.2.6",
+   "python": "3.12.16",
+   "seconds": 2305.9,
+   "torch": "2.12.1+cpu"
+  },
+  "display_feedback|evt_d3|sum|2": {
+   "evidence": "gcn_models.json host stamp written by bib_run.machine() on the pod",
+   "host": "jupyter-asuarez--protohive-nsdt-fv---4b208764",
+   "numpy": "2.2.6",
+   "python": "3.12.16",
+   "seconds": 2321.4,
+   "torch": "2.12.1+cpu"
+  },
+  "native|arm_d3|mean|0": {
+   "evidence": "train_log_run1.txt (finished on pop-os) and train_log_run2.txt (kept at the pop-os resume)",
+   "finished_utc": "2026-12-29T21:28:39Z",
+   "host": "pop-os",
+   "numpy": "2.2.6",
+   "python": "3.10.12",
+   "seconds": 666.4,
+   "torch": "2.12.1+cpu"
+  },
+  "native|arm_d3|mean|1": {
+   "evidence": "train_log_run1.txt (finished on pop-os) and train_log_run2.txt (kept at the pop-os resume)",
+   "finished_utc": "2026-12-29T21:28:25Z",
+   "host": "pop-os",
+   "numpy": "2.2.6",
+   "python": "3.10.12",
+   "seconds": 651.9,
+   "torch": "2.12.1+cpu"
+  },
+  "native|arm_d3|mean|2": {
+   "evidence": "train_log_run1.txt (finished on pop-os) and train_log_run2.txt (kept at the pop-os resume)",
+   "finished_utc": "2026-12-29T21:28:33Z",
+   "host": "pop-os",
+   "numpy": "2.2.6",
+   "python": "3.10.12",
+   "seconds": 644.5,
+   "torch": "2.12.1+cpu"
+  },
+  "native|arm_d3|sum|0": {
+   "evidence": "train_log_run1.txt (finished on pop-os) and train_log_run2.txt (kept at the pop-os resume)",
+   "finished_utc": "2026-12-29T21:17:32Z",
+   "host": "pop-os",
+   "numpy": "2.2.6",
+   "python": "3.10.12",
+   "seconds": 572.0,
+   "torch": "2.12.1+cpu"
+  },
+  "native|arm_d3|sum|1": {
+   "evidence": "train_log_run1.txt (finished on pop-os) and train_log_run2.txt (kept at the pop-os resume)",
+   "finished_utc": "2026-12-29T21:17:31Z",
+   "host": "pop-os",
+   "numpy": "2.2.6",
+   "python": "3.10.12",
+   "seconds": 571.8,
+   "torch": "2.12.1+cpu"
+  },
+  "native|arm_d3|sum|2": {
+   "evidence": "train_log_run1.txt (finished on pop-os) and train_log_run2.txt (kept at the pop-os resume)",
+   "finished_utc": "2026-12-29T21:17:46Z",
+   "host": "pop-os",
+   "numpy": "2.2.6",
+   "python": "3.10.12",
+   "seconds": 586.3,
+   "torch": "2.12.1+cpu"
+  },
+  "native|bib_d3|mean|0": {
+   "evidence": "train_log_run1.txt (finished on pop-os) and train_log_run2.txt (kept at the pop-os resume)",
+   "finished_utc": "2026-12-29T22:16:03Z",
+   "host": "pop-os",
+   "numpy": "2.2.6",
+   "python": "3.10.12",
+   "seconds": 748.7,
+   "torch": "2.12.1+cpu"
+  },
+  "native|bib_d3|mean|1": {
+   "evidence": "train_log_run1.txt (finished on pop-os) and train_log_run2.txt (kept at the pop-os resume)",
+   "finished_utc": "2026-12-29T22:16:16Z",
+   "host": "pop-os",
+   "numpy": "2.2.6",
+   "python": "3.10.12",
+   "seconds": 759.7,
+   "torch": "2.12.1+cpu"
+  },
+  "native|bib_d3|mean|2": {
+   "evidence": "train_log_run1.txt (finished on pop-os) and train_log_run2.txt (kept at the pop-os resume)",
+   "finished_utc": "2026-12-29T22:16:07Z",
+   "host": "pop-os",
+   "numpy": "2.2.6",
+   "python": "3.10.12",
+   "seconds": 747.6,
+   "torch": "2.12.1+cpu"
+  },
+  "native|bib_d3|sum|0": {
+   "evidence": "train_log_run1.txt (finished on pop-os) and train_log_run2.txt (kept at the pop-os resume)",
+   "finished_utc": "2026-12-29T22:03:32Z",
+   "host": "pop-os",
+   "numpy": "2.2.6",
+   "python": "3.10.12",
+   "seconds": 751.0,
+   "torch": "2.12.1+cpu"
+  },
+  "native|bib_d3|sum|1": {
+   "evidence": "train_log_run1.txt (finished on pop-os) and train_log_run2.txt (kept at the pop-os resume)",
+   "finished_utc": "2026-12-29T22:03:37Z",
+   "host": "pop-os",
+   "numpy": "2.2.6",
+   "python": "3.10.12",
+   "seconds": 728.5,
+   "torch": "2.12.1+cpu"
+  },
+  "native|bib_d3|sum|2": {
+   "evidence": "train_log_run1.txt (finished on pop-os) and train_log_run2.txt (kept at the pop-os resume)",
+   "finished_utc": "2026-12-29T22:03:35Z",
+   "host": "pop-os",
+   "numpy": "2.2.6",
+   "python": "3.10.12",
+   "seconds": 718.8,
+   "torch": "2.12.1+cpu"
+  },
+  "native|evt_d3|mean|0": {
+   "evidence": "train_log_run1.txt (finished on pop-os) and train_log_run2.txt (kept at the pop-os resume)",
+   "finished_utc": "2026-12-29T21:50:59Z",
+   "host": "pop-os",
+   "numpy": "2.2.6",
+   "python": "3.10.12",
+   "seconds": 710.9,
+   "torch": "2.12.1+cpu"
+  },
+  "native|evt_d3|mean|1": {
+   "evidence": "train_log_run1.txt (finished on pop-os) and train_log_run2.txt (kept at the pop-os resume)",
+   "finished_utc": "2026-12-29T21:51:27Z",
+   "host": "pop-os",
+   "numpy": "2.2.6",
+   "python": "3.10.12",
+   "seconds": 724.9,
+   "torch": "2.12.1+cpu"
+  },
+  "native|evt_d3|mean|2": {
+   "evidence": "train_log_run1.txt (finished on pop-os) and train_log_run2.txt (kept at the pop-os resume)",
+   "finished_utc": "2026-12-29T21:51:34Z",
+   "host": "pop-os",
+   "numpy": "2.2.6",
+   "python": "3.10.12",
+   "seconds": 723.2,
+   "torch": "2.12.1+cpu"
+  },
+  "native|evt_d3|sum|0": {
+   "evidence": "train_log_run1.txt (finished on pop-os) and train_log_run2.txt (kept at the pop-os resume)",
+   "finished_utc": "2026-12-29T21:39:20Z",
+   "host": "pop-os",
+   "numpy": "2.2.6",
+   "python": "3.10.12",
+   "seconds": 653.2,
+   "torch": "2.12.1+cpu"
+  },
+  "native|evt_d3|sum|1": {
+   "evidence": "train_log_run1.txt (finished on pop-os) and train_log_run2.txt (kept at the pop-os resume)",
+   "finished_utc": "2026-12-29T21:39:06Z",
+   "host": "pop-os",
+   "numpy": "2.2.6",
+   "python": "3.10.12",
+   "seconds": 631.3,
+   "torch": "2.12.1+cpu"
+  },
+  "native|evt_d3|sum|2": {
+   "evidence": "train_log_run1.txt (finished on pop-os) and train_log_run2.txt (kept at the pop-os resume)",
+   "finished_utc": "2026-12-29T21:39:29Z",
+   "host": "pop-os",
+   "numpy": "2.2.6",
+   "python": "3.10.12",
+   "seconds": 648.1,
+   "torch": "2.12.1+cpu"
+  }
+ },
+ "heads": {
+  "display_feedback|arm_d3|0": {
+   "evidence": "train_log_run1.txt line '13:29:56 head display_feedback arm_d3 0'",
+   "finished_utc": "2026-12-29T20:29:56Z",
+   "host": "pop-os",
+   "kept": 4023,
+   "seconds": 1206.4
+  },
+  "display_feedback|arm_d3|1": {
+   "evidence": "train_log_run1.txt line '13:28:38 head display_feedback arm_d3 1'",
+   "finished_utc": "2026-12-29T20:28:38Z",
+   "host": "pop-os",
+   "kept": 4108,
+   "seconds": 1118.7
+  },
+  "display_feedback|arm_d3|2": {
+   "evidence": "train_log_run1.txt line '13:28:43 head display_feedback arm_d3 2'",
+   "finished_utc": "2026-12-29T20:28:43Z",
+   "host": "pop-os",
+   "kept": 4231,
+   "seconds": 1109.0
+  },
+  "display_feedback|bib_d3|0": {
+   "evidence": "train_log_run1.txt line '14:06:29 head display_feedback bib_d3 0'",
+   "finished_utc": "2026-12-29T21:06:29Z",
+   "host": "pop-os",
+   "kept": 4027,
+   "seconds": 1059.1
+  },
+  "display_feedback|bib_d3|1": {
+   "evidence": "train_log_run1.txt line '14:06:46 head display_feedback bib_d3 1'",
+   "finished_utc": "2026-12-29T21:06:46Z",
+   "host": "pop-os",
+   "kept": 4131,
+   "seconds": 1063.2
+  },
+  "display_feedback|bib_d3|2": {
+   "evidence": "train_log_run1.txt line '14:07:57 head display_feedback bib_d3 2'",
+   "finished_utc": "2026-12-29T21:07:57Z",
+   "host": "pop-os",
+   "kept": 4214,
+   "seconds": 1027.7
+  },
+  "display_feedback|evt_d3|0": {
+   "evidence": "train_log_run1.txt line '13:49:02 head display_feedback evt_d3 0'",
+   "finished_utc": "2026-12-29T20:49:02Z",
+   "host": "pop-os",
+   "kept": 4007,
+   "seconds": 1222.3
+  },
+  "display_feedback|evt_d3|1": {
+   "evidence": "train_log_run1.txt line '13:48:48 head display_feedback evt_d3 1'",
+   "finished_utc": "2026-12-29T20:48:48Z",
+   "host": "pop-os",
+   "kept": 4104,
+   "seconds": 1204.0
+  },
+  "display_feedback|evt_d3|2": {
+   "evidence": "train_log_run1.txt line '13:50:49 head display_feedback evt_d3 2'",
+   "finished_utc": "2026-12-29T20:50:49Z",
+   "host": "pop-os",
+   "kept": 4201,
+   "seconds": 1251.4
+  },
+  "native|arm_d3|0": {
+   "evidence": "train_log_run1.txt line '12:53:11 head native arm_d3 0'",
+   "finished_utc": "2026-12-29T19:53:11Z",
+   "host": "pop-os",
+   "kept": 4023,
+   "seconds": 509.6
+  },
+  "native|arm_d3|1": {
+   "evidence": "train_log_run1.txt line '12:53:05 head native arm_d3 1'",
+   "finished_utc": "2026-12-29T19:53:05Z",
+   "host": "pop-os",
+   "kept": 4108,
+   "seconds": 502.5
+  },
+  "native|arm_d3|2": {
+   "evidence": "train_log_run1.txt line '12:53:07 head native arm_d3 2'",
+   "finished_utc": "2026-12-29T19:53:07Z",
+   "host": "pop-os",
+   "kept": 4231,
+   "seconds": 505.5
+  },
+  "native|bib_d3|0": {
+   "evidence": "train_log_run1.txt line '13:09:49 head native bib_d3 0'",
+   "finished_utc": "2026-12-29T20:09:49Z",
+   "host": "pop-os",
+   "kept": 4027,
+   "seconds": 501.4
+  },
+  "native|bib_d3|1": {
+   "evidence": "train_log_run1.txt line '13:09:59 head native bib_d3 1'",
+   "finished_utc": "2026-12-29T20:09:59Z",
+   "host": "pop-os",
+   "kept": 4131,
+   "seconds": 510.3
+  },
+  "native|bib_d3|2": {
+   "evidence": "train_log_run1.txt line '13:10:13 head native bib_d3 2'",
+   "finished_utc": "2026-12-29T20:10:13Z",
+   "host": "pop-os",
+   "kept": 4214,
+   "seconds": 513.1
+  },
+  "native|evt_d3|0": {
+   "evidence": "train_log_run1.txt line '13:01:28 head native evt_d3 0'",
+   "finished_utc": "2026-12-29T20:01:28Z",
+   "host": "pop-os",
+   "kept": 4007,
+   "seconds": 502.3
+  },
+  "native|evt_d3|1": {
+   "evidence": "train_log_run1.txt line '13:01:39 head native evt_d3 1'",
+   "finished_utc": "2026-12-29T20:01:39Z",
+   "host": "pop-os",
+   "kept": 4104,
+   "seconds": 511.0
+  },
+  "native|evt_d3|2": {
+   "evidence": "train_log_run1.txt line '13:01:27 head native evt_d3 2'",
+   "finished_utc": "2026-12-29T20:01:27Z",
+   "host": "pop-os",
+   "kept": 4201,
+   "seconds": 494.4
+  }
+ },
+ "machines": {
+  "pod": {
+   "host": "jupyter-asuarez--protohive-nsdt-fv---4b208764",
+   "numpy": "2.2.6",
+   "python": "3.12.16",
+   "torch": "2.12.1+cpu",
+   "versions_evidence": "bib_run.machine() stamps of the pod controls in gcn_models.json"
+  },
+  "pop-os": {
+   "host": "pop-os",
+   "numpy": "2.2.6",
+   "python": "3.10.12",
+   "torch": "2.12.1+cpu",
+   "versions_evidence": "torch-2.12.1+cpu and numpy-2.2.6 dist-info in ~/.local (python3.10) installed 2026-07-07, unchanged through the run; python3 --version 3.10.12; the same values bib_run.machine() stamped for the pop-os controls in gcn_models.json"
+  }
+ },
+ "memory_cut_utc": "2026-12-30T01:21:00Z",
+ "note": "All 18 F3b heads were trained on pop-os; the pod ran 17 of the 36 GCN controls, calibration, the threshold freeze and the single evaluation. Commit e860f31's message calls the frozen state 'from the pod run': the pod run finished it, but the heads in it were trained on pop-os.",
+ "steps": [
+  {
+   "evidence": "train_log_run1.txt (pop-os) covers bib_build and bib_run --phase train through 'select'",
+   "host": "pop-os",
+   "index": 0,
+   "step": "freeze_sources",
+   "utc": "2026-12-29T19:44:29.191647Z"
+  },
+  {
+   "evidence": "train_log_run1.txt (pop-os) covers bib_build and bib_run --phase train through 'select'",
+   "host": "pop-os",
+   "index": 1,
+   "step": "assign_families",
+   "utc": "2026-12-29T19:44:29.352955Z"
+  },
+  {
+   "evidence": "train_log_run1.txt (pop-os) covers bib_build and bib_run --phase train through 'select'",
+   "host": "pop-os",
+   "index": 2,
+   "step": "split",
+   "utc": "2026-12-29T19:44:29.363240Z"
+  },
+  {
+   "evidence": "train_log_run1.txt (pop-os) covers bib_build and bib_run --phase train through 'select'",
+   "host": "pop-os",
+   "index": 3,
+   "step": "publish_split",
+   "utc": "2026-12-29T19:44:29.363524Z"
+  },
+  {
+   "evidence": "train_log_run1.txt (pop-os) covers bib_build and bib_run --phase train through 'select'",
+   "host": "pop-os",
+   "index": 4,
+   "step": "layout_check",
+   "utc": "2026-12-29T19:44:29.643219Z"
+  },
+  {
+   "evidence": "train_log_run1.txt (pop-os) covers bib_build and bib_run --phase train through 'select'",
+   "host": "pop-os",
+   "index": 5,
+   "step": "build_train",
+   "utc": "2026-12-29T19:44:32.341547Z"
+  },
+  {
+   "evidence": "train_log_run1.txt (pop-os) covers bib_build and bib_run --phase train through 'select'",
+   "host": "pop-os",
+   "index": 6,
+   "step": "vocabulary",
+   "utc": "2026-12-29T19:44:32.571499Z"
+  },
+  {
+   "evidence": "train_log_run1.txt (pop-os) covers bib_build and bib_run --phase train through 'select'",
+   "host": "pop-os",
+   "index": 7,
+   "step": "build_heldout",
+   "utc": "2026-12-29T19:44:37.245156Z"
+  },
+  {
+   "evidence": "train_log_run1.txt (pop-os) covers bib_build and bib_run --phase train through 'select'",
+   "host": "pop-os",
+   "index": 8,
+   "step": "leak_checks",
+   "utc": "2026-12-29T19:44:39.217431Z"
+  },
+  {
+   "evidence": "train_log_run1.txt (pop-os) covers bib_build and bib_run --phase train through 'select'",
+   "host": "pop-os",
+   "index": 9,
+   "step": "labels_train",
+   "utc": "2026-12-29T19:44:40.848198Z"
+  },
+  {
+   "evidence": "train_log_run1.txt (pop-os) covers bib_build and bib_run --phase train through 'select'",
+   "host": "pop-os",
+   "index": 10,
+   "step": "train",
+   "utc": "2026-12-29T21:07:57.990110Z"
+  },
+  {
+   "evidence": "train_log_run1.txt (pop-os) covers bib_build and bib_run --phase train through 'select'",
+   "host": "pop-os",
+   "index": 11,
+   "step": "select",
+   "utc": "2026-12-29T21:07:58.008669Z"
+  },
+  {
+   "evidence": "see controls below",
+   "host": "pop-os (19 controls) and jupyter-asuarez--protohive-nsdt-fv---4b208764 (17 controls)",
+   "index": 12,
+   "step": "train_controls",
+   "utc": "2026-12-30T02:40:07.587307Z"
+  },
+  {
+   "evidence": "pod run after the move (TRAIN_DONE 02:41Z, EVAL_DONE 03:44Z); outputs copied back and verified against the pod manifest",
+   "host": "jupyter-asuarez--protohive-nsdt-fv---4b208764",
+   "index": 13,
+   "step": "calibrate",
+   "utc": "2026-12-30T02:41:13.190156Z"
+  },
+  {
+   "evidence": "pod run after the move (TRAIN_DONE 02:41Z, EVAL_DONE 03:44Z); outputs copied back and verified against the pod manifest",
+   "host": "jupyter-asuarez--protohive-nsdt-fv---4b208764",
+   "index": 14,
+   "step": "freeze_threshold",
+   "utc": "2026-12-30T02:41:13.199129Z"
+  },
+  {
+   "evidence": "pod run after the move (TRAIN_DONE 02:41Z, EVAL_DONE 03:44Z); outputs copied back and verified against the pod manifest",
+   "host": "jupyter-asuarez--protohive-nsdt-fv---4b208764",
+   "index": 15,
+   "step": "open_heldout",
+   "utc": "2026-12-30T03:42:07.949281Z"
+  },
+  {
+   "evidence": "pod run after the move (TRAIN_DONE 02:41Z, EVAL_DONE 03:44Z); outputs copied back and verified against the pod manifest",
+   "host": "jupyter-asuarez--protohive-nsdt-fv---4b208764",
+   "index": 16,
+   "step": "evaluate",
+   "utc": "2026-12-30T03:44:18.128931Z"
+  },
+  {
+   "evidence": "bib_report.py run on pop-os from the copied evaluate output (commit 37f1629)",
+   "host": "pop-os",
+   "index": 17,
+   "step": "report",
+   "utc": "2026-12-30T04:26:30.696344Z"
+  }
+ ]
+}
