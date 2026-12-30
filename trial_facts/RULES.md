@@ -19,6 +19,7 @@ alone misses statements that use other words.
 included. Point at the shortest passage that settles the value, at most 3 passages joined by `;`. `view.py` prints
 offsets. When a sheet is finished, `python3 trial_score.py check .` finds missing values and wrong formats. No pointer, no value: write `unknown`.
 Only `none` and `unknown` have no pointer.
+If your sheet has no `polarity` and `evidence` columns (packets `EI-A-...`), skip sections 6 and 7.
 
 ## 1. Arm identity (sheet `arms`, column `arm`)
 An arm is a group of participants the article compares: a randomized group, a crossover condition, or an observed group.
