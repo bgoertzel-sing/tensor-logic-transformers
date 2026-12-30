@@ -109,3 +109,6 @@ language-model calls; Phase 2 training.
   verified count is therefore shown as its own baseline, not as 0.
 - 2026-12-30, after the first count. `threshold.py` is added as a diagnostic: it separates a change of the top rule from
   soft scores that only cross 0.5. It replaces no planned count. No setting, reading, bank or threshold was changed.
+- 2026-12-30, after the first count. `margin.py` is added as a diagnostic: which rule the hard head picks and its lead in
+  training errors, for the main grounder and the ten resampled ones. The reason is a thin lead on the long bank's outcome
+  questions with predicted facts (3,810 errors against 3,814). It replaces no planned count.
