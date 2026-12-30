@@ -1,0 +1,23 @@
+18:25:16 resume: labels_train already recorded
+18:25:16 resume: train and select already recorded
+18:25:16 resume: kept gcn native arm_d3 0 sum
+18:25:16 resume: kept gcn native arm_d3 1 sum
+18:25:16 resume: kept gcn native arm_d3 2 sum
+18:25:16 resume: kept gcn native arm_d3 0 mean
+18:25:16 resume: kept gcn native arm_d3 1 mean
+18:25:16 resume: kept gcn native arm_d3 2 mean
+18:25:16 resume: kept gcn native evt_d3 0 sum
+18:25:16 resume: kept gcn native evt_d3 1 sum
+18:25:16 resume: kept gcn native evt_d3 2 sum
+18:25:16 resume: kept gcn native evt_d3 0 mean
+18:25:16 resume: kept gcn native evt_d3 1 mean
+18:25:16 resume: kept gcn native evt_d3 2 mean
+18:25:16 resume: kept gcn native bib_d3 0 sum
+18:25:16 resume: kept gcn native bib_d3 1 sum
+18:25:16 resume: kept gcn native bib_d3 2 sum
+18:25:16 resume: kept gcn native bib_d3 0 mean
+18:25:16 resume: kept gcn native bib_d3 1 mean
+18:25:16 resume: kept gcn native bib_d3 2 mean
+18:25:16 resume: kept gcn display_feedback arm_d3 1 sum
+/usr/lib/python3.10/multiprocessing/resource_tracker.py:224: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

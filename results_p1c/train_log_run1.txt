@@ -1,0 +1,62 @@
+Tue Dec 29 07:44:25 PM UTC 2026
+{
+ "ok": true,
+ "L1": {
+  "train_identity_ids": 3074,
+  "heldout_identity_ids": 1628,
+  "shared": 0,
+  "train_families": 480,
+  "heldout_families": 248
+ },
+ "L2": {
+  "train_reference_records": 14713,
+  "heldout_reference_records": 7730,
+  "crossing": 0,
+  "reported_not_gated_shared_cited_works": 321
+ },
+ "L4": {
+  "ids": 74933,
+  "inputs_scanned": 1246,
+  "id_strings_on_both_sides": 0
+ }
+}
+Tue Dec 29 07:44:39 PM UTC 2026
+12:53:05 head native arm_d3 1 {"kept": 4108, "final_plain_bce": 0.01611597054068691, "gold_crisp_bce": 0.018149927917809547, "init_id_weight_mean": 0.27913350033326517, "seconds": 502.5}
+12:53:07 head native arm_d3 2 {"kept": 4231, "final_plain_bce": 0.016112943160788033, "gold_crisp_bce": 0.018149927917809547, "init_id_weight_mean": 0.27824687122566794, "seconds": 505.5}
+12:53:11 head native arm_d3 0 {"kept": 4023, "final_plain_bce": 0.01612234827383666, "gold_crisp_bce": 0.018149927917809547, "init_id_weight_mean": 0.29148981115695677, "seconds": 509.6}
+13:01:27 head native evt_d3 2 {"kept": 4201, "final_plain_bce": 0.018232747617414488, "gold_crisp_bce": 0.0181499279178095, "init_id_weight_mean": 0.27824687122566794, "seconds": 494.4}
+13:01:28 head native evt_d3 0 {"kept": 4007, "final_plain_bce": 0.018242149368200344, "gold_crisp_bce": 0.0181499279178095, "init_id_weight_mean": 0.29148981115695677, "seconds": 502.3}
+13:01:39 head native evt_d3 1 {"kept": 4104, "final_plain_bce": 0.01823020994472361, "gold_crisp_bce": 0.0181499279178095, "init_id_weight_mean": 0.27913350033326517, "seconds": 511.0}
+13:09:49 head native bib_d3 0 {"kept": 4027, "final_plain_bce": 0.01813150165250704, "gold_crisp_bce": 0.01809993983579928, "init_id_weight_mean": 0.29148981115695677, "seconds": 501.4}
+13:09:59 head native bib_d3 1 {"kept": 4131, "final_plain_bce": 0.018129181825632133, "gold_crisp_bce": 0.01809993983579928, "init_id_weight_mean": 0.27913350033326517, "seconds": 510.3}
+13:10:13 head native bib_d3 2 {"kept": 4214, "final_plain_bce": 0.01813122924546033, "gold_crisp_bce": 0.01809993983579928, "init_id_weight_mean": 0.27824687122566794, "seconds": 513.1}
+13:28:38 head display_feedback arm_d3 1 {"kept": 4108, "final_plain_bce": 0.016115563805600218, "gold_crisp_bce": 0.018149927917809547, "init_id_weight_mean": 0.27913350033326517, "seconds": 1118.7}
+13:28:43 head display_feedback arm_d3 2 {"kept": 4231, "final_plain_bce": 0.016112565077870754, "gold_crisp_bce": 0.018149927917809547, "init_id_weight_mean": 0.27824687122566794, "seconds": 1109.0}
+13:29:56 head display_feedback arm_d3 0 {"kept": 4023, "final_plain_bce": 0.016122120543587033, "gold_crisp_bce": 0.018149927917809547, "init_id_weight_mean": 0.29148981115695677, "seconds": 1206.4}
+13:48:48 head display_feedback evt_d3 1 {"kept": 4104, "final_plain_bce": 0.01823006440056012, "gold_crisp_bce": 0.0181499279178095, "init_id_weight_mean": 0.27913350033326517, "seconds": 1204.0}
+13:49:02 head display_feedback evt_d3 0 {"kept": 4007, "final_plain_bce": 0.018241874302701147, "gold_crisp_bce": 0.0181499279178095, "init_id_weight_mean": 0.29148981115695677, "seconds": 1222.3}
+13:50:49 head display_feedback evt_d3 2 {"kept": 4201, "final_plain_bce": 0.018232560422477628, "gold_crisp_bce": 0.0181499279178095, "init_id_weight_mean": 0.27824687122566794, "seconds": 1251.4}
+14:06:29 head display_feedback bib_d3 0 {"kept": 4027, "final_plain_bce": 0.018131500532141662, "gold_crisp_bce": 0.018099939835799276, "init_id_weight_mean": 0.29148981115695677, "seconds": 1059.1}
+14:06:46 head display_feedback bib_d3 1 {"kept": 4131, "final_plain_bce": 0.01812921872127442, "gold_crisp_bce": 0.018099939835799276, "init_id_weight_mean": 0.27913350033326517, "seconds": 1063.2}
+14:07:57 head display_feedback bib_d3 2 {"kept": 4214, "final_plain_bce": 0.018131227797742178, "gold_crisp_bce": 0.018099939835799276, "init_id_weight_mean": 0.27824687122566794, "seconds": 1027.7}
+14:17:31 gcn native arm_d3 1 sum {"final_bce": 0.0005818352219648659, "seconds": 571.8, "threads": 2}
+14:17:32 gcn native arm_d3 0 sum {"final_bce": 0.00015811935008969158, "seconds": 572.0, "threads": 2}
+14:17:46 gcn native arm_d3 2 sum {"final_bce": 0.00015746784629300237, "seconds": 586.3, "threads": 2}
+14:28:25 gcn native arm_d3 1 mean {"final_bce": 0.0013252341886982322, "seconds": 651.9, "threads": 2}
+14:28:33 gcn native arm_d3 2 mean {"final_bce": 0.0037290919572114944, "seconds": 644.5, "threads": 2}
+14:28:39 gcn native arm_d3 0 mean {"final_bce": 0.0019493530271574855, "seconds": 666.4, "threads": 2}
+14:39:06 gcn native evt_d3 1 sum {"final_bce": 0.0001869208790594712, "seconds": 631.3, "threads": 2}
+14:39:20 gcn native evt_d3 0 sum {"final_bce": 0.0006354512297548354, "seconds": 653.2, "threads": 2}
+14:39:29 gcn native evt_d3 2 sum {"final_bce": 0.0006814947118982673, "seconds": 648.1, "threads": 2}
+14:50:59 gcn native evt_d3 0 mean {"final_bce": 0.0027228263206779957, "seconds": 710.9, "threads": 2}
+14:51:27 gcn native evt_d3 1 mean {"final_bce": 0.001173732103779912, "seconds": 724.9, "threads": 2}
+14:51:34 gcn native evt_d3 2 mean {"final_bce": 0.00021174876019358635, "seconds": 723.2, "threads": 2}
+15:03:32 gcn native bib_d3 0 sum {"final_bce": 0.024298962205648422, "seconds": 751.0, "threads": 2}
+15:03:35 gcn native bib_d3 2 sum {"final_bce": 0.012654592283070087, "seconds": 718.8, "threads": 2}
+15:03:37 gcn native bib_d3 1 sum {"final_bce": 0.010163849219679832, "seconds": 728.5, "threads": 2}
+15:16:03 gcn native bib_d3 0 mean {"final_bce": 0.004336472600698471, "seconds": 748.7, "threads": 2}
+15:16:07 gcn native bib_d3 2 mean {"final_bce": 0.002938400022685528, "seconds": 747.6, "threads": 2}
+15:16:16 gcn native bib_d3 1 mean {"final_bce": 0.00259110308252275, "seconds": 759.7, "threads": 2}
+17:36:28 gcn display_feedback arm_d3 1 sum {"final_bce": 0.0006648035487160087, "seconds": 8419.0, "threads": 2}
+/usr/lib/python3.10/multiprocessing/resource_tracker.py:224: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

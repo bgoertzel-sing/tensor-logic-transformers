@@ -1,0 +1,4 @@
+2026-12-30T01:25:10Z start: pt=19 avail=8349MB; waiting for worker 1905770
+2026-12-30T01:25:15Z first run stopped: pt=19 avail=8309MB
+recovered 19
+2026-12-30T01:25:15Z resume: bib_run.py --phase train --jobs 1
