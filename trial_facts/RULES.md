@@ -1,0 +1,91 @@
+# Reading rules for the trial facts (P2b), DRAFT before the 10-item trial
+
+For every reader, first or second pass. Read only your packet: these rules, the article text and the blank sheet. Don't
+look up the trial, other articles, Evidence Inference labels or another reader's sheet. Don't ask another reader. If a
+rule doesn't settle a case, write `unknown` and say why in `note`. Never invent a rule. All examples are made up.
+
+## Three values
+- **true**: the article states it, or it follows from the article's own words without outside knowledge.
+- **false**: the article states something that excludes it.
+- **unknown**: the article is silent, unclear or contradicts itself, or the item can't be parsed. Silence is never false.
+
+Some columns hold a value instead (an arm, a list, a time). A filled value means true for that value and false for the
+other values of the same item. `unknown` means unknown for all of them.
+
+**Pointers.** Each value needs `start-end`: character offsets in the packet's text file, counted from 0, end not
+included. Point at the shortest passage that settles the value, at most 3 passages joined by `;`. `view.py` prints
+offsets and checks them. No pointer, no value: write `unknown`.
+
+## 1. Arm identity (sheet `arms`, column `arm`)
+An arm is a group of participants the article compares: a randomized group, a crossover condition, or an observed group.
+First list the article's arms in the order the methods name them: A1, A2, ... Then give each string its arm.
+- Same participants under the same treatment = same arm, whatever the wording, dose spelling or time point.
+- Different dose, schedule or added drug = different arms, if the article reports them as separate groups.
+- A string for several arms together: `A1+A2`. A string that is no group (an outcome, a time point): `none`.
+- A string that fits two arms equally well: `unknown`.
+
+*Example 1.* Groups: drug X 5 mg, drug X 10 mg, placebo. "X 10 mg daily" is A2. "X" is A1+A2 if the article pools the
+doses, otherwise `unknown`.
+*Example 2.* "Control" and "usual care" in a two-group trial whose control group got usual care: both A2.
+
+## 2. receives (sheet `arms`, column `receives`)
+List every intervention that the article says the arm got as part of the compared regimen, joined by `;`, in the
+article's words without dose. Placebo, sham and usual care are listed as such.
+- Background care given to all arms alike is not listed, unless the string names it.
+- Planned sequence or combination: list all parts. "A or B": write `A or B` as one entry.
+- An intervention the article says the arm did not get is false. One it doesn't mention is unknown.
+
+*Example 1.* "Both groups took metformin; one also took drug X, the other a matching placebo." A1: `drug X`. A2:
+`placebo`. Metformin is not listed.
+*Example 2.* String "drug X plus metformin" in the same trial: `drug X; metformin`, because the string names it.
+
+## 3. contrast (sheet `prompts`, column `contrast`)
+Does the article compare the intervention string's arm with the comparator string's arm on this outcome?
+- **true**: it reports a test, an estimate or a statement on the difference between these two arms, in this direction
+  or the reverse. **false**: it says the two were not compared, or both strings are the same arm. **unknown**: anything else, such as
+  results for each arm without any comparison.
+
+*Example 1.* "Pain was lower with X than with placebo (p = 0.01)", prompt X against placebo: true.
+*Example 2.* Three arms, only an overall test over all three reported: `unknown` for each pair.
+
+## 4. endpointOf (sheet `prompts`, column `endpoint`)
+Is the outcome string something the article measured for this contrast? **true**: yes, in the same or other words.
+**false**: the article measured it but not in these arms, or says it was not measured. **unknown**: the string fits two
+different measures or none.
+- A composite and one of its parts are different endpoints. The same scale at another time is the same endpoint.
+
+*Example 1.* "HbA1c change", article: "change in glycated haemoglobin": true.
+*Example 2.* "Quality of life", article uses two scales with different results: `unknown`.
+
+## 5. timeOf (sheet `prompts`, column `time`)
+When was the outcome measured for this contrast? Write `<number> <unit> after <event>`.
+- Units: `min h d wk mo y`. Write the article's own number and unit; the script converts min/h/d/wk and mo/y.
+- Events: `start` (randomization, baseline or first treatment), `end` (last treatment), or a named event in one word:
+  `surgery`, `birth`, `dose`, `meal`, ... If no event is stated and the treatment is continuous: `start`.
+- `baseline` before treatment. `end of treatment` when only that is stated; if its length is given, write the number after `start`.
+- A window or cumulative count: `0-28 d after start`. Time-to-event outcomes: the planned or median follow-up as window.
+- Several times: the one named in the outcome string. If none is named: all times at which this contrast is reported,
+  joined by `;`.
+- `none` = you read the article and it states no time. `unknown` = a time is stated but it isn't clear which applies.
+
+*Example 1.* "Weight at 6 months", 12-week treatment: `6 mo after start`.
+*Example 2.* "Pain", reported at 2 and 24 hours after surgery: `2 h after surgery; 24 h after surgery`.
+
+## 6. polarity (sheet `prompts`, column `polarity`)
+The outcome in the intervention arm relative to the comparator arm: `increased`, `decreased`, `no difference`,
+`unknown`. It is about the measured quantity, not about benefit.
+- `increased` or `decreased` needs the article to call the difference significant, or p < 0.05, or an interval that
+  excludes no effect. If the article names its own threshold, that one counts.
+- `no difference`: the article says so, or p is at or above the threshold. A numerical difference without a test: `unknown`.
+- Several times with different answers and no time in the outcome string: `unknown`.
+
+*Example 1.* "Pain score 3.1 with X, 4.0 with placebo, p = 0.02": `decreased`.
+*Example 2.* "Mortality was numerically lower with X (p = 0.21)": `no difference`.
+
+## 7. evidenceSpan (sheet `prompts`, column `evidence`)
+The offsets of the passage that settles the polarity: one sentence or one table row, results before abstract, abstract
+before discussion. With polarity `unknown` it stays empty.
+- Two readers agree if their spans share at least one character. Copy offsets from `view.py`, never by counting.
+
+*Example 1.* The result is in the abstract and in the results section: point at the results section.
+*Example 2.* Only a table gives the numbers and p: point at the table row.
