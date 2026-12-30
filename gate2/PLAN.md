@@ -102,3 +102,10 @@ language-model calls; Phase 2 training.
   alone was exactly right on verified facts, because the table itself gave away which drugs are in the study. A planted
   case in `disagree.py` failed and showed this. The grounder's `classOf` targets already covered every named drug, so its
   predictions don't change.
+- 2026-12-30, before the first count. `intArm` and `cmpArm` have opposite labels on a prompt's two arms, so one model
+  serves both.
+- 2026-12-30, after the first count. With verified facts the soft head already differs in many settings, on the short and
+  on the long bank. P1e's 0 is a count over equally supported rules and matches the hard head only. The soft head's
+  verified count is therefore shown as its own baseline, not as 0.
+- 2026-12-30, after the first count. `threshold.py` is added as a diagnostic: it separates a change of the top rule from
+  soft scores that only cross 0.5. It replaces no planned count. No setting, reading, bank or threshold was changed.
