@@ -1,0 +1,717 @@
+[
+{
+"bank": "short",
+"errors best other": 682,
+"errors right": 572,
+"grounder": "pred",
+"picked": [
+"inStudy & classOf"
+],
+"picked right": true,
+"query": "Q2",
+"questions": 1990,
+"rules left before breadth": 1
+},
+{
+"bank": "short",
+"errors best other": 4043,
+"errors right": 3810,
+"grounder": "pred",
+"picked": [
+"intArm & label"
+],
+"picked right": true,
+"query": "Q1",
+"questions": 8520,
+"rules left before breadth": 1
+},
+{
+"bank": "long",
+"errors best other": 849,
+"errors right": 572,
+"grounder": "pred",
+"picked": [
+"armOf^-1 ; receives ; classOf^-1"
+],
+"picked right": true,
+"query": "Q2",
+"questions": 1990,
+"rules left before breadth": 1
+},
+{
+"bank": "long",
+"errors best other": 3814,
+"errors right": 3810,
+"grounder": "pred",
+"picked": [
+"intArm^-1 ; label^-1 ; outcomeOf"
+],
+"picked right": true,
+"query": "Q1",
+"questions": 8520,
+"rules left before breadth": 1
+},
+{
+"bank": "long",
+"errors best other": 296,
+"errors right": 197,
+"grounder": "pred",
+"picked": [
+"armOf^-1 ; receives^-1"
+],
+"picked right": true,
+"query": "S1",
+"questions": 1245,
+"rules left before breadth": 1
+},
+{
+"bank": "short",
+"errors best other": 748,
+"errors right": 667,
+"grounder": "pred_boot0",
+"picked": [
+"inStudy & classOf"
+],
+"picked right": true,
+"query": "Q2",
+"questions": 1990,
+"rules left before breadth": 1
+},
+{
+"bank": "short",
+"errors best other": 4050,
+"errors right": 3890,
+"grounder": "pred_boot0",
+"picked": [
+"intArm & label"
+],
+"picked right": true,
+"query": "Q1",
+"questions": 8520,
+"rules left before breadth": 1
+},
+{
+"bank": "long",
+"errors best other": 918,
+"errors right": 667,
+"grounder": "pred_boot0",
+"picked": [
+"armOf^-1 ; receives ; classOf^-1"
+],
+"picked right": true,
+"query": "Q2",
+"questions": 1990,
+"rules left before breadth": 1
+},
+{
+"bank": "long",
+"errors best other": 3891,
+"errors right": 3890,
+"grounder": "pred_boot0",
+"picked": [
+"intArm^-1 ; label^-1 ; outcomeOf"
+],
+"picked right": true,
+"query": "Q1",
+"questions": 8520,
+"rules left before breadth": 1
+},
+{
+"bank": "long",
+"errors best other": 299,
+"errors right": 199,
+"grounder": "pred_boot0",
+"picked": [
+"armOf^-1 ; receives^-1"
+],
+"picked right": true,
+"query": "S1",
+"questions": 1245,
+"rules left before breadth": 1
+},
+{
+"bank": "short",
+"errors best other": 730,
+"errors right": 636,
+"grounder": "pred_boot1",
+"picked": [
+"inStudy & classOf"
+],
+"picked right": true,
+"query": "Q2",
+"questions": 1990,
+"rules left before breadth": 1
+},
+{
+"bank": "short",
+"errors best other": 4054,
+"errors right": 3869,
+"grounder": "pred_boot1",
+"picked": [
+"intArm & label"
+],
+"picked right": true,
+"query": "Q1",
+"questions": 8520,
+"rules left before breadth": 1
+},
+{
+"bank": "long",
+"errors best other": 895,
+"errors right": 636,
+"grounder": "pred_boot1",
+"picked": [
+"armOf^-1 ; receives ; classOf^-1"
+],
+"picked right": true,
+"query": "Q2",
+"questions": 1990,
+"rules left before breadth": 1
+},
+{
+"bank": "long",
+"errors best other": 3871,
+"errors right": 3869,
+"grounder": "pred_boot1",
+"picked": [
+"intArm^-1 ; label^-1 ; outcomeOf"
+],
+"picked right": true,
+"query": "Q1",
+"questions": 8520,
+"rules left before breadth": 1
+},
+{
+"bank": "long",
+"errors best other": 298,
+"errors right": 199,
+"grounder": "pred_boot1",
+"picked": [
+"armOf^-1 ; receives^-1"
+],
+"picked right": true,
+"query": "S1",
+"questions": 1245,
+"rules left before breadth": 1
+},
+{
+"bank": "short",
+"errors best other": 725,
+"errors right": 642,
+"grounder": "pred_boot2",
+"picked": [
+"inStudy & classOf"
+],
+"picked right": true,
+"query": "Q2",
+"questions": 1990,
+"rules left before breadth": 1
+},
+{
+"bank": "short",
+"errors best other": 4065,
+"errors right": 3874,
+"grounder": "pred_boot2",
+"picked": [
+"intArm & label"
+],
+"picked right": true,
+"query": "Q1",
+"questions": 8520,
+"rules left before breadth": 1
+},
+{
+"bank": "long",
+"errors best other": 889,
+"errors right": 642,
+"grounder": "pred_boot2",
+"picked": [
+"armOf^-1 ; receives ; classOf^-1"
+],
+"picked right": true,
+"query": "Q2",
+"questions": 1990,
+"rules left before breadth": 1
+},
+{
+"bank": "long",
+"errors best other": 3885,
+"errors right": 3874,
+"grounder": "pred_boot2",
+"picked": [
+"intArm^-1 ; label^-1 ; outcomeOf"
+],
+"picked right": true,
+"query": "Q1",
+"questions": 8520,
+"rules left before breadth": 1
+},
+{
+"bank": "long",
+"errors best other": 297,
+"errors right": 196,
+"grounder": "pred_boot2",
+"picked": [
+"armOf^-1 ; receives^-1"
+],
+"picked right": true,
+"query": "S1",
+"questions": 1245,
+"rules left before breadth": 1
+},
+{
+"bank": "short",
+"errors best other": 725,
+"errors right": 642,
+"grounder": "pred_boot3",
+"picked": [
+"inStudy & classOf"
+],
+"picked right": true,
+"query": "Q2",
+"questions": 1990,
+"rules left before breadth": 1
+},
+{
+"bank": "short",
+"errors best other": 4061,
+"errors right": 3881,
+"grounder": "pred_boot3",
+"picked": [
+"intArm & label"
+],
+"picked right": true,
+"query": "Q1",
+"questions": 8520,
+"rules left before breadth": 1
+},
+{
+"bank": "long",
+"errors best other": 907,
+"errors right": 642,
+"grounder": "pred_boot3",
+"picked": [
+"armOf^-1 ; receives ; classOf^-1"
+],
+"picked right": true,
+"query": "Q2",
+"questions": 1990,
+"rules left before breadth": 1
+},
+{
+"bank": "long",
+"errors best other": 3904,
+"errors right": 3881,
+"grounder": "pred_boot3",
+"picked": [
+"intArm^-1 ; label^-1 ; outcomeOf"
+],
+"picked right": true,
+"query": "Q1",
+"questions": 8520,
+"rules left before breadth": 1
+},
+{
+"bank": "long",
+"errors best other": 297,
+"errors right": 196,
+"grounder": "pred_boot3",
+"picked": [
+"armOf^-1 ; receives^-1"
+],
+"picked right": true,
+"query": "S1",
+"questions": 1245,
+"rules left before breadth": 1
+},
+{
+"bank": "short",
+"errors best other": 734,
+"errors right": 644,
+"grounder": "pred_boot4",
+"picked": [
+"inStudy & classOf"
+],
+"picked right": true,
+"query": "Q2",
+"questions": 1990,
+"rules left before breadth": 1
+},
+{
+"bank": "short",
+"errors best other": 4056,
+"errors right": 3875,
+"grounder": "pred_boot4",
+"picked": [
+"intArm & label"
+],
+"picked right": true,
+"query": "Q1",
+"questions": 8520,
+"rules left before breadth": 1
+},
+{
+"bank": "long",
+"errors best other": 900,
+"errors right": 644,
+"grounder": "pred_boot4",
+"picked": [
+"armOf^-1 ; receives ; classOf^-1"
+],
+"picked right": true,
+"query": "Q2",
+"questions": 1990,
+"rules left before breadth": 1
+},
+{
+"bank": "long",
+"errors best other": 3880,
+"errors right": 3875,
+"grounder": "pred_boot4",
+"picked": [
+"intArm^-1 ; label^-1 ; outcomeOf"
+],
+"picked right": true,
+"query": "Q1",
+"questions": 8520,
+"rules left before breadth": 1
+},
+{
+"bank": "long",
+"errors best other": 297,
+"errors right": 196,
+"grounder": "pred_boot4",
+"picked": [
+"armOf^-1 ; receives^-1"
+],
+"picked right": true,
+"query": "S1",
+"questions": 1245,
+"rules left before breadth": 1
+},
+{
+"bank": "short",
+"errors best other": 724,
+"errors right": 632,
+"grounder": "pred_boot5",
+"picked": [
+"inStudy & classOf"
+],
+"picked right": true,
+"query": "Q2",
+"questions": 1990,
+"rules left before breadth": 1
+},
+{
+"bank": "short",
+"errors best other": 4073,
+"errors right": 3905,
+"grounder": "pred_boot5",
+"picked": [
+"intArm & label"
+],
+"picked right": true,
+"query": "Q1",
+"questions": 8520,
+"rules left before breadth": 1
+},
+{
+"bank": "long",
+"errors best other": 890,
+"errors right": 632,
+"grounder": "pred_boot5",
+"picked": [
+"armOf^-1 ; receives ; classOf^-1"
+],
+"picked right": true,
+"query": "Q2",
+"questions": 1990,
+"rules left before breadth": 1
+},
+{
+"bank": "long",
+"errors best other": 3897,
+"errors right": 3905,
+"grounder": "pred_boot5",
+"picked": [
+"intArm^-1 ; outcomeOf ; label^-1 ; outcomeOf"
+],
+"picked right": false,
+"query": "Q1",
+"questions": 8520,
+"rules left before breadth": 1
+},
+{
+"bank": "long",
+"errors best other": 298,
+"errors right": 198,
+"grounder": "pred_boot5",
+"picked": [
+"armOf^-1 ; receives^-1"
+],
+"picked right": true,
+"query": "S1",
+"questions": 1245,
+"rules left before breadth": 1
+},
+{
+"bank": "short",
+"errors best other": 725,
+"errors right": 632,
+"grounder": "pred_boot6",
+"picked": [
+"inStudy & classOf"
+],
+"picked right": true,
+"query": "Q2",
+"questions": 1990,
+"rules left before breadth": 1
+},
+{
+"bank": "short",
+"errors best other": 4051,
+"errors right": 3898,
+"grounder": "pred_boot6",
+"picked": [
+"intArm & label"
+],
+"picked right": true,
+"query": "Q1",
+"questions": 8520,
+"rules left before breadth": 1
+},
+{
+"bank": "long",
+"errors best other": 882,
+"errors right": 632,
+"grounder": "pred_boot6",
+"picked": [
+"armOf^-1 ; receives ; classOf^-1"
+],
+"picked right": true,
+"query": "Q2",
+"questions": 1990,
+"rules left before breadth": 1
+},
+{
+"bank": "long",
+"errors best other": 3893,
+"errors right": 3898,
+"grounder": "pred_boot6",
+"picked": [
+"intArm^-1 ; outcomeOf ; label^-1 ; outcomeOf"
+],
+"picked right": false,
+"query": "Q1",
+"questions": 8520,
+"rules left before breadth": 1
+},
+{
+"bank": "long",
+"errors best other": 296,
+"errors right": 201,
+"grounder": "pred_boot6",
+"picked": [
+"armOf^-1 ; receives^-1"
+],
+"picked right": true,
+"query": "S1",
+"questions": 1245,
+"rules left before breadth": 1
+},
+{
+"bank": "short",
+"errors best other": 719,
+"errors right": 652,
+"grounder": "pred_boot7",
+"picked": [
+"inStudy & classOf"
+],
+"picked right": true,
+"query": "Q2",
+"questions": 1990,
+"rules left before breadth": 1
+},
+{
+"bank": "short",
+"errors best other": 4047,
+"errors right": 3873,
+"grounder": "pred_boot7",
+"picked": [
+"intArm & label"
+],
+"picked right": true,
+"query": "Q1",
+"questions": 8520,
+"rules left before breadth": 1
+},
+{
+"bank": "long",
+"errors best other": 905,
+"errors right": 652,
+"grounder": "pred_boot7",
+"picked": [
+"armOf^-1 ; receives ; classOf^-1"
+],
+"picked right": true,
+"query": "Q2",
+"questions": 1990,
+"rules left before breadth": 1
+},
+{
+"bank": "long",
+"errors best other": 3873,
+"errors right": 3873,
+"grounder": "pred_boot7",
+"picked": [
+"intArm^-1 ; label^-1 ; outcomeOf"
+],
+"picked right": true,
+"query": "Q1",
+"questions": 8520,
+"rules left before breadth": 1
+},
+{
+"bank": "long",
+"errors best other": 293,
+"errors right": 193,
+"grounder": "pred_boot7",
+"picked": [
+"armOf^-1 ; receives^-1"
+],
+"picked right": true,
+"query": "S1",
+"questions": 1245,
+"rules left before breadth": 1
+},
+{
+"bank": "short",
+"errors best other": 738,
+"errors right": 655,
+"grounder": "pred_boot8",
+"picked": [
+"inStudy & classOf"
+],
+"picked right": true,
+"query": "Q2",
+"questions": 1990,
+"rules left before breadth": 1
+},
+{
+"bank": "short",
+"errors best other": 4074,
+"errors right": 3884,
+"grounder": "pred_boot8",
+"picked": [
+"intArm & label"
+],
+"picked right": true,
+"query": "Q1",
+"questions": 8520,
+"rules left before breadth": 1
+},
+{
+"bank": "long",
+"errors best other": 906,
+"errors right": 655,
+"grounder": "pred_boot8",
+"picked": [
+"armOf^-1 ; receives ; classOf^-1"
+],
+"picked right": true,
+"query": "Q2",
+"questions": 1990,
+"rules left before breadth": 1
+},
+{
+"bank": "long",
+"errors best other": 3885,
+"errors right": 3884,
+"grounder": "pred_boot8",
+"picked": [
+"intArm^-1 ; label^-1 ; outcomeOf"
+],
+"picked right": true,
+"query": "Q1",
+"questions": 8520,
+"rules left before breadth": 1
+},
+{
+"bank": "long",
+"errors best other": 296,
+"errors right": 197,
+"grounder": "pred_boot8",
+"picked": [
+"armOf^-1 ; receives^-1"
+],
+"picked right": true,
+"query": "S1",
+"questions": 1245,
+"rules left before breadth": 1
+},
+{
+"bank": "short",
+"errors best other": 731,
+"errors right": 647,
+"grounder": "pred_boot9",
+"picked": [
+"inStudy & classOf"
+],
+"picked right": true,
+"query": "Q2",
+"questions": 1990,
+"rules left before breadth": 1
+},
+{
+"bank": "short",
+"errors best other": 4036,
+"errors right": 3828,
+"grounder": "pred_boot9",
+"picked": [
+"intArm & label"
+],
+"picked right": true,
+"query": "Q1",
+"questions": 8520,
+"rules left before breadth": 1
+},
+{
+"bank": "long",
+"errors best other": 903,
+"errors right": 647,
+"grounder": "pred_boot9",
+"picked": [
+"armOf^-1 ; receives ; classOf^-1"
+],
+"picked right": true,
+"query": "Q2",
+"questions": 1990,
+"rules left before breadth": 1
+},
+{
+"bank": "long",
+"errors best other": 3834,
+"errors right": 3828,
+"grounder": "pred_boot9",
+"picked": [
+"intArm^-1 ; label^-1 ; outcomeOf"
+],
+"picked right": true,
+"query": "Q1",
+"questions": 8520,
+"rules left before breadth": 1
+},
+{
+"bank": "long",
+"errors best other": 294,
+"errors right": 197,
+"grounder": "pred_boot9",
+"picked": [
+"armOf^-1 ; receives^-1"
+],
+"picked right": true,
+"query": "S1",
+"questions": 1245,
+"rules left before breadth": 1
+}
+]
