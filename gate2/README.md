@@ -19,6 +19,7 @@ gate2/reproduce.sh quick    # from the stored grounder probabilities
 | `disagree.py`, `run.py` | the count, planted cases, two by two (verified or predicted facts), range of error rates |
 | `threshold.py` | separates a change of the top rule from soft scores that only cross 0.5 |
 | `seeds.py` | smallest detectable difference, with ten resampled grounders in place of seeds |
+| `margin.py` | which rule the hard head picks, and its lead in training errors, for all eleven grounders |
 | `tables.py`, `results/` | `results/TABLES.md` and the result files, with checksums |
 | `PROPOSAL.md` | the Gate 2 proposal |
 

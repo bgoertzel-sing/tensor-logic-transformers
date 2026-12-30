@@ -35,6 +35,7 @@ run run.py main
 run threshold.py
 run run.py errors 20
 run seeds.py
+run margin.py
 run tables.py
-for f in accuracy.json count.json threshold.json error_range.json seeds.json TABLES.md; do cmp "results/$f" "$here/results/$f"; echo "same: $f"; done
+for f in accuracy.json count.json threshold.json error_range.json seeds.json margin.json TABLES.md; do cmp "results/$f" "$here/results/$f"; echo "same: $f"; done
 echo "P2a count reproduced ($mode)"
