@@ -2,6 +2,7 @@
 
   python3 grounder.py planted    known-answer cases only
   python3 grounder.py pilot      one out-of-fold part of every relation, printed, nothing written
+  python3 grounder.py boot N     the same with the fit families resampled (seed N) -> pred_bootN.json.gz
   python3 grounder.py            all relations, out-of-fold for training families -> <P2A_EVIDENCE>/pred.json.gz
 
 Settings are fixed, not tuned: C = 10, terms seen in at least 2 items, 5 folds. intArm and cmpArm have exactly opposite
@@ -121,7 +122,17 @@ class Model:
         return self.m.predict_proba(X)
 
 
-def crossfit(name, items, fams, y, side, multi=False, only=None):
+def resample(a, fams, boot):
+    """Items of a bootstrap sample of the fit's families. Folds stay by family, so out-of-fold stays out of fold."""
+    by = collections.defaultdict(list)
+    for i in a:
+        by[fams[i]].append(i)
+    names = sorted(by)
+    pick = np.random.default_rng([20261230, boot]).integers(0, len(names), len(names))
+    return [i for j in sorted(pick) for i in by[names[j]]]
+
+
+def crossfit(name, items, fams, y, side, multi=False, only=None, boot=None):
     """Probabilities for every item: training families out of fold, held-out families from the full training fit."""
     P, used = [None] * len(items), []
     train = [i for i in range(len(items)) if side[fams[i]] == "train"]
@@ -132,6 +143,7 @@ def crossfit(name, items, fams, y, side, multi=False, only=None):
         if only is not None and k != only:
             continue
         t = time.time()
+        a = a if boot is None else resample(a, fams, boot)
         assert not {fams[i] for i in a} & held, "a held-out family reached a fit"
         m = Model([items[i] for i in a], [fams[i] for i in a], [y[i] for i in a], multi)
         for i, p in zip(b, m.proba([items[i] for i in b], [fams[i] for i in b])):
@@ -183,7 +195,7 @@ def planted():
         raise SystemExit("leak check did not fire")
 
 
-def main(pilot):
+def main(pilot, boot=None):
     t = time.time()
     M, S, split, _ = F.load()
     side = dict(split.values())
@@ -192,7 +204,7 @@ def main(pilot):
     print({n: len(v[0]) for n, v in data.items()}, f"items, {time.time() - t:.0f} s", flush=True)
     pred, log = {}, {}
     for n, (items, fams, y) in data.items():
-        P, log[n] = crossfit(n, items, fams, y, side, multi=n == "classOf", only=0 if pilot else None)
+        P, log[n] = crossfit(n, items, fams, y, side, multi=n == "classOf", only=0 if pilot else None, boot=boot)
         if pilot:
             i = [i for i, p in enumerate(P) if p]
             if n == "classOf":
@@ -212,13 +224,14 @@ def main(pilot):
         else:
             pred[n] = [[*it[0], k, [round(float(v), 6) for v in p]] for it, (k, p) in zip(items, P)]
     if not pilot:
-        with gzip.GzipFile(EV + "/pred.json.gz", "wb", mtime=0) as h:
+        fp = EV + ("/pred.json.gz" if boot is None else f"/pred_boot{boot}.json.gz")
+        with gzip.GzipFile(fp, "wb", mtime=0) as h:
             h.write(json.dumps({"pred": pred, "log": log, "roster": sorted(roster)}, sort_keys=True).encode())
-        os.chmod(EV + "/pred.json.gz", 0o664)
+        os.chmod(fp, 0o664)
     print(f"done, {time.time() - t:.0f} s", flush=True)
 
 
 if __name__ == "__main__":
     planted()
     if sys.argv[1:] != ["planted"]:
-        main(sys.argv[1:] == ["pilot"])
+        main(sys.argv[1:] == ["pilot"], int(sys.argv[2]) if sys.argv[1:2] == ["boot"] else None)
