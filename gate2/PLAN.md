@@ -97,4 +97,8 @@ Changing the split, thresholds, error range, bank or readings after seeing count
 language-model calls; Phase 2 training.
 
 ## Deviations
-None yet.
+- 2026-12-30, code changed before the first count (the pilot), written down here just after it. Verified `classOf` facts
+  now cover every candidate drug, including drugs only named in the text. With the study's own drugs only, `classOf`
+  alone was exactly right on verified facts, because the table itself gave away which drugs are in the study. A planted
+  case in `disagree.py` failed and showed this. The grounder's `classOf` targets already covered every named drug, so its
+  predictions don't change.
