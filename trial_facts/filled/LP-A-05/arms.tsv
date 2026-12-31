@@ -1,0 +1,81 @@
+pmcid	string_id	string	arm	arm_at	receives	receives_at	note
+12570934	S1	monalizumab plus cetuximab	A1	21304-21426	monalizumab; cetuximab	21304-21426	
+12570934	S2	placebo plus cetuximab	A2	21304-21426	placebo; cetuximab	21304-21426	
+12570934	S3						
+12570934	S4						
+12570934	S5						
+12570934	S6						
+12570934	S7						
+12570934	S8						
+12570934	S9						
+12570934	S10						
+12491424	S1	intracameral levofloxacin	A1	19754-19987	levofloxacin	19754-19987	
+12491424	S2	intracameral cefazolin	A2	19754-19987	cefazolin	19754-19987	
+12491424	S3						
+12491424	S4						
+12491424	S5						
+12491424	S6						
+12491424	S7						
+12491424	S8						
+12491424	S9						
+12491424	S10						
+10984292	S1	PS-Omega 3 (n-3 PUFA conjugated to phosphatidylserine)	A1	32887-33019	PS-Omega 3	32887-33019	
+10984292	S2	placebo	A2	32887-33019	placebo	32887-33019	
+10984292	S3						
+10984292	S4						
+10984292	S5						
+10984292	S6						
+10984292	S7						
+10984292	S8						
+10984292	S9						
+10984292	S10						
+9746527	S1	30 μg HPV-6/11 vaccine	A1	28374-28525	HPV-6/11 bivalent vaccine	28374-28525	
+9746527	S2	60 μg HPV-6/11 vaccine	A2	28374-28525	HPV-6/11 bivalent vaccine	28374-28525	
+9746527	S3	90 μg HPV-6/11 vaccine	A3	28374-28525	HPV-6/11 bivalent vaccine	28374-28525	
+9746527	S4	placebo vaccine (aluminum adjuvant)	A4	28249-28372	aluminum adjuvant	28249-28372	
+9746527	S5						
+9746527	S6						
+9746527	S7						
+9746527	S8						
+9746527	S9						
+9746527	S10						
+13200676	S1	tegileridine	A1	19622-19678	tegileridine	19622-19678	
+13200676	S2	oxycodone	A2	19836-19889	oxycodone	19836-19889	
+13200676	S3						
+13200676	S4						
+13200676	S5						
+13200676	S6						
+13200676	S7						
+13200676	S8						
+13200676	S9						
+13200676	S10						
+13054455	S1	intranasal niclosamide	A1	21209-21312	intranasal niclosamide	21209-21312	
+13054455	S2	matched placebo	A2	21209-21312	placebo	21209-21312	
+13054455	S3						
+13054455	S4						
+13054455	S5						
+13054455	S6						
+13054455	S7						
+13054455	S8						
+13054455	S9						
+13054455	S10						
+10006255	S1	vericiguat 10 mg	none		none		registry lists treatment sequences only
+10006255	S2	placebo	none		none		registry lists treatment sequences only
+10006255	S3	vericiguat 2.5 mg	none		none		registry lists treatment sequences only
+10006255	S4	vericiguat 5 mg	none		none		registry lists treatment sequences only
+10006255	S5	moxifloxacin 400 mg	none		none		registry lists treatment sequences only
+10006255	S6						
+10006255	S7						
+10006255	S8						
+10006255	S9						
+10006255	S10						
+13377722	S1	erector spinae plane block (E-group)	A1	17570-17660	bilateral ultrasound-guided erector spinae plane block	17570-17660	
+13377722	S2	intrathecal morphine (M-group)	A2	17741-17862	intrathecal morphine	17741-17862	
+13377722	S3	control group (C-group)	A3	17991-18080	sham blocks	17991-18080	
+13377722	S4						
+13377722	S5						
+13377722	S6						
+13377722	S7						
+13377722	S8						
+13377722	S9						
+13377722	S10						
