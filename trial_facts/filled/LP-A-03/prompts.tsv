@@ -1,0 +1,121 @@
+pmcid	prompt	outcome	int	cmp	contrast	contrast_at	endpoint	endpoint_at	time	time_at	polarity	evidence	registry_outcome	note
+9879258	9879258-1	ADAS-Cog score at day 84	S1	S2	true	56213-56281	true	56213-56281	84 d after start	56213-56281	no difference	56213-56281;58871-59732	O2	
+9879258	9879258-2	ADCS-ADL score at day 84	S1	S2	true	66716-66801	true	66716-66801	84 d after start	32695-32913	no difference	66716-66801;62480-63277	O3	
+9879258	9879258-3	MMSE score at day 84	S1	S2	true	63338-64171	true	63338-64171	84 d after start	32695-32913	no difference	63338-64171	O1	between-arm result only in Table 3
+9879258	9879258-4	ADAS-Cog score at day 28	S1	S2	true	56213-56281	true	56213-56281	28 d after start	56213-56281	no difference	56213-56281;58871-59732	O2	
+9879258	9879258-5	ADAS-Cog score at day 84 in patients with baseline ADAS-Cog above 20	S1	S2	true	65010-65238	true	65010-65238	84 d after start	65010-65238	decreased	65010-65238;16751-16972	O2	subgroup; baseline scores differed between the arms
+12967003	12967003-1	pain score (numeric rating scale) at 24 h	S1	S2	true	27823-28028	true	27823-28028	24 h after surgery	20497-20589	no difference	27823-28028	O1	
+12967003	12967003-2	pain score (numeric rating scale) at 4 h	S1	S2	true	27823-28028	true	27823-28028	4 h after surgery	20497-20589	decreased	27823-28028;7938-8290	O1	
+12967003	12967003-3	time of onset of sensory block	S1	S2	true	27490-27673	true	27490-27673	none		decreased	27490-27673;7938-8290	none	
+12967003	12967003-4	time to maximum sensory block	S1	S2	true	27490-27673	true	27490-27673	none		decreased	27490-27673;7938-8290	none	
+12967003	12967003-5	duration of sensory block	S1	S2	true	27675-27821	true	27675-27821	none		increased	27675-27821	none	
+9525410	9525410-1	QTcF interval at 2 h	S1	S2	true	32979-33203	true	32979-33203	2 h after start	32979-33203	increased	32979-33203;39730-39958	O1	crossover, study days in fixed order
+9525410	9525410-2	heart-rate corrected J-Tpeak interval at 2 h	S1	S2	true	34754-35033	true	34754-35033	2 h after start	34754-35033	increased	40421-40673	O1	significance from the concentration-effect model, not from a test at 2 h
+9525410	9525410-3	QTcF interval at 2 h	S3	S1	true	36667-36809	true	36667-36809	2 h after start	36667-36809	no difference	39960-40099	O1	22 v 13 ms; model term for moxifloxacin p = 0.14, although the text calls the effect additive
+9525410	9525410-4													
+9525410	9525410-5													
+9746504	9746504-1	geometric mean titer of neutralizing antibody 28 days after the second dose	S1	S2	true	43893-44087	true	43893-44087	28 d after end	22970-23080	no difference	43893-44087;44089-44170	O1	interval excludes 1, but lies inside the equivalence limits (2/3, 3/2) the article names as its threshold; it also reports no statistical difference in titers among the three lots (P = 0.0547)
+9746504	9746504-2	geometric mean titer of neutralizing antibody 28 days after the second dose	S1	S3	true	43893-44087	true	43893-44087	28 d after end	22970-23080	no difference	43893-44087;44089-44170	O1	interval excludes 1, but lies inside the equivalence limits (2/3, 3/2) the article names as its threshold; it also reports no statistical difference in titers among the three lots (P = 0.0547)
+9746504	9746504-3	geometric mean titer of neutralizing antibody 28 days after the second dose	S2	S3	true	43893-44087	true	43893-44087	28 d after end	22970-23080	no difference	43893-44087;44089-44170	O1	
+9746504	9746504-4													
+9746504	9746504-5													
+13658257	13658257-1	percent change in apnea-hypopnea index at week 52	S1	S2	true	79878-80023	true	79878-80023	52 wk after start	7585-7679	unknown		O2	no formal test (stated by the article) and no interval in the text; stated for both studies together
+13658257	13658257-2	percent change in apnea-hypopnea index at week 52	S3	S4	true	79878-80023	true	79878-80023	52 wk after start	7585-7679	unknown		O2	no formal test (stated by the article) and no interval in the text; stated for both studies together
+13658257	13658257-3	FOSQ Activity Level score at week 52 in fatigued participants	S1	S2	true	63082-63207	true	63082-63207	52 wk after start	7585-7679	unknown		none	no formal test (stated by the article) and no interval in the text
+13658257	13658257-4	FOSQ Activity Level score at week 52 in non-fatigued participants	S1	S2	true	63082-63207	true	63082-63207	52 wk after start	7585-7679	unknown		none	no formal test (stated by the article) and no interval in the text
+13658257	13658257-5	FOSQ Activity Level score at week 52 in fatigued participants	S3	S4	true	63487-63601	true	63487-63601	52 wk after start	7585-7679	unknown		none	no formal test (stated by the article) and no interval in the text
+11561403	11561403-1	percent change in pulmonary vascular resistance at week 12	S1	S4	true	47217-47504	true	47217-47504	12 wk after start	18538-18692	decreased	47217-47504;88050-88097	O1	
+11561403	11561403-2	percent change in pulmonary vascular resistance at week 12	S2	S4	true	47217-47504	true	47217-47504	12 wk after start	18538-18692	decreased	47217-47504;88050-88097	O1	
+11561403	11561403-3	percent change in pulmonary vascular resistance at week 12	S3	S4	true	47217-47504	true	47217-47504	12 wk after start	18538-18692	no difference	47217-47504	O1	
+11561403	11561403-4	change in 6-minute walk distance at week 12	S1	S4	true	65334-65446	true	65334-65446	12 wk after start	19256-19467	no difference	65334-65446	O3	
+11561403	11561403-5	change in 6-minute walk distance at week 12	S2	S4	true	65334-65446	true	65334-65446	12 wk after start	19256-19467	no difference	65334-65446	O3	
+11052869	11052869-1	niraparib maximum concentration at steady state	S1	S2	unknown		unknown		unknown		no difference	45464-45639;47647-47966	O1	registry arms are treatment sequences, not formulations, so no registry arm fits; bioequivalence criterion (90% CI within 80-125%) met
+11052869	11052869-2	niraparib area under the curve 0-24 h at steady state	S1	S2	unknown		unknown		unknown		no difference	45464-45639;48022-48344	O2	registry arms are treatment sequences, not formulations, so no registry arm fits; bioequivalence criterion (90% CI within 80-125%) met
+11052869	11052869-3	abiraterone maximum concentration at steady state	S1	S2	unknown		unknown		unknown		no difference	45464-45639;49146-49464	O1	registry arms are treatment sequences, not formulations, so no registry arm fits; bioequivalence criterion (90% CI within 80-125%) met
+11052869	11052869-4	abiraterone area under the curve 0-24 h at steady state	S1	S2	unknown		unknown		unknown		no difference	45464-45639;49520-49835	O2	registry arms are treatment sequences, not formulations, so no registry arm fits; bioequivalence criterion (90% CI within 80-125%) met
+11052869	11052869-5	niraparib maximum concentration after a single dose	S3	S2	unknown		unknown		unknown		no difference	53931-54246	O5	registry arms are treatment sequences; the 90% interval contains 100 but its lower end is under the 80% bioequivalence limit
+12434739	12434739-1	response rate on the Combined Symptom Medication Score	S1	S2	unknown		unknown		unknown		no difference	52438-52663	none	trial nested in the registered one; the registry does not list these groups
+12434739	12434739-2	Intrinsic Motivation Inventory interest/enjoyment score	S1	S2	unknown		unknown		unknown		increased	52438-52663	none	trial nested in the registered one; the registry does not list these groups
+12434739	12434739-3	response rate on the Rhinoconjunctivitis Quality of Life Questionnaire	S1	S2	unknown		unknown		unknown		no difference	53397-53624	none	trial nested in the registered one; the registry does not list these groups
+12434739	12434739-4	Intrinsic Motivation Inventory perceived competence score	S1	S2	unknown		unknown		unknown		increased	53397-53624	none	trial nested in the registered one; the registry does not list these groups
+12434739	12434739-5	Intrinsic Motivation Inventory pressure/tension score	S1	S2	unknown		unknown		unknown		no difference	54399-54489	none	trial nested in the registered one; the registry does not list these groups
+10364744	10364744-1	time to passage of stool and tolerance of diet (GI-2)	S1	S2	true	32854-33149	true	32854-33149	none		no difference	32854-33149	O1	
+10364744	10364744-2	time to tolerance of oral diet	S1	S2	true	33151-33321	true	33151-33321	none		no difference	33151-33321	O4	
+10364744	10364744-3	time to passage of stool	S1	S2	true	33323-33533	true	33323-33533	none		decreased	33323-33533	O2	
+10364744	10364744-4	time to passage of flatus	S1	S2	true	33535-33664	true	33535-33664	none		decreased	33535-33664	O3	medians both 2 days; P = 0.029, and the discussion says prucalopride improved time to flatus
+10364744	10364744-5	duration of hospital stay	S1	S2	true	33967-34089	true	33967-34089	none		no difference	33967-34089	O7	
+13712770	13712770-1	isoniazid bioavailability	S1	S2	true	39428-39542	true	39428-39542	5 wk after start	11285-11346	decreased	39428-39542;11953-12295	none	covariate effect in a population pharmacokinetic model
+13712770	13712770-2	rifampicin bioavailability	S1	S2	true	43429-43694	true	43429-43694	5 wk after start	11285-11346	decreased	43429-43694;11953-12295	none	covariate effect in a population pharmacokinetic model
+13712770	13712770-3	pyrazinamide bioavailability	S1	S2	true	44341-44398	true	44341-44398	5 wk after start	11285-11346	no difference	44341-44398;12297-12347	none	covariate effect in a population pharmacokinetic model
+13712770	13712770-4													
+13712770	13712770-5													
+9826359	9826359-1	sum of pain intensity differences over 0-4 h	S1	S2	true	47214-47531	true	47214-47531	0-4 h after start	11051-11124	increased	47214-47531;48186-48480	O1	
+9826359	9826359-2	sum of pain intensity differences over 0-4 h	S1	S3	true	47533-47640	true	47533-47640	0-4 h after start	11051-11124	no difference	47533-47640	O1	superiority not shown; non-inferiority shown (p < 0.001)
+9826359	9826359-3	sum of pain intensity differences over 0-4 h	S1	S6	true	47533-47640	true	47533-47640	0-4 h after start	11051-11124	no difference	47533-47640	O1	superiority not shown
+9826359	9826359-4	sum of pain intensity differences over 0-4 h	S4	S2	true	48186-48480	true	48186-48480	0-4 h after start	11051-11124	increased	48186-48480	O1	article calls it superior at p = 0.011; the gatekeeping alpha was 0.0083 one-sided
+9826359	9826359-5	sum of pain intensity differences over 0-4 h	S5	S2	true	48186-48480	true	48186-48480	0-4 h after start	11051-11124	no difference	48186-48480	O1	
+13188393	13188393-1	suicidal ideation score (SSI5) at 40 min	S1	S2	true	33615-33883	true	33615-33883	40 min after start	19488-19602	no difference	33615-33883;9705-9916	unknown	registry lists this measure twice (efficacy and durability), equally good matches
+13188393	13188393-2	suicidal ideation score (MADRS10) at 40 min	S1	S2	true	34207-34317	true	34207-34317	40 min after start	19488-19602	no difference	34207-34317;9705-9916	unknown	registry lists this measure twice (efficacy and durability), equally good matches
+13188393	13188393-3	suicidal ideation score (BDI9) at 40 min	S1	S2	true	34207-34317	true	34207-34317	40 min after start	19488-19602	no difference	34207-34317;9705-9916	unknown	registry lists this measure twice (efficacy and durability), equally good matches
+13188393	13188393-4	suicidal ideation score (SSI5) at 120 min	S1	S2	true	33885-34020	true	33885-34020	120 min after start	19488-19602	decreased	33885-34020	unknown	registry lists this measure twice (efficacy and durability), equally good matches
+13188393	13188393-5	suicidal ideation score (MADRS10) at day 7	S1	S2	true	34319-34455	true	34319-34455	7 d after start	19488-19602	increased	34319-34455	unknown	registry lists this measure twice (efficacy and durability), equally good matches
+11873365	11873365-1	minimal residual disease-negative complete remission at the end of induction	S1	S2	true	18483-18759	true	18483-18759	84 d after start	20290-20405	increased	18483-18759;7974-8190	O1	end of induction = 3 cycles of 28 days
+11873365	11873365-2	arterial occlusive events	S1	S2	true	19000-19092	true	19000-19092	none		no difference	19000-19092	none	called similar, no test
+11873365	11873365-3													
+11873365	11873365-4													
+11873365	11873365-5													
+12920103	12920103-1	mean TBRmax in the index vessel at the end of treatment	S1	S2	true	37801-37968	true	37801-37968	8 wk after start	37801-37968	decreased	37801-37968;15545-15757	O1	
+12920103	12920103-2	change from baseline in mean TBRmax in the index vessel	S1	S2	true	38224-38582	true	38224-38582	8 wk after start	15000-15062	no difference	38224-38582	O1	
+12920103	12920103-3	mean TBRmax in active segments of the index vessel at the end of treatment	S1	S2	true	41435-41857	true	41435-41857	8 wk after start	15000-15062	decreased	41435-41857;15759-15936	none	
+12920103	12920103-4	mean TBRmax in the most diseased segment of the index vessel at the end of treatment	S1	S2	true	41908-42207	true	41908-42207	8 wk after start	15000-15062	decreased	41908-42207	none	printed interval -0.372 to 0.054 contradicts P = 0.010; the article treats it as a difference
+12920103	12920103-5	change from baseline in mean TBRmax in active segments of the index vessel	S1	S2	true	42461-42781	true	42461-42781	8 wk after start	15000-15062	decreased	42461-42781	none	
+11044329	11044329-1	overall response rate on Day 10	S1	S2	true	41173-41462	true	41173-41462	10 d after start	41173-41462	increased	41173-41462	O1	
+11044329	11044329-2	complete response rate on Day 10	S1	S2	true	41742-42009	true	41742-42009	10 d after start	41742-42009	increased	41742-42009	none	
+11044329	11044329-3	overall response rate on Day 7	S1	S2	true	43100-43233	true	43100-43233	7 d after start	43100-43233	increased	43100-43233	unknown	registry O1, O2 and O3 are the same measure at other times
+11044329	11044329-4	complete response rate on Day 7	S1	S2	true	43253-43357	true	43253-43357	7 d after start	43253-43357	increased	43253-43357	none	
+11044329	11044329-5	time to first response	S1	S2	true	43829-44018	true	43829-44018	none		unknown		none	p < 0.001 but the median is 3 days in both arms, no direction stated
+8886520	8886520-1	3-year overall survival rate	S1	S2	true	54558-54793	true	54558-54793	3 y after start	54558-54793	no difference	54558-54793;17966-18125	O1	noninferiority shown; interval -0.1% to 14.9% includes no effect
+8886520	8886520-2	completion of all 6 cycles of perioperative chemotherapy	S1	S2	true	35553-35785	true	35553-35785	none		increased	35553-35785	none	
+8886520	8886520-3	grade 3 or 4 thrombocytopenia	S1	S2	true	41134-41405	true	41134-41405	none		increased	41134-41405	none	
+8886520	8886520-4	grade 3 or 4 nausea	S1	S2	true	41738-41795	true	41738-41795	none		no difference	41738-41795	none	
+8886520	8886520-5	grade 3 or 4 vomiting	S1	S2	true	41738-41795	true	41738-41795	none		no difference	41738-41795	none	
+9941045	9941045-1	progression-free survival assessed by the IRRC	S1	S2	true	32713-33085	true	32713-33085	0-14.9 mo after start	26093-26157	increased	32713-33085	O1	
+9941045	9941045-2	progression-free survival assessed by the investigators	S1	S2	true	33136-33233	true	33136-33233	0-14.9 mo after start	26093-26157	increased	33136-33233	O3	
+9941045	9941045-3	12-month progression-free survival rate assessed by the IRRC	S1	S2	true	33297-33470	true	33297-33470	12 mo after start	33297-33470	increased	33297-33470	O1	no test reported for the rate itself
+9941045	9941045-4	overall survival	S1	S2	true	35119-35437	true	35119-35437	0-14.9 mo after start	26093-26157	increased	35119-35437	O2	
+9941045	9941045-5	confirmed objective response rate assessed by the IRRC	S1	S2	true	37041-37370	true	37041-37370	none		increased	37041-37370	O4	
+8994375	8994375-1	ABC-SW score at week 12 in the second study	S1	S2	true	26885-27097	true	26885-27097	12 wk after start	23176-23258	no difference	26885-27097	O2	
+8994375	8994375-2	ABC-SW score at week 12 in the combined data set of both studies	S1	S2	true	26885-27097	true	26885-27097	12 wk after start	23176-23258	no difference	26885-27097	unknown	registry lists study 1 (O1) and study 2 (O2) separately
+8994375	8994375-3	number of adverse events in the second study	S1	S2	true	26422-26573	true	26422-26573	0-12 wk after start	19506-19600	no difference	26422-26573	none	
+8994375	8994375-4	incidence of adverse effects in the combined data set of both studies	S1	S2	true	26667-26864	true	26667-26864	0-12 wk after start	19506-19600	increased	26667-26864	none	
+8994375	8994375-5	repetitive behaviors (RBS-R) at week 12 in the second study	S1	S2	true	29191-29332	true	29191-29332	12 wk after start	23176-23258	no difference	29191-29332	O3	
+12065284	12065284-1	serum testosterone concentration (rounded-up) on Day 9 and/or Day 10	S1	S2	true	44151-44325	true	44151-44325	9 d after start; 10 d after start	44151-44325	no difference	44151-44325	O1	
+12065284	12065284-2	serum testosterone concentration (rounded-up) on Days 28, 56, and 84	S1	S2	true	44365-44494	true	44365-44494	28 d after start; 56 d after start; 84 d after start	44365-44494	no difference	44365-44494	O1	
+12065284	12065284-3	absolute testosterone concentration	S1	S2	true	44705-44860	true	44705-44860	9 d after start; 10 d after start; 28 d after start; 56 d after start; 84 d after start	32810-32960	no difference	44705-44860	O4	
+12065284	12065284-4	testosterone inhibition rate	S1	S2	true	44705-44860	true	44705-44860	9 d after start; 10 d after start; 28 d after start; 56 d after start; 84 d after start	32810-32960	no difference	44705-44860	O5	
+12065284	12065284-5	PSA level	S1	S2	true	47898-48033	true	47898-48033	28 d after start; 56 d after start; 84 d after start	47898-48033	no difference	47898-48033	O2	
+10941175	10941175-1	progression-free survival by BICR	S1	S2	true	45103-45284	true	45103-45284	0-23.7 mo after start	30430-30569	no difference	45103-45284	O1	
+10941175	10941175-2	objective response rate by BICR	S1	S2	true	60856-60951	true	60856-60951	none		unknown		O3	difference stated without a test
+10941175	10941175-3	duration of response by BICR	S1	S2	true	60856-60951	true	60856-60951	0-23.7 mo after start	30430-30569	unknown		O5	difference stated without a test
+10941175	10941175-4	overall survival	S1	S2	true	53357-53545	true	53357-53545	0-23.7 mo after start	30430-30569	no difference	53357-53545	O9	
+10941175	10941175-5													
+12624211	12624211-1	whole blood viscosity at a shear rate of 300 sec−1 at the end of the procedure	S1	S2	true	30682-30860	true	30682-30860	end of treatment	18008-18162	decreased	30682-30860	O1	
+12624211	12624211-2	whole blood viscosity at a shear rate of 5 sec−1 at the end of the procedure	S1	S2	true	30991-31168	true	30991-31168	end of treatment	18008-18162	decreased	30991-31168	O1	
+12624211	12624211-3	hematocrit at the end of the procedure	S1	S2	true	32772-32918	true	32772-32918	end of treatment	18008-18162	no difference	32772-32918	O3	
+12624211	12624211-4	P/F-O2 ratio at the end of the procedure	S1	S2	true	32772-32918	true	32772-32918	end of treatment	18008-18162	no difference	32772-32918	O2	
+12624211	12624211-5	arterial blood pH at the end of the procedure	S1	S2	true	32969-33105	true	32969-33105	end of treatment	18008-18162	no difference	32969-33105	none	
+9520348	9520348-1	number of new or newly enlarging T2 hyperintense lesions at week 96	S1	S2	true	54801-54981	true	54801-54981	96 wk after start	54647-54715	decreased	54801-54981	O4	
+9520348	9520348-2	proportion of patients free of new MRI activity at week 96	S1	S2	true	55041-55185	true	55041-55185	96 wk after start	55041-55185	increased	55041-55185	O6	
+9520348	9520348-3	proportion of patients free of Gd+ lesions at week 96	S1	S2	true	55196-55312	true	55196-55312	96 wk after start	55041-55185	no difference	55196-55312	none	
+9520348	9520348-4	number of new T1 hypointense lesions at week 96	S1	S2	true	55372-55496	true	55372-55496	96 wk after start	55372-55496	decreased	55372-55496	none	
+9520348	9520348-5	adjusted annualized relapse rate at 96 weeks	S1	S2	true	68495-68683	true	68495-68683	0-96 wk after start	68495-68683	decreased	68495-68683	O9	
+9999287	9999287-1	objective response rate	S1	S2	true	19498-19580	true	19498-19580	none		no difference	19498-19580;23101-23175	O1	
+9999287	9999287-2	progression-free survival	S1	S2	true	23101-23175	true	23101-23175	none		no difference	23101-23175	O9	no follow-up length stated
+9999287	9999287-3													
+9999287	9999287-4													
+9999287	9999287-5													
+9669812	9669812-1	incidence of new-onset adrenal insufficiency during the perioperative period	S1	S2	true	44301-44564	true	44301-44564	0-2 d after surgery	28236-28553	no difference	44301-44564;13748-13934	O1	noninferiority met; 95% CI of the difference includes 0
+9669812	9669812-2	incidence of adrenal insufficiency in postoperative month 3	S1	S2	true	46038-46242	true	46038-46242	3 mo after surgery	46038-46242	no difference	46038-46242	O2	noninferiority met; 95% CI of the difference includes 0
+9669812	9669812-3	serum ACTH level	S1	S2	true	50437-50787	true	50437-50787	1 d after surgery; 2 d after surgery; 3 mo after surgery	50437-50787	unknown		none	article calls the reduction with hydrocortisone significant overall, gives no result per time; group order differs at month 3
+9669812	9669812-4	incidence of new-onset diabetes mellitus	S1	S2	true	50926-51192	true	50926-51192	0-3 mo after surgery	29923-30230	decreased	50926-51192	O3	
+9669812	9669812-5	incidence of postoperative hypernatremia	S1	S2	true	51251-51453	true	51251-51453	0-3 mo after surgery	29923-30230	decreased	51251-51453	none	

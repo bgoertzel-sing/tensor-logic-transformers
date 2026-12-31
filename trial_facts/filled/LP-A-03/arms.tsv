@@ -1,0 +1,241 @@
+pmcid	string_id	string	arm	arm_at	receives	receives_at	note
+9879258	S1	CMA	A1	31305-31368	combined metabolic activators (L-serine, nicotinamide riboside, N-acetyl-L-cysteine, L-carnitine tartrate)	31927-32180	
+9879258	S2	placebo	A2	31305-31368	placebo	31305-31368	
+9879258	S3						
+9879258	S4						
+9879258	S5						
+9879258	S6						
+9879258	S7						
+9879258	S8						
+9879258	S9						
+9879258	S10						
+12967003	S1	Group VL	A1	17230-17366	nerve to vastus lateralis block with bupivacaine	17230-17366	
+12967003	S2	Group LFCN	A2	17230-17366	lateral femoral cutaneous nerve block with bupivacaine	17230-17366	
+12967003	S3						
+12967003	S4						
+12967003	S5						
+12967003	S6						
+12967003	S7						
+12967003	S8						
+12967003	S9						
+12967003	S10						
+9525410	S1	hyperglycaemic clamp	A1	20996-21291	oral and intravenous glucose; placebo infusion	20996-21291	
+9525410	S2	placebo	A3	20996-21291	placebo infusion	20996-21291	
+9525410	S3	hyperglycaemic clamp plus moxifloxacin	A1+A2	20996-21291	oral and intravenous glucose; moxifloxacin	20996-21291	
+9525410	S4						
+9525410	S5						
+9525410	S6						
+9525410	S7						
+9525410	S8						
+9525410	S9						
+9525410	S10						
+9746504	S1	Lot 1	A1	19663-19755	inactivated SARS-CoV-2 vaccine (CoronaVac), lot 1	19663-19755	
+9746504	S2	Lot 2	A2	19663-19755	inactivated SARS-CoV-2 vaccine (CoronaVac), lot 2	19663-19755	
+9746504	S3	Lot 3	A3	19663-19755	inactivated SARS-CoV-2 vaccine (CoronaVac), lot 3	19663-19755	
+9746504	S4						
+9746504	S5						
+9746504	S6						
+9746504	S7						
+9746504	S8						
+9746504	S9						
+9746504	S10						
+13658257	S1	tirzepatide (Study 1, no PAP therapy)	A1	7114-7212	tirzepatide	7114-7212	
+13658257	S2	placebo (Study 1, no PAP therapy)	A2	7114-7212	placebo	7114-7212	
+13658257	S3	tirzepatide (Study 2, PAP therapy)	A3	7114-7212	tirzepatide	7114-7212	
+13658257	S4	placebo (Study 2, PAP therapy)	A4	7114-7212	placebo	7114-7212	
+13658257	S5						
+13658257	S6						
+13658257	S7						
+13658257	S8						
+13658257	S9						
+13658257	S10						
+11561403	S1	MK-5475 380 µg	A1	17890-18108	inhaled MK-5475 (frespaciguat)	17890-18108	
+11561403	S2	MK-5475 100 µg	A2	17890-18108	inhaled MK-5475 (frespaciguat)	17890-18108	
+11561403	S3	MK-5475 32 µg	A3	17890-18108	inhaled MK-5475 (frespaciguat)	17890-18108	
+11561403	S4	placebo	A4	17890-18108	placebo	17890-18108	
+11561403	S5						
+11561403	S6						
+11561403	S7						
+11561403	S8						
+11561403	S9						
+11561403	S10						
+11052869	S1	RS-DAT	none		none		registry lists treatment sequences only
+11052869	S2	SAC	none		none		registry lists treatment sequences only
+11052869	S3	LS-DAT	none		none		registry lists treatment sequences only
+11052869	S4						
+11052869	S5						
+11052869	S6						
+11052869	S7						
+11052869	S8						
+11052869	S9						
+11052869	S10						
+12434739	S1	need-supportive web app intervention group	none		none		trial nested in the registered one; the registry does not list these groups
+12434739	S2	control group	none		none		trial nested in the registered one; the registry does not list these groups
+12434739	S3						
+12434739	S4						
+12434739	S5						
+12434739	S6						
+12434739	S7						
+12434739	S8						
+12434739	S9						
+12434739	S10						
+10364744	S1	prucalopride	A1	20573-20718	prucalopride	20573-20718	
+10364744	S2	placebo	A2	20573-20718	placebo	20573-20718	
+10364744	S3						
+10364744	S4						
+10364744	S5						
+10364744	S6						
+10364744	S7						
+10364744	S8						
+10364744	S9						
+10364744	S10						
+13712770	S1	metformin	A2	22944-23033;23035-23111	metformin	23035-23111	
+13712770	S2	no metformin	A1	22944-23033	none		
+13712770	S3						
+13712770	S4						
+13712770	S5						
+13712770	S6						
+13712770	S7						
+13712770	S8						
+13712770	S9						
+13712770	S10						
+9826359	S1	CTC 200 mg	A3	24098-24197	co-crystal of tramadol-celecoxib	24385-24429	
+9826359	S2	placebo	A6	24098-24197	placebo	24569-24595	
+9826359	S3	tramadol	A4	24098-24197	tramadol	24456-24509	
+9826359	S4	CTC 150 mg	A2	24098-24197	co-crystal of tramadol-celecoxib	24316-24359	
+9826359	S5	CTC 100 mg	A1	24098-24197	co-crystal of tramadol-celecoxib	24199-24295	
+9826359	S6	celecoxib	A5	24098-24197	celecoxib	24534-24567	
+9826359	S7						
+9826359	S8						
+9826359	S9						
+9826359	S10						
+13188393	S1	ketamine	A1	16397-16491	ketamine	16397-16491	
+13188393	S2	placebo	A2	16397-16491	normal saline	16397-16491	
+13188393	S3						
+13188393	S4						
+13188393	S5						
+13188393	S6						
+13188393	S7						
+13188393	S8						
+13188393	S9						
+13188393	S10						
+11873365	S1	ponatinib	A1	20123-20289	ponatinib	20123-20289	
+11873365	S2	imatinib	A2	20123-20289	imatinib	20123-20289	
+11873365	S3						
+11873365	S4						
+11873365	S5						
+11873365	S6						
+11873365	S7						
+11873365	S8						
+11873365	S9						
+11873365	S10						
+12920103	S1	low-dose IL-2	A1	14945-15013	IL-2	14945-15013	
+12920103	S2	placebo	A2	70539-70624	placebo	70539-70624	
+12920103	S3						
+12920103	S4						
+12920103	S5						
+12920103	S6						
+12920103	S7						
+12920103	S8						
+12920103	S9						
+12920103	S10						
+11044329	S1	mini-dose MTX plus corticosteroids	A1	39688-39855	MTX; corticosteroids	39688-39855	
+11044329	S2	corticosteroids alone	A2	39688-39855	corticosteroids	39688-39855	
+11044329	S3						
+11044329	S4						
+11044329	S5						
+11044329	S6						
+11044329	S7						
+11044329	S8						
+11044329	S9						
+11044329	S10						
+8886520	S1	SOX	A2	27452-27544	S-1; oxaliplatin	28230-28379	
+8886520	S2	FOLFOX	A1	27452-27544	oxaliplatin; leucovorin; fluorouracil	28683-28952	
+8886520	S3						
+8886520	S4						
+8886520	S5						
+8886520	S6						
+8886520	S7						
+8886520	S8						
+8886520	S9						
+8886520	S10						
+9941045	S1	serplulimab plus chemotherapy	A1	25461-25637	serplulimab; cisplatin; 5-FU	64662-65041	
+9941045	S2	placebo plus chemotherapy	A2	25461-25637	placebo; cisplatin; 5-FU	64662-65041	
+9941045	S3						
+9941045	S4						
+9941045	S5						
+9941045	S6						
+9941045	S7						
+9941045	S8						
+9941045	S9						
+9941045	S10						
+8994375	S1	IGF-1	A1	19506-19600	IGF-1	19506-19600	
+8994375	S2	placebo	A2	19506-19600	placebo	19506-19600	
+8994375	S3						
+8994375	S4						
+8994375	S5						
+8994375	S6						
+8994375	S7						
+8994375	S8						
+8994375	S9						
+8994375	S10						
+12065284	S1	AAT(II) plus prednisone	A1	30840-30972	abiraterone acetate tablets (II); prednisone	31233-31336	
+12065284	S2	OAA plus prednisone	A2	30840-30972	originator abiraterone acetate; prednisone	31372-31468	
+12065284	S3						
+12065284	S4						
+12065284	S5						
+12065284	S6						
+12065284	S7						
+12065284	S8						
+12065284	S9						
+12065284	S10						
+10941175	S1	nivolumab plus SOC	A1	25191-25262	nivolumab; oxaliplatin; leucovorin; fluorouracil; bevacizumab	26447-27004	
+10941175	S2	SOC	A2	25191-25262	oxaliplatin; leucovorin; fluorouracil; bevacizumab	26581-27004	
+10941175	S3						
+10941175	S4						
+10941175	S5						
+10941175	S6						
+10941175	S7						
+10941175	S8						
+10941175	S9						
+10941175	S10						
+12624211	S1	HES 130/0.4	A2	14902-15023	hydroxyethyl starch 130/0.4	17728-17861	
+12624211	S2	balanced crystalloid	A1	14902-15023	balanced crystalloid	17728-17861	
+12624211	S3						
+12624211	S4						
+12624211	S5						
+12624211	S6						
+12624211	S7						
+12624211	S8						
+12624211	S9						
+12624211	S10						
+9520348	S1	DMF	A1	27122-27208	dimethyl fumarate	28136-28253	
+9520348	S2	IFNβ-1a	A2	27122-27208	interferon β-1a	28284-28394	
+9520348	S3						
+9520348	S4						
+9520348	S5						
+9520348	S6						
+9520348	S7						
+9520348	S8						
+9520348	S9						
+9520348	S10						
+9999287	S1	alisertib + fulvestrant	A2	32121-32207	alisertib; fulvestrant	32644-32896	
+9999287	S2	alisertib	A1	32121-32207	alisertib	32644-32754	
+9999287	S3						
+9999287	S4						
+9999287	S5						
+9999287	S6						
+9999287	S7						
+9999287	S8						
+9999287	S9						
+9999287	S10						
+9669812	S1	no-hydrocortisone group	A1	23605-23883	saline; placebo tablets	25342-25509	
+9669812	S2	hydrocortisone group	A2	23605-23883	hydrocortisone	24804-25250	
+9669812	S3						
+9669812	S4						
+9669812	S5						
+9669812	S6						
+9669812	S7						
+9669812	S8						
+9669812	S9						
+9669812	S10						
