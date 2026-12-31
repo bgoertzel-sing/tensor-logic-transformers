@@ -1,0 +1,126 @@
+pmcid	prompt	outcome	int	cmp	contrast	contrast_at	endpoint	endpoint_at	time	time_at	polarity	evidence	registry_outcome	note
+10182553	10182553-1	adequate clinical and parasitological response on day 28 (intention-to-treat)	S1	S2	true	63548-63858	true	63548-63858	28 d after start	63548-63858	increased	63548-63858	O2	
+10182553	10182553-2	treatment failure (intention-to-treat)	S1	S2	true	63860-64204	true	63860-64204	0-28 d after start	28469-28577	decreased	63860-64204;64206-64356	none	
+10182553	10182553-3	mean hematocrit on day 28	S1	S2	true	65194-65462	true	65194-65462	28 d after start	65194-65462	increased	65194-65462	none	
+10182553	10182553-4	parasite clearance time	S1	S2	true	65464-65691	true	65464-65691	0-28 d after start	28469-28577	no difference	65464-65691	O3	time is the planned follow-up
+10182553	10182553-5	fever clearance time	S1	S2	true	65464-65691	true	65464-65691	0-28 d after start	28469-28577	no difference	65464-65691	O4	time is the planned follow-up
+10602539	10602539-1	progression-free survival (intention-to-treat population)	S1	S2	true	38505-38702	true	38505-38702	0-36.6 mo after start	37979-38076	no difference	38505-38702;20855-21321	O1	p is above the threshold the article set (.025 per population); time is the median follow-up
+10602539	10602539-2	progression-free survival (PD-L1–positive population)	S1	S2	true	38813-39015	true	38813-39015	0-36.6 mo after start	37979-38076	no difference	38813-39015;20855-21321	O1	time is the median follow-up
+10602539	10602539-3	time to first subsequent therapy (intention-to-treat population)	S1	S2	true	41369-41787	true	41369-41787	0-36.6 mo after start	37979-38076	no difference	41369-41787	none	time is the median follow-up; interval includes no effect
+10602539	10602539-4	time to second subsequent therapy (intention-to-treat population)	S1	S2	true	41979-42123	true	41979-42123	0-36.6 mo after start	37979-38076	no difference	41979-42123	O3	time is the median follow-up; interval includes no effect
+10602539	10602539-5	overall survival (intention-to-treat population)	S1	S2	true	43404-43760	true	43404-43760	0-36.6 mo after start	37979-38076	no difference	43404-43760;21323-21521	O2	time is the median follow-up; interval includes no effect
+12570273	12570273-1	wound complications	S1	S2	true	40761-41055	true	40761-41055	4-14 d after birth	7293-7330	no difference	40761-41055;42637-43037;8621-8692	none	registry lists infection and dehiscence separately, not the composite
+12570273	12570273-2	clinically relevant wound complications	S1	S2	true	40761-41055	true	40761-41055	4-14 d after birth	7293-7330	decreased	40761-41055;43235-43655;7960-8229	O3	
+12570273	12570273-3	extent of wound dehiscence in mm	S1	S2	true	43856-44191	true	43856-44191	4-14 d after birth	7293-7330	decreased	43856-44191	O2	
+12570273	12570273-4	urinary incontinence	S1	S2	true	44342-44741	true	44342-44741	4-14 d after birth	7293-7330	no difference	44342-44741	none	
+12570273	12570273-5	pain (yes/no)	S1	S2	true	44824-45216	true	44824-45216	4-14 d after birth	7293-7330	no difference	44824-45216	none	
+11086567	11086567-1	time from first to second injection	S1	S2	true	43507-43673	true	43507-43673	none		no difference	43507-43673	O4	only comparison in the article, called similar without a test; it says between-group differences in patient outcomes were not calculated
+11086567	11086567-2													
+11086567	11086567-3													
+11086567	11086567-4													
+11086567	11086567-5													
+10937388	10937388-1	treatment-emergent adverse events	S1	S2	true	42973-43146	true	42973-43146	0-29 d after start	14267-14308	unknown		O1	difference stated without a test
+10937388	10937388-2	headache	S3	S4	unknown		unknown		unknown		unknown		O1	placebo is not a registered arm of its own (two per cohort), so arm none; article states a difference without a test
+10937388	10937388-3	myalgia	S3	S4	unknown		unknown		unknown		unknown		O1	placebo is not a registered arm of its own (two per cohort), so arm none; article states a difference without a test
+10937388	10937388-4	injection site pain or induration	S3	S4	unknown		unknown		unknown		unknown		O1	placebo is not a registered arm of its own (two per cohort), so arm none; article states a difference without a test
+10937388	10937388-5	pyrexia	S3	S4	unknown		unknown		unknown		unknown		O1	placebo is not a registered arm of its own (two per cohort), so arm none; article states a difference without a test
+11503063	11503063-1	gastric bleeding	S1	S2	true	57530-57861	true	57530-57861	unknown		no difference	57530-57861	O6	primary (feasibility) has no comparison of arms; time is the neonatal hospital stay, no length given
+11503063	11503063-2	persistent hypotension	S1	S2	true	57916-58253	true	57916-58253	unknown		no difference	57916-58253	none	primary (feasibility) has no comparison of arms; time is the neonatal hospital stay, no length given
+11503063	11503063-3	pulmonary haemorrhage	S1	S2	true	58308-58643	true	58308-58643	unknown		no difference	58308-58643	none	primary (feasibility) has no comparison of arms; time is the neonatal hospital stay, no length given
+11503063	11503063-4	persistent pulmonary hypertension	S1	S2	true	58698-59047	true	58698-59047	unknown		no difference	58698-59047	O7	primary (feasibility) has no comparison of arms; time is the neonatal hospital stay, no length given
+11503063	11503063-5	coagulopathy or bleeding requiring blood products	S1	S2	true	59102-59465	true	59102-59465	unknown		no difference	59102-59465	O8	primary (feasibility) has no comparison of arms; time is the neonatal hospital stay, no length given
+10214035	10214035-1	deep vein thrombosis or pulmonary embolism within 28 days after surgery	S1	S2	true	60886-61043	true	60886-61043	0-28 d after surgery	13331-13493	no difference	60886-61043	O1	between-group statement is in the discussion only
+10214035	10214035-2	major or clinically relevant nonmajor bleeding	S1	S2	true	43946-44104;44106-44173	true	43946-44104;44106-44173	none		no difference	44106-44173	none	
+10214035	10214035-3	postoperative complications (except bleeding)	S1	S2	true	51858-51968;51970-52028	true	51858-51968;51970-52028	none		no difference	51970-52028	none	
+10214035	10214035-4	suspected allergic reaction	S1	S2	true	59887-60021	true	59887-60021	none		no difference	59887-60021	none	called similar, no test
+10214035	10214035-5													
+13730988	13730988-1	HbA1c at week 24	S1	S2	true	49738-49909	true	49738-49909	24 wk after start	49738-49909	decreased	49738-49909;14540-14859	O1	
+13730988	13730988-2	HbA1c at week 4	S1	S2	true	51522-51726	true	51522-51726	4 wk after start	51522-51726	decreased	51522-51726;14861-15011	O1	
+13730988	13730988-3	HbA1c at week 12	S1	S2	true	51728-51897	true	51728-51897	12 wk after start	51728-51897	decreased	51728-51897	O1	
+13730988	13730988-4	fasting plasma glucose at week 24	S1	S2	true	52140-52278	true	52140-52278	24 wk after start	52140-52278	decreased	52140-52278	O2	
+13730988	13730988-5	achieving HbA1c < 7.0% at week 24	S1	S2	true	52286-52554	true	52286-52554	24 wk after start	52286-52554	increased	52286-52554	O3	
+13748627	13748627-1	investigator-assessed progression-free survival	S1	S2	true	34728-34983	true	34728-34983	0-32.8 mo after start	34354-34529	increased	34728-34983;12424-12694	O1	time is the median follow-up of the dirozalkib group (31.6 mo with crizotinib)
+13748627	13748627-2	BICR-assessed progression-free survival	S1	S2	true	35717-35986	true	35717-35986	0-32.8 mo after start	34354-34529	increased	35717-35986;12724-12908	O2	time is the median follow-up of the dirozalkib group (31.6 mo with crizotinib)
+13748627	13748627-3	investigator-assessed duration of response	S1	S2	true	36991-37193	true	36991-37193	0-32.8 mo after start	34354-34529	increased	36991-37193	O5	time is the median follow-up of the dirozalkib group (31.6 mo with crizotinib)
+13748627	13748627-4	BICR-assessed duration of response	S1	S2	true	37338-37509	true	37338-37509	0-32.8 mo after start	34354-34529	increased	37338-37509	O5	time is the median follow-up of the dirozalkib group (31.6 mo with crizotinib)
+13748627	13748627-5	investigator-assessed intracranial objective response rate	S1	S2	true	40908-41093	true	40908-41093	0-32.8 mo after start	34354-34529	increased	40908-41093	O7	time is the median follow-up of the dirozalkib group (31.6 mo with crizotinib)
+10781126	10781126-1	incident bacterial infection up to 7 days after enrollment	S1	S2	true	29142-29321	true	29142-29321	0-7 d after start	19695-19803	no difference	29323-29508;30736-30945;8106-8312	O1	
+10781126	10781126-2	total number of infections through the end of treatment	S1	S2	true	29510-29690	true	29510-29690	0-7 d after start	29510-29690;17925-18066	unknown		O1	difference stated without a test
+10781126	10781126-3	30-day mortality	S1	S2	true	29692-29843	true	29692-29843	30 d after start	29692-29843	no difference	29692-29843;31236-31433;8106-8312	O4	
+10781126	10781126-4	reduction in MELD-Na at the end of treatment	S1	S2	true	33501-33719	true	33501-33719	end of treatment	33501-33719	no difference	33501-33719;31996-32207	O8	treatment lasted up to 7 days, shorter in many subjects
+10781126	10781126-5	improvement in MELD-Na by 3 or more points	S1	S2	true	33721-33907	true	33721-33907	end of treatment	20652-20824	no difference	33721-33907	O8	
+9206755	9206755-1	28-day all-cause mortality	S1	S2	true	46549-46915	true	46549-46915	28 d after start	46549-46915	no difference	46549-46915;48486-48763;18154-18434	O1	
+9206755	9206755-2	90-day mortality	S1	S2	true	52475-52624	true	52475-52624	90 d after start	52475-52624	no difference	52475-52624;48892-49214;18436-18513	O2	
+9206755	9206755-3	early sepsis response by day 3	S1	S2	true	52974-53186	true	52974-53186	3 d after start	52974-53186	no difference	52974-53186;49270-49602	O4	
+9206755	9206755-4	sepsis response by day 7	S1	S2	true	52974-53186	true	52974-53186	7 d after start	52974-53186	no difference	52974-53186;49658-49984;18436-18513	O5	
+9206755	9206755-5	new sepsis episode until day 28	S1	S2	true	53188-53436	true	53188-53436	0-28 d after start	50040-50390	decreased	53188-53436;50040-50390;18515-18655	O6	counted among patients who had a sepsis response by day 7
+10946381	10946381-1	alive and free of respiratory failure and the need for renal replacement therapy at day 28	S1	S2	true	44053-44193	true	44053-44193	28 d after start	44053-44193	no difference	44053-44193;15247-15391	O1	
+10946381	10946381-2	ARDS at day 28	S1	S2	true	44629-44886	true	44629-44886	28 d after start	44629-44886	no difference	44629-44886;46620-46925	O3	
+10946381	10946381-3	ventilation-free days at 28 days	S1	S2	true	44888-45082	true	44888-45082	0-28 d after start	44888-45082	no difference	44888-45082;47623-47905;15730-15865	O5	table 2 has the two group means the other way round from the text; p is the same
+10946381	10946381-4	all-cause mortality at day 28	S1	S2	true	46260-46552	true	46260-46552	28 d after start	46260-46552	no difference	46260-46552	O2	
+10946381	10946381-5	ECMO-free days	S1	S2	true	47973-48250	true	47973-48250	0-28 d after start	44933-45025	no difference	47973-48250	none	
+12020686	12020686-1	healing of erosive esophagitis at 4 weeks (intention-to-treat)	S1	S3	true	32605-32707	true	32605-32707	4 wk after start	32333-32603	no difference	32605-32707;14056-14267	O1	article says no difference among the three groups
+12020686	12020686-2	healing of erosive esophagitis at 4 weeks (intention-to-treat)	S2	S3	true	32605-32707	true	32605-32707	4 wk after start	32333-32603	no difference	32605-32707;14056-14267	O1	article says no difference among the three groups
+12020686	12020686-3	reduction of LA grade by at least 1 after 4 weeks	S1	S3	true	33669-34110	true	33669-34110	4 wk after start	33669-34110	no difference	33669-34110	O2	article says no difference among the three groups
+12020686	12020686-4	reduction of LA grade by at least 1 after 4 weeks	S2	S3	true	33669-34110	true	33669-34110	4 wk after start	33669-34110	no difference	33669-34110	O2	article says no difference among the three groups
+12020686	12020686-5	total Gerd-Q score change at week 4	S1	S3	true	34509-34678	true	34509-34678	4 wk after start	35646-35944	no difference	34509-34678;35646-35944	O3	article says no difference among the three groups
+8862275	8862275-1	PCR-adjusted adequate clinical and parasitological response on day 28 (per protocol)	S1	S2	true	74228-74344	true	74228-74344	28 d after start	73463-73579	no difference	74228-74344;78313-78500;17818-17984	O2	
+8862275	8862275-2	PCR-adjusted adequate clinical and parasitological response on day 28 (intention-to-treat)	S1	S2	true	74228-74344	true	74228-74344	28 d after start	73463-73579	no difference	74228-74344;77052-77241	O2	
+8862275	8862275-3	PCR-adjusted adequate clinical and parasitological response on day 7 (per protocol)	S1	S2	true	81335-81428	true	81335-81428	7 d after start	81335-81428	no difference	81335-81428;82631-82815	O2	
+8862275	8862275-4	absence of fever on day 3	S1	S2	true	89280-89454	true	89280-89454	3 d after start	89280-89454	no difference	89280-89454	none	
+8862275	8862275-5	parasite clearance on day 3	S1	S2	true	89456-89592	true	89456-89592	3 d after start	89456-89592	no difference	89456-89592	none	
+13110014	13110014-1	hepatic steatosis (controlled attenuation parameter)	S1	S2	true	53208-53429	true	53208-53429	6 mo after start	27830-27966	decreased	53208-53429	none	
+13110014	13110014-2	body mass index	S1	S2	true	44496-44772	true	44496-44772	6 mo after start	44292-44488	no difference	44292-44488;44496-44772	none	
+13110014	13110014-3	body weight	S1	S2	true	44774-44938	true	44774-44938	6 mo after start	44292-44488	no difference	44292-44488;44774-44938	none	
+13110014	13110014-4	hip circumference	S1	S2	true	47611-47845	true	47611-47845	6 mo after start	27830-27966	decreased	47611-47845	none	
+13110014	13110014-5	waist circumference	S1	S2	true	48073-48265	true	48073-48265	6 mo after start	27830-27966	unknown		none	significant unadjusted (p = 0.028), borderline after Benjamini-Hochberg correction; the article gives both
+10044711	10044711-1	visceral pain at 10 min after recovery	S1	S2	true	27777-27873	true	27777-27873	10 min after recovery	27777-27873	decreased	27777-27873;7647-7777	O1	
+10044711	10044711-2	visceral pain at 20 min after recovery	S1	S2	true	34421-34507	true	34421-34507	20 min after recovery	34421-34507	decreased	34421-34507;30902-31172	O2	
+10044711	10044711-3	visceral pain at 30 min after recovery	S1	S2	true	34421-34507	true	34421-34507	30 min after recovery	34421-34507	decreased	34421-34507;31228-31499	O2	
+10044711	10044711-4	propofol consumption	S1	S2	true	34607-34685	true	34607-34685	unknown		decreased	34607-34685	none	during the procedure; no number given
+10044711	10044711-5	hypotension	S1	S2	true	35128-35396	true	35128-35396	unknown		no difference	35128-35396;31860-32108	none	during the procedure; no number given
+11057094	11057094-1	physical component score of SF-36 at 6 months	S1	S2	true	48768-48924	true	48768-48924	6 mo after start	48768-48924	increased	48768-48924	O3	
+11057094	11057094-2	mental composite score of SF-36 at 6 months	S1	S2	true	48975-49292	true	48975-49292	6 mo after start	48975-49292	no difference	48975-49292	O3	
+11057094	11057094-3	EQ-VAS score at 6 months	S1	S2	true	49422-49775	true	49422-49775	6 mo after start	49422-49775	increased	49422-49775	O3	
+11057094	11057094-4	Pittsburgh sleep quality index at 6 months	S1	S2	true	50185-50276	true	50185-50276	6 mo after start	34007-34107	no difference	50185-50276;70313-70478	O3	
+11057094	11057094-5	timed up and go test time	S1	S2	true	65133-65341	true	65133-65341	6 mo after start	34007-34107	decreased	65133-65341;55075-56108	none	improvement = shorter time
+13055835	13055835-1	serum C-reactive protein level at 24 hours	S1	S2	true	29744-29986	true	29744-29986	24 h after start	32115-32398	decreased	29744-29986;32115-32398	none	registry O2 lists other blood biomarkers, not this one
+13055835	13055835-2	serum C-reactive protein level at 7 days	S1	S2	true	30249-30345	true	30249-30345	7 d after start	32896-33173	no difference	30249-30345;32896-33173	none	registry O2 lists other blood biomarkers, not this one
+13055835	13055835-3	leukocyte count at 24 hours	S1	S2	true	38110-38600	true	38110-38600	24 h after start	33679-33958	no difference	38110-38600;33679-33958	none	registry O2 lists other blood biomarkers, not this one
+13055835	13055835-4	neutrophil count at 24 hours	S1	S2	true	38110-38600	true	38110-38600	24 h after start	34881-35163	decreased	38110-38600;34881-35163	none	registry O2 lists other blood biomarkers, not this one; printed adjusted value 5.69 is positive although the median is lower with NBO (6.63 v 7.88); direction taken from the medians
+13055835	13055835-5	neutrophil-to-lymphocyte ratio at 24 hours	S1	S2	true	38110-38600	true	38110-38600	24 h after start	35642-35924	decreased	38110-38600;35642-35924	none	registry O2 lists other blood biomarkers, not this one
+12647126	12647126-1	differential item functioning, fear subscale	S1	S2	unknown		unknown		unknown		no difference	36311-36475	none	article's own threshold: 0.5 logits
+12647126	12647126-2	differential item functioning, fear subscale	S3	S4	unknown		unknown		unknown		no difference	36311-36475	none	article's own threshold: 0.5 logits
+12647126	12647126-3	differential item functioning, fear subscale	S5	S6	unknown		unknown		unknown		no difference	36311-36475	none	article's own threshold: 0.5 logits
+12647126	12647126-4	differential item functioning, fear subscale	S7	S8	unknown		unknown		unknown		no difference	36311-36475	none	article's own threshold: 0.5 logits
+12647126	12647126-5	endorsement of higher categories on item 18	S9	S10	unknown		unknown		unknown		increased	36477-36826	none	article's own threshold: 0.5 logits; exceeded here
+12053642	12053642-1	amyloid beta oligomers in cerebrospinal fluid at day 28	S1	S2	true	51473-51599	true	51473-51599	28 d after start	51473-51599	no difference	51473-51599;11210-11317	O7	
+12053642	12053642-2	CERAD word list learning score at day 56	S1	S2	true	36604-36670	true	36604-36670	56 d after start	42532-42634	increased	36604-36670;38793-39050;11319-11438	O10	
+12053642	12053642-3	CERAD word list recall score at day 56	S1	S2	true	39852-40108	true	39852-40108	56 d after start	42532-42634	no difference	39852-40108	O10	
+12053642	12053642-4	Clinical Dementia Rating Sum of Boxes at day 56	S1	S2	true	40915-41174	true	40915-41174	56 d after start	42532-42634	no difference	40915-41174	O11	
+12053642	12053642-5	Mini-Mental State Examination score at day 56	S1	S2	true	41953-42214	true	41953-42214	56 d after start	42532-42634	no difference	41953-42214	none	
+11616243	11616243-1	solicited systemic and local adverse events	S1	S2	true	69175-69266	true	69175-69266	0-7 d after start	8781-8848	unknown		unknown	difference stated without a test; registry O3 (systemic) and O4 (local) fit equally
+11616243	11616243-2	laboratory toxicity grade shifts	S1	S2	true	78127-78307	true	78127-78307	unknown		no difference	78127-78307	unknown	during the trial, no number given; registry O5 (hematology) and O6 (chemistry) fit equally
+11616243	11616243-3													
+11616243	11616243-4													
+11616243	11616243-5													
+9509165	9509165-1	Helicobacter pylori eradication rate (intention-to-treat)	S1	S2	true	38087-38208	true	38087-38208	4 wk after end	26495-26638	no difference	38460-38599;39867-40077	O1	non-inferiority trial; non-inferiority also met
+9509165	9509165-2	overall adverse events	S1	S2	true	43230-43403	true	43230-43403	0-14 d after start	42992-43179	decreased	43230-43403;44496-44791;10943-11166	O3	
+9509165	9509165-3	dysgeusia	S1	S2	true	43577-43759	true	43577-43759	0-14 d after start	42992-43179	decreased	43577-43759;45507-45786	O3	
+9509165	9509165-4	symptom improvement at 6 weeks	S1	S2	true	49372-49735	true	49372-49735	6 wk after start	50831-51115	no difference	49372-49735;50831-51115	O2	
+9509165	9509165-5	compliance rate	S1	S2	true	49372-49735	true	49372-49735	0-14 d after start	28939-29014	no difference	49372-49735;51170-51443	none	
+11930003	11930003-1	pulse pressure variation	S1	S2	true	38891-39130	true	38891-39130	0-240 min after start	27438-27472	no difference	38891-39130	none	called higher with Ringer at P = 0.056; relative PPV P = 0.003
+11930003	11930003-2	plethysmography variability index	S1	S2	true	38891-39130	true	38891-39130	0-240 min after start	27438-27472	decreased	38891-39130	O6	
+11930003	11930003-3	cardiac output	S1	S2	true	37800-37902	true	37800-37902	0-240 min after start	27438-27472	increased	37800-37902	O3	comparator of the test not named in the sentence; read as the two albumin groups from the sentence before
+11930003	11930003-4	crystalloid volume during surgery	S3	S2	true	35411-35702;37113-37159	true	35411-35702;37113-37159	unknown		decreased	35411-35702	none	during surgery, no number given; the table marks this pair as P < 0.002
+11930003	11930003-5	crystalloid volume during surgery	S4	S2	true	35411-35702;37113-37159	true	35411-35702;37113-37159	unknown		decreased	35411-35702	none	during surgery, no number given; the table marks this pair as P < 0.002
+13091270	13091270-1													
+13091270	13091270-2													
+13091270	13091270-3													
+13091270	13091270-4													
+13091270	13091270-5													
+13036320	13036320-1	central nervous system progression-free survival (CNS full analysis set)	S1	S2	true	47697-48127	true	47697-48127	unknown		increased	47697-48127;25349-25633	O1	median follow-up differs by arm (19.3 and 12.4 mo in the cFAS), so no single window
+13036320	13036320-2	central nervous system objective response rate (CNS evaluable-for-response set)	S1	S2	true	25635-25865	true	25635-25865	unknown		no difference	25635-25865	O3	test reported in the abstract only; median follow-up differs by arm (19.3 and 12.4 mo in the cFAS), so no single window
+13036320	13036320-3	best percentage change in central nervous system target lesions from baseline	S1	S2	true	58687-58969	true	58687-58969	unknown		no difference	58687-58969	none	median follow-up differs by arm (19.3 and 12.4 mo in the cFAS), so no single window
+13036320	13036320-4	patients with over 50% reduction in central nervous system target lesions	S1	S2	true	58971-59200	true	58971-59200	unknown		no difference	58971-59200	none	median follow-up differs by arm (19.3 and 12.4 mo in the cFAS), so no single window
+13036320	13036320-5	probability of central nervous system progression in patients with baseline CNS metastases	S1	S2	true	60142-60538	true	60142-60538	unknown		no difference	60142-60538	none	estimates at 6 and 12 mo; the test covers the whole follow-up, which differs by arm
