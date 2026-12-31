@@ -1,0 +1,126 @@
+pmcid	prompt	outcome	int	cmp	contrast	contrast_at	endpoint	endpoint_at	time	time_at	polarity	evidence	registry_outcome	note
+12771256	12771256-1	overall survival	S1	S2	true	35544-35899	true	35544-35899	0-59.1 mo after start	35465-35542	no difference	35544-35899;15619-15823	O1	
+12771256	12771256-2	any-grade leukopenia	S1	S2	true	31194-31487	true	31194-31487	none		no difference	31194-31487	O3	registry O3 is adverse events in general
+12771256	12771256-3	any-grade neutropenia	S1	S2	true	31194-31487	true	31194-31487	none		no difference	31194-31487	O3	registry O3 is adverse events in general
+12771256	12771256-4	grade 3 to 4 leukopenia	S1	S2	true	31489-31770	true	31489-31770	none		no difference	31489-31770	O3	registry O3 is adverse events in general
+12771256	12771256-5	grade 3 to 4 neutropenia	S1	S2	true	31489-31770	true	31489-31770	none		no difference	31489-31770	O3	registry O3 is adverse events in general
+9796169	9796169-1	proportion of subjects with a serum HAI response after a single dose	S1	S2	true	49339-49535	true	49339-49535	28 d after start	38333-38415	increased	49339-49535	O4	
+9796169	9796169-2	proportion of subjects with a serum MNT response after a single dose	S1	S2	true	49339-49535	true	49339-49535	28 d after start	38705-38781	increased	49339-49535	none	
+9796169	9796169-3	proportion of subjects with a serum HAI response after a single dose	S1	S3	true	49339-49535	true	49339-49535	28 d after start	38333-38415	increased	49339-49535	O4	
+9796169	9796169-4	proportion of subjects with a serum MNT response after a single dose	S1	S3	true	49339-49535	true	49339-49535	28 d after start	38705-38781	increased	49339-49535	none	
+9796169	9796169-5	geometric mean fold rise in HAI titer against Sing2016 after the first dose	S1	S4	true	37192-37349	true	37192-37349	28 d after start	38333-38415	increased	37192-37349	none	article compares with all other cohorts, placebo included
+13715985	13715985-1	hospitalization for influenza or pneumonia	S1	S2	true	35944-36200	true	35944-36200	none		decreased	35944-36200;39224-40424;23837-24046	O1	credible interval excludes no effect with all three priors
+13715985	13715985-2	cardiorespiratory hospitalization	S1	S2	true	36202-36422	true	36202-36422	none		unknown		O2	credible interval excludes no effect with the noninformative and evidence-based priors, includes it with the skeptical prior
+13715985	13715985-3	all-cause hospitalization	S1	S2	true	36424-36730	true	36424-36730	none		no difference	36424-36730;41697-42837	O3	credible interval includes no effect with all three priors
+13715985	13715985-4	all-cause mortality	S1	S2	true	36732-36853	true	36732-36853	none		no difference	36732-36853;42924-44107	O4	credible interval includes no effect with all three priors
+13715985	13715985-5	hospitalization for influenza	S1	S2	true	36861-37015	true	36861-37015	none		unknown		O5	credible interval excludes no effect with the noninformative and evidence-based priors, includes it with the skeptical prior
+12869000	12869000-1	left ventricular ejection fraction	S1	S2	unknown		unknown		unknown		no difference	48409-48597;23818-24019	O10	
+12869000	12869000-2	NT-proBNP level	S1	S2	unknown		unknown		unknown		no difference	52721-52987;24021-24312	O11	
+12869000	12869000-3	high-sensitivity troponin T level	S1	S2	unknown		unknown		unknown		increased	53582-53879;57845-57989;24314-24611	O11	p = 0.02 in the results text, p < 0.01 in the abstract; both below 0.05
+12869000	12869000-4													
+12869000	12869000-5													
+13428755	13428755-1	Modified Toronto Side Effects Scale total score	S1	S3	true	31741-32040	true	31741-32040	8 wk after start	31741-32040	no difference	31741-32040	O4	
+13428755	13428755-2	Modified Toronto Side Effects Scale total score	S2	S3	true	31741-32040	true	31741-32040	8 wk after start	31741-32040	no difference	31741-32040	O4	
+13428755	13428755-3	BDI-II score	S1	S3	true	33019-33391	true	33019-33391	8 wk after start	23573-23779	no difference	33019-33391;9646-9942	O1	
+13428755	13428755-4	BDI-II score	S2	S3	true	33019-33391	true	33019-33391	8 wk after start	23573-23779	no difference	33019-33391;9646-9942	O1	
+13428755	13428755-5	PHQ-9 score	S1	S3	true	34004-34280	true	34004-34280	8 wk after start	34004-34280	decreased	34004-34280;9646-9942	O3	difference in change from baseline; baseline scores differed between the arms
+13131940	13131940-1	adverse event rate	S1	S2	true	38210-38502	true	38210-38502	0-3 mo after start	21454-21900	decreased	38210-38502;41157-41320;12051-12179	none	composite of antibiotic, vascular access and readmission events
+13131940	13131940-2	clinical cure/control of infection	S1	S2	true	43573-43743	true	43573-43743	3 mo after start	21454-21900	no difference	43573-43743;12387-12422	O1	
+13131940	13131940-3	cumulative hazard for first study-related adverse event	S1	S2	true	38650-39019	true	38650-39019	0-3 mo after start	21454-21900	decreased	38650-39019;12181-12385	none	
+13131940	13131940-4	readmissions	S1	S2	true	41583-41780	true	41583-41780	0-3 mo after start	21454-21900	no difference	41583-41780	O4	
+13131940	13131940-5	antibiotic side effects needing intervention	S1	S2	true	41822-42083	true	41822-42083	0-3 mo after start	21454-21900	no difference	41822-42083	O2	
+12419983	12419983-1	TROP2 protein expression	S1	S2	unknown		unknown		unknown		increased	44764-44994;13616-13755	none	tumour tissue study; the registry does not list these groups
+12419983	12419983-2	TROP2 protein expression	S1	S3	unknown		unknown		unknown		increased	44764-44994;13616-13755	none	tumour tissue study; the registry does not list these groups
+12419983	12419983-3	TROP2 gene expression	S4	S5	unknown		unknown		unknown		increased	45480-45824	none	tumour tissue study; the registry does not list these groups
+12419983	12419983-4	overall survival	S6	S7	unknown		unknown		unknown		no difference	47743-48086	none	tumour tissue study; the registry does not list these groups
+12419983	12419983-5													
+10206108	10206108-1	any drug effect	S1	S2	true	31242-31450	true	31242-31450	0-150 min after start	26285-26530	increased	31242-31450	O2	
+10206108	10206108-2	good drug effect	S1	S2	true	31242-31450	true	31242-31450	0-150 min after start	26285-26530	increased	31242-31450	O2	
+10206108	10206108-3	adverse effects on the List of Complaints	S3	S4	true	45007-45088	true	45007-45088	150 min after start	27901-28008	increased	45007-45088	O18	
+10206108	10206108-4	blood pressure	S2	S4	true	44622-44729	true	44622-44729	0-150 min after start	27706-27899	no difference	44622-44729	O5	
+10206108	10206108-5	heart rate	S1	S4	true	44622-44729	true	44622-44729	0-150 min after start	27706-27899	no difference	44622-44729	O6	
+13578212	13578212-1	relapse	S1	S2	unknown		unknown		unknown		no difference	53599-53691	unknown	stated without a test; two registry outcomes name disease-free survival
+13578212	13578212-2	relapse	S3	S4	unknown		unknown		unknown		no difference	53693-53829	unknown	stated without a test; two registry outcomes name disease-free survival
+13578212	13578212-3	relapse	S5	S6	unknown		unknown		unknown		no difference	53693-53829	unknown	stated without a test; two registry outcomes name disease-free survival
+13578212	13578212-4													
+13578212	13578212-5													
+11272042	11272042-1	MN50 geometric mean titer against Omicron BA.1 at day 14	S1	S2	unknown		unknown		unknown		increased	45897-46054;14948-15193	unknown	registry lists this measure more than once
+11272042	11272042-2	MN50 seroresponse rate against Omicron BA.1 at day 14	S1	S2	unknown		unknown		unknown		increased	46056-46251	unknown	registry lists this measure more than once
+11272042	11272042-3	MN50 geometric mean titer against the ancestral strain at day 14	S1	S2	unknown		unknown		unknown		unknown		unknown	difference described in words, no test; registry lists this measure more than once
+11272042	11272042-4	anti-spike IgG level against Omicron BA.1	S1	S2	unknown		unknown		unknown		unknown		O9	difference described in words, no test
+11272042	11272042-5	pseudovirus neutralization geometric mean titer against Omicron BA.1	S1	S2	unknown		unknown		unknown		unknown		none	difference described in words, no test
+8933735	8933735-1	number of cannabis use disorder symptoms	S1	S2	true	46748-46987	true	46748-46987	0-12 wk after start	43073-43186	increased	46748-46987;15589-15973	O1	one model estimate over the week 2, 4 and 12 visits
+8933735	8933735-2	insomnia symptoms (Athens Insomnia Scale)	S1	S2	true	47203-47463	true	47203-47463	0-12 wk after start	43073-43186	decreased	47203-47463;15589-15973	O5	one model estimate over the week 2, 4 and 12 visits
+8933735	8933735-3	pain severity (Brief Pain Inventory)	S1	S2	true	47465-47550	true	47465-47550	0-12 wk after start	43073-43186	no difference	47465-47550;15589-15973	O4	one model estimate over the week 2, 4 and 12 visits
+8933735	8933735-4	depressive symptoms (HADS)	S1	S2	true	47465-47550	true	47465-47550	0-12 wk after start	43073-43186	no difference	47465-47550;15589-15973	O2	one model estimate over the week 2, 4 and 12 visits
+8933735	8933735-5	cannabis use disorder diagnosis	S1	S2	true	62829-63178	true	62829-63178	0-12 wk after start	43073-43186	increased	62829-63178	none	diagnosis at any time point during the 12 weeks
+10498519	10498519-1	5-year overall survival	S1	S2	true	39042-39165	true	39042-39165	5 y after start	39042-39165	no difference	39042-39165	O1	
+10498519	10498519-2	5-year progression-free survival	S1	S2	true	39215-39317	true	39215-39317	5 y after start	39215-39317	no difference	39215-39317	O3	
+10498519	10498519-3	distant failure at first treatment failure	S1	S2	true	39643-39771	true	39643-39771	0-107 mo after start	38660-38777	increased	39643-39771;45350-45526	none	time is the median follow-up
+10498519	10498519-4	local-regional failure at first treatment failure	S1	S2	true	45112-45295	true	45112-45295	0-107 mo after start	38660-38777	no difference	45112-45295	none	time is the median follow-up
+10498519	10498519-5	overall response rate	S1	S2	true	24048-24152	true	24048-24152	none		no difference	24048-24152	O2	no assessment time stated for this result
+9126042	9126042-1	neutralizing antibody titer against wild type spike on day 30	S1	S2	true	59743-60184	true	59743-60184	30 d after boost	59743-60184	increased	59743-60184;11451-11751	O1	
+9126042	9126042-2	anti-S IgG level on day 10	S1	S2	true	58806-59534	true	58806-59534	10 d after boost	58806-59534	increased	58806-59534	none	
+9126042	9126042-3	IFN-γ release after stimulation with the Ag2 peptide pool on day 10	S1	S2	true	61749-62098	true	61749-62098	10 d after boost	61453-61747	increased	61749-62098	O2	
+9126042	9126042-4	AIM+ CD4+ T cell frequency in response to variant peptide pools on day 10	S1	S2	true	68042-68391	true	68042-68391	10 d after boost	68042-68391	increased	68042-68391	O2	
+9126042	9126042-5	neutralizing antibody titer	S1	S3	true	60186-60280	true	60186-60280	10 d after boost; 30 d after boost	41990-42035	no difference	60186-60280	O1	BNT/BNT arm is not randomized; article says similar
+13670477	13670477-1	improvement in mRS score at week 4	S2	S3	true	62149-62343	true	62149-62343	4 wk after start	62149-62343	increased	62149-62343	unknown	registry O1 is the cure rate based on mRS, not the score
+13670477	13670477-2	improvement in mRS score at week 4	S1	S2	true	62345-62490	true	62345-62490	4 wk after start	62345-62490	no difference	62345-62490	unknown	registry O1 is the cure rate based on mRS, not the score
+13670477	13670477-3	improvement in MoCA score at 3-month follow-up	S1	S2	true	67195-67436	true	67195-67436	3 mo after end	67195-67436	increased	67195-67436	O6	
+13670477	13670477-4	improvement in LOTCA score at week 4	S1	S3	true	67748-67951	true	67748-67951	4 wk after start	67748-67951	increased	67748-67951	O7	
+13670477	13670477-5	improvement in Modified Barthel Index at week 4	S1	S2	true	88190-88383	true	88190-88383	4 wk after start	88190-88383	increased	88190-88383	O3	
+11137442	11137442-1	median annualised eGFR slope	S1	S2	true	59650-59779	true	59650-59779	24 mo after start	59376-59648	no difference	59650-59779;59895-60014	O1	non-inferiority also met
+11137442	11137442-2	change from baseline in plasma lyso-Gb3 in males	S1	S2	true	66692-67160	true	66692-67160	24 mo after start	66692-67160	increased	66692-67160	O3	subgroup: males; post hoc test
+11137442	11137442-3	change from baseline in plasma lyso-Gb3 in females	S1	S2	true	66692-67160	true	66692-67160	24 mo after start	66692-67160	no difference	66692-67160	O3	subgroup: females; post hoc test
+11137442	11137442-4	rate of treatment-emergent adverse events	S1	S2	true	75708-75888	true	75708-75888	0-24 mo after start	38823-38912	decreased	75708-75888	none	post hoc test
+11137442	11137442-5	rate of infusion-related reactions	S1	S2	true	88375-88601	true	88375-88601	0-24 mo after start	38823-38912	decreased	88375-88601	none	post hoc test
+11917019	11917019-1	difficulty of mask ventilation (Han score)	S1	S2	true	36660-36937	true	36660-36937	0-0.5 min after induction	27592-27682	decreased	36660-36937	O1	rated for 30 s after loss of consciousness
+11917019	11917019-2	difficulty of mask ventilation (Han score) in overweight and obese children	S1	S2	true	36939-37365	true	36939-37365	0-0.5 min after induction	27592-27682	decreased	36939-37365	O1	subgroup; rated for 30 s after loss of consciousness
+11917019	11917019-3	anxiety score (mYPAS) in the operating room	S1	S2	true	38404-38694	true	38404-38694	unknown		decreased	38404-38694;38696-38827	O2	second rating is in the operating room before induction; no exact time after premedication stated
+11917019	11917019-4	sedation scale score (MOAA/S) in the operating room	S1	S2	true	38404-38694	true	38404-38694	unknown		decreased	38404-38694;38696-38827	O3	lower score = more sedated; second rating is in the operating room before induction; no exact time after premedication stated
+11917019	11917019-5	propofol dose needed for loss of consciousness	S1	S2	true	36062-36290	true	36062-36290	none		no difference	36062-36290	none	no assessment time stated
+10753401	10753401-1	incidence of high-grade prostate cancer	S1	S2	true	36978-37222	true	36978-37222	0-33 mo after start	35691-35746	no difference	36978-37222	O5	window = mean follow-up; median not stated
+10753401	10753401-2	incidence of any prostate cancer	S1	S2	true	39118-39314	true	39118-39314	0-33 mo after start	35691-35746	no difference	39118-39314	O17	window = mean follow-up; median not stated
+10753401	10753401-3	incidence of acute urinary retention	S1	S2	true	39740-39964	true	39740-39964	0-33 mo after start	35691-35746	no difference	39740-39964	O18	window = mean follow-up; median not stated
+10753401	10753401-4	incidence of invasive prostate surgical procedures	S1	S2	true	39966-40172	true	39966-40172	0-33 mo after start	35691-35746	no difference	39966-40172	O20	window = mean follow-up; median not stated
+10753401	10753401-5	change from baseline in PSA level	S1	S2	true	43251-43673	true	43251-43673	3 mo after start; 12 mo after start; 24 mo after start; 36 mo after start; 48 mo after start	43251-43673	increased	43251-43673	none	omnibus test over all visits; intervals at 24, 36 and 48 mo include 0
+12512703	12512703-1	age-standardised incidence rate	S1	S2	unknown		unknown		unknown		no difference	25807-25926;26124-26190	none	
+12512703	12512703-2	5-year overall survival	S3	S4	unknown		unknown		unknown		increased	51525-51715;45323-45621;10382-10511	unknown	several registry outcomes name overall survival
+12512703	12512703-3	5-year overall survival	S5	S6	unknown		unknown		unknown		increased	51717-51883;45753-46064;10382-10511	unknown	several registry outcomes name overall survival
+12512703	12512703-4	overall survival	S7	S8	unknown		unknown		unknown		increased	54290-54467;54469-54542	unknown	several registry outcomes name overall survival
+12512703	12512703-5	adjusted mortality risk within 5 years of diagnosis	S9	S10	unknown		unknown		unknown		increased	55888-56142	unknown	several registry outcomes name overall survival
+9617823	9617823-1	maximum plasma concentration of senaparib	S1	S2	unknown		unknown		unknown		decreased	35245-35389;31644-31861	O1	registry arms are treatment sequences, not fed and fasted conditions, so no registry arm fits; 90% CI of the ratio excludes 1; article calls the change not clinically significant
+9617823	9617823-2	area under the curve of senaparib to the last measurable concentration	S1	S2	unknown		unknown		unknown		increased	35245-35389;31916-32137	O3	registry arms are treatment sequences, not fed and fasted conditions, so no registry arm fits; 90% CI of the ratio excludes 1; article calls the change not clinically significant
+9617823	9617823-3	area under the curve of senaparib to infinity	S1	S2	unknown		unknown		unknown		increased	35245-35389;32192-32412	O3	registry arms are treatment sequences, not fed and fasted conditions, so no registry arm fits; 90% CI of the ratio excludes 1; article calls the change not clinically significant
+9617823	9617823-4	time to maximum concentration of senaparib	S1	S2	unknown		unknown		unknown		unknown		O2	registry arms are treatment sequences, not fed and fasted conditions, so no registry arm fits; longer when fed, but no test reported
+9617823	9617823-5	treatment-emergent adverse events	S1	S2	unknown		unknown		unknown		no difference	36976-37078	none	registry arms are treatment sequences, not fed and fasted conditions, so no registry arm fits; registry O5 is treatment-related events only
+12481177	12481177-1	clinical cure rate	S1	S2	true	54740-55039	true	54740-55039	unknown		increased	54740-55039	O1	the two arms were assessed at different times (after the eighth session v 9 months or more); analysed per nail
+12481177	12481177-2	time to healing	S1	S2	true	71445-71695	true	71445-71695	0-12 mo after start	25008-25058	decreased	71445-71695	none	abstract and results text agree; Table 2 gives other values
+12481177	12481177-3	onychomycosis severity index (OSI)	S1	S2	true	72544-72750	true	72544-72750	3 mo after start; 6 mo after start; 9 mo after start; 12 mo after start	72544-72750	no difference	72544-72750;79019-79132	none	registry O9 uses OSI only as a predictor of response
+12481177	12481177-4	adverse effects	S1	S2	true	77391-77685	true	77391-77685	0-12 mo after start	25008-25058	increased	77391-77685	none	analysed per nail
+12481177	12481177-5	recurrence of onychomycosis after cure	S1	S2	true	77848-78042	true	77848-78042	0-12 mo after start	25008-25058	no difference	77848-78042	none	all six recurrences were in the laser arm; p = 0.46 as printed
+12217571	12217571-1	V score (swab test pain)	S1	S2	unknown		unknown		unknown		increased	59071-59468;95854-96072	none	results give the test only; direction taken from the discussion
+12217571	12217571-2	V score	S3	S4	unknown		unknown		unknown		no difference	81423-81673;83125-83325	none	
+12217571	12217571-3	M score	S3	S4	unknown		unknown		unknown		increased	81423-81673;83367-83574	none	
+12217571	12217571-4	P score	S3	S4	unknown		unknown		unknown		increased	81423-81673;83624-83831	none	
+12217571	12217571-5	CSI score	S5	S6	unknown		unknown		unknown		increased	86698-86888;88667-88891	none	
+9682705	9682705-1													
+9682705	9682705-2													
+9682705	9682705-3													
+9682705	9682705-4													
+9682705	9682705-5													
+11582931	11582931-1	complete gross resection rate	S1	S2	true	47414-47653	true	47414-47653	none		no difference	47414-47653	O7	95% CI of the difference includes 0
+11582931	11582931-2	length of postoperative hospital stay	S1	S2	true	48368-48526	true	48368-48526	none		decreased	48368-48526	none	95% CI excludes 0
+11582931	11582931-3	estimated blood loss	S1	S2	true	48531-48659	true	48531-48659	none		decreased	48531-48659	none	95% CI excludes 0
+11582931	11582931-4	any intraoperative complication	S1	S2	true	48661-48944	true	48661-48944	none		no difference	48661-48944	O11	registry names intraoperative injuries; 95% CI of RR includes 1
+11582931	11582931-5	any postoperative complication	S1	S2	true	48946-49143	true	48946-49143	0-30 d after surgery	32180-32236	decreased	48946-49143	O9	95% CI of RR excludes 1
+11238408	11238408-1	brachial systolic blood pressure	S1	S2	true	49029-49434	true	49029-49434	6 mo after start	49029-49434	decreased	49029-49434;43662-44025	none	between-group p = 0.045
+11238408	11238408-2	central systolic blood pressure	S1	S2	true	49029-49434	true	49029-49434	6 mo after start	49029-49434	decreased	49029-49434;44474-44845	none	between-group p = 0.037
+11238408	11238408-3	augmentation index (AIx)	S1	S2	true	49029-49434	true	49029-49434	6 mo after start	49029-49434	decreased	49029-49434;44900-45290	none	between-group p = 0.022
+11238408	11238408-4	pulse wave velocity (PWV)	S1	S2	true	49029-49434	true	49029-49434	6 mo after start	49029-49434	decreased	49029-49434;45345-45710	none	between-group p = 0.040
+11238408	11238408-5	controlled attenuation parameter (CAP) for liver steatosis	S1	S2	true	53002-53140	true	53002-53140	6 mo after start	53002-53140	unknown		none	discussion says larger reduction than placebo, but only within-arm p values are given and the table marks no between-group difference
+13045071	13045071-1	total morphine consumption	S1	S2	true	43311-43590	true	43311-43590	0-24 h after surgery	26683-26770	decreased	40623-40764;43311-43590;8746-9053	O1	table letters a v b, post hoc Bonferroni; successful spinal blocks only
+13045071	13045071-2	total morphine consumption	S1	S3	true	43311-43590	true	43311-43590	0-24 h after surgery	26683-26770	decreased	40623-40764;43311-43590;8746-9053	O1	table letters a v b, post hoc Bonferroni; successful spinal blocks only
+13045071	13045071-3	total morphine consumption	S2	S3	true	43311-43590	true	43311-43590	0-24 h after surgery	26683-26770	no difference	43311-43590	O1	same table letter b = homogenous groups
+13045071	13045071-4	incidence of failed spinal anesthesia	S1	S2	true	32633-32900	true	32633-32900	20 min after start	23867-24010	decreased	30061-30174;32633-32900	none	table letters a v b, post hoc Bonferroni
+13045071	13045071-5	incidence of failed spinal anesthesia	S1	S3	true	32633-32900	true	32633-32900	20 min after start	23867-24010	decreased	30061-30174;32633-32900	none	table letters a v b, post hoc Bonferroni

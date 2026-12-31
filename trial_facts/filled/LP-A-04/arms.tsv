@@ -1,0 +1,251 @@
+pmcid	string_id	string	arm	arm_at	receives	receives_at	note
+12771256	S1	NCRT group	A1	23501-23649	neoadjuvant chemoradiotherapy; surgery	23501-23649	
+12771256	S2	AT group	A2	23501-23649	surgery; adjuvant therapy	23501-23649	
+12771256	S3						
+12771256	S4						
+12771256	S5						
+12771256	S6						
+12771256	S7						
+12771256	S8						
+12771256	S9						
+12771256	S10						
+9796169	S1	109 TCID50 Sing2016 M2SR	A3	21690-21939	Sing2016 M2SR	21690-21939	
+9796169	S2	108 TCID50 Sing2016 M2SR	A1	21690-21939	Sing2016 M2SR	21690-21939	
+9796169	S3	108 TCID50 Bris2007 M2SR	A4	21690-21939	Bris2007 M2SR	21690-21939	
+9796169	S4	placebo	A5	21690-21939	saline	21690-21939	
+9796169	S5						
+9796169	S6						
+9796169	S7						
+9796169	S8						
+9796169	S9						
+9796169	S10						
+13715985	S1	HD-IIV	A1	32510-32590	inactivated influenza vaccine	32510-32590	
+13715985	S2	SD-IIV	A2	32510-32590	inactivated influenza vaccine	32510-32590	
+13715985	S3						
+13715985	S4						
+13715985	S5						
+13715985	S6						
+13715985	S7						
+13715985	S8						
+13715985	S9						
+13715985	S10						
+12869000	S1	daunorubicin 90 mg/m2	none		none		
+12869000	S2	daunorubicin 60 mg/m2	A1	32787-32986	daunorubicin	32787-32986	
+12869000	S3						
+12869000	S4						
+12869000	S5						
+12869000	S6						
+12869000	S7						
+12869000	S8						
+12869000	S9						
+12869000	S10						
+13428755	S1	nortriptyline	A1	20472-20838	nortriptyline	20472-20838	
+13428755	S2	escitalopram	A2	20472-20838	escitalopram	20472-20838	
+13428755	S3	placebo	A3	20472-20838	placebo	20472-20838	
+13428755	S4						
+13428755	S5						
+13428755	S6						
+13428755	S7						
+13428755	S8						
+13428755	S9						
+13428755	S10						
+13131940	S1	early-oral group	A1	20329-20534	early transition to oral antibiotics	20329-20534	
+13131940	S2	IV-only group	A2	20329-20534	intravenous antibiotics	20329-20534	
+13131940	S3						
+13131940	S4						
+13131940	S5						
+13131940	S6						
+13131940	S7						
+13131940	S8						
+13131940	S9						
+13131940	S10						
+12419983	S1	non-solid tumors	none		none		tumour tissue study; the registry does not list these groups
+12419983	S2	solid tumors	none		none		tumour tissue study; the registry does not list these groups
+12419983	S3	solid + non-solid tumors	none		none		tumour tissue study; the registry does not list these groups
+12419983	S4	ACC-II tumors	none		none		tumour tissue study; the registry does not list these groups
+12419983	S5	ACC-I tumors	none		none		tumour tissue study; the registry does not list these groups
+12419983	S6	high TROP2 expression	none		none		tumour tissue study; the registry does not list these groups
+12419983	S7	non-high TROP2 expression	none		none		tumour tissue study; the registry does not list these groups
+12419983	S8						
+12419983	S9						
+12419983	S10						
+10206108	S1	high infusion (1 mg/min)	A4	20311-20783	DMT infusion	20311-20783	
+10206108	S2	low infusion (0.6 mg/min)	A2	20311-20783	DMT infusion	20311-20783	
+10206108	S3	high bolus (25 mg) + high infusion (1 mg/min)	A5	20311-20783	DMT bolus; DMT infusion	20311-20783	
+10206108	S4	placebo	A1	20311-20783	placebo	20311-20783	
+10206108	S5						
+10206108	S6						
+10206108	S7						
+10206108	S8						
+10206108	S9						
+10206108	S10						
+13578212	S1	patients with a more advanced pathological stage	none		none		observed group, not a registered arm
+13578212	S2	patients with a less advanced pathological stage	none		none		observed group, not a registered arm
+13578212	S3	male patients	none		none		observed group, not a registered arm
+13578212	S4	female patients	none		none		observed group, not a registered arm
+13578212	S5	patients given adjuvant radiotherapy with cisplatin	none		none		observed group, not a registered arm
+13578212	S6	patients given adjuvant radiotherapy without cisplatin	none		none		observed group, not a registered arm
+13578212	S7						
+13578212	S8						
+13578212	S9						
+13578212	S10						
+11272042	S1	NVX-CoV2515	unknown		unknown		
+11272042	S2	NVX-CoV2373	unknown		unknown		
+11272042	S3						
+11272042	S4						
+11272042	S5						
+11272042	S6						
+11272042	S7						
+11272042	S8						
+11272042	S9						
+11272042	S10						
+8933735	S1	immediate card acquisition	A1	23393-23488	medical marijuana card	23393-23488	
+8933735	S2	delayed card acquisition	A2	23490-23604	waiting list	23490-23604	
+8933735	S3						
+8933735	S4						
+8933735	S5						
+8933735	S6						
+8933735	S7						
+8933735	S8						
+8933735	S9						
+8933735	S10						
+10498519	S1	docetaxel plus cisplatin	A2	17409-17625	docetaxel; cisplatin	17409-17625	
+10498519	S2	5-fluorouracil plus cisplatin	A1	17627-17879	5-fluorouracil; cisplatin	17627-17879	
+10498519	S3						
+10498519	S4						
+10498519	S5						
+10498519	S6						
+10498519	S7						
+10498519	S8						
+10498519	S9						
+10498519	S10						
+9126042	S1	heterologous AZ/BNT vaccination	A3	29265-29431	AZ; BNT	29265-29431	
+9126042	S2	homologous AZ/AZ vaccination	A2	29265-29431	AZ	29265-29431	
+9126042	S3	homologous BNT/BNT vaccination	A1	29164-29263	BNT	29164-29263	
+9126042	S4						
+9126042	S5						
+9126042	S6						
+9126042	S7						
+9126042	S8						
+9126042	S9						
+9126042	S10						
+13670477	S1	SMES + NGF	A4	26789-27138	SMES; NGF	28601-28797	
+13670477	S2	acupuncture + NGF	A2	26789-27138	acupuncture; NGF	28601-28797	
+13670477	S3	acupuncture + placebo	A1	26789-27138	acupuncture; placebo	28601-28797	
+13670477	S4						
+13670477	S5						
+13670477	S6						
+13670477	S7						
+13670477	S8						
+13670477	S9						
+13670477	S10						
+11137442	S1	pegunigalsidase alfa	A1	35144-35271	pegunigalsidase alfa	35144-35271	
+11137442	S2	agalsidase beta	A2	35144-35271	agalsidase beta	35144-35271	
+11137442	S3						
+11137442	S4						
+11137442	S5						
+11137442	S6						
+11137442	S7						
+11137442	S8						
+11137442	S9						
+11137442	S10						
+11917019	S1	midazolam premedication	A1	16915-16985	midazolam	16915-16985	
+11917019	S2	saline control	A2	16991-17065	saline	16991-17065	
+11917019	S3						
+11917019	S4						
+11917019	S5						
+11917019	S6						
+11917019	S7						
+11917019	S8						
+11917019	S9						
+11917019	S10						
+10753401	S1	testosterone gel	A1	26293-26476	testosterone gel	26293-26476	
+10753401	S2	placebo gel	A2	26293-26476	placebo gel	26293-26476	
+10753401	S3						
+10753401	S4						
+10753401	S5						
+10753401	S6						
+10753401	S7						
+10753401	S8						
+10753401	S9						
+10753401	S10						
+12512703	S1	cases diagnosed 2011–2021	none		none		observed group, not a registered arm
+12512703	S2	cases diagnosed 2000–2010	none		none		observed group, not a registered arm
+12512703	S3	females	none		none		observed group, not a registered arm
+12512703	S4	males	none		none		observed group, not a registered arm
+12512703	S5	ganglioneuroblastoma	none		none		observed group, not a registered arm
+12512703	S6	neuroblastoma	none		none		observed group, not a registered arm
+12512703	S7	stage LR cases diagnosed 2012–2017	none		none		observed group, not a registered arm
+12512703	S8	stage LR cases diagnosed 2000–2005	none		none		observed group, not a registered arm
+12512703	S9	stage M	none		none		observed group, not a registered arm
+12512703	S10	stage L	none		none		observed group, not a registered arm
+9617823	S1	senaparib in the fed state	none		none		registry lists treatment sequences only
+9617823	S2	senaparib in the fasted state	none		none		registry lists treatment sequences only
+9617823	S3						
+9617823	S4						
+9617823	S5						
+9617823	S6						
+9617823	S7						
+9617823	S8						
+9617823	S9						
+9617823	S10						
+12481177	S1	diode laser and photodynamic therapy	A1	25158-25276	diode laser and photodynamic therapy	25158-25276	
+12481177	S2	ciclopirox 8% HPCH nail lacquer	A2	25158-25276	ciclopirox HPCH	25158-25276	
+12481177	S3						
+12481177	S4						
+12481177	S5						
+12481177	S6						
+12481177	S7						
+12481177	S8						
+12481177	S9						
+12481177	S10						
+12217571	S1	mixed vulvodynia	none		none		observed group, not a registered arm
+12217571	S2	spontaneous vulvodynia	none		none		observed group, not a registered arm
+12217571	S3	participants with CSI scores >40	none		none		observed group, not a registered arm
+12217571	S4	participants with CSI scores up to 39	none		none		observed group, not a registered arm
+12217571	S5	localized vulvodynia	none		none		observed group, not a registered arm
+12217571	S6	generalized vulvodynia	none		none		observed group, not a registered arm
+12217571	S7						
+12217571	S8						
+12217571	S9						
+12217571	S10						
+9682705	S1						
+9682705	S2						
+9682705	S3						
+9682705	S4						
+9682705	S5						
+9682705	S6						
+9682705	S7						
+9682705	S8						
+9682705	S9						
+9682705	S10						
+11582931	S1	minimally invasive surgery (MIS)	A1	28145-28335	interval cytoreductive surgery performed using MIS	28145-28335	
+11582931	S2	laparotomy	A2	28145-28335	laparotomy	28145-28335	
+11582931	S3						
+11582931	S4						
+11582931	S5						
+11582931	S6						
+11582931	S7						
+11582931	S8						
+11582931	S9						
+11582931	S10						
+11238408	S1	coenzyme Q10 (CoQ10)	A1	18359-18717	CoQ10	18359-18717	
+11238408	S2	placebo	A2	18359-18717	placebo	18359-18717	
+11238408	S3						
+11238408	S4						
+11238408	S5						
+11238408	S6						
+11238408	S7						
+11238408	S8						
+11238408	S9						
+11238408	S10						
+13045071	S1	intrathecal calcitonin	A1	21465-21919	intrathecal salmon calcitonin	21465-21919	
+13045071	S2	intravenous calcitonin	A2	21465-21919	intravenous salmon calcitonin	21465-21919	
+13045071	S3	control (normal saline)	A3	21465-21919	normal saline	21465-21919	
+13045071	S4						
+13045071	S5						
+13045071	S6						
+13045071	S7						
+13045071	S8						
+13045071	S9						
+13045071	S10						

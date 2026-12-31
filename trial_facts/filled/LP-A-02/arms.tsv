@@ -1,0 +1,251 @@
+pmcid	string_id	string	arm	arm_at	receives	receives_at	note
+10182553	S1	PA	A1	23187-23281	pyronaridine–artesunate	20622-20661	
+10182553	S2	AL	A2	23187-23281	artemether–lumefantrine	24094-24136	
+10182553	S3						
+10182553	S4						
+10182553	S5						
+10182553	S6						
+10182553	S7						
+10182553	S8						
+10182553	S9						
+10182553	S10						
+10602539	S1	atezolizumab	A2	31146-31406	atezolizumab	31146-31406	
+10602539	S2	placebo	A1	31146-31406	placebo	31146-31406	
+10602539	S3						
+10602539	S4						
+10602539	S5						
+10602539	S6						
+10602539	S7						
+10602539	S8						
+10602539	S9						
+10602539	S10						
+12570273	S1	antibiotics	A2	16262-16374	amoxicillin with clavulanic acid	16262-16374	
+12570273	S2	placebo	A1	16547-16605	placebo	16547-16605	
+12570273	S3						
+12570273	S4						
+12570273	S5						
+12570273	S6						
+12570273	S7						
+12570273	S8						
+12570273	S9						
+12570273	S10						
+11086567	S1	adalimumab	A1	25248-25381	adalimumab	25248-25381	
+11086567	S2	placebo	A2	25248-25381	placebo	25248-25381	
+11086567	S3						
+11086567	S4						
+11086567	S5						
+11086567	S6						
+11086567	S7						
+11086567	S8						
+11086567	S9						
+11086567	S10						
+10937388	S1	SON-1010 at 100 ng/kg or higher	A2+A3+A4	40101-40230	SON-1010	40101-40230	
+10937388	S2	SON-1010 at 50 ng/kg	A1	40101-40230	SON-1010	40101-40230	
+10937388	S3	SON-1010	A1+A2+A3+A4	40101-40230	SON-1010	40101-40230	
+10937388	S4	placebo	none		none		registry lists no separate placebo arm
+10937388	S5						
+10937388	S6						
+10937388	S7						
+10937388	S8						
+10937388	S9						
+10937388	S10						
+11503063	S1	erythropoietin	A1	36832-36952	erythropoietin	36832-36952	
+11503063	S2	placebo	A2	36832-36952	placebo (sham injections)	36832-36952	
+11503063	S3						
+11503063	S4						
+11503063	S5						
+11503063	S6						
+11503063	S7						
+11503063	S8						
+11503063	S9						
+11503063	S10						
+10214035	S1	long prophylaxis	A2	24835-24972	rivaroxaban	13100-13251	
+10214035	S2	short prophylaxis	A1	24835-24972	rivaroxaban	13100-13251	
+10214035	S3						
+10214035	S4						
+10214035	S5						
+10214035	S6						
+10214035	S7						
+10214035	S8						
+10214035	S9						
+10214035	S10						
+13730988	S1	teneligliptin	A1	26219-26433	teneligliptin	26219-26433	
+13730988	S2	placebo	A2	26219-26433	placebo	26219-26433	
+13730988	S3						
+13730988	S4						
+13730988	S5						
+13730988	S6						
+13730988	S7						
+13730988	S8						
+13730988	S9						
+13730988	S10						
+13748627	S1	dirozalkib	A1	27708-27906	dirozalkib	27708-27906	
+13748627	S2	crizotinib	A2	27708-27906	crizotinib	27708-27906	
+13748627	S3						
+13748627	S4						
+13748627	S5						
+13748627	S6						
+13748627	S7						
+13748627	S8						
+13748627	S9						
+13748627	S10						
+10781126	S1	CTX	A1	17925-18066	ceftriaxone	17925-18066	
+10781126	S2	placebo	A2	17925-18066	placebo	8036-8104	
+10781126	S3						
+10781126	S4						
+10781126	S5						
+10781126	S6						
+10781126	S7						
+10781126	S8						
+10781126	S9						
+10781126	S10						
+9206755	S1	clarithromycin	A2	17665-17782	clarithromycin	17665-17782	
+9206755	S2	placebo	A1	17665-17782	placebo	17665-17782	
+9206755	S3						
+9206755	S4						
+9206755	S5						
+9206755	S6						
+9206755	S7						
+9206755	S8						
+9206755	S9						
+9206755	S10						
+10946381	S1	LSALT peptide	A2	14765-14849	LSALT peptide	14765-14849	
+10946381	S2	placebo	A1	14765-14849	placebo	14765-14849	
+10946381	S3						
+10946381	S4						
+10946381	S5						
+10946381	S6						
+10946381	S7						
+10946381	S8						
+10946381	S9						
+10946381	S10						
+12020686	S1	X842 50 mg	A1	24630-24733	X842	24630-24733	
+12020686	S2	X842 100 mg	A2	24630-24733	X842	24630-24733	
+12020686	S3	lansoprazole 30 mg	A3	24630-24733	lansoprazole	24630-24733	
+12020686	S4						
+12020686	S5						
+12020686	S6						
+12020686	S7						
+12020686	S8						
+12020686	S9						
+12020686	S10						
+8862275	S1	AS-AQ	A1	57471-57634	artesunate-amodiaquine	57471-57634	
+8862275	S2	AL	A2	57471-57634	artemether-lumefantrine	57471-57634	
+8862275	S3						
+8862275	S4						
+8862275	S5						
+8862275	S6						
+8862275	S7						
+8862275	S8						
+8862275	S9						
+8862275	S10						
+13110014	S1	ketotifen	A2	27244-27343	ketotifen	27830-27966	
+13110014	S2	vitamin E	A1	27244-27343	vitamin E	27685-27816	
+13110014	S3						
+13110014	S4						
+13110014	S5						
+13110014	S6						
+13110014	S7						
+13110014	S8						
+13110014	S9						
+13110014	S10						
+10044711	S1	butorphanol	A1	14794-14901	butorphanol	15057-15120	
+10044711	S2	normal saline	A2	14794-14901	normal saline	15173-15252	
+10044711	S3						
+10044711	S4						
+10044711	S5						
+10044711	S6						
+10044711	S7						
+10044711	S8						
+10044711	S9						
+10044711	S10						
+11057094	S1	MSCs	A1	30085-30182	human umbilical cord mesenchymal stem cells	30184-30250	
+11057094	S2	placebo	A2	30085-30182	placebo (normal saline)	30360-30437	
+11057094	S3						
+11057094	S4						
+11057094	S5						
+11057094	S6						
+11057094	S7						
+11057094	S8						
+11057094	S9						
+11057094	S10						
+13055835	S1	NBO+EVT	A1	23677-23825	normobaric hyperoxia plus endovascular thrombectomy	23827-23904	
+13055835	S2	EVT	A2	23677-23825	endovascular thrombectomy with room air	24068-24135	
+13055835	S3						
+13055835	S4						
+13055835	S5						
+13055835	S6						
+13055835	S7						
+13055835	S8						
+13055835	S9						
+13055835	S10						
+12647126	S1	male participants	none		none		observed group, not a registered arm
+12647126	S2	female participants	none		none		observed group, not a registered arm
+12647126	S3	participants older than 69 years	none		none		observed group, not a registered arm
+12647126	S4	participants younger than 70 years	none		none		observed group, not a registered arm
+12647126	S5	participants in a relationship	none		none		observed group, not a registered arm
+12647126	S6	single participants	none		none		observed group, not a registered arm
+12647126	S7	participants born in Sweden	none		none		observed group, not a registered arm
+12647126	S8	participants not born in Sweden	none		none		observed group, not a registered arm
+12647126	S9	men living in a relationship	none		none		observed group, not a registered arm
+12647126	S10	men not living in a relationship	none		none		observed group, not a registered arm
+12053642	S1	PRI-002	A1	9461-9574	PRI-002	9461-9574	
+12053642	S2	placebo	A2	9461-9574	placebo	9461-9574	
+12053642	S3						
+12053642	S4						
+12053642	S5						
+12053642	S6						
+12053642	S7						
+12053642	S8						
+12053642	S9						
+12053642	S10						
+11616243	S1	RSM01	A1	8409-8640	RSM01	8409-8640	
+11616243	S2	placebo	A2	8409-8640	placebo	8409-8640	
+11616243	S3						
+11616243	S4						
+11616243	S5						
+11616243	S6						
+11616243	S7						
+11616243	S8						
+11616243	S9						
+11616243	S10						
+9509165	S1	HDDT	A1	9501-9628	esomeprazole and amoxicillin dual therapy	9630-9713	
+9509165	S2	TFEB	A2	9501-9628	bismuth-containing quadruple therapy (tetracycline, furazolidone, esomeprazole, bismuth)	9718-9808	
+9509165	S3						
+9509165	S4						
+9509165	S5						
+9509165	S6						
+9509165	S7						
+9509165	S8						
+9509165	S9						
+9509165	S10						
+11930003	S1	albumin groups	A1+A2	17587-17661	albumin; Ringer-lactate	18647-18730	
+11930003	S2	Ringer group	A3	17587-17661	Ringer-lactate	17844-17888	
+11930003	S3	5% albumin	A2	17587-17661	albumin; Ringer-lactate	18087-18156;18647-18730	
+11930003	S4	20% albumin	A1	17587-17661	albumin; Ringer-lactate	18386-18447;18647-18730	
+11930003	S5						
+11930003	S6						
+11930003	S7						
+11930003	S8						
+11930003	S9						
+11930003	S10						
+13091270	S1						
+13091270	S2						
+13091270	S3						
+13091270	S4						
+13091270	S5						
+13091270	S6						
+13091270	S7						
+13091270	S8						
+13091270	S9						
+13091270	S10						
+13036320	S1	rezivertinib	A1	33688-33876	rezivertinib; gefitinib placebo	33688-33876	
+13036320	S2	gefitinib	A2	33688-33876	gefitinib; rezivertinib placebo	33688-33876	
+13036320	S3						
+13036320	S4						
+13036320	S5						
+13036320	S6						
+13036320	S7						
+13036320	S8						
+13036320	S9						
+13036320	S10						
